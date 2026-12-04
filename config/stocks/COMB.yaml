@@ -1,0 +1,75 @@
+# Commercial Bank of Ceylon PLC — research inputs for the model.
+# Numbers marked "prior" are starting assumptions; the backtest/event study replaces them
+# as price history builds up. Update fundamentals after each quarterly result.
+
+symbol: COMB.N0000
+other_classes: [COMB.X0000]
+name: Commercial Bank of Ceylon PLC
+sector: banks
+as_of: "2026-12-04"
+
+fundamentals:
+  eps_ttm: 38.75          # Rs, 12 months to Sep 2026 (equitylk)
+  nav_per_share: 224.63   # Rs, 30 Sep 2026 (StockAnalysis / S&P Global)
+  roe: 0.173              # trailing
+  payout_cash: 0.22       # FY2025 cash DPS 8.00 / EPS 36.37
+  long_run_growth: 0.075  # g in the justified P/B formula (prior)
+  cost_of_equity: 0.17    # base required return (prior; market-implied is ~18% at Rs 211)
+
+bank_metrics:             # Sep 2026 vs Dec 2025, from 9M 2026 results
+  - [Gross loans (Rs tn), 2.43, 2.11]
+  - [Deposits (Rs tn), 3.12, 2.70]
+  - [CASA ratio (%), 37.08, 39.65]
+  - [NIM (%), 4.45, 4.51]
+  - [Gross impaired loans (%), 5.31, 5.81]
+  - [Net impaired loans (%), 1.47, 1.54]
+  - [Provision coverage (%), 72.35, 73.50]
+  - [Tier 1 capital (%), 12.50, 13.03]
+  - [Total capital (%), 16.35, 16.69]
+
+model:
+  mean_reversion_half_life_months: 18   # prior; how fast price closes the gap to fair value
+  vol_prior_annual: 0.28                # used until 120+ daily returns are stored
+  results_week_vol_multiplier: 1.6
+  dividend_runup_share: 0.5             # share of the cash yield earned between announcement and XD (prior)
+
+# How much each macro move shifts fair value inputs (priors, per 1 unit of the slider).
+sensitivities:
+  opr_pp:        {cost_of_equity: 0.0100, roe: -0.0030}   # +1pp OPR: higher required return; short-term NIM squeeze
+  ccpi_pp:       {cost_of_equity: 0.0030, roe: 0.0005}    # +1pp inflation: expects more hikes; some nominal growth
+  lkr_depr_pct:  {cost_of_equity: 0.0005, roe: 0.0004}    # +1% LKR weaker: overseas units (BD, MV) translate higher
+  sentiment:     {drift_1m: 0.04}                          # +1 = very positive news: up to +4% over ~1 month, fading
+
+events:
+  - {date: "2026-12-09", type: macro,    label: "SRR rises 2% -> 3%"}
+  - {date: "2027-01-22", type: macro,    label: "CBSL policy review (date TBC)"}
+  - {date: "2027-02-26", type: results,  label: "FY2026 results + dividend announcement (est.)"}
+  - {date: "2027-04-01", type: xd,       label: "XD - final dividend (est.)", dps_cash: 8.50, dps_scrip: 2.50}
+  - {date: "2027-05-20", type: results,  label: "Q1 2027 results (est.)"}
+
+dividend_history:   # cash per voting share; used by the event study
+  - {fy: 2025, xd: "2026-04-02", cash: 8.00, scrip: 2.50}
+  - {fy: 2024, xd: "2025-04-01", cash: 7.50, scrip: 2.00}
+  - {fy: 2023, xd: "2024-04-01", cash: 4.50, scrip: 0.00}
+  - {fy: 2021, xd: "2022-03-31", cash: 4.50, scrip: 0.00}
+  - {fy: 2020, xd: "2021-03-31", cash: 4.50, scrip: 2.00}
+
+capital_actions:
+  - {date: "2024-05-28", type: rights_announced, label: "Rs 22.5 bn rights issue announced (1:5 at Rs 85)"}
+
+dossier:
+  - {date: "2003", type: expansion, item: "Bangladesh operations (acquired Credit Agricole Indosuez branches)", status: "~20-21 outlets; NPLs <1%; Shariah window launched 2026; DEPZ branch + OBU May 2026"}
+  - {date: "-", type: expansion, item: "Commercial Bank of Maldives (majority stake, Tier I bank)", status: "Operating; key foreign income source"}
+  - {date: "2025", type: expansion, item: "DIFC Dubai representative office", status: "First Sri Lankan bank in DIFC"}
+  - {date: "2024-07", type: capital, item: "Rs 20 bn Tier II debenture", status: "Done; growth funding + ALM"}
+  - {date: "2024-08", type: capital, item: "Rs 22.54 bn rights issue", status: "Done; all for loan book growth (SME, sustainable)"}
+  - {date: "2025-08", type: capital, item: "Rs 15 bn green bond", status: "Done; green lending"}
+  - {date: "2026-02", type: capital, item: "Up to Rs 20 bn Tier II debentures + ESOP (<=3% dilution 2026-28)", status: "Jul 2026 tranche oversubscribed day 1"}
+  - {date: "2026-04", type: expansion, item: "ComBank Shakthi agency banking +22 outlets (26 total)", status: "Rolling out"}
+  - {date: "2026-10-30", type: rating, item: "Fitch national rating AA(lka) from AA-(lka)", status: "Positive"}
+  - {date: "2026-11", type: policy, item: "2027 Budget SME loan subsidy (Rs 67.7 bn to unlock ~Rs 174 bn loans)", status: "Likely beneficiary"}
+debt_verdict: "Growth-type: subordinated capital + funding for 27% YoY loan growth. Expect further capital raises (dilution) if growth continues."
+
+news:
+  queries: ['"Commercial Bank of Ceylon"', 'ComBank Sri Lanka', '"Commercial Bank" Sri Lanka CSE']
+  must_mention: ["Commercial Bank", "ComBank", "COMB"]

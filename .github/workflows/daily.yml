@@ -1,0 +1,71 @@
+name: Daily model run
+
+on:
+  schedule:
+    # 11:45 UTC = 5:15 PM Colombo, Mon-Fri (CSE closes 2:30 PM). Holidays: CSE returns
+    # the last session's prices, which are dated by trade time, so a holiday run is harmless.
+    - cron: "45 11 * * 1-5"
+  workflow_dispatch:        # "Run workflow" button (Actions tab / GitHub mobile app)
+    inputs:
+      finbert:
+        description: "Score news with FinBERT (slower, ~3 min extra)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-run
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Install FinBERT (optional)
+        if: ${{ inputs.finbert }}
+        run: pip install transformers torch --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
+
+      - name: Update prices, news and forecasts
+        env:
+          USE_FINBERT: ${{ inputs.finbert && '1' || '0' }}
+        run: python -m src.build
+
+      - name: Run tests
+        run: |
+          python -m pytest -q tests
+          node tests/parity.js
+
+      - name: Commit data
+        run: |
+          git config user.name "model-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/data
+          git diff --cached --quiet || git commit -m "Daily run $(date -u +%Y-%m-%d)"
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: run
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

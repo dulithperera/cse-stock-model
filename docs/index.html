@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSE Stock Price Path Model</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="model.js"></script>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --ink: #1b1f24; --muted: #5f6b7a; --line: #e3e7ec;
+    --accent: #1f5fbf; --band80: rgba(31,95,191,.12); --band50: rgba(31,95,191,.24);
+    --pos: #1a7f4b; --neg: #b3261e; --warn: #9a6700; --chip: #eef2f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1216; --card: #171b21; --ink: #e8ebef; --muted: #9aa5b1; --line: #2a3038;
+      --accent: #6aa3ff; --band80: rgba(106,163,255,.14); --band50: rgba(106,163,255,.28);
+      --pos: #4cc38a; --neg: #ff7b72; --warn: #e3b341; --chip: #222831; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--line); background: var(--card); position: sticky; top: 0; z-index: 5; }
+  header h1 { font-size: 16px; margin: 0; font-weight: 650; }
+  header .sp { flex: 1; }
+  select, button, .btn { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; text-decoration: none; }
+  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  main { max-width: 1240px; margin: 0 auto; padding: 18px; display: grid; gap: 16px; grid-template-columns: minmax(0, 2.2fr) minmax(280px, 1fr); }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0 0 12px; font-weight: 600; }
+  .full { grid-column: 1 / -1; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
+  .kpi { padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .kpi .l { color: var(--muted); font-size: 12px; }
+  .kpi .v { font-size: 20px; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .kpi .s { font-size: 12px; color: var(--muted); }
+  .pos { color: var(--pos); } .neg { color: var(--neg); } .warn { color: var(--warn); }
+  .chartbox { position: relative; height: 380px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--muted); margin-top: 8px; }
+  .legend i { display: inline-block; width: 14px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .slider { margin: 12px 0 16px; }
+  .slider .top { display: flex; justify-content: space-between; }
+  .slider .top b { font-variant-numeric: tabular-nums; }
+  .slider input { width: 100%; accent-color: var(--accent); }
+  .slider .hint { font-size: 12px; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 7px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; }
+  td.n, th.n { text-align: right; }
+  .chip { display: inline-block; padding: 1px 8px; border-radius: 999px; background: var(--chip); font-size: 11px; margin: 0 4px 2px 0; color: var(--muted); }
+  .news a { color: var(--ink); text-decoration: none; } .news a:hover { text-decoration: underline; }
+  .news li { padding: 8px 0; border-bottom: 1px solid var(--line); list-style: none; }
+  .news ul { margin: 0; padding: 0; max-height: 420px; overflow: auto; }
+  .meta { font-size: 12px; color: var(--muted); }
+  .note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+  .tabs button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>CSE Price Path Model</h1>
+  <select id="pick" aria-label="Stock"></select>
+  <span class="meta" id="gen"></span>
+  <span class="sp"></span>
+  <a class="btn primary" id="runnow" target="_blank" rel="noopener" title="Opens GitHub Actions: press 'Run workflow' there">▶ Run now</a>
+</header>
+<main>
+  <section class="card full">
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section class="card">
+    <h2>6-month price path (weekly)</h2>
+    <div class="chartbox"><canvas id="chart"></canvas></div>
+    <div class="legend">
+      <span><i style="background:var(--ink)"></i>Price history</span>
+      <span><i style="background:var(--accent)"></i>Median path</span>
+      <span><i style="background:var(--band50)"></i>50% band</span>
+      <span><i style="background:var(--band80)"></i>80% band</span>
+      <span><i style="background:var(--warn)"></i>Fair value</span>
+      <span>│ dashed lines = scheduled events</span>
+    </div>
+    <p class="note" id="pathnote"></p>
+  </section>
+
+  <section class="card">
+    <h2>Scenario</h2>
+    <div id="sliders"></div>
+    <button id="reset">Reset to today</button>
+    <p class="note">Sliders change the fair-value inputs (required return and ROE) using this stock's sensitivities, then the paths are re-simulated in your browser. Sensitivities are starting estimates until enough price history is stored to calibrate them.</p>
+  </section>
+
+  <section class="card">
+    <div class="tabs" id="tabs"></div>
+    <div id="tabbody"></div>
+  </section>
+
+  <section class="card news">
+    <h2>News <span class="meta" id="sent"></span></h2>
+    <ul id="news"></ul>
+  </section>
+
+  <section class="card full">
+    <h2>Model & data</h2>
+    <div id="modelinfo"></div>
+  </section>
+</main>
+
+<script>
+const $ = s => document.querySelector(s);
+const fmt = (v, d = 2) => v == null || isNaN(v) ? '–' : Number(v).toLocaleString('en-LK', {minimumFractionDigits: d, maximumFractionDigits: d});
+const pctf = (v, d = 1) => v == null ? '–' : (v * 100).toFixed(d) + '%';
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+let D = null, chart = null, tab = 'valuation', histLen = 0;
+
+const SLIDERS = [
+  {id: 'opr', label: 'Policy rate (OPR) change', unit: ' pp', min: -2, max: 2, step: 0.25, def: 0,
+   hint: d => `Today ${d.macro.opr.toFixed(2)}% → ${(d.macro.opr + +$('#s_opr').value).toFixed(2)}%`},
+  {id: 'ccpi', label: 'Inflation (CCPI) change', unit: ' pp', min: -4, max: 6, step: 0.5, def: 0,
+   hint: d => `Today ${d.macro.ccpi_yoy}% → ${(d.macro.ccpi_yoy + +$('#s_ccpi').value).toFixed(1)}%`},
+  {id: 'lkr', label: 'LKR vs USD (+ = weaker)', unit: '%', min: -10, max: 20, step: 1, def: 0,
+   hint: () => 'Change in the rupee from today'},
+  {id: 'sent', label: 'News sentiment', unit: '', min: -1, max: 1, step: 0.05, def: null,
+   hint: d => `Today's 30-day news tone: ${d.sentiment >= 0 ? '+' : ''}${d.sentiment.toFixed(2)}`},
+];
+
+function buildSliders() {
+  $('#sliders').innerHTML = SLIDERS.map(s => `
+    <div class="slider"><div class="top"><span>${s.label}</span><b id="v_${s.id}"></b></div>
+    <input type="range" id="s_${s.id}" min="${s.min}" max="${s.max}" step="${s.step}">
+    <div class="hint" id="h_${s.id}"></div></div>`).join('');
+  SLIDERS.forEach(s => $('#s_' + s.id).addEventListener('input', redraw));
+}
+
+function resetSliders() {
+  SLIDERS.forEach(s => $('#s_' + s.id).value = s.def === null ? D.sentiment : s.def);
+  redraw();
+}
+
+function addDays(dstr, days) { const d = new Date(dstr + 'T00:00:00'); d.setDate(d.getDate() + days); return d.toISOString().slice(0, 10); }
+
+function redraw() {
+  const v = id => +$('#s_' + id).value;
+  SLIDERS.forEach(s => { const x = v(s.id); $('#v_' + s.id).textContent = (x > 0 ? '+' : '') + x + s.unit; $('#h_' + s.id).textContent = s.hint(D); });
+  const f = D.fundamentals, sc = CSEModel.scenario(f, D.sensitivities, {opr: v('opr'), ccpi: v('ccpi'), lkr: v('lkr')});
+  const sim = CSEModel.simulate({
+    s0: D.price.last, nav0: f.nav_per_share, roe: sc.roe, coe: sc.coe, g: f.long_run_growth,
+    sigma: D.model.sigma, halfLifeM: D.model.half_life_months, schedule: D.schedule, runupShare: D.model.runup_share,
+    sentiment: v('sent'), sentDrift: D.sensitivities.sentiment.drift_1m, volMult: D.model.results_week_vol_multiplier, n: 4000});
+  drawChart(sim.bands);
+  kpis(sim, sc);
+}
+
+function kpis(sim, sc) {
+  const last = D.price.last, end = sim.bands[sim.bands.length - 1], fv = sim.fairPB * D.fundamentals.nav_per_share;
+  const ret = end.p50 / last - 1;
+  const items = [
+    ['Last close', 'Rs ' + fmt(last), D.price.date],
+    ['Fair value today', 'Rs ' + fmt(fv), `fair P/B ${sim.fairPB.toFixed(2)}× · ${fv > last ? 'upside' : 'downside'} ${pctf(fv / last - 1)}`],
+    ['Median in 6 months', 'Rs ' + fmt(end.p50), `<span class="${ret >= 0 ? 'pos' : 'neg'}">${ret >= 0 ? '+' : ''}${pctf(ret)}</span> price only`],
+    ['80% range in 6 months', `${fmt(end.p10, 0)} – ${fmt(end.p90, 0)}`, '1 in 10 chance below / above'],
+    ['P/E · P/B', `${D.valuation.pe}× · ${D.valuation.pb}×`, `market-implied required return ${pctf(D.valuation.implied_coe)}`],
+    ['Required return used', pctf(sc.coe), `ROE ${pctf(sc.roe)} · growth ${pctf(D.fundamentals.long_run_growth)}`],
+  ];
+  $('#kpis').innerHTML = items.map(([l, v, s]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
+  const xd = D.schedule.find(e => e.type === 'xd');
+  $('#pathnote').textContent = xd
+    ? `The bump before ${xd.date} is the dividend run-up (${(D.model.runup_share * 100).toFixed(0)}% of the dividend yield, ${D.model.event_study.method}); the step down on XD is the Rs ${fmt((xd.dps_cash || 0) + (xd.dps_scrip || 0))} dividend (cash + scrip) leaving the price.`
+    : 'No XD date inside the 6-month window.';
+}
+
+const eventLines = {
+  id: 'eventLines',
+  afterDraw(c) {
+    const {ctx, chartArea: a, scales: {x}} = c;
+    ctx.save(); ctx.font = '11px system-ui'; ctx.fillStyle = css('--muted'); ctx.strokeStyle = css('--muted');
+    D.schedule.forEach((e, i) => {
+      const px = x.getPixelForValue(histLen - 1 + e.week); if (px < a.left || px > a.right) return;
+      ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.moveTo(px, a.top); ctx.lineTo(px, a.bottom); ctx.stroke();
+      ctx.setLineDash([]); ctx.fillText(e.type.toUpperCase(), px + 3, a.top + 12 + (i % 3) * 12);
+    });
+    ctx.restore();
+  }
+};
+
+function drawChart(bands) {
+  // Weekly closes for the last 26 weeks, so history and forecast share one time scale
+  const wk = {};
+  D.history.forEach(h => { const d = new Date(h.date + 'T00:00:00'); const mon = new Date(d); mon.setDate(d.getDate() - ((d.getDay() + 6) % 7)); wk[mon.toISOString().slice(0, 10)] = h; });
+  const hist = Object.keys(wk).sort().map(k => wk[k]).slice(-26);
+  if (!hist.length || hist[hist.length - 1].date !== D.price.date) hist.push({date: D.price.date, close: D.price.last});
+  histLen = hist.length;
+  const fdates = bands.map(b => addDays(D.price.date, 7 * b.week));
+  const labels = [...hist.map(h => h.date), ...fdates];
+  const pad = Array(hist.length - 1).fill(null);
+  const anchor = D.price.last;
+  const series = k => [...pad, anchor, ...bands.map(b => b[k])];
+  const ds = [
+    {label: 'p90', data: series('p90'), borderWidth: 0, pointRadius: 0, fill: false},
+    {label: 'p10', data: series('p10'), borderWidth: 0, pointRadius: 0, fill: '-1', backgroundColor: css('--band80')},
+    {label: 'p75', data: series('p75'), borderWidth: 0, pointRadius: 0, fill: false},
+    {label: 'p25', data: series('p25'), borderWidth: 0, pointRadius: 0, fill: '-1', backgroundColor: css('--band50')},
+    {label: 'Median', data: series('p50'), borderColor: css('--accent'), borderWidth: 2, pointRadius: 0},
+    {label: 'Fair value', data: [...pad, null, ...bands.map(b => b.fair_value)], borderColor: css('--warn'), borderWidth: 1.5, borderDash: [6, 4], pointRadius: 0},
+    {label: 'Price', data: [...hist.map(h => h.close), ...Array(bands.length).fill(null)], borderColor: css('--ink'), borderWidth: 1.5, pointRadius: 0},
+  ];
+  if (chart) { chart.data.labels = labels; chart.data.datasets = ds; chart.update('none'); return; }
+  chart = new Chart($('#chart'), {
+    type: 'line', data: {labels, datasets: ds}, plugins: [eventLines],
+    options: {
+      responsive: true, maintainAspectRatio: false, animation: false, spanGaps: true,
+      interaction: {mode: 'index', intersect: false},
+      plugins: {legend: {display: false}, tooltip: {filter: i => i.raw != null && ['Median', 'Price', 'Fair value', 'p10', 'p90'].includes(i.dataset.label),
+        callbacks: {label: i => `${i.dataset.label}: Rs ${fmt(i.raw)}`}}},
+      scales: {x: {ticks: {maxTicksLimit: 8, color: css('--muted')}, grid: {display: false}},
+               y: {ticks: {color: css('--muted')}, grid: {color: css('--line')}}},
+    }
+  });
+}
+
+function renderTab() {
+  const T = {
+    valuation: () => {
+      const f = D.fundamentals, v = D.valuation;
+      const rows = [['EPS (trailing)', 'Rs ' + fmt(f.eps_ttm)], ['NAV per share', 'Rs ' + fmt(f.nav_per_share)], ['ROE', pctf(f.roe)],
+        ['Cash payout', pctf(f.payout_cash, 0)], ['P/E', v.pe + '×'], ['P/B', v.pb + '×'], ['Fair P/B (base)', v.fair_pb + '×'],
+        ['Fair value (base)', 'Rs ' + fmt(v.fair_value)], ['Market-implied required return', pctf(v.implied_coe)]];
+      return `<table>${rows.map(r => `<tr><td>${r[0]}</td><td class="n">${r[1]}</td></tr>`).join('')}</table>
+        <p class="note">Fair P/B = (ROE − g) ÷ (required return − g). Data as of ${D.as_of}.</p>`;
+    },
+    health: () => D.bank_metrics ? `<table><tr><th>Bank metric</th><th class="n">Latest</th><th class="n">Prior</th></tr>
+      ${D.bank_metrics.map(m => `<tr><td>${m[0]}</td><td class="n">${m[1]}</td><td class="n">${m[2]}</td></tr>`).join('')}</table>
+      <p class="note">Banks are judged on capital, asset quality and margins. Operating cash flow and debt/equity are ignored: lending is a cash outflow and deposits are raw material, not leverage.</p>` : '<p class="meta">No sector metrics yet.</p>',
+    events: () => `<table><tr><th>Date</th><th>Event</th><th>Type</th></tr>
+      ${D.events.map(e => `<tr><td>${e.date}</td><td>${e.label}</td><td><span class="chip">${e.type}</span></td></tr>`).join('')}</table>`,
+    dossier: () => `<table><tr><th>When</th><th>Plan / action</th><th>Status</th></tr>
+      ${D.dossier.map(e => `<tr><td>${e.date}</td><td>${e.item} <span class="chip">${e.type}</span></td><td>${e.status}</td></tr>`).join('')}</table>
+      <p class="note"><b>Debt purpose:</b> ${D.debt_verdict || '–'}</p>`,
+  };
+  $('#tabs').innerHTML = [['valuation', 'Valuation'], ['health', 'Sector health'], ['events', 'Events'], ['dossier', 'Dossier']]
+    .map(([k, l]) => `<button class="${k === tab ? 'on' : ''}" data-t="${k}">${l}</button>`).join('');
+  $('#tabs').querySelectorAll('button').forEach(b => b.onclick = () => { tab = b.dataset.t; renderTab(); });
+  $('#tabbody').innerHTML = T[tab]();
+}
+
+function renderNews() {
+  $('#sent').textContent = `· 30-day tone ${D.sentiment >= 0 ? '+' : ''}${D.sentiment.toFixed(2)}`;
+  const safeUrl = u => /^https?:\/\//.test(u || '') ? esc(u) : '#';
+  $('#news').innerHTML = D.news.length ? D.news.map(n => `<li><a href="${safeUrl(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>
+    <div class="meta">${esc(n.date)} · ${esc(n.source || '')} · <span class="${n.tone > 0.1 ? 'pos' : n.tone < -0.1 ? 'neg' : ''}">tone ${n.tone >= 0 ? '+' : ''}${n.tone.toFixed(2)}</span>
+    ${n.tags.map(t => `<span class="chip">${t}</span>`).join('')}</div></li>`).join('') : '<li class="meta">No news fetched yet.</li>';
+}
+
+function renderModel() {
+  const m = D.model, s = D.data_status, es = m.event_study;
+  const rows = [
+    ['Volatility (annual)', pctf(m.sigma), m.vol_method],
+    ['Gap-closing half-life', m.half_life_months + ' months', 'how fast price moves toward fair value (starting estimate)'],
+    ['Dividend run-up', pctf(m.runup_share, 0) + ' of yield', `${es.method}${es.events_used ? `, ${es.events_used} past XDs` : ''}`],
+    ['Results-week volatility', '×' + m.results_week_vol_multiplier, 'bands widen around results'],
+    ['Price history stored', `${s.rows} days`, `${s.first || '–'} → ${s.last || '–'}`],
+    ['Macro inputs', `OPR ${D.macro.opr}% · CCPI ${D.macro.ccpi_yoy}% · SRR ${D.macro.srr}%`, `as of ${D.macro.as_of}`],
+  ];
+  $('#modelinfo').innerHTML = `<table>${rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td class="meta">${r[2]}</td></tr>`).join('')}</table>
+    <p class="note">Forecasts are probability ranges, not promises. Price paths include scheduled dividends; they are price-only, not total return. Research tool, not investment advice.</p>`;
+}
+
+async function load(name) {
+  D = await (await fetch(`data/${name}.json?ts=${Date.now()}`)).json();
+  $('#gen').textContent = `${D.name} · updated ${D.generated}`;
+  renderTab(); renderNews(); renderModel(); resetSliders();
+}
+
+(async () => {
+  const idx = await (await fetch('data/index.json?ts=' + Date.now())).json();
+  $('#pick').innerHTML = idx.stocks.map(s => `<option value="${s.name}">${s.symbol} · ${s.label}</option>`).join('');
+  $('#pick').onchange = e => load(e.target.value);
+  $('#runnow').href = `https://github.com/${idx.repo}/actions/workflows/${idx.workflow}`;
+  buildSliders(); $('#reset').onclick = resetSliders;
+  if (idx.stocks.length) load(idx.stocks[0].name);
+})();
+</script>
+</body>
+</html>

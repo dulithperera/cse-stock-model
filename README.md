@@ -1,0 +1,65 @@
+# CSE Price Path Model
+
+An interactive dashboard that forecasts a **6-month price path** (weekly, with 50% and 80% probability bands) for Colombo Stock Exchange stocks. It combines company fundamentals, corporate events, macro conditions and daily news, and refreshes every trading day through GitHub Actions.
+
+> Research and learning project. Forecasts are probability ranges, not investment advice.
+
+## How the forecast works
+
+Price is modelled as **fair value × a gap that closes over time**:
+
+```
+S_t = FV_t × exp(x_t + bump_t)
+```
+
+| Piece | What it is | Where it comes from |
+|---|---|---|
+| `FV_t` fair value | Fair P/B × NAV per share. Fair P/B = (ROE − g) ÷ (required return − g) | Latest results (`config/stocks/*.yaml`) |
+| NAV path | Grows with ROE; falls by the dividend (cash + scrip) on the XD date → the XD price drop | Event calendar |
+| `x_t` gap | Log gap between price and fair value; closes with a half-life (Ornstein–Uhlenbeck) and carries random shocks | Volatility from stored daily prices (EWMA + sample) |
+| Dividend run-up | Temporary premium from the dividend announcement to XD, gone after XD | Event study on the stock's own past XD dates (prior until ≥2 events) |
+| Results weeks | Wider bands (volatility × 1.6) | Results dates |
+| News sentiment | Recency-weighted tone of the last 30 days of headlines; pushes price for ~1 month, then fades | Google News RSS, word-list or FinBERT scoring |
+| Macro sliders | OPR, CCPI and LKR moves shift the required return and ROE using per-stock sensitivities | `sensitivities` in the stock config |
+
+**Sector rules.** Each stock is judged on the metrics that matter for its industry. Banks, for example, are assessed on capital ratios, impaired loans, NIM and CASA. Operating cash flow and debt/equity are ignored for banks, because lending is an outflow and deposits are not leverage.
+
+**Company dossier.** Each stock config records expansion plans, capital raises and the purpose of its debt, so high borrowing taken on for growth isn't read as distress.
+
+## Daily run
+
+`.github/workflows/daily.yml` runs at **5:15 PM Colombo time, Monday–Friday**. It:
+1. backfills price history from CSE's chart endpoints until a year is stored, then appends each day's close from the CSE trade summary;
+2. fetches and scores company news;
+3. recalibrates volatility and the dividend event study;
+4. writes `docs/data/*.json`, runs the tests, commits, and deploys the dashboard to GitHub Pages.
+
+**Manual run:** Actions → *Daily model run* → **Run workflow**. This also works from the GitHub mobile app, and the dashboard's **Run now** button opens that page. Tick *FinBERT* for model-based news scoring.
+
+## Adding a stock
+
+1. Copy `config/stocks/COMB.yaml` to `config/stocks/<NAME>.yaml` and fill in its fundamentals, sector metrics, events, dividend history, dossier and news queries.
+2. Add `<NAME>` to `stocks:` in `config/site.yaml`.
+
+## Setup (once)
+
+1. Create a **public** repo named `cse-stock-model` and push this folder to it.
+2. Go to Settings → Pages → Source: **GitHub Actions**.
+3. Go to Settings → Actions → General → Workflow permissions: **Read and write**.
+4. Run the workflow once by hand. The dashboard will then be at `https://<user>.github.io/cse-stock-model/`.
+
+## Local use
+
+```bash
+pip install -r requirements.txt
+python -m src.build            # fetch + build
+python -m src.build --offline  # rebuild from stored data
+python -m pytest -q tests && node tests/parity.js
+python -m http.server -d docs  # open http://localhost:8000
+```
+
+## Known limits / roadmap
+
+- CSE's API is unofficial and undocumented. History backfill tries several endpoints, and the run log shows which one worked. The daily close from the trade summary is the reliable source.
+- Sensitivities and the gap-closing half-life are starting estimates. A walk-forward backtest needs historical fundamentals as well as prices, which is planned next.
+- Macro inputs (`config/macro.yaml`) are updated by hand for now. Automating CBSL/DCS fetches is planned.
