@@ -18,7 +18,8 @@ S_t = FV_t × exp(x_t + bump_t)
 | NAV path | Grows with ROE; falls by the dividend (cash + scrip) on the XD date → the XD price drop | Event calendar |
 | `x_t` gap | Log gap between price and fair value; closes with a half-life (Ornstein–Uhlenbeck) and carries random shocks | Volatility from stored daily prices (EWMA + sample) |
 | Dividend run-up | Temporary premium from the dividend announcement to XD, gone after XD | Event study on the stock's own past XD dates (prior until ≥2 events) |
-| Results weeks | Wider bands (volatility × 1.6) | Results dates |
+| Results reaction | Run-up into results that fades after, plus wider bands that week | Past results days found as volume spikes in each reporting window (median of past events) |
+| Volatility regime | Replay the bands with a past period's volatility (pre-COVID, COVID, 2022 crisis, recovery) | 10-year history |
 | News sentiment | Recency-weighted tone of the last 30 days of headlines; pushes price for ~1 month, then fades | Google News RSS, word-list or FinBERT scoring |
 | Macro sliders | OPR, CCPI and LKR moves shift the required return and ROE using per-stock sensitivities | `sensitivities` in the stock config |
 
@@ -29,8 +30,8 @@ S_t = FV_t × exp(x_t + bump_t)
 ## Daily run
 
 `.github/workflows/daily.yml` runs at **5:15 PM Colombo time, Monday–Friday**. It:
-1. backfills price history from CSE's chart endpoints until a year is stored, then appends each day's close from the CSE trade summary;
-2. fetches and scores company news;
+1. on first run, pulls ~10 years of prices and dividends from Yahoo Finance (`COMB-N0000.CM`) and ~1 year from CSE's chart endpoints (CSE wins on shared dates), then appends each day's close from the CSE trade summary;
+2. fetches company news, removes syndicated duplicates and quote/chart pages, tags each item (results, rating, legal, capital raise, expansion, award, CSR...) and weights the sentiment by importance;
 3. recalibrates volatility and the dividend event study;
 4. writes `docs/data/*.json`, runs the tests, commits, and deploys the dashboard to GitHub Pages.
 
@@ -60,6 +61,6 @@ python -m http.server -d docs  # open http://localhost:8000
 
 ## Known limits / roadmap
 
-- CSE's API is unofficial and undocumented. History backfill tries several endpoints, and the run log shows which one worked. The daily close from the trade summary is the reliable source.
+- CSE's API is unofficial and undocumented; it serves about one year of chart history. Older years come from Yahoo Finance (split-adjusted closes) and should be spot-checked against CSE records.
 - Sensitivities and the gap-closing half-life are starting estimates. A walk-forward backtest needs historical fundamentals as well as prices, which is planned next.
 - Macro inputs (`config/macro.yaml`) are updated by hand for now. Automating CBSL/DCS fetches is planned.

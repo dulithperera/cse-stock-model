@@ -30,8 +30,20 @@
     return sorted[lo] + (sorted[hi] - sorted[lo]) * (i - lo);
   }
 
+  function resultsBump(k, schedule, runup) {   // mirrors results_bump() in src/model.py
+    let b = 0;
+    schedule.forEach(e => {
+      if (e.type !== 'results') return;
+      const R = e.week;
+      if (k === R - 2) b += runup / 2;
+      else if (k === R - 1) b += runup;
+      else if (k >= R) b += runup * Math.pow(0.5, (k - R + 1) / 2);
+    });
+    return b;
+  }
+
   function simulate(p) {
-    // p: s0, nav0, roe, coe, g, sigma, halfLifeM, schedule, runupShare, sentiment, sentDrift, volMult, n, seed
+    // p: s0, nav0, roe, coe, g, sigma, halfLifeM, schedule, runupShare, sentiment, sentDrift, volMult, resultsRunup, n, seed
     const n = p.n || 4000, z = rng(p.seed || 7);
     const pb = fairPB(p.roe, p.coe, p.g), kappa = Math.log(2) / (p.halfLifeM / 12);
     const x = new Float64Array(n).fill(Math.log(p.s0 / (pb * p.nav0)));
@@ -54,6 +66,7 @@
         bump += p.runupShare * div / (pb * nav) * (k - ann + 1) / (xd.week - ann);
       }
       bump += p.sentiment * p.sentDrift * Math.min(1, k / 2) * Math.pow(0.5, Math.max(0, k - 2) / 4);
+      bump += resultsBump(k, p.schedule, p.resultsRunup || 0);
       for (let i = 0; i < n; i++) { x[i] = x[i] * decay + sd * z(); px[i] = pb * nav * Math.exp(x[i] + bump); }
       const s = Array.from(px).sort((a, b) => a - b);
       out.push({ week: k, p10: pct(s, 10), p25: pct(s, 25), p50: pct(s, 50), p75: pct(s, 75), p90: pct(s, 90),

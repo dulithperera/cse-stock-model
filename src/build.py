@@ -12,7 +12,9 @@ from pathlib import Path
 
 import yaml
 
-from . import model, news, prices
+import pandas as pd
+
+from . import history, model, news, prices
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "data"
@@ -20,6 +22,13 @@ OUT = ROOT / "docs" / "data"
 
 def load_yaml(p: Path) -> dict:
     return yaml.safe_load(p.read_text())
+
+
+def weekly(px: pd.DataFrame) -> list[dict]:
+    """Friday-ending weekly closes for the full stored history (for the long-history chart)."""
+    s = px.assign(date=pd.to_datetime(px["date"])).set_index("date")["close"].astype(float)
+    w = s.resample("W-FRI").last().dropna()
+    return [{"date": str(d.date()), "close": round(float(v), 2)} for d, v in w.items()]
 
 
 def run(offline: bool = False) -> None:
@@ -39,6 +48,7 @@ def run(offline: bool = False) -> None:
         if offline:
             nws = json.loads((ROOT / "data" / "news" / f"{sym}.json").read_text()) \
                 if (ROOT / "data" / "news" / f"{sym}.json").exists() else []
+            nws = news.process(nws, cfg.get("news", {}).get("must_mention", []))
             news_out = {"items": nws, "sentiment": news.sentiment_index(nws), "new": 0}
         else:
             try:
@@ -56,7 +66,13 @@ def run(offline: bool = False) -> None:
 
         mcfg, f = cfg["model"], cfg["fundamentals"]
         vol = model.estimate_vol(px, mcfg["vol_prior_annual"])
-        study = model.event_study(px, cfg.get("dividend_history", []), mcfg["dividend_runup_share"])
+        divs = model.merge_dividends(cfg.get("dividend_history", []), history.load_dividends(sym))
+        study = model.event_study(px, divs, mcfg["dividend_runup_share"])
+        rstudy = model.results_study(px, mcfg["results_week_vol_multiplier"])
+        regimes = history.regime_stats(px)
+        mkt_file = ROOT / "data" / "market.csv"
+        mkt = pd.read_csv(mkt_file).rename(columns={"aspi": "close"}) if mkt_file.exists() else pd.DataFrame()
+        mkt_regimes = history.regime_stats(mkt) if len(mkt) else []
         schedule = model.build_schedule(cfg, start)
         roe, coe = f["roe"], f["cost_of_equity"]
         pb = model.fair_pb(roe, coe, f["long_run_growth"])
@@ -64,13 +80,15 @@ def run(offline: bool = False) -> None:
                               mcfg["mean_reversion_half_life_months"], schedule, study["runup_share"],
                               sentiment=news_out["sentiment"],
                               sent_drift=cfg["sensitivities"]["sentiment"]["drift_1m"],
-                              vol_mult=mcfg["results_week_vol_multiplier"])
+                              vol_mult=rstudy["vol_multiplier"], results_runup=rstudy["runup"])
 
         payload = {
             "generated": now.strftime("%Y-%m-%d %H:%M") + " (Colombo)",
             "symbol": sym, "name": cfg["name"], "sector": cfg["sector"], "as_of": cfg["as_of"],
             "price": {"last": s0, "date": last["date"]},
             "history": px.tail(520)[["date", "close"]].to_dict("records"),
+            "history_weekly": weekly(px),
+            "regimes": regimes, "market_regimes": mkt_regimes,
             "fundamentals": f,
             "valuation": {
                 "pe": round(s0 / f["eps_ttm"], 2), "pb": round(s0 / f["nav_per_share"], 2),
@@ -80,7 +98,8 @@ def run(offline: bool = False) -> None:
             "model": {"sigma": vol["sigma"], "vol_method": vol["method"],
                       "half_life_months": mcfg["mean_reversion_half_life_months"],
                       "runup_share": study["runup_share"], "event_study": study,
-                      "results_week_vol_multiplier": mcfg["results_week_vol_multiplier"]},
+                      "results_week_vol_multiplier": rstudy["vol_multiplier"],
+                      "results_runup": rstudy["runup"], "results_study": rstudy},
             "sensitivities": cfg["sensitivities"],
             "schedule": schedule,
             "events": cfg.get("events", []),

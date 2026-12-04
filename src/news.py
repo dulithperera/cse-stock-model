@@ -24,22 +24,44 @@ ROOT = Path(__file__).resolve().parents[1]
 NEWS_DIR = ROOT / "data" / "news"
 KEEP_DAYS = 730
 
+# tag -> (keywords, weight in the sentiment index). An item takes the largest weight of its tags,
+# so a profit announcement counts far more than an award or a CSR event.
 TAGS = {
-    "results": ["profit", "results", "earnings", "quarter", "nine months", "9m", "half year", "revenue", "income"],
-    "dividend": ["dividend", "xd", "ex-dividend", "scrip", "payout"],
-    "capital_raise": ["rights issue", "debenture", "bond issue", "tier ii", "tier 2", "capital raise", "esop", "private placement"],
-    "expansion": ["expansion", "expand", "new branch", "opens", "launch", "acquisition", "acquire", "subsidiary", "overseas", "capacity", "invest"],
-    "rating": ["fitch", "icra", "lra", "rating", "upgrade", "downgrade", "outlook"],
-    "regulatory": ["central bank", "cbsl", "regulator", "directive", "sec ", "penalty", "policy rate", "srr", "opr"],
-    "management": ["ceo", "chairman", "appoint", "resign", "director", "board"],
+    "results": (["profit", "results", "earnings", "quarter", "nine months", "9-month", "6-month", "half year",
+                 "topline", "net interest income", "deposits past"], 1.5),
+    "rating": (["fitch", "icra", "lra ", "rating", "upgrade", "downgrade"], 1.5),
+    "legal": (["sues", "lawsuit", "probe", "investigation", "fraud", "cid ", "court", "alleged", "accused"], 1.5),
+    "dividend": (["dividend", "xd", "ex-dividend", "scrip", "payout"], 1.2),
+    "capital_raise": (["rights issue", "debenture", "bond issue", "tier ii", "tier 2", "capital raise", "esop",
+                       "private placement", "new shares"], 1.0),
+    "expansion": (["expansion", "expand", "new branch", "open branch", "opens", "rep office", "acquisition",
+                   "acquire", "subsidiary", "overseas", "port city", "islamic banking", "shariah", "extends operations"], 1.0),
+    "regulatory": (["central bank", "cbsl", "regulator", "directive", "penalty", "policy rate", "srr", "opr"], 1.0),
+    "management": (["ceo", "chairman", "appoint", "resign", "executive director", "coo", "cfo"], 0.8),
+    "index": (["s&p sri lanka 20", "s&p sl20", "index"], 0.8),
+    "market_move": (["stocks open", "stocks close", "shares close", "shares slide", "shares slides", "stocks close down",
+                     "drag", "dragged", "gain"], 0.5),
+    "product": (["launch", "unveils", "partners", "partnership", "google pay", "paypal", "card", "digital", "loan scheme"], 0.4),
+    "award": (["award", "awards", "best bank", "crowned", "named", "ranking", "ranked", "most loved", "strongest",
+               "top 1000", "top corporates", "brand"], 0.2),
+    "csr": (["donates", "donation", "competition", "it lab", "scholarship", "hospital", "children", "childrens",
+             "csr", "school", "art", "talent", "stakeholders", "el niño", "awareness session"], 0.2),
 }
 
+# titles from these are quote/chart/data pages, not news
+JUNK_SOURCES = ["yahoo", "tradingview", "revelio", "magzter", "global brands magazine", "marketscreener"]
+JUNK_TITLES = ["seasonal returns", "revenue breakdown", "number of employees", "share price", "stock price",
+               "complete & trusted", "price chart"]
+PREFIXES = ["Sri Lanka Latest Breaking News and Headlines - Print Edition "]
+
 POS = {"growth", "grow", "grows", "rise", "rises", "rose", "increase", "increased", "record", "strong", "stronger",
-       "improve", "improved", "upgrade", "upgraded", "oversubscribed", "gain", "gains", "profit", "beat", "surge",
-       "expand", "expansion", "milestone", "award", "best", "higher", "robust", "resilient", "positive", "boost"}
+       "improve", "improved", "upgrade", "upgrades", "upgraded", "oversubscribed", "gain", "gains", "profit", "beat",
+       "surge", "expand", "expands", "expansion", "milestone", "award", "best", "higher", "robust", "resilient",
+       "positive", "boost", "solid", "past", "first", "wins", "up", "reaffirming", "highest-rated"}
 NEG = {"fall", "falls", "fell", "decline", "declined", "drop", "drops", "loss", "losses", "weak", "weaker",
        "downgrade", "downgraded", "impairment", "default", "fraud", "penalty", "fine", "lower", "cut", "risk",
-       "concern", "pressure", "slump", "negative", "probe", "investigation", "dilution", "delay", "delayed"}
+       "concern", "pressure", "slump", "negative", "probe", "investigation", "dilution", "delay", "delayed",
+       "drag", "dragged", "slides", "slide", "down", "sues", "accused", "alleged", "exhaust"}
 
 
 def _score_wordlist(text: str) -> float:
@@ -70,9 +92,82 @@ def score(text: str) -> float:
     return _score_wordlist(text)
 
 
+def _has(text: str, phrase: str) -> bool:
+    """Whole-word phrase match ('coo' must not match 'coolest', 'art' must not match 'partner')."""
+    return re.search(rf"(?<![a-z0-9]){re.escape(phrase.strip())}(?![a-z0-9])", text) is not None
+
+
 def tag(text: str) -> list[str]:
     t = text.lower()
-    return [k for k, words in TAGS.items() if any(w in t for w in words)] or ["general"]
+    return [k for k, (words, _) in TAGS.items() if any(_has(t, w) for w in words)] or ["general"]
+
+
+def weight(tags: list[str]) -> float:
+    return max((TAGS[t][1] for t in tags if t in TAGS), default=0.5)
+
+
+def clean_title(title: str, source: str) -> str:
+    for p in PREFIXES:
+        if title.startswith(p):
+            title = title[len(p):]
+    if source and title.endswith(" - " + source):
+        title = title[: -len(source) - 3]
+    elif " - " in title:  # drop a trailing " - Outlet" even when the source name differs slightly
+        head, tail = title.rsplit(" - ", 1)
+        if len(tail) < 40:
+            title = head
+    return title.strip(" \u2018\u2019'\"")
+
+
+def is_junk(item: dict) -> bool:
+    src, t = item.get("source", "").lower(), item["title"].lower()
+    return any(j in src for j in JUNK_SOURCES) or any(j in t for j in JUNK_TITLES)
+
+
+def mentions(title: str, aliases: list[str]) -> bool:
+    """Case-sensitive whole-word match, so 'a leading commercial bank' or 'commercial banks' don't count."""
+    return any(re.search(rf"(?<![A-Za-z]){re.escape(a)}(?![A-Za-z])", title) for a in aliases)
+
+
+def _tokens(t: str) -> set:
+    return set(re.findall(r"[a-z0-9]+", t.lower())) - {"the", "a", "an", "of", "to", "in", "for", "and", "with", "s", "by", "at", "its"}
+
+
+def dedupe(items: list[dict], days: int = 4, threshold: float = 0.6) -> list[dict]:
+    """Collapse the same story carried by several outlets; keep the first, count the others."""
+    items = sorted(items, key=lambda a: (a["date"], a.get("source", "")))
+    kept: list[dict] = []
+    for it in items:
+        tk, d = _tokens(it["title"]), datetime.strptime(it["date"], "%Y-%m-%d").toordinal()
+        dup = None
+        for k in kept[-60:]:
+            if abs(datetime.strptime(k["date"], "%Y-%m-%d").toordinal() - d) <= days:
+                kt = _tokens(k["title"])
+                if tk and kt and len(tk & kt) / len(tk | kt) >= threshold:
+                    dup = k
+                    break
+        if dup:
+            dup["also_in"] = sorted(set(dup.get("also_in", [])) | {it.get("source", "")} - {dup.get("source", "")})
+        else:
+            kept.append(it)
+    return kept
+
+
+def process(items: list[dict], aliases: list[str]) -> list[dict]:
+    """Clean, filter, dedupe, tag and score. Runs over the whole archive every day so rule changes apply to old items."""
+    out = []
+    for it in items:
+        it = {k: v for k, v in it.items() if k not in ("also_in",)}
+        it["title"] = clean_title(it["title"], it.get("source", ""))
+        if is_junk(it) or (aliases and not mentions(it["title"], aliases)):
+            continue
+        it["tags"] = tag(it["title"])
+        it["weight"] = weight(it["tags"])
+        it["tone"] = score(it["title"])
+        out.append(it)
+    out = dedupe(out)
+    out.sort(key=lambda a: a["date"], reverse=True)
+    return out
 
 
 def fetch(queries: list[str], must_mention: list[str]) -> list[dict]:
@@ -82,8 +177,6 @@ def fetch(queries: list[str], must_mention: list[str]) -> list[dict]:
         feed = feedparser.parse(url)
         for e in feed.entries:
             title = e.get("title", "")
-            if must_mention and not any(m.lower() in title.lower() for m in must_mention):
-                continue
             try:
                 dt = parsedate_to_datetime(e.get("published")).astimezone(timezone.utc)
             except Exception:
@@ -105,33 +198,26 @@ def update(symbol: str, cfg: dict, log=print) -> dict:
     seen = {a["title"] for a in archive}
 
     news_cfg = cfg.get("news", {})
-    new = []
-    for it in fetch(news_cfg.get("queries", []), news_cfg.get("must_mention", [])):
-        if it["title"] in seen:
-            continue
-        seen.add(it["title"])
-        it["tags"] = tag(it["title"])
-        it["tone"] = score(it["title"])
-        new.append(it)
-
+    raw_new = fetch(news_cfg.get("queries", []), news_cfg.get("must_mention", []))
     cutoff = datetime.now(timezone.utc).toordinal() - KEEP_DAYS
-    archive = [a for a in archive + new
+    archive = [a for a in archive + raw_new
                if datetime.strptime(a["date"], "%Y-%m-%d").toordinal() >= cutoff]
-    archive.sort(key=lambda a: a["date"], reverse=True)
+    archive = process(archive, news_cfg.get("must_mention", []))
+    new = [a for a in archive if a["title"] not in seen]
     f.write_text(json.dumps(archive, indent=1, ensure_ascii=False))
     log(f"{symbol}: {len(new)} new articles, {len(archive)} in archive")
     return {"new": len(new), "total": len(archive), "items": archive, "sentiment": sentiment_index(archive)}
 
 
 def sentiment_index(archive: list[dict], half_life_days: float = 7.0, window_days: int = 30) -> float:
-    """Recency-weighted average tone over the last `window_days`, in [-1, 1]."""
+    """Recency- and importance-weighted average tone over the last `window_days`, in [-1, 1]."""
     today = datetime.now(timezone.utc).toordinal()
     num = den = 0.0
     for a in archive:
         age = today - datetime.strptime(a["date"], "%Y-%m-%d").toordinal()
         if age > window_days:
             continue
-        w = math.exp(-math.log(2) * age / half_life_days)
+        w = math.exp(-math.log(2) * age / half_life_days) * a.get("weight", 0.5)
         num += w * a["tone"]
         den += w
     return round(num / den, 3) if den else 0.0

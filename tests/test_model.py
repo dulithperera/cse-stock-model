@@ -43,3 +43,36 @@ def test_event_study_detects_runup():
     divs = [{"xd": df["date"][xd_i], "cash": 0.06 * px[xd_i - 1]}, {"xd": df["date"][xd_i], "cash": 0.06 * px[xd_i - 1]}]
     s = model.event_study(df, divs, 0.5)
     assert s["events_used"] == 2 and 0.3 < s["runup_share"] < 0.7
+
+
+def test_results_study_finds_runup():
+    df = synthetic(n=1300, sigma=0.0001)
+    df["volume"] = 1000.0
+    px = df["close"].to_numpy().copy()
+    days = []
+    dates = list(df["date"])
+    for i, d in enumerate(dates):              # one spike per reporting window
+        m, day = int(d[5:7]), int(d[8:10])
+        key = d[:7]
+        if i > 15 and m in (5, 8, 11) and 10 <= day <= 14 and key not in {x[:7] for x in days}:
+            days.append(d)
+            df.loc[i, "volume"] = 50000.0
+            px[i - 10:i] *= np.linspace(1, 1.02, 10)   # 2% run-up into results
+            px[i:] *= 1.02
+    df["close"] = px
+    s = model.results_study(df, 1.6)
+    assert s["events_used"] >= 4
+    assert 0.012 < s["runup"] < 0.028
+
+
+def test_results_bump_shape():
+    sched = [{"week": 6, "type": "results"}]
+    b = [model.results_bump(k, sched, 0.02) for k in range(1, 12)]
+    assert b[3] == 0.01 and b[4] == 0.02 and b[5] < 0.02 and b[10] < 0.005
+
+
+def test_merge_dividends_prefers_config():
+    cfg = [{"xd": "2026-04-02", "cash": 8.0, "scrip": 2.5}]
+    yh = [{"xd": "2026-04-01", "cash": 8.0, "scrip": 0}, {"xd": "2019-03-28", "cash": 6.5, "scrip": 0}]
+    m = model.merge_dividends(cfg, yh)
+    assert len(m) == 2 and m[1]["scrip"] == 2.5

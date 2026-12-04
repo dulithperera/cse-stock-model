@@ -39,16 +39,18 @@ def scenario_inputs(cfg: dict, d_opr=0.0, d_ccpi=0.0, d_lkr=0.0) -> tuple[float,
 
 # ---------------------------------------------------------------- volatility
 def estimate_vol(prices: pd.DataFrame, prior: float) -> dict:
-    """Annualised vol: 50/50 blend of EWMA (lambda 0.94) and full-sample, if >= 120 returns."""
+    """Annualised vol: 50/50 blend of EWMA (lambda 0.94) and the last 3 years, if >= 120 returns."""
     if len(prices) < 121:
         return {"sigma": prior, "method": f"prior ({len(prices)} days stored, need 121)"}
     r = np.log(prices["close"].astype(float)).diff().dropna().to_numpy()
     lam, var = 0.94, r[:20].var()
     for x in r[20:]:
         var = lam * var + (1 - lam) * x * x
-    ewma, full = math.sqrt(var * 252), r.std() * math.sqrt(252)
-    return {"sigma": round(0.5 * ewma + 0.5 * full, 4), "method": f"EWMA+sample ({len(r)} returns)",
-            "ewma": round(ewma, 4), "sample": round(full, 4)}
+    recent = r[-756:]  # last ~3 years: long enough to be stable, short enough to reflect today
+    ewma, full = math.sqrt(var * 252), recent.std() * math.sqrt(252)
+    return {"sigma": round(0.5 * ewma + 0.5 * full, 4),
+            "method": f"50% EWMA + 50% last {len(recent)} days",
+            "ewma": round(ewma, 4), "sample_3y": round(full, 4)}
 
 
 # ---------------------------------------------------------------- event study
@@ -86,6 +88,62 @@ def event_study(prices: pd.DataFrame, dividends: list[dict], prior_share: float,
     return out
 
 
+def merge_dividends(config_divs: list[dict], yahoo_divs: list[dict]) -> list[dict]:
+    """Config entries (which know the scrip part) win; Yahoo fills in other years."""
+    have = [pd.Timestamp(d["xd"]) for d in config_divs]
+    extra = [d for d in yahoo_divs
+             if all(abs((pd.Timestamp(d["xd"]) - h).days) > 5 for h in have)]
+    return sorted(config_divs + extra, key=lambda d: d["xd"])
+
+
+def find_results_days(prices: pd.DataFrame, months=(2, 5, 8, 11)) -> list[str]:
+    """Historical results-release days, found as the highest-volume day in each reporting window.
+
+    CSE deadlines: quarterly interim accounts within 45 days of quarter end (mid-May/Aug/Nov);
+    Q4 interim by end-Feb. Windows: days 1-20 of May/Aug/Nov, 10 Feb - 5 Mar.
+    """
+    if "volume" not in prices or prices["volume"].isna().all():
+        return []
+    df = prices.assign(date=pd.to_datetime(prices["date"]), volume=pd.to_numeric(prices["volume"], errors="coerce"))
+    days = []
+    for y in sorted(df["date"].dt.year.unique()):
+        for m in months:
+            if m == 2:
+                a, b = pd.Timestamp(y, 2, 10), pd.Timestamp(y, 3, 5)
+            else:
+                a, b = pd.Timestamp(y, m, 1), pd.Timestamp(y, m, 20)
+            w = df[(df["date"] >= a) & (df["date"] <= b)].dropna(subset=["volume"])
+            if len(w) >= 8 and w["volume"].max() > 0:
+                days.append(str(w.loc[w["volume"].idxmax(), "date"].date()))
+    return days
+
+
+def results_study(prices: pd.DataFrame, prior_mult: float, pre: int = 10, post: int = 10) -> dict:
+    """Average move into results (pre-results run-up), after them, and the volatility jump."""
+    out = {"runup": 0.0, "post": 0.0, "vol_multiplier": prior_mult, "events_used": 0, "method": "prior", "detail": []}
+    days = find_results_days(prices)
+    if len(prices) < 250 or len(days) < 4:
+        return out
+    px = prices.assign(date=pd.to_datetime(prices["date"])).set_index("date")["close"].astype(float)
+    r = np.log(px).diff().dropna()
+    normal, base_sd = r.mean(), r.std()
+    ups, posts, mults = [], [], []
+    for d in days:
+        i = px.index.get_loc(pd.Timestamp(d))
+        if i < pre + 5 or i + post >= len(px):
+            continue
+        ru = math.log(px.iloc[i - 1] / px.iloc[i - 1 - pre]) - normal * pre
+        po = math.log(px.iloc[i + post] / px.iloc[i - 1]) - normal * (post + 1)
+        win = r.iloc[i - 6:i + 5]
+        ups.append(ru); posts.append(po); mults.append(win.std() / base_sd if base_sd > 0 else 1)
+        out["detail"].append({"day": d, "runup": round(ru, 4), "post": round(po, 4)})
+    if len(ups) >= 4:
+        out.update(runup=round(float(np.median(ups)), 4), post=round(float(np.median(posts)), 4),
+                   vol_multiplier=round(float(np.clip(np.median(mults), 1.0, 3.0)), 2),
+                   events_used=len(ups), method=f"median of {len(ups)} past results")
+    return out
+
+
 # ---------------------------------------------------------------- simulation
 def week_index(start: date, d: str) -> int | None:
     k = (datetime.strptime(d, "%Y-%m-%d").date() - start).days / 7
@@ -102,8 +160,24 @@ def build_schedule(cfg: dict, start: date) -> list[dict]:
     return sched
 
 
+def results_bump(k: int, schedule: list[dict], runup: float) -> float:
+    """Pre-results run-up: half in the week before last, full the week before, fades after (2-week half-life)."""
+    b = 0.0
+    for e in schedule:
+        if e["type"] != "results":
+            continue
+        R = e["week"]
+        if k == R - 2:
+            b += runup / 2
+        elif k == R - 1:
+            b += runup
+        elif k >= R:
+            b += runup * 0.5 ** ((k - R + 1) / 2)
+    return b
+
+
 def simulate(s0, nav0, roe, coe, g, sigma, half_life_m, schedule, runup_share,
-             sentiment=0.0, sent_drift=0.04, vol_mult=1.6, n=5000, seed=7):
+             sentiment=0.0, sent_drift=0.04, vol_mult=1.6, n=5000, seed=7, results_runup=0.0):
     """Monte Carlo weekly paths -> percentile bands. Mirrors docs/model.js."""
     rng = np.random.default_rng(seed)
     pb = fair_pb(roe, coe, g)
@@ -127,6 +201,7 @@ def simulate(s0, nav0, roe, coe, g, sigma, half_life_m, schedule, runup_share,
             div = xd.get("dps_cash", 0) + xd.get("dps_scrip", 0)
             bump += runup_share * div / (pb * nav) * (k - ann + 1) / (xd["week"] - ann)
         bump += sentiment * sent_drift * min(1, k / 2) * 0.5 ** (max(0, k - 2) / 4)
+        bump += results_bump(k, schedule, results_runup)
         px = pb * nav * np.exp(x + bump)
         out.append({"week": k, **{f"p{q}": float(np.percentile(px, q)) for q in (10, 25, 50, 75, 90)},
                     "fair_value": pb * nav})

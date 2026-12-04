@@ -86,6 +86,9 @@
 
   <section class="card">
     <h2>Scenario</h2>
+    <div class="slider"><div class="top"><span>Volatility regime</span><b id="v_reg"></b></div>
+      <select id="regime" style="width:100%"></select>
+      <div class="hint">Replay how much this stock swung in a past period (bands only; the median stays put)</div></div>
     <div id="sliders"></div>
     <button id="reset">Reset to today</button>
     <p class="note">Sliders change the fair-value inputs (required return and ROE) using this stock's sensitivities, then the paths are re-simulated in your browser. Sensitivities are starting estimates until enough price history is stored to calibrate them.</p>
@@ -102,6 +105,12 @@
   </section>
 
   <section class="card full">
+    <h2>10-year history & market regimes</h2>
+    <div class="chartbox" style="height:300px"><canvas id="longchart"></canvas></div>
+    <div id="regimetable" style="margin-top:12px"></div>
+  </section>
+
+  <section class="card full">
     <h2>Model & data</h2>
     <div id="modelinfo"></div>
   </section>
@@ -113,7 +122,60 @@ const fmt = (v, d = 2) => v == null || isNaN(v) ? '–' : Number(v).toLocaleStri
 const pctf = (v, d = 1) => v == null ? '–' : (v * 100).toFixed(d) + '%';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-let D = null, chart = null, tab = 'valuation', histLen = 0;
+let D = null, chart = null, longChart = null, tab = 'valuation', histLen = 0;
+
+function regimeSigma() {
+  const sel = $('#regime').value;
+  if (sel === 'today') return D.model.sigma;
+  const r = (D.regimes || []).find(x => x.regime === sel);
+  return r ? r.ann_vol : D.model.sigma;
+}
+
+function buildRegimes() {
+  const opts = [['today', `Today's (${pctf(D.model.sigma)})`], ...(D.regimes || []).map(r => [r.regime, `${r.regime} (${pctf(r.ann_vol)})`])];
+  $('#regime').innerHTML = opts.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join('');
+  $('#regime').onchange = redraw;
+}
+
+const REG_COLORS = ['rgba(26,127,75,.07)', 'rgba(179,38,30,.08)', 'rgba(179,38,30,.14)', 'rgba(31,95,191,.07)', 'rgba(154,103,0,.07)'];
+const regimeShade = {
+  id: 'regimeShade',
+  beforeDraw(c) {
+    const {ctx, chartArea: a, scales: {x}} = c, labels = c.data.labels;
+    const idx = d => { let i = labels.findIndex(l => l >= d); return i < 0 ? labels.length - 1 : i; };
+    ctx.save(); ctx.font = '11px system-ui';
+    (D.regimes || []).forEach((r, i) => {
+      const x0 = x.getPixelForValue(idx(r.from)), x1 = x.getPixelForValue(idx(r.to));
+      ctx.fillStyle = REG_COLORS[i % REG_COLORS.length]; ctx.fillRect(x0, a.top, x1 - x0, a.bottom - a.top);
+      ctx.fillStyle = css('--muted'); ctx.fillText(r.regime, x0 + 4, a.top + 12 + (i % 2) * 13);
+    });
+    ctx.restore();
+  }
+};
+
+function renderHistory() {
+  const w = D.history_weekly || [];
+  const labels = w.map(p => p.date), data = w.map(p => p.close);
+  if (longChart) longChart.destroy();
+  longChart = new Chart($('#longchart'), {
+    type: 'line', data: {labels, datasets: [{label: 'Weekly close', data, borderColor: css('--ink'), borderWidth: 1.2, pointRadius: 0}]},
+    plugins: [regimeShade],
+    options: {responsive: true, maintainAspectRatio: false, animation: false, interaction: {mode: 'index', intersect: false},
+      plugins: {legend: {display: false}, tooltip: {callbacks: {label: i => `Rs ${fmt(i.raw)}`}}},
+      scales: {x: {ticks: {maxTicksLimit: 10, color: css('--muted')}, grid: {display: false}},
+               y: {ticks: {color: css('--muted')}, grid: {color: css('--line')}}}}
+  });
+  const mk = Object.fromEntries((D.market_regimes || []).map(r => [r.regime, r]));
+  const cell = (v, f = pctf) => `<td class="n ${v < 0 ? 'neg' : v > 0 ? 'pos' : ''}">${f(v)}</td>`;
+  $('#regimetable').innerHTML = (D.regimes || []).length ? `<table>
+    <tr><th>Period</th><th class="n">Price</th><th class="n">Return / yr</th><th class="n">ASPI return / yr</th>
+        <th class="n">Volatility</th><th class="n">ASPI vol</th><th class="n">Worst fall</th></tr>
+    ${D.regimes.map(r => { const m = mk[r.regime] || {}; return `<tr><td>${esc(r.regime)}<div class="meta">${r.from} → ${r.to}</div></td>
+      <td class="n">${fmt(r.start)} → ${fmt(r.end)}</td>${cell(r.ann_return)}${m.ann_return != null ? cell(m.ann_return) : '<td class="n">–</td>'}
+      <td class="n">${pctf(r.ann_vol)}</td><td class="n">${m.ann_vol != null ? pctf(m.ann_vol) : '–'}</td>${cell(r.max_drawdown)}</tr>`; }).join('')}
+  </table><p class="note">Prices before CSE's own one-year window come from Yahoo Finance and are adjusted for splits; returns exclude dividends.</p>`
+    : '<p class="meta">Long history not loaded yet.</p>';
+}
 
 const SLIDERS = [
   {id: 'opr', label: 'Policy rate (OPR) change', unit: ' pp', min: -2, max: 2, step: 0.25, def: 0,
@@ -136,6 +198,7 @@ function buildSliders() {
 
 function resetSliders() {
   SLIDERS.forEach(s => $('#s_' + s.id).value = s.def === null ? D.sentiment : s.def);
+  $('#regime').value = 'today';
   redraw();
 }
 
@@ -147,8 +210,9 @@ function redraw() {
   const f = D.fundamentals, sc = CSEModel.scenario(f, D.sensitivities, {opr: v('opr'), ccpi: v('ccpi'), lkr: v('lkr')});
   const sim = CSEModel.simulate({
     s0: D.price.last, nav0: f.nav_per_share, roe: sc.roe, coe: sc.coe, g: f.long_run_growth,
-    sigma: D.model.sigma, halfLifeM: D.model.half_life_months, schedule: D.schedule, runupShare: D.model.runup_share,
-    sentiment: v('sent'), sentDrift: D.sensitivities.sentiment.drift_1m, volMult: D.model.results_week_vol_multiplier, n: 4000});
+    sigma: regimeSigma(), halfLifeM: D.model.half_life_months, schedule: D.schedule, runupShare: D.model.runup_share,
+    sentiment: v('sent'), sentDrift: D.sensitivities.sentiment.drift_1m, volMult: D.model.results_week_vol_multiplier,
+    resultsRunup: D.model.results_runup || 0, n: 4000});
   drawChart(sim.bands);
   kpis(sim, sc);
 }
@@ -259,7 +323,7 @@ function renderModel() {
     ['Volatility (annual)', pctf(m.sigma), m.vol_method],
     ['Gap-closing half-life', m.half_life_months + ' months', 'how fast price moves toward fair value (starting estimate)'],
     ['Dividend run-up', pctf(m.runup_share, 0) + ' of yield', `${es.method}${es.events_used ? `, ${es.events_used} past XDs` : ''}`],
-    ['Results-week volatility', '×' + m.results_week_vol_multiplier, 'bands widen around results'],
+    ['Results reaction', `run-up ${pctf(m.results_runup || 0)} · vol ×${m.results_week_vol_multiplier}`, (m.results_study || {}).method || 'prior'],
     ['Price history stored', `${s.rows} days`, `${s.first || '–'} → ${s.last || '–'}`],
     ['Macro inputs', `OPR ${D.macro.opr}% · CCPI ${D.macro.ccpi_yoy}% · SRR ${D.macro.srr}%`, `as of ${D.macro.as_of}`],
   ];
@@ -270,7 +334,7 @@ function renderModel() {
 async function load(name) {
   D = await (await fetch(`data/${name}.json?ts=${Date.now()}`)).json();
   $('#gen').textContent = `${D.name} · updated ${D.generated}`;
-  renderTab(); renderNews(); renderModel(); resetSliders();
+  buildRegimes(); renderTab(); renderNews(); renderModel(); renderHistory(); resetSliders();
 }
 
 (async () => {
