@@ -212,7 +212,7 @@ function redraw() {
     s0: D.price.last, nav0: f.nav_per_share, roe: sc.roe, coe: sc.coe, g: f.long_run_growth,
     sigma: regimeSigma(), halfLifeM: D.model.half_life_months, schedule: D.schedule, runupShare: D.model.runup_share,
     sentiment: v('sent'), sentDrift: D.sensitivities.sentiment.drift_1m, volMult: D.model.results_week_vol_multiplier,
-    resultsRunup: D.model.results_runup || 0, n: 4000});
+    resultsRunup: D.model.results_runup || 0, xdDropRatio: D.model.xd_drop_ratio, n: 4000});
   drawChart(sim.bands);
   kpis(sim, sc);
 }
@@ -231,7 +231,7 @@ function kpis(sim, sc) {
   $('#kpis').innerHTML = items.map(([l, v, s]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
   const xd = D.schedule.find(e => e.type === 'xd');
   $('#pathnote').textContent = xd
-    ? `The bump before ${xd.date} is the dividend run-up (${(D.model.runup_share * 100).toFixed(0)}% of the dividend yield, ${D.model.event_study.method}); the step down on XD is the Rs ${fmt((xd.dps_cash || 0) + (xd.dps_scrip || 0))} dividend (cash + scrip) leaving the price.`
+    ? `Dividend run-up before ${xd.date}: ${(D.model.runup_share * 100).toFixed(0)}% of the yield (${D.model.event_study.method}). On XD the price drops by ${((D.model.xd_drop_ratio ?? 1) * 100).toFixed(0)}% of the Rs ${fmt((xd.dps_cash || 0) + (xd.dps_scrip || 0))} dividend at first, then drifts toward the lower fair value.`
     : 'No XD date inside the 6-month window.';
 }
 

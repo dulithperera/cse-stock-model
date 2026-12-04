@@ -14,7 +14,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 ACTIONS_DIR = ROOT / "data" / "actions"
 
-INDEX_TICKER = "^CSE"   # CSE All Share Price Index on Yahoo
+INDEX_TICKERS = ["^CSE", "^CSEALL", "CSEALL.CM", "^ASPI"]   # Yahoo has used several codes for the ASPI
 
 
 def yahoo_ticker(cse_symbol: str) -> str:

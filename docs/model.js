@@ -60,7 +60,12 @@
       const vm = p.schedule.some(e => e.week === k && e.type === 'results') ? p.volMult : 1;
       const sd = p.sigma * vm * Math.sqrt(DT);
       let bump = 0;
-      if (xd && k === xd.week) nav -= (xd.dps_cash || 0) + (xd.dps_scrip || 0);
+      if (xd && k === xd.week) {
+        const div = (xd.dps_cash || 0) + (xd.dps_scrip || 0);
+        nav -= div;
+        const keep = (1 - Math.min(1, Math.max(0.3, p.xdDropRatio == null ? 1 : p.xdDropRatio))) * div / (pb * nav);
+        for (let i = 0; i < n; i++) x[i] += keep;   // mirrors the XD adjustment in src/model.py
+      }
       if (xd && ann !== null && k >= ann && k < xd.week) {
         const div = (xd.dps_cash || 0) + (xd.dps_scrip || 0);
         bump += p.runupShare * div / (pb * nav) * (k - ann + 1) / (xd.week - ann);

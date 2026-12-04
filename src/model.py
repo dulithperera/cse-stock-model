@@ -83,8 +83,9 @@ def event_study(prices: pd.DataFrame, dividends: list[dict], prior_share: float,
         out["detail"].append({"xd": str(xd.date()), "yield": round(yld, 4), "runup": round(runup, 4),
                               "xd_return": round(xd_ret, 4)})
     if len(shares) >= 2:
-        out.update(runup_share=float(np.clip(np.mean(shares), 0, 1.5)), events_used=len(shares),
-                   xd_drop_ratio=round(float(np.mean(drops)), 3), method="this stock's history")
+        # medians: one crisis-year XD (e.g. 2022) shouldn't swing the estimate
+        out.update(runup_share=round(float(np.clip(np.median(shares), 0, 1.5)), 3), events_used=len(shares),
+                   xd_drop_ratio=round(float(np.median(drops)), 3), method=f"median of {len(shares)} past XDs")
     return out
 
 
@@ -177,7 +178,8 @@ def results_bump(k: int, schedule: list[dict], runup: float) -> float:
 
 
 def simulate(s0, nav0, roe, coe, g, sigma, half_life_m, schedule, runup_share,
-             sentiment=0.0, sent_drift=0.04, vol_mult=1.6, n=5000, seed=7, results_runup=0.0):
+             sentiment=0.0, sent_drift=0.04, vol_mult=1.6, n=5000, seed=7, results_runup=0.0,
+             xd_drop_ratio=1.0):
     """Monte Carlo weekly paths -> percentile bands. Mirrors docs/model.js."""
     rng = np.random.default_rng(seed)
     pb = fair_pb(roe, coe, g)
@@ -196,7 +198,11 @@ def simulate(s0, nav0, roe, coe, g, sigma, half_life_m, schedule, runup_share,
         x = x * math.exp(-kappa * DT) + sigma * vm * math.sqrt(DT) * rng.standard_normal(n)
         bump = 0.0
         if xd and k == xd["week"]:
-            nav -= xd.get("dps_cash", 0) + xd.get("dps_scrip", 0)
+            div = xd.get("dps_cash", 0) + xd.get("dps_scrip", 0)
+            nav -= div
+            # On XD day the price usually falls by only part of the dividend; the rest of the
+            # gap to (lower) fair value closes over time like any other gap.
+            x = x + (1 - min(1.0, max(0.3, xd_drop_ratio))) * div / (pb * nav)
         if xd and ann is not None and ann <= k < xd["week"]:
             div = xd.get("dps_cash", 0) + xd.get("dps_scrip", 0)
             bump += runup_share * div / (pb * nav) * (k - ann + 1) / (xd["week"] - ann)

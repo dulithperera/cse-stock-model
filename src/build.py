@@ -80,7 +80,8 @@ def run(offline: bool = False) -> None:
                               mcfg["mean_reversion_half_life_months"], schedule, study["runup_share"],
                               sentiment=news_out["sentiment"],
                               sent_drift=cfg["sensitivities"]["sentiment"]["drift_1m"],
-                              vol_mult=rstudy["vol_multiplier"], results_runup=rstudy["runup"])
+                              vol_mult=rstudy["vol_multiplier"], results_runup=rstudy["runup"],
+                              xd_drop_ratio=study.get("xd_drop_ratio", 1.0))
 
         payload = {
             "generated": now.strftime("%Y-%m-%d %H:%M") + " (Colombo)",
@@ -98,6 +99,7 @@ def run(offline: bool = False) -> None:
             "model": {"sigma": vol["sigma"], "vol_method": vol["method"],
                       "half_life_months": mcfg["mean_reversion_half_life_months"],
                       "runup_share": study["runup_share"], "event_study": study,
+                      "xd_drop_ratio": study.get("xd_drop_ratio", 1.0),
                       "results_week_vol_multiplier": rstudy["vol_multiplier"],
                       "results_runup": rstudy["runup"], "results_study": rstudy},
             "sensitivities": cfg["sensitivities"],

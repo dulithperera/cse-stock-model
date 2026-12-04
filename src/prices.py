@@ -118,7 +118,11 @@ def update(symbols: list[str], log=print) -> dict:
     # 4. market index
     m = pd.read_csv(MARKET_FILE) if MARKET_FILE.exists() else pd.DataFrame(columns=["date", "aspi"])
     if _due(state.get("^CSE")):
-        ipx, _ = history.fetch_yahoo(history.INDEX_TICKER, YEARS, log=log)
+        ipx = pd.DataFrame()
+        for tk in history.INDEX_TICKERS:
+            ipx, _ = history.fetch_yahoo(tk, YEARS, log=log)
+            if len(ipx):
+                break
         if len(ipx):
             y = ipx[["date", "close"]].rename(columns={"close": "aspi"})
             m = pd.concat([y[~y["date"].isin(set(m["date"]))], m])
