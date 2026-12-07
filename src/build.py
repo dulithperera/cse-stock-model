@@ -139,6 +139,13 @@ def run(offline: bool = False) -> None:
         if len(px) == 0:
             print(f"{sym}: no price data yet; skipping forecast")
             continue
+        # data check: a one-day move beyond +-40% is usually a split or rights issue missing from the
+        # history; list it so it can be added to the stock's `splits` config
+        import numpy as np
+        jumps = np.log(px["close"].astype(float)).diff().abs()
+        for j in jumps[jumps > 0.4].index:
+            print(f"DATA CHECK {sym}: {px['date'][j - 1]} {px['close'][j - 1]} -> {px['date'][j]} {px['close'][j]} "
+                  "(split/rights not in config?)")
         last = px.iloc[-1]
         s0 = float(last["close"])
         start = datetime.strptime(last["date"], "%Y-%m-%d").date()

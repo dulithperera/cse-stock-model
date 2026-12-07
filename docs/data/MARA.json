@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 14:23 (Colombo)",
+ "generated": "2026-12-07 14:48 (Colombo)",
  "symbol": "MARA.N0000",
  "name": "Marawila Resorts PLC",
  "sector": "Hotels & travel",
@@ -4682,8 +4682,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
@@ -4692,17 +4691,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.339,
-  "events": 2335,
+  "events": 2483,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 57,
-    "excess_move": -0.199,
-    "se": 0.107,
+    "n": 59,
+    "excess_move": -0.176,
+    "se": 0.106,
     "n_toned": 45,
     "hit_rate": 0.444,
     "prior": 1.5,
-    "t": -1.86,
+    "t": -1.66,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4720,13 +4719,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 72,
-    "excess_move": 0.176,
-    "se": 0.149,
+    "n": 73,
+    "excess_move": 0.162,
+    "se": 0.148,
     "n_toned": 36,
     "hit_rate": 0.583,
     "prior": 1.5,
-    "t": 1.18,
+    "t": 1.09,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4744,25 +4743,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 17,
-    "excess_move": 0.091,
-    "se": 0.22,
-    "n_toned": 4,
-    "hit_rate": 0.25,
+    "n": 20,
+    "excess_move": -0.025,
+    "se": 0.199,
+    "n_toned": 5,
+    "hit_rate": 0.4,
     "prior": 1.0,
-    "t": 0.41,
+    "t": -0.13,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 88,
-    "excess_move": -0.175,
-    "se": 0.127,
+    "n": 91,
+    "excess_move": -0.168,
+    "se": 0.124,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -1.38,
+    "t": -1.35,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4792,61 +4791,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 87,
-    "excess_move": -0.126,
+    "n": 88,
+    "excess_move": -0.113,
     "se": 0.102,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.24,
+    "t": -1.11,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 1510,
-    "excess_move": -0.034,
-    "se": 0.034,
-    "n_toned": 75,
-    "hit_rate": 0.507,
+    "n": 1616,
+    "excess_move": -0.038,
+    "se": 0.032,
+    "n_toned": 80,
+    "hit_rate": 0.487,
     "prior": 0.5,
-    "t": -1.0,
+    "t": -1.19,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "product": {
-    "n": 288,
-    "excess_move": -0.104,
-    "se": 0.065,
-    "n_toned": 16,
-    "hit_rate": 0.5,
+    "n": 303,
+    "excess_move": -0.112,
+    "se": 0.062,
+    "n_toned": 17,
+    "hit_rate": 0.471,
     "prior": 0.4,
-    "t": -1.6,
+    "t": -1.81,
     "significant": false,
     "measured": null,
     "weight": 0.4
    },
    "award": {
-    "n": 132,
-    "excess_move": -0.049,
-    "se": 0.099,
+    "n": 147,
+    "excess_move": -0.009,
+    "se": 0.098,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 0.2,
-    "t": -0.49,
+    "t": -0.09,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
-    "n": 52,
-    "excess_move": -0.236,
-    "se": 0.138,
+    "n": 54,
+    "excess_move": -0.254,
+    "se": 0.133,
     "n_toned": 3,
     "hit_rate": 0.0,
     "prior": 0.2,
-    "t": -1.71,
+    "t": -1.91,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -4893,7 +4892,7 @@
   {
    "week": 3,
    "p10": 4.730521389542088,
-   "p25": 5.043671181800104,
+   "p25": 5.043671181800103,
    "p50": 5.409812407898338,
    "p75": 5.796956629588345,
    "p90": 6.156799880856849,
@@ -4910,7 +4909,7 @@
   },
   {
    "week": 5,
-   "p10": 4.570521306181593,
+   "p10": 4.570521306181592,
    "p25": 4.940249038413113,
    "p50": 5.408866506761603,
    "p75": 5.916757932139538,
@@ -4946,7 +4945,7 @@
   },
   {
    "week": 9,
-   "p10": 4.256661053228746,
+   "p10": 4.256661053228745,
    "p25": 4.757365485011364,
    "p50": 5.361448812192204,
    "p75": 6.015445676332794,
@@ -4959,7 +4958,7 @@
    "p25": 4.765667896508471,
    "p50": 5.38263298546654,
    "p75": 6.079479734015875,
-   "p90": 6.831049105487791,
+   "p90": 6.83104910548779,
    "fair_value": 5.437705336263999
   },
   {
@@ -5049,7 +5048,7 @@
    "p25": 4.623189854607624,
    "p50": 5.469962644639466,
    "p75": 6.4806574512463015,
-   "p90": 7.540311359695006,
+   "p90": 7.540311359695005,
    "fair_value": 5.475692201202515
   },
   {
@@ -5110,16 +5109,6 @@
  "data_status": {
   "rows": 2336,
   "first": "2016-12-07",
-  "last": "2026-12-07",
-  "traded_today": true,
-  "backfilled_cse": 242,
-  "yahoo": {
-   "tried": "2026-12-07",
-   "rows": 2140,
-   "dividends": 1,
-   "first": "2016-12-07",
-   "overlap_days": 0,
-   "median_abs_diff_pct": null
-  }
+  "last": "2026-12-07"
  }
 }
