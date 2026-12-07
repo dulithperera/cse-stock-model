@@ -14,7 +14,7 @@ import yaml
 
 import pandas as pd
 
-from . import history, macro as macro_mod, model, news, prices
+from . import calibrate, history, macro as macro_mod, model, news, prices
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "data"
@@ -49,6 +49,10 @@ def run(offline: bool = False) -> None:
 
     symbols = [c["symbol"] for c in stocks.values()]
     status = {} if offline else prices.update(symbols)
+    if not offline:
+        news.backfill(stocks)               # one-off history pull for calibration; resumes until done
+    calib = calibrate.run(stocks)           # news-type weights from past price reactions
+    news.CALIBRATED = calibrate.load_weights()
 
     index = []
     for name, cfg in stocks.items():
@@ -129,7 +133,7 @@ def run(offline: bool = False) -> None:
             "peer_metrics": cfg.get("peer_metrics"),
             "sources": cfg.get("sources"),
             "dossier": cfg.get("dossier", []), "debt_verdict": cfg.get("debt_verdict"),
-            "news": news_out["items"][:40], "sentiment": news_out["sentiment"],
+            "news": news_out["items"][:40], "sentiment": news_out["sentiment"], "news_calibration": calib,
             "macro": macro,
             "baseline": base,
             "data_status": status.get(sym, {"rows": int(len(px)), "first": px["date"].iloc[0], "last": last["date"]}),
@@ -146,7 +150,7 @@ def run(offline: bool = False) -> None:
         print(f"{sym}: wrote forecast; median in 26w = {base[-1]['p50']:.2f}")
 
     (OUT / "index.json").write_text(json.dumps({
-        "generated": now.strftime("%Y-%m-%d %H:%M"), "stocks": index,
+        "generated": now.strftime("%Y-%m-%d %H:%M"), "stocks": index, "news_calibration": calib,
         "repo": site.get("github_repo"), "workflow": site.get("workflow_file")}, indent=1))
 
 

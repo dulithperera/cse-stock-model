@@ -111,9 +111,10 @@
     <details class="note"><summary>How the news score works</summary>
       <p><b>1. Collect.</b> Google News headlines for the company's name and aliases, every run. Junk pages (quote and chart sites) are dropped, and the same story from several outlets is counted once.</p>
       <p><b>2. Tone (−1 to +1) per headline.</b> Clear finance words count (upgrade, record, oversubscribed / fraud, downgrade, loss, probe). Phrases are read by what moves: "profit up", "lower impairment" are positive; "profit falls", "impairment charges rise" are negative. Tone = (positive − negative) ÷ (positive + negative); a headline with no clear signal scores 0. Optional: FinBERT, a finance language model, when the run is started with that box ticked.</p>
-      <p><b>3. Importance weight by type.</b> Results, ratings, legal 1.5 · dividend 1.2 · capital raise, expansion, regulatory 1.0 · management, index 0.8 · product 0.4 · award, CSR 0.2 · market recaps ("shares close lower, dragged by …") 0, because they only repeat the price move.</p>
+      <p><b>3. Importance weight by type.</b> Starting values (judgement, from how strongly each kind of news usually moves bank shares): results, ratings, legal 1.5 · dividend 1.2 · capital raise, expansion, regulatory 1.0 · management, index 0.8 · product 0.4 · award, CSR 0.2 · market recaps ("shares close lower, dragged by …") 0, because they only repeat the price move.</p>
       <p><b>4. Index.</b> Weighted average of tone over the last 30 days, each headline's weight halving every 7 days, plus a neutral "anchor" worth one important headline, so one stray item cannot swing the score to ±1. In the forecast, +1 adds up to the stock's sentiment drift (e.g. +4% for COMB) over about a month, then fades; −1 does the reverse.</p>
       <p>Headlines only, not the full article, so read the items behind any big score before acting on it.</p>
+      <div id="calib"></div>
     </details>
   </section>
 
@@ -332,11 +333,25 @@ function renderTab() {
 }
 
 function renderNews() {
+  renderCalibration();
   $('#sent').textContent = `· 30-day tone ${D.sentiment >= 0 ? '+' : ''}${D.sentiment.toFixed(2)}`;
   const safeUrl = u => /^https?:\/\//.test(u || '') ? esc(u) : '#';
   $('#news').innerHTML = D.news.length ? D.news.map(n => `<li><a href="${safeUrl(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>
     <div class="meta">${esc(n.date)} · ${esc(n.source || '')} · <span class="${n.tone > 0.1 ? 'pos' : n.tone < -0.1 ? 'neg' : ''}">tone ${n.tone >= 0 ? '+' : ''}${n.tone.toFixed(2)}</span> · weight ${(n.weight ?? 0).toFixed(1)}${n.weight === 0 ? ' (price recap, ignored)' : ''}
     ${n.tags.map(t => `<span class="chip">${t}</span>`).join('')}</div></li>`).join('') : '<li class="meta">No news fetched yet.</li>';
+}
+
+function renderCalibration() {
+  const c = D.news_calibration;
+  if (!c || !c.types || !Object.keys(c.types).length) { $('#calib').innerHTML = '<p class="meta">Weight calibration not run yet.</p>'; return; }
+  const f = (x, d = 2) => x == null ? '–' : (+x).toFixed(d);
+  $('#calib').innerHTML = `<p><b>5. Weights tested against prices.</b> ${c.events} headlines across all banks since ${esc(c.first_event)}. For each, the bank's move over days −1 to +4 against the other banks, in units of its normal 5-day move (normal ≈ ${f(c.baseline_ratio)}). A weight leaves its starting value only when the effect is clear (t ≥ 2 and at least 15 events).</p>
+  <table><tr><th>Type</th><th class="n">Events</th><th class="n">Extra move vs normal</th><th class="n">t</th><th class="n">Tone right</th><th class="n">Start</th><th class="n">Used</th></tr>
+  ${Object.entries(c.types).map(([k, v]) => `<tr><td>${esc(k.replace('_', ' '))}</td><td class="n">${v.n}</td>
+    <td class="n">${v.excess_move >= 0 ? '+' : ''}${f(v.excess_move)} ± ${f(v.se)}</td><td class="n">${f(v.t, 1)}</td>
+    <td class="n">${v.hit_rate == null ? '–' : Math.round(v.hit_rate * 100) + '% of ' + v.n_toned}</td>
+    <td class="n">${f(v.prior, 1)}</td><td class="n"><b>${f(v.weight)}</b>${v.significant ? '' : ' <span class="meta">(not clear yet)</span>'}</td></tr>`).join('')}
+  </table>`;
 }
 
 function renderModel() {

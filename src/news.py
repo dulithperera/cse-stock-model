@@ -22,7 +22,7 @@ import feedparser
 
 ROOT = Path(__file__).resolve().parents[1]
 NEWS_DIR = ROOT / "data" / "news"
-KEEP_DAYS = 730
+KEEP_DAYS = 3700          # ~10 years: old headlines are needed to calibrate the type weights
 
 # tag -> (keywords, weight in the sentiment index). An item takes the largest weight of its tags,
 # so a profit announcement counts far more than an award or a CSR event.
@@ -129,12 +129,16 @@ def tag(text: str) -> list[str]:
     return [k for k, (words, _) in TAGS.items() if any(_has(t, w) for w in words)] or ["general"]
 
 
+CALIBRATED: dict[str, float] = {}     # filled from data/calibration.json by the daily build
+
+
 def weight(tags: list[str]) -> float:
     """Importance of an item in the sentiment index. Market-wrap headlines ("stocks close down, dragged by X")
     only describe yesterday's price move, which the model already has, so they get zero weight."""
     if "market_move" in tags:
         return 0.0
-    return max((TAGS[t][1] for t in tags if t in TAGS), default=0.5)
+    w = {t: CALIBRATED.get(t, TAGS[t][1]) for t in tags if t in TAGS}
+    return max(w.values(), default=CALIBRATED.get("general", 0.5))
 
 
 def clean_title(title: str, source: str) -> str:
@@ -205,9 +209,11 @@ def process(items: list[dict], aliases: list[str]) -> list[dict]:
     return out
 
 
-def fetch(queries: list[str], must_mention: list[str]) -> list[dict]:
+def fetch(queries: list[str], must_mention: list[str], window: tuple[str, str] | None = None) -> list[dict]:
     items = []
     for q in queries:
+        if window:
+            q = f"{q} after:{window[0]} before:{window[1]}"
         url = f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-LK&gl=LK&ceid=LK:en"
         feed = feedparser.parse(url)
         for e in feed.entries:
@@ -259,3 +265,59 @@ def sentiment_index(archive: list[dict], half_life_days: float = 7.0, window_day
         num += w * a["tone"]
         den += w
     return round(num / (den + prior_weight), 3) if den else 0.0
+
+
+BACKFILL_STATE = ROOT / "data" / "news_backfill_state.json"
+
+
+def history_windows(start_year: int = 2016) -> list[tuple[str, str]]:
+    """Half-year windows from start_year to the current half (Google News returns ~100 items per query)."""
+    now = datetime.now(timezone.utc)
+    out = []
+    for y in range(start_year, now.year + 1):
+        for a, b in (("01-01", "07-01"), ("07-01", "01-01")):
+            end_y = y + 1 if b == "01-01" else y
+            if f"{y}-{a}" <= now.strftime("%Y-%m-%d"):
+                out.append((f"{y}-{a}", f"{end_y}-{b}"))
+    return out
+
+
+def backfill(stocks: dict, budget_s: float = 1500, log=print) -> None:
+    """One-off: pull past headlines window by window, resuming where the last run stopped.
+    The current half-year is skipped (the daily fetch covers it)."""
+    import time
+    state = json.loads(BACKFILL_STATE.read_text()) if BACKFILL_STATE.exists() else {}
+    windows = history_windows()[:-1]
+    t0 = time.time()
+    for name, cfg in stocks.items():
+        sym = cfg["symbol"]
+        done = set(state.get(sym, []))
+        todo = [w for w in windows if f"{w[0]}" not in done]
+        if not todo:
+            continue
+        f = NEWS_DIR / f"{sym}.json"
+        archive = json.loads(f.read_text()) if f.exists() else []
+        news_cfg = cfg.get("news", {})
+        added = 0
+        for w in todo:
+            if time.time() - t0 > budget_s:
+                break
+            try:
+                got = fetch(news_cfg.get("queries", []), news_cfg.get("must_mention", []), window=w)
+            except Exception as e:
+                log(f"{sym}: backfill {w[0]} failed ({e})")
+                continue
+            got = [g for g in got if w[0] <= g["date"] < w[1]]   # drop anything outside the window
+            archive += got
+            added += len(got)
+            done.add(w[0])
+            time.sleep(1.0)
+        archive = process(archive, news_cfg.get("must_mention", []))
+        f.write_text(json.dumps(archive, indent=1, ensure_ascii=False))
+        state[sym] = sorted(done)
+        BACKFILL_STATE.write_text(json.dumps(state, indent=1))
+        log(f"{sym}: news backfill +{added} raw headlines, {len(archive)} in archive, "
+            f"{len(done)}/{len(windows)} windows done")
+        if time.time() - t0 > budget_s:
+            log("news backfill: time budget used, will resume next run")
+            break
