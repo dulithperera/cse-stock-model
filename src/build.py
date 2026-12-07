@@ -26,11 +26,37 @@ def load_yaml(p: Path) -> dict:
 
 def latest_dps(cfg: dict) -> float:
     """Most recent full-year cash dividend per share (from the dividend history in the config)."""
+    if cfg["fundamentals"].get("dps_annual") is not None:   # companies paying several interims a year
+        return float(cfg["fundamentals"]["dps_annual"])
     h = sorted(cfg.get("dividend_history", []), key=lambda d: d["xd"])
     if not h:
         return 0.0
     # ignore stale dividends (no payment in the last ~2 years)
     return float(h[-1]["cash"]) if h[-1]["xd"] >= "2025-01-01" else 0.0
+
+
+def sector_required_returns(stocks: dict) -> dict:
+    """For sectors valued relative to peers: each member's market-implied required return (from its
+    price, book, ROE and growth), and the sector median. Members marked valuation_confidence: low or
+    with ROE at/below growth are excluded from the median."""
+    out: dict = {}
+    for cfg in stocks.values():
+        f = cfg["fundamentals"]
+        if f.get("cost_of_equity") != "sector":
+            continue
+        group = cfg.get("sector_group", "Banks")
+        px = prices.load(cfg["symbol"])
+        if not len(px) or f["roe"] <= f["long_run_growth"]:
+            continue
+        pb = float(px.iloc[-1]["close"]) / f["nav_per_share"]
+        ic = model.implied_coe(f["roe"], f["long_run_growth"], pb, f.get("roe_incremental"))
+        entry = out.setdefault(group, {"members": {}})
+        entry["members"][cfg["symbol"]] = {"implied": round(ic, 4), "used": cfg.get("valuation_confidence") != "low"}
+    for g, e in out.items():
+        used = sorted(v["implied"] for v in e["members"].values() if v["used"])
+        e["median"] = float(pd.Series(used).median()) if used else None
+        e["n"] = len(used)
+    return out
 
 
 def weekly(px: pd.DataFrame) -> list[dict]:
@@ -53,6 +79,8 @@ def run(offline: bool = False) -> None:
         news.backfill(stocks)               # one-off history pull for calibration; resumes until done
     calib = calibrate.run(stocks)           # news-type weights from past price reactions
     news.CALIBRATED = calibrate.load_weights()
+
+    sector_coe = sector_required_returns(stocks)
 
     index = []
     for name, cfg in stocks.items():
@@ -77,7 +105,17 @@ def run(offline: bool = False) -> None:
         s0 = float(last["close"])
         start = datetime.strptime(last["date"], "%Y-%m-%d").date()
 
-        mcfg, f = cfg["model"], cfg["fundamentals"]
+        mcfg, f = cfg["model"], dict(cfg["fundamentals"])
+        group = cfg.get("sector_group", "Banks")
+        coe_basis = "prior"
+        if f["cost_of_equity"] == "sector":
+            # relative valuation: the sector's market-implied required return + this stock's risk premium
+            base = sector_coe.get(group, {}).get("median")
+            f["cost_of_equity"] = round(max(f["long_run_growth"] + 0.02, (base if base else f["coe_fallback"]) + f.get("coe_premium", 0)), 4)
+            coe_basis = (f"sector-relative: {group} median implied {base:.1%} + premium {f.get('coe_premium', 0):+.1%}"
+                         if base else f"fallback {f['coe_fallback']:.1%} (sector median unavailable)")
+            cfg = {**cfg, "fundamentals": f}
+        roe_inc = f.get("roe_incremental")
         vol = model.estimate_vol(px, mcfg["vol_prior_annual"])
         divs = model.merge_dividends(cfg.get("dividend_history", []), history.load_dividends(sym))
         study = model.event_study(px, divs, mcfg["dividend_runup_share"])
@@ -88,11 +126,17 @@ def run(offline: bool = False) -> None:
         mkt_regimes = history.regime_stats(mkt) if len(mkt) else []
         schedule = model.build_schedule(cfg, start)
         roe, coe = f["roe"], f["cost_of_equity"]
-        pb = model.fair_pb(roe, coe, f["long_run_growth"])
-        # Neutral mode: when ROE is below long-run growth the formula says the bank is worth a fraction of
+        pb = model.fair_pb(roe, coe, f["long_run_growth"], roe_inc)
+        reference_fv = round(pb * f["nav_per_share"], 2)
+        # Neutral mode: when ROE is below long-run growth the formula says the company is worth a fraction of
         # book, which the market clearly doesn't believe (it is pricing a turnaround). Anchor fair P/B to
         # today's P/B instead, so the forecast shows volatility and events without a spurious valuation call.
-        neutral = roe <= f["long_run_growth"]
+        # Also used when the research marks the valuation as unreliable (valuation_confidence: low), e.g. a
+        # company whose earnings are about to change step-wise as large projects come on line.
+        low_conf = cfg.get("valuation_confidence") == "low"
+        neutral = roe <= f["long_run_growth"] or low_conf
+        neutral_reason = (cfg.get("valuation_note") or "valuation marked unreliable in the research") if low_conf \
+            else (f"ROE {roe:.1%} is at or below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B" if neutral else None)
         pb_override = round(s0 / f["nav_per_share"], 4) if neutral else None
         if neutral:
             pb = pb_override
@@ -101,23 +145,26 @@ def run(offline: bool = False) -> None:
                               sentiment=news_out["sentiment"],
                               sent_drift=cfg["sensitivities"]["sentiment"]["drift_1m"],
                               vol_mult=rstudy["vol_multiplier"], results_runup=rstudy["runup"],
-                              xd_drop_ratio=study.get("xd_drop_ratio", 1.0), pb_override=pb_override)
+                              xd_drop_ratio=study.get("xd_drop_ratio", 1.0), pb_override=pb_override, roe_inc=roe_inc)
 
         payload = {
             "generated": now.strftime("%Y-%m-%d %H:%M") + " (Colombo)",
-            "symbol": sym, "name": cfg["name"], "sector": cfg["sector"], "as_of": cfg["as_of"],
+            "symbol": sym, "name": cfg["name"], "sector": cfg["sector"], "sector_group": group, "as_of": cfg["as_of"],
             "price": {"last": s0, "date": last["date"]},
             "history": px.tail(520)[["date", "close"]].to_dict("records"),
             "history_weekly": weekly(px),
             "regimes": regimes, "market_regimes": mkt_regimes,
             "fundamentals": f,
             "valuation": {
-                "pe": round(s0 / f["eps_ttm"], 2), "pb": round(s0 / f["nav_per_share"], 2),
+                "pe": round(s0 / f.get("eps_normalised", f["eps_ttm"]), 2),
+                "pe_basis": "normalised EPS (one-offs removed)" if "eps_normalised" in f else "reported TTM EPS", "pb": round(s0 / f["nav_per_share"], 2),
                 "fair_pb": round(pb, 3), "fair_value": round(pb * f["nav_per_share"], 2),
-                "implied_coe": (round(f["long_run_growth"] + (roe - f["long_run_growth"]) / (s0 / f["nav_per_share"]), 4)
-                                if not neutral else None),
+                "implied_coe": (round(model.implied_coe(roe, f["long_run_growth"], s0 / f["nav_per_share"], roe_inc), 4)
+                                if roe > f["long_run_growth"] else None),
                 "mode": "neutral" if neutral else "justified_pb",
-                "pb_override": pb_override,
+                "pb_override": pb_override, "neutral_reason": neutral_reason,
+                "reference_fair_value": reference_fv if low_conf and (roe_inc or roe > f["long_run_growth"]) and roe > 0 else None,
+                "coe_basis": coe_basis,
                 "dividend_yield": round(latest_dps(cfg) / s0, 4),
             },
             "model": {"sigma": vol["sigma"], "vol_method": vol["method"],
@@ -129,7 +176,8 @@ def run(offline: bool = False) -> None:
             "sensitivities": cfg["sensitivities"],
             "schedule": schedule,
             "events": cfg.get("events", []),
-            "bank_metrics": cfg.get("bank_metrics"),
+            "bank_metrics": cfg.get("bank_metrics"), "sector_metrics": cfg.get("sector_metrics"),
+            "sector_coe": sector_coe.get(group),
             "peer_metrics": cfg.get("peer_metrics"),
             "sources": cfg.get("sources"),
             "dossier": cfg.get("dossier", []), "debt_verdict": cfg.get("debt_verdict"),
@@ -140,7 +188,8 @@ def run(offline: bool = False) -> None:
         }
         (OUT / f"{name}.json").write_text(json.dumps(payload, indent=1, default=str))
         index.append({
-            "name": name, "symbol": sym, "label": cfg["name"], "sector": cfg["sector"], "last": s0, "date": last["date"],
+            "name": name, "symbol": sym, "label": cfg["name"], "sector": cfg["sector"], "sector_group": group,
+            "last": s0, "date": last["date"], "neutral_reason": neutral_reason,
             "pe": payload["valuation"]["pe"], "pb": payload["valuation"]["pb"], "roe": roe,
             "dividend_yield": payload["valuation"]["dividend_yield"],
             "fair_value": round(pb * f["nav_per_share"], 2), "mode": payload["valuation"]["mode"],

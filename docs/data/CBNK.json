@@ -1,8 +1,9 @@
 {
- "generated": "2026-12-07 12:19 (Colombo)",
+ "generated": "2026-12-07 12:33 (Colombo)",
  "symbol": "CBNK.N0000",
  "name": "Cargills Bank PLC",
  "sector": "banks",
+ "sector_group": "Banks",
  "as_of": "2026-12-07",
  "price": {
   "last": 7.1,
@@ -2737,6 +2738,9 @@
   "implied_coe": null,
   "mode": "neutral",
   "pb_override": 0.5976,
+  "neutral_reason": "ROE 3.1% is at or below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B",
+  "reference_fair_value": null,
+  "coe_basis": "prior",
   "dividend_yield": 0.0
  },
  "model": {
@@ -2898,6 +2902,8 @@
    "prior = Q2 2025"
   ]
  ],
+ "sector_metrics": null,
+ "sector_coe": null,
  "peer_metrics": {
   "nim": null,
   "stage3": 6.44,

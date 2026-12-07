@@ -71,7 +71,8 @@
   </section>
 
   <section class="card full" id="peercard">
-    <h2>Banks: peer comparison <span class="meta">click a row to open it · click a heading to sort</span></h2>
+    <h2><span id="peertitle">Peer comparison</span> <span class="meta">click a row to open it · click a heading to sort</span></h2>
+    <div id="sectortabs" class="tabs" style="margin-bottom:8px"></div>
     <div style="overflow-x:auto"><table id="peers"></table></div>
     <p class="note">Valuation from CSE closing prices and StockAnalysis (S&P Global) TTM to Sep 2026. Bank ratios from each bank's 9M 2026 results release, bank-level; definitions differ (net Stage 3 vs gross impaired) — hover the Stage 3 cell. Fair value is n/m where ROE is below long-run growth.</p>
   </section>
@@ -193,7 +194,7 @@ function renderHistory() {
 
 function monthName(ym) { const [y, m] = ym.split('-'); return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m - 1] + ' ' + y; }
 
-const SLIDERS = [
+const BASE_SLIDERS = [
   {id: 'opr', label: 'Policy rate (OPR) change', unit: ' pp', min: -2, max: 2, step: 0.25, def: 0,
    hint: d => `Today ${d.macro.opr.toFixed(2)}% → ${(d.macro.opr + +$('#s_opr').value).toFixed(2)}%`},
   {id: 'ccpi', label: 'Inflation (CCPI) change', unit: ' pp', min: -4, max: 6, step: 0.5, def: 0,
@@ -204,7 +205,12 @@ const SLIDERS = [
    hint: d => `Today's 30-day news tone: ${d.sentiment >= 0 ? '+' : ''}${d.sentiment.toFixed(2)}`},
 ];
 
+let SLIDERS = BASE_SLIDERS.slice();
 function buildSliders() {
+  const sf = D && D.sensitivities && D.sensitivities.sector_factor;
+  SLIDERS = BASE_SLIDERS.slice();
+  if (sf) SLIDERS.splice(3, 0, {id: 'sector', label: sf.label, unit: sf.unit || '', min: sf.min, max: sf.max, step: sf.step, def: 0,
+    hint: () => sf.hint || ''});
   $('#sliders').innerHTML = SLIDERS.map(s => `
     <div class="slider"><div class="top"><span>${s.label}</span><b id="v_${s.id}"></b></div>
     <input type="range" id="s_${s.id}" min="${s.min}" max="${s.max}" step="${s.step}">
@@ -223,16 +229,17 @@ function addDays(dstr, days) { const d = new Date(dstr + 'T00:00:00'); d.setDate
 function redraw() {
   const v = id => +$('#s_' + id).value;
   SLIDERS.forEach(s => { const x = v(s.id); $('#v_' + s.id).textContent = (x > 0 ? '+' : '') + x + s.unit; $('#h_' + s.id).textContent = s.hint(D); });
-  const f = D.fundamentals, sc = CSEModel.scenario(f, D.sensitivities, {opr: v('opr'), ccpi: v('ccpi'), lkr: v('lkr')});
-  // neutral mode (low-ROE banks): anchor to today's P/B, scaled by how the scenario moves the formula P/B
+  const f = D.fundamentals, ri = f.roe_incremental;
+  const sc = CSEModel.scenario(f, D.sensitivities, {opr: v('opr'), ccpi: v('ccpi'), lkr: v('lkr'), sector: $('#s_sector') ? v('sector') : 0});
+  // neutral mode: anchor to today's P/B, scaled by how the scenario moves the formula P/B
   const pbOverride = D.valuation.pb_override
-    ? D.valuation.pb_override * CSEModel.fairPB(sc.roe, sc.coe, f.long_run_growth) / CSEModel.fairPB(f.roe, f.cost_of_equity, f.long_run_growth)
+    ? D.valuation.pb_override * CSEModel.fairPB(sc.roe, sc.coe, f.long_run_growth, ri) / CSEModel.fairPB(f.roe, f.cost_of_equity, f.long_run_growth, ri)
     : null;
   const sim = CSEModel.simulate({
     s0: D.price.last, nav0: f.nav_per_share, roe: sc.roe, coe: sc.coe, g: f.long_run_growth,
     sigma: regimeSigma(), halfLifeM: D.model.half_life_months, schedule: D.schedule, runupShare: D.model.runup_share,
     sentiment: v('sent'), sentDrift: D.sensitivities.sentiment.drift_1m, volMult: D.model.results_week_vol_multiplier,
-    resultsRunup: D.model.results_runup || 0, xdDropRatio: D.model.xd_drop_ratio, pbOverride, n: 4000});
+    resultsRunup: D.model.results_runup || 0, xdDropRatio: D.model.xd_drop_ratio, pbOverride, roeInc: ri, n: 4000});
   drawChart(sim.bands);
   kpis(sim, sc);
 }
@@ -243,7 +250,8 @@ function kpis(sim, sc) {
   const items = [
     ['Last close', 'Rs ' + fmt(last), D.price.date],
     D.valuation.mode === 'neutral'
-      ? ['Fair value today', 'n/m', `ROE ${pctf(D.fundamentals.roe)} is below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B`]
+      ? ['Fair value today', D.valuation.reference_fair_value ? `<span class="meta">ref.</span> Rs ${fmt(D.valuation.reference_fair_value)}` : 'n/m',
+         D.valuation.neutral_reason || `ROE ${pctf(D.fundamentals.roe)} is below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B`]
       : ['Fair value today', 'Rs ' + fmt(fv), `fair P/B ${sim.fairPB.toFixed(2)}× · ${fv > last ? 'upside' : 'downside'} ${pctf(fv / last - 1)}`],
     ['Median in 6 months', 'Rs ' + fmt(end.p50), `<span class="${ret >= 0 ? 'pos' : 'neg'}">${ret >= 0 ? '+' : ''}${pctf(ret)}</span> price only`],
     ['80% range in 6 months', `${fmt(end.p10, 0)} – ${fmt(end.p90, 0)}`, '1 in 10 chance below / above'],
@@ -316,8 +324,8 @@ function renderTab() {
       return `<table>${rows.map(r => `<tr><td>${r[0]}</td><td class="n">${r[1]}</td></tr>`).join('')}</table>
         <p class="note">Fair P/B = (ROE − g) ÷ (required return − g) when ROE ≥ required return, otherwise ROE ÷ required return (growth below the cost of equity adds no value). Data as of ${D.as_of}.</p>`;
     },
-    health: () => D.bank_metrics ? `<table><tr><th>Bank metric (Sep 2026 unless noted)</th><th class="n">Latest</th><th class="n">Prior</th><th>Note</th></tr>
-      ${D.bank_metrics.map(m => `<tr><td>${esc(m[0])}</td><td class="n">${m[1] ?? '–'}</td><td class="n">${m[2] ?? '–'}</td><td class="meta">${esc(m[3] || '')}</td></tr>`).join('')}</table>
+    health: () => (D.sector_metrics || D.bank_metrics) ? `<table><tr><th>${esc(D.sector_group || 'Bank')} metric (Sep 2026 unless noted)</th><th class="n">Latest</th><th class="n">Prior</th><th>Note</th></tr>
+      ${(D.sector_metrics || D.bank_metrics).map(m => `<tr><td>${esc(m[0])}</td><td class="n">${m[1] ?? '–'}</td><td class="n">${m[2] ?? '–'}</td><td class="meta">${esc(m[3] || '')}</td></tr>`).join('')}</table>
       <p class="note">Sources: ${esc(D.sources || '')}</p>
       <p class="note">Banks are judged on capital, asset quality and margins. Operating cash flow and debt/equity are ignored: lending is a cash outflow and deposits are raw material, not leverage.</p>` : '<p class="meta">No sector metrics yet.</p>',
     events: () => `<table><tr><th>Date</th><th>Event</th><th>Type</th></tr>
@@ -371,20 +379,40 @@ function renderModel() {
     <p class="note">Forecasts are probability ranges, not promises. Price paths include scheduled dividends; they are price-only, not total return. Research tool, not investment advice.</p>`;
 }
 
-let IDX = null, peerSort = {key: 'upside', dir: -1};
-function renderPeers() {
-  const rows = IDX.stocks.map(s => ({...s, upside: s.mode === 'neutral' ? null : s.fair_value / s.last - 1, med: s.median_6m / s.last - 1}));
-  const cols = [
-    ['label', 'Bank', r => `<b>${esc(r.symbol.split('.')[0])}</b> <span class="meta">${esc(r.label.replace(' PLC', ''))}</span>`],
-    ['last', 'Price', r => fmt(r.last)], ['pe', 'P/E', r => r.pe + '×'], ['pb', 'P/B', r => r.pb + '×'],
-    ['roe', 'ROE', r => pctf(r.roe)], ['dividend_yield', 'Div. yield', r => pctf(r.dividend_yield)],
-    ['upside', 'Fair value', r => r.upside == null ? '<span class="meta">n/m</span>' : `${fmt(r.fair_value, 0)} <span class="${r.upside >= 0 ? 'pos' : 'neg'}">${r.upside >= 0 ? '+' : ''}${pctf(r.upside, 0)}</span>`],
-    ['med', '6m median', r => `<span class="${r.med >= 0 ? 'pos' : 'neg'}">${r.med >= 0 ? '+' : ''}${pctf(r.med)}</span>`],
-    ['nim', 'NIM', r => r.peer.nim != null ? r.peer.nim.toFixed(2) + '%' : '–'],
+let IDX = null, peerSort = {key: 'upside', dir: -1}, peerGroup = null;
+const pctCell = (x, d = 2) => x != null ? x.toFixed(d) + '%' : '–';
+const PEER_COLS = {
+  Banks: [
+    ['nim', 'NIM', r => pctCell(r.peer.nim)],
     ['stage3', 'Stage 3', r => r.peer.stage3 != null ? `<span title="${esc(r.peer.stage3_def || '')}">${r.peer.stage3.toFixed(2)}%</span>` : '–'],
     ['tier1', 'Tier 1', r => r.peer.tier1 != null ? `<span class="${r.peer.tier1 < 11 ? 'warn' : ''}">${r.peer.tier1.toFixed(2)}%</span>` : '–'],
-    ['total_car', 'Total CAR', r => r.peer.total_car != null ? r.peer.total_car.toFixed(2) + '%' : '–'],
+    ['total_car', 'Total CAR', r => pctCell(r.peer.total_car)],
     ['loan_growth_ytd', 'Loans YTD', r => r.peer.loan_growth_ytd != null ? pctf(r.peer.loan_growth_ytd) : '–'],
+  ],
+  Power: [
+    ['capacity_mw', 'Capacity', r => r.peer.capacity_mw != null ? `<span title="${esc(r.peer.mix || '')}">${r.peer.capacity_mw} MW</span>` : '–'],
+    ['ev_ebitda', 'EV/EBITDA', r => r.peer.ev_ebitda != null ? r.peer.ev_ebitda.toFixed(1) + '×' : '–'],
+    ['net_debt_ebitda', 'Net debt/EBITDA', r => r.peer.net_debt_ebitda != null ? `<span class="${r.peer.net_debt_ebitda > 5 ? 'warn' : ''}">${r.peer.net_debt_ebitda.toFixed(1)}×</span>` : '–'],
+    ['interest_cover', 'Int. cover', r => r.peer.interest_cover != null ? `<span class="${r.peer.interest_cover < 1.5 ? 'warn' : ''}">${r.peer.interest_cover.toFixed(1)}×</span>` : '–'],
+    ['ebitda_margin', 'EBITDA margin', r => pctCell(r.peer.ebitda_margin, 0)],
+    ['overseas_share', 'Overseas', r => r.peer.overseas_share != null ? `<span title="${esc(r.peer.overseas_note || '')}">${r.peer.overseas_share}%</span>` : '–'],
+  ],
+};
+function renderPeers() {
+  const groups = [...new Set(IDX.stocks.map(s => s.sector_group || 'Banks'))];
+  if (!peerGroup || !groups.includes(peerGroup)) peerGroup = (D && D.sector_group) || groups[0];
+  $('#sectortabs').innerHTML = groups.length > 1 ? groups.map(g => `<button class="${g === peerGroup ? 'on' : ''}" data-g="${esc(g)}">${esc(g)}</button>`).join('') : '';
+  $('#sectortabs').querySelectorAll('button').forEach(b => b.onclick = () => { peerGroup = b.dataset.g; renderPeers(); });
+  $('#peertitle').textContent = `${peerGroup}: peer comparison`;
+  const rows = IDX.stocks.filter(s => (s.sector_group || 'Banks') === peerGroup)
+    .map(s => ({...s, upside: s.mode === 'neutral' ? null : s.fair_value / s.last - 1, med: s.median_6m / s.last - 1}));
+  const cols = [
+    ['label', peerGroup === 'Banks' ? 'Bank' : 'Company', r => `<b>${esc(r.symbol.split('.')[0])}</b> <span class="meta">${esc(r.label.replace(' PLC', ''))}</span>`],
+    ['last', 'Price', r => fmt(r.last)], ['pe', 'P/E', r => r.pe != null && r.pe > 0 ? r.pe + '×' : '<span class="meta">loss</span>'], ['pb', 'P/B', r => r.pb + '×'],
+    ['roe', 'ROE', r => pctf(r.roe)], ['dividend_yield', 'Div. yield', r => pctf(r.dividend_yield)],
+    ['upside', 'Fair value', r => r.upside == null ? `<span class="meta" title="${esc(r.neutral_reason || '')}">n/m</span>` : `${fmt(r.fair_value, r.fair_value < 50 ? 1 : 0)} <span class="${r.upside >= 0 ? 'pos' : 'neg'}">${r.upside >= 0 ? '+' : ''}${pctf(r.upside, 0)}</span>`],
+    ['med', '6m median', r => `<span class="${r.med >= 0 ? 'pos' : 'neg'}">${r.med >= 0 ? '+' : ''}${pctf(r.med)}</span>`],
+    ...(PEER_COLS[peerGroup] || []),
   ];
   const val = (r, k) => (k in r ? r[k] : r.peer[k]);
   rows.sort((a, b) => { const x = val(a, peerSort.key), y = val(b, peerSort.key);
@@ -398,16 +426,18 @@ function renderPeers() {
 async function load(name) {
   D = await (await fetch(`data/${name}.json?ts=${Date.now()}`)).json();
   $('#gen').textContent = `${D.name} · updated ${D.generated}`;
-  buildRegimes(); renderTab(); renderNews(); renderModel(); renderHistory(); resetSliders(); renderPeers();
+  buildRegimes(); renderTab(); renderNews(); renderModel(); renderHistory(); buildSliders(); resetSliders(); peerGroup = D.sector_group || 'Banks'; renderPeers();
 }
 
 (async () => {
   const idx = await (await fetch('data/index.json?ts=' + Date.now())).json();
   IDX = idx;
-  $('#pick').innerHTML = idx.stocks.map(s => `<option value="${s.name}">${s.symbol} · ${s.label}</option>`).join('');
+  const grp = [...new Set(idx.stocks.map(s => s.sector_group || 'Banks'))];
+  $('#pick').innerHTML = grp.map(g => `<optgroup label="${esc(g)}">${idx.stocks.filter(s => (s.sector_group || 'Banks') === g)
+    .map(s => `<option value="${s.name}">${s.symbol} · ${esc(s.label)}</option>`).join('')}</optgroup>`).join('');
   $('#pick').onchange = e => load(e.target.value);
   $('#runnow').href = `https://github.com/${idx.repo}/actions/workflows/${idx.workflow}`;
-  buildSliders(); $('#reset').onclick = resetSliders;
+  $('#reset').onclick = resetSliders;
   if (idx.stocks.length) load(idx.stocks[0].name);
 })();
 </script>

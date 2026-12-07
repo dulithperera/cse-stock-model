@@ -23,9 +23,17 @@ DT = 1 / 52
 
 
 # ---------------------------------------------------------------- fair value
-def fair_pb(roe: float, coe: float, g: float) -> float:
+def fair_pb(roe: float, coe: float, g: float, roe_inc: float | None = None) -> float:
     """Justified P/B = (ROE - g) / (COE - g), guarded against a near-zero denominator.
-    When ROE < COE, use the no-growth form ROE / COE (growth below the cost of equity adds no value)."""
+    When ROE < COE, use the no-growth form ROE / COE (growth below the cost of equity adds no value).
+
+    roe_inc (optional, used for non-bank sectors): the return earned on NEW investment, when it differs
+    from the return on today's book (e.g. a power producer whose book carries revalued plant or
+    projects still under construction). Value-driver form: P/B = ROE x (1 - g/ROE_inc) / (COE - g)
+    -- earnings minus the reinvestment needed to grow at g, capitalised at COE - g. With ROE_inc = ROE
+    it reduces to (ROE - g) / (COE - g)."""
+    if roe_inc:
+        return max(0.05, roe * (1 - g / roe_inc) / max(coe - g, 0.01))
     if roe < coe:
         # Growth at a return below the cost of equity destroys value, so it is given none:
         # no-growth form ROE / COE (continuous with the formula at ROE = COE).
@@ -33,12 +41,21 @@ def fair_pb(roe: float, coe: float, g: float) -> float:
     return max(0.1, (roe - g) / max(coe - g, 0.01))
 
 
-def scenario_inputs(cfg: dict, d_opr=0.0, d_ccpi=0.0, d_lkr=0.0) -> tuple[float, float]:
-    """Return (roe, cost_of_equity) after applying macro slider moves."""
+def implied_coe(roe: float, g: float, pb: float, roe_inc: float | None = None) -> float:
+    """Required return the market price implies (inverse of fair_pb, growth form)."""
+    return g + (roe * (1 - g / roe_inc) if roe_inc else roe - g) / pb
+
+
+def scenario_inputs(cfg: dict, d_opr=0.0, d_ccpi=0.0, d_lkr=0.0, d_sector=0.0) -> tuple[float, float]:
+    """Return (roe, cost_of_equity) after applying macro slider moves.
+    sensitivities.sector_factor (optional) is a sector-specific driver, e.g. rainfall for hydro."""
     f, s = cfg["fundamentals"], cfg["sensitivities"]
-    roe = f["roe"] + s["opr_pp"]["roe"] * d_opr + s["ccpi_pp"]["roe"] * d_ccpi + s["lkr_depr_pct"]["roe"] * d_lkr
+    sf = s.get("sector_factor") or {}
+    roe = (f["roe"] + s["opr_pp"]["roe"] * d_opr + s["ccpi_pp"]["roe"] * d_ccpi + s["lkr_depr_pct"]["roe"] * d_lkr
+           + sf.get("roe", 0) * d_sector)
     coe = (f["cost_of_equity"] + s["opr_pp"]["cost_of_equity"] * d_opr
-           + s["ccpi_pp"]["cost_of_equity"] * d_ccpi + s["lkr_depr_pct"]["cost_of_equity"] * d_lkr)
+           + s["ccpi_pp"]["cost_of_equity"] * d_ccpi + s["lkr_depr_pct"]["cost_of_equity"] * d_lkr
+           + sf.get("cost_of_equity", 0) * d_sector)
     return roe, coe
 
 
@@ -184,11 +201,11 @@ def results_bump(k: int, schedule: list[dict], runup: float) -> float:
 
 def simulate(s0, nav0, roe, coe, g, sigma, half_life_m, schedule, runup_share,
              sentiment=0.0, sent_drift=0.04, vol_mult=1.6, n=5000, seed=7, results_runup=0.0,
-             xd_drop_ratio=1.0, pb_override=None):
+             xd_drop_ratio=1.0, pb_override=None, roe_inc=None):
     """Monte Carlo weekly paths -> percentile bands. Mirrors docs/model.js.
     pb_override: fair P/B to use instead of the formula (neutral mode for low-ROE banks)."""
     rng = np.random.default_rng(seed)
-    pb = pb_override if pb_override else fair_pb(roe, coe, g)
+    pb = pb_override if pb_override else fair_pb(roe, coe, g, roe_inc)
     kappa = math.log(2) / (half_life_m / 12)
     x = np.full(n, math.log(s0 / (pb * nav0)))
     nav = nav0

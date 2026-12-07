@@ -1,8 +1,9 @@
 {
- "generated": "2026-12-07 12:19 (Colombo)",
+ "generated": "2026-12-07 12:33 (Colombo)",
  "symbol": "HNB.N0000",
  "name": "Hatton National Bank PLC",
  "sector": "banks",
+ "sector_group": "Banks",
  "as_of": "2026-12-07",
  "price": {
   "last": 400.0,
@@ -4258,6 +4259,9 @@
   "implied_coe": 0.178,
   "mode": "justified_pb",
   "pb_override": null,
+  "neutral_reason": null,
+  "reference_fair_value": null,
+  "coe_basis": "prior",
   "dividend_yield": 0.0375
  },
  "model": {
@@ -4672,6 +4676,8 @@
    null
   ]
  ],
+ "sector_metrics": null,
+ "sector_coe": null,
  "peer_metrics": {
   "nim": 4.5,
   "stage3": 1.09,

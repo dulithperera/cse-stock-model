@@ -1,8 +1,9 @@
 {
- "generated": "2026-12-07 12:19 (Colombo)",
+ "generated": "2026-12-07 12:33 (Colombo)",
  "symbol": "DFCC.N0000",
  "name": "DFCC Bank PLC",
  "sector": "banks",
+ "sector_group": "Banks",
  "as_of": "2026-12-07",
  "price": {
   "last": 127.75,
@@ -4258,6 +4259,9 @@
   "implied_coe": 0.1158,
   "mode": "justified_pb",
   "pb_override": null,
+  "neutral_reason": null,
+  "reference_fair_value": null,
+  "coe_basis": "prior",
   "dividend_yield": 0.0196
  },
  "model": {
@@ -4634,6 +4638,8 @@
    null
   ]
  ],
+ "sector_metrics": null,
+ "sector_coe": null,
  "peer_metrics": {
   "nim": 3.64,
   "stage3": 3.44,

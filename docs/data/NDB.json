@@ -1,8 +1,9 @@
 {
- "generated": "2026-12-07 12:19 (Colombo)",
+ "generated": "2026-12-07 12:33 (Colombo)",
  "symbol": "NDB.N0000",
  "name": "National Development Bank PLC",
  "sector": "banks",
+ "sector_group": "Banks",
  "as_of": "2026-12-07",
  "price": {
   "last": 112.0,
@@ -4258,6 +4259,9 @@
   "implied_coe": 0.1141,
   "mode": "justified_pb",
   "pb_override": null,
+  "neutral_reason": null,
+  "reference_fair_value": null,
+  "coe_basis": "prior",
   "dividend_yield": 0.0577
  },
  "model": {
@@ -4658,6 +4662,8 @@
    "bank; group 11.8%"
   ]
  ],
+ "sector_metrics": null,
+ "sector_coe": null,
  "peer_metrics": {
   "nim": 3.6,
   "stage3": 3.0,

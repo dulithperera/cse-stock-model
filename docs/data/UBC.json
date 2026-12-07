@@ -1,8 +1,9 @@
 {
- "generated": "2026-12-07 12:19 (Colombo)",
+ "generated": "2026-12-07 12:33 (Colombo)",
  "symbol": "UBC.N0000",
  "name": "Union Bank of Colombo PLC",
  "sector": "banks",
+ "sector_group": "Banks",
  "as_of": "2026-12-07",
  "price": {
   "last": 12.0,
@@ -4258,6 +4259,9 @@
   "implied_coe": null,
   "mode": "neutral",
   "pb_override": 0.6306,
+  "neutral_reason": "ROE 5.0% is at or below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B",
+  "reference_fair_value": null,
+  "coe_basis": "prior",
   "dividend_yield": 0.0
  },
  "model": {
@@ -4590,6 +4594,8 @@
    "+48%"
   ]
  ],
+ "sector_metrics": null,
+ "sector_coe": null,
  "peer_metrics": {
   "nim": null,
   "stage3": 8.0,

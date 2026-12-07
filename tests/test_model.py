@@ -78,3 +78,13 @@ def test_merge_dividends_prefers_config():
     yh = [{"xd": "2026-04-01", "cash": 8.0, "scrip": 0}, {"xd": "2019-03-28", "cash": 6.5, "scrip": 0}]
     m = model.merge_dividends(cfg, yh)
     assert len(m) == 2 and m[1]["scrip"] == 2.5
+
+
+def test_value_driver_form_and_implied_return_are_inverses():
+    from src import model
+    roe, coe, g, ri = 0.20, 0.11, 0.04, 0.16
+    pb = model.fair_pb(roe, coe, g, ri)
+    assert abs(pb - roe * (1 - g / ri) / (coe - g)) < 1e-12
+    assert abs(model.implied_coe(roe, g, pb, ri) - coe) < 1e-9
+    # with ROE_inc = ROE it reduces to the bank formula
+    assert abs(model.fair_pb(0.2, 0.15, 0.05, 0.2) - model.fair_pb(0.2, 0.15, 0.05)) < 1e-12

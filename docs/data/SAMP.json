@@ -1,8 +1,9 @@
 {
- "generated": "2026-12-07 12:19 (Colombo)",
+ "generated": "2026-12-07 12:33 (Colombo)",
  "symbol": "SAMP.N0000",
  "name": "Sampath Bank PLC",
  "sector": "banks",
+ "sector_group": "Banks",
  "as_of": "2026-12-07",
  "price": {
   "last": 149.5,
@@ -4258,6 +4259,9 @@
   "implied_coe": 0.198,
   "mode": "justified_pb",
   "pb_override": null,
+  "neutral_reason": null,
+  "reference_fair_value": null,
+  "coe_basis": "prior",
   "dividend_yield": 0.0689
  },
  "model": {
@@ -4647,6 +4651,8 @@
    41.5
   ]
  ],
+ "sector_metrics": null,
+ "sector_coe": null,
  "peer_metrics": {
   "nim": 4.22,
   "stage3": null,
