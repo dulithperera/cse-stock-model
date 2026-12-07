@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07 12:33 (Colombo)",
+ "generated": "2026-12-07 13:38 (Colombo)",
  "symbol": "NDB.N0000",
  "name": "National Development Bank PLC",
  "sector": "banks",
  "sector_group": "Banks",
  "as_of": "2026-12-07",
  "price": {
-  "last": 112.0,
+  "last": 111.0,
   "date": "2026-12-07"
  },
  "history": [
@@ -208,19 +208,19 @@
   },
   {
    "date": "2024-12-20",
-   "close": 90.6999969482422
+   "close": 90.69999694824219
   },
   {
    "date": "2024-12-23",
-   "close": 92.6999969482422
+   "close": 92.69999694824219
   },
   {
    "date": "2024-12-24",
-   "close": 94.6999969482422
+   "close": 94.69999694824219
   },
   {
    "date": "2024-12-26",
-   "close": 94.6999969482422
+   "close": 94.69999694824219
   },
   {
    "date": "2024-12-27",
@@ -388,15 +388,15 @@
   },
   {
    "date": "2025-03-04",
-   "close": 110.25617980957033
+   "close": 110.25617980957031
   },
   {
    "date": "2025-03-05",
-   "close": 112.7008819580078
+   "close": 112.70088195800781
   },
   {
    "date": "2025-03-06",
-   "close": 112.7008819580078
+   "close": 112.70088195800781
   },
   {
    "date": "2025-03-07",
@@ -404,11 +404,11 @@
   },
   {
    "date": "2025-03-10",
-   "close": 112.9453582763672
+   "close": 112.94535827636719
   },
   {
    "date": "2025-03-11",
-   "close": 112.45641326904295
+   "close": 112.45641326904297
   },
   {
    "date": "2025-03-12",
@@ -484,7 +484,7 @@
   },
   {
    "date": "2025-04-09",
-   "close": 99.6999969482422
+   "close": 99.69999694824219
   },
   {
    "date": "2025-04-10",
@@ -2088,7 +2088,7 @@
   },
   {
    "date": "2026-12-07",
-   "close": 112.0
+   "close": 111.0
   }
  ],
  "history_weekly": [
@@ -4182,7 +4182,7 @@
   },
   {
    "date": "2026-12-11",
-   "close": 112.0
+   "close": 111.0
   }
  ],
  "regimes": [
@@ -4236,9 +4236,9 @@
    "to": "2026-12-07",
    "days": 464,
    "start": 116.0,
-   "end": 112.0,
-   "ann_return": -0.018,
-   "ann_vol": 0.2906,
+   "end": 111.0,
+   "ann_return": -0.0226,
+   "ann_vol": 0.2905,
    "max_drawdown": -0.3514
   }
  ],
@@ -4252,20 +4252,21 @@
   "cost_of_equity": 0.185
  },
  "valuation": {
-  "pe": 5.69,
-  "pb": 0.55,
+  "pe": 5.63,
+  "pe_basis": "reported TTM EPS",
+  "pb": 0.54,
   "fair_pb": 0.509,
   "fair_value": 104.26,
-  "implied_coe": 0.1141,
+  "implied_coe": 0.1145,
   "mode": "justified_pb",
   "pb_override": null,
   "neutral_reason": null,
   "reference_fair_value": null,
   "coe_basis": "prior",
-  "dividend_yield": 0.0577
+  "dividend_yield": 0.0582
  },
  "model": {
-  "sigma": 0.2308,
+  "sigma": 0.2281,
   "vol_method": "50% EWMA + 50% last 756 days",
   "half_life_months": 18,
   "runup_share": 0.0,
@@ -4276,55 +4277,55 @@
     {
      "xd": "2017-03-06",
      "yield": 0.0125,
-     "runup": 0.0202,
+     "runup": 0.0203,
      "xd_return": -0.0336
     },
     {
      "xd": "2017-11-10",
      "yield": 0.0134,
-     "runup": 0.0869,
+     "runup": 0.087,
      "xd_return": -0.0086
     },
     {
      "xd": "2018-03-05",
      "yield": 0.0133,
-     "runup": 0.0393,
+     "runup": 0.0394,
      "xd_return": 0.0008
     },
     {
      "xd": "2019-03-06",
      "yield": 0.0127,
-     "runup": 0.0599,
+     "runup": 0.06,
      "xd_return": -0.0187
     },
     {
      "xd": "2020-02-28",
      "yield": 0.0191,
-     "runup": -0.0035,
+     "runup": -0.0034,
      "xd_return": -0.0084
     },
     {
      "xd": "2021-03-02",
      "yield": 0.0168,
-     "runup": -0.0314,
+     "runup": -0.0313,
      "xd_return": -0.0133
     },
     {
      "xd": "2022-04-01",
      "yield": 0.0177,
-     "runup": -0.2121,
+     "runup": -0.212,
      "xd_return": -0.0026
     },
     {
      "xd": "2024-03-26",
      "yield": 0.0304,
-     "runup": -0.0158,
+     "runup": -0.0157,
      "xd_return": 0.0244
     },
     {
      "xd": "2025-03-12",
      "yield": 0.0439,
-     "runup": -0.1308,
+     "runup": -0.1307,
      "xd_return": -0.0352
     },
     {
@@ -4355,21 +4356,21 @@
     {
      "day": "2017-05-12",
      "runup": 0.0615,
-     "post": -0.0248
+     "post": -0.0247
     },
     {
      "day": "2017-08-18",
-     "runup": -0.0237,
-     "post": -0.0318
+     "runup": -0.0236,
+     "post": -0.0317
     },
     {
      "day": "2017-11-01",
      "runup": 0.0075,
-     "post": -0.0027
+     "post": -0.0026
     },
     {
      "day": "2018-03-05",
-     "runup": 0.0139,
+     "runup": 0.014,
      "post": -0.0049
     },
     {
@@ -4379,7 +4380,7 @@
     },
     {
      "day": "2018-08-15",
-     "runup": -0.005,
+     "runup": -0.0049,
      "post": -0.0015
     },
     {
@@ -4395,37 +4396,37 @@
     {
      "day": "2019-05-10",
      "runup": -0.0699,
-     "post": -0.0717
+     "post": -0.0716
     },
     {
      "day": "2019-08-09",
-     "runup": -0.0241,
+     "runup": -0.024,
      "post": 0.0106
     },
     {
      "day": "2019-11-20",
      "runup": 0.0021,
-     "post": 0.0021
+     "post": 0.0022
     },
     {
      "day": "2020-02-19",
-     "runup": -0.0248,
-     "post": -0.0152
+     "runup": -0.0247,
+     "post": -0.0151
     },
     {
      "day": "2020-05-20",
-     "runup": 0.0137,
+     "runup": 0.0138,
      "post": 0.0383
     },
     {
      "day": "2020-08-14",
-     "runup": 0.0424,
-     "post": 0.1498
+     "runup": 0.0425,
+     "post": 0.1499
     },
     {
      "day": "2020-11-06",
      "runup": -0.025,
-     "post": 0.0029
+     "post": 0.003
     },
     {
      "day": "2021-03-01",
@@ -4444,7 +4445,7 @@
     },
     {
      "day": "2021-11-09",
-     "runup": -0.0011,
+     "runup": -0.001,
      "post": -0.0551
     },
     {
@@ -4459,8 +4460,8 @@
     },
     {
      "day": "2022-08-04",
-     "runup": -0.1088,
-     "post": 0.0212
+     "runup": -0.1087,
+     "post": 0.0213
     },
     {
      "day": "2022-11-08",
@@ -4469,13 +4470,13 @@
     },
     {
      "day": "2023-02-17",
-     "runup": -0.1234,
+     "runup": -0.1233,
      "post": 0.3182
     },
     {
      "day": "2023-05-09",
      "runup": 0.018,
-     "post": -0.0091
+     "post": -0.009
     },
     {
      "day": "2023-08-02",
@@ -4485,12 +4486,12 @@
     {
      "day": "2023-11-08",
      "runup": 0.0867,
-     "post": -0.0162
+     "post": -0.0161
     },
     {
      "day": "2024-02-16",
-     "runup": 0.0482,
-     "post": -0.0643
+     "runup": 0.0483,
+     "post": -0.0642
     },
     {
      "day": "2024-05-10",
@@ -4499,17 +4500,17 @@
     },
     {
      "day": "2024-08-15",
-     "runup": -0.0156,
+     "runup": -0.0155,
      "post": -0.0625
     },
     {
      "day": "2024-11-13",
      "runup": 0.0333,
-     "post": -0.0209
+     "post": -0.0208
     },
     {
      "day": "2025-03-05",
-     "runup": -0.1213,
+     "runup": -0.1212,
      "post": -0.0462
     },
     {
@@ -4524,23 +4525,23 @@
     },
     {
      "day": "2025-11-06",
-     "runup": -0.0261,
+     "runup": -0.026,
      "post": 0.0589
     },
     {
      "day": "2026-02-16",
      "runup": 0.0339,
-     "post": -0.0683
+     "post": -0.0682
     },
     {
      "day": "2026-05-04",
-     "runup": -0.054,
+     "runup": -0.0539,
      "post": 0.0025
     },
     {
      "day": "2026-08-12",
      "runup": 0.0072,
-     "post": 0.0208
+     "post": 0.0209
     },
     {
      "day": "2026-11-10",
@@ -4712,8 +4713,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-11-12",
@@ -4723,8 +4725,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-11-10",
@@ -4736,7 +4739,8 @@
     "product"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-22",
@@ -4747,7 +4751,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-10-09",
@@ -4757,8 +4762,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-10-09",
@@ -4769,8 +4775,9 @@
     "legal",
     "regulatory"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 1.0,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-10-08",
@@ -4780,8 +4787,11 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": [
+    "Sri Lanka Guardian"
+   ]
   },
   {
    "date": "2026-10-08",
@@ -4791,8 +4801,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-10-06",
@@ -4803,7 +4814,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-30",
@@ -4813,8 +4825,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-09-29",
@@ -4824,8 +4837,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-09-07",
@@ -4835,8 +4849,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-08-12",
@@ -4847,7 +4862,8 @@
     "product"
    ],
    "weight": 0.4,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-06-30",
@@ -4857,8 +4873,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-06-27",
@@ -4869,7 +4886,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-06-16",
@@ -4880,14 +4898,39 @@
     "legal",
     "regulatory"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 1.0,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-06-13",
    "title": "Sri Lanka CoPF grills CB officials on oversight lapses in NDB scam",
    "source": "EconomyNext",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdHFEZnJ3VUtSVEJiTFF0cG80MWJKZlhBeE82bnQyRjhId2M2clpjVjhtcTZxN0RhbUM5azB0MGQ3VjlESkRnWVZOVVZOeTllQzJKOHQtT1ZRcUxFZzAxWnY0Qndtc2hhZWlhNHN4Tl93RW1fMmZURUdaV0FkQXBjNy14c1VXOEtWdWdYMEcwRExKTjVxU3ZlYk9xdlhiSUU?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-06-12",
+   "title": "CoPF grills CBSL over Rs. 13.2 b NDB fraud as forensic audit covers 10 years",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOW40YTd3UkJzaG5xcU45VFB5d0R6X3FhV0o5SjRNRlkwRHhsOUZzUmFFZDVQNW5uQThHWWx1cm4xN2d5Y2dUYld2aTA3MXNiaV9YcjR0T1RJdllHUWdQMGNZWlhTVUxwOXlVbmU0MlNKdHZGeWhGYnRIQm0zQTNkRXNldDN1eVNuVVhNOXF6X2pUWl9VaEJMdS1oOUk0MWJSQ3JfLXRGcXJab3NaOXY0Y3A1Q2M?oc=5",
+   "tags": [
+    "legal",
+    "regulatory"
+   ],
+   "weight": 1.0,
+   "tone": -1.0
+  },
+  {
+   "date": "2026-05-18",
+   "title": "NDB Investment Bank strengthens leadership",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX25IWUhoT3RCZWJRWmFVUzF2VjdiN1pFbS16Q3NFaURwcVBmaWYzNEdMUEVhdjNvV01xRUZhZHFCM01tUWVIWmxLendkTUpXSWVaaWFWeVhsdGlfeVBVU3NyVkszUGZneG9pRmZlYjR2cjNxU2NLVDFRWVBMOS11ZVJZWnY3bGtINHJtMGQ1cWdUU2M?oc=5",
    "tags": [
     "general"
    ],
@@ -4902,8 +4945,31 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-05-14",
+   "title": "Arrest if any senior NDB officials if found to have aided Rs. 13 billion fraud: Court told",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaUZSWlNVM1FkY1lfOUJJVlBwdDB4NEpCcHYwMlN6Y2o5bTNmcjRDSGhveXNCLXBMdXlYS2ZWMmpaOVhNOFhkS2VtdVdEOUV5cWhTUHlZa2xpb3RHTXotZ2dxWWotcUVWUzFPeVIwRzJQa1FZSzlhR2ItMUM1U3hFRXJRY0ZHcF84T0xRRm5vZUQtcUZ3NmtlTnczNmtyRkxhMjladUItdks0eE1KX0NmQ0h5eHRCVU5vY04ydHc1M3JqTGxoTDc3UmJQN1ZPSGQ2dXJqQ2NjRQ?oc=5",
+   "tags": [
+    "legal"
+   ],
+   "weight": 0.49,
    "tone": -1.0
+  },
+  {
+   "date": "2026-05-13",
+   "title": "Chandra J makes appeal to intervene in derivative action filed by NDB shareholder",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSVc2ZWRGdmlUYi1QQVFOdHFHWHo4RjlsR1RGaEsyei1XNmtmLXB4aHY1dk9WX0Z0SHZiX2hMNXpWbDRpbVl2ZERsNG5LWTdUWTFMZjVVQzFwYjZWQVVfMlhsZzYzdzRlVm1Gd0FmbjF6Uk1MckpnVC1EUWFIRkNkZTh6VEc5TzdvWG40Y2dRSmEtaVphZy05OUx3ekwzOHdHYXU5M3MwTmFPM1ZOUjJWclF6R2ZlYXky?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-05-13",
@@ -4913,8 +4979,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-05-12",
@@ -4924,8 +4991,20 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": 0.0
+   "weight": 0.49,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-05-10",
+   "title": "Sri Lanka\u2019s NDB appoints Deloitte Touche Tohmatsu India to conduct fraud audit",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOW1BTzI4SlZpX29MQ1RWNVJ0UlRQdTB4OHdCTnVHUENWb2lrSUdwdVBwbWU0YjM5TkhLYjFjaHcwSmMyY0U2UlE3LVRjWDF3Vm0wQThsR2psaVV6Unk3b2J0bEh0RVhUUU5LenZaOGUzQkdqX2JaR3dOSnlDcW5GbDVySlJCUDBITktFMm9aZl80dS1JRktMSUlyR3UyeS1VSjEzWHJHNE52UzRhRVE?oc=5",
+   "tags": [
+    "legal"
+   ],
+   "weight": 0.49,
+   "tone": -1.0
   },
   {
    "date": "2026-05-08",
@@ -4936,8 +5015,9 @@
     "legal",
     "regulatory"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 1.0,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-05-07",
@@ -4948,8 +5028,9 @@
     "legal",
     "management"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.8,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-05-03",
@@ -4959,8 +5040,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-04-30",
@@ -4970,8 +5052,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-04-24",
@@ -4981,8 +5064,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-04-23",
@@ -4992,8 +5076,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-04-21",
@@ -5003,8 +5088,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-04-21",
@@ -5014,8 +5100,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-04-20",
@@ -5026,7 +5113,21 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-04-20",
+   "title": "No evidence other banks impacted by NDB\u2019s Rs. 13.2 b fraud: CBSL",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUplMFoyMkxZVERFR3hleWNrbkNxQk1leDROSWU4aWgtWkd1Z1RYWG9pazVNSnlZdmlDc2R1V2w4cklsUjA3cHJWQVJ2RE5zcjF2RHQ1TlhiZHBQWGo5cVJZV1NNQ2hncjI2ZnM4WEJxRDRkNDJQMEhpdzh5YkRMQnpyUHpXem9pR3BZYnJMNHloRjkxSmtVbWJWd3hBZ01iWFhN?oc=5",
+   "tags": [
+    "legal",
+    "regulatory"
+   ],
+   "weight": 1.0,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-04-20",
@@ -5037,7 +5138,8 @@
     "regulatory"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-18",
@@ -5047,8 +5149,9 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-04-12",
@@ -5059,7 +5162,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-12",
@@ -5070,7 +5174,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-12",
@@ -5080,230 +5185,175 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
-   "tone": -1.0
-  },
-  {
-   "date": "2026-04-11",
-   "title": "NDB Fraud : New update from CBSL",
-   "source": "Newswire",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UTWpDYUFmZ2d2a3QxLXl2elU4NW9qN0hjaWhzNlFfdUZkRDdHMXFYY21WM3FnOVBXM2NZb3hoSzBsMHFLcnB2WWJFRmJ0eVJDdEYxalZOcGpVVThXOU9KdjRSS3RjZ3lGMUhfN1hwWlZhaHhr?oc=5",
-   "tags": [
-    "legal",
-    "regulatory"
-   ],
-   "weight": 1.5,
-   "tone": -1.0
-  },
-  {
-   "date": "2026-04-10",
-   "title": "No impact on NDB customer accounts or deposits",
-   "source": "Ada Derana",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KMVhkaEhjTE5rT19yZHdGa3hFaUtoRXBvaTdNWk81aTlIRG53cEtOTDlPaXpXYVMxV2JVd3JqcmltaHFpS1o4?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-04-10",
-   "title": "Fitch downgrades Sri Lanka\u2019s NDB rating to \u2018A-(lka)\u2019; Outlook Negative",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUjFINGk3QTljdG05U2stT3NGdkdEOGljVTFjZm9NcVJTX1hmUHJhY0R6YkNQYXc1WHlOMG85TkJ0Q1R1cUk2QkVVcDZUTVprZW5lR3A0TzVCak9Sd09kZXBTS0hXSGg1X1JhdG1xVzNJQWZtc1dMWlhGYnRzVDM2Z3oyNDRvaDZPcEw2dEdObTBXRXR6ckotTkcxNUs?oc=5",
-   "tags": [
-    "rating"
-   ],
-   "weight": 1.5,
-   "tone": -1.0
-  },
-  {
-   "date": "2026-04-09",
-   "title": "Rs 13.2 bn NDB fraud: House committee declares serious breach in banking system",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMW9XaldCWWxOSjF5NUY4ckE0elZzQWtwZjYwQzlaQmRCbGtJR0ZrQ2pqQktJTm9iQ05SN09vR3FweVBtR1BEYjkzVE9qTC1oZ0ZrbVhIV1FvWFhLai0zdlE0YlM3ZnN1VkwtQWtZRkFPVXpSWi1HaGlGTVRBTDBlS2xrX2NwVHNOc0ZJNG5qVnlaSmtlRjVUdHBFSHRodw?oc=5",
-   "tags": [
-    "legal"
-   ],
-   "weight": 1.5,
-   "tone": -1.0
-  },
-  {
-   "date": "2026-04-09",
-   "title": "Parliament rocked by LKR 13.2 billion NDB fraud: Systemic failure or regulatory lapse?",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVkhpYWFuV2RSaTUxSGhNcmw4cGxqQkFfLTNvS2RkcWJURVhrQXNMZFlrOTBaeU1zT2RGSE1EVTFZa2FzLVpHOVptdm1KdWx2VmZwN2VZQmJNZjY4bFhXbG5oUEwweTA4d0FsSmtNZlR3c0hVcGRpTExEcDNjT0FDcVd6MW9pZWRydE9SOFpMQW11bGx5aVJkQW1lNV9VcFBFNjRMbnlB?oc=5",
-   "tags": [
-    "legal"
-   ],
-   "weight": 1.5,
-   "tone": -1.0
-  },
-  {
-   "date": "2026-04-09",
-   "title": "CoPF raises NDB fraud with Central Bank, flags governance lapses",
-   "source": "Newswire",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc2JidU1iMHF3NDcya3djNzBpNGhEd2VjUVNKdjN4cW5QSkZ2OEJNNFpjel9lTEJsdEZJdnBzWnNVLW9CZ3FUcUdHbzBIWkNWa2N6N3l1Qm96by10bjNFcFZ1WDdrdjZfZW5QcXAzTjhELUFXX2JmOThMcUZmNWJ4T2QtdDM2ME1YcXlkNG1GNjZ6dW4wOENuLXJGVUFHVVNS?oc=5",
-   "tags": [
-    "legal",
-    "regulatory"
-   ],
-   "weight": 1.5,
-   "tone": -1.0
+   "weight": 0.49,
+   "tone": -1.0,
+   "also_in": []
   }
  ],
- "sentiment": -0.151,
+ "sentiment": -0.055,
  "news_calibration": {
   "generated": "2026-12-07",
   "window_days": 6,
   "shrink_k": 15,
-  "baseline_ratio": 1.289,
-  "events": 554,
-  "first_event": "2024-12-06",
+  "baseline_ratio": 1.362,
+  "events": 1492,
+  "first_event": "2017-06-23",
   "types": {
-   "legal": {
-    "n": 29,
-    "excess_move": -0.222,
-    "se": 0.174,
-    "n_toned": 28,
-    "hit_rate": 0.5,
-    "prior": 1.5,
-    "t": -1.28,
-    "significant": false,
-    "measured": null,
-    "weight": 1.5
-   },
    "rating": {
-    "n": 11,
-    "excess_move": -0.255,
-    "se": 0.353,
+    "n": 14,
+    "excess_move": -0.34,
+    "se": 0.231,
     "n_toned": 4,
     "hit_rate": 0.75,
     "prior": 1.5,
-    "t": -0.72,
+    "t": -1.47,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 39,
-    "excess_move": -0.001,
-    "se": 0.222,
-    "n_toned": 19,
-    "hit_rate": 0.579,
+    "n": 58,
+    "excess_move": 0.077,
+    "se": 0.163,
+    "n_toned": 27,
+    "hit_rate": 0.741,
     "prior": 1.5,
-    "t": -0.0,
+    "t": 0.47,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 1,
-    "excess_move": -0.874,
-    "se": null,
+    "n": 3,
+    "excess_move": -0.541,
+    "se": 0.259,
     "n_toned": 0,
     "hit_rate": null,
     "prior": 1.2,
-    "t": null,
+    "t": -2.09,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 9,
-    "excess_move": -0.282,
-    "se": 0.302,
+    "n": 16,
+    "excess_move": -0.041,
+    "se": 0.25,
+    "n_toned": 4,
+    "hit_rate": 0.25,
+    "prior": 1.0,
+    "t": -0.16,
+    "significant": false,
+    "measured": null,
+    "weight": 1.0
+   },
+   "expansion": {
+    "n": 76,
+    "excess_move": -0.193,
+    "se": 0.111,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -0.93,
+    "t": -1.74,
+    "significant": false,
+    "measured": null,
+    "weight": 1.0
+   },
+   "regulatory": {
+    "n": 4,
+    "excess_move": 0.244,
+    "se": 0.859,
+    "n_toned": 0,
+    "hit_rate": null,
+    "prior": 1.0,
+    "t": 0.28,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
     "n": 3,
-    "excess_move": -0.05,
-    "se": 0.751,
+    "excess_move": -0.287,
+    "se": 0.31,
     "n_toned": 2,
-    "hit_rate": 0.5,
+    "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.07,
+    "t": -0.93,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 17,
-    "excess_move": -0.04,
-    "se": 0.279,
+    "n": 65,
+    "excess_move": -0.162,
+    "se": 0.129,
     "n_toned": 0,
     "hit_rate": null,
     "prior": 0.8,
-    "t": -0.14,
+    "t": -1.26,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 261,
-    "excess_move": 0.009,
-    "se": 0.074,
-    "n_toned": 23,
-    "hit_rate": 0.609,
+    "n": 829,
+    "excess_move": -0.066,
+    "se": 0.046,
+    "n_toned": 52,
+    "hit_rate": 0.481,
     "prior": 0.5,
-    "t": 0.12,
+    "t": -1.43,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
+   "legal": {
+    "n": 31,
+    "excess_move": -0.519,
+    "se": 0.144,
+    "n_toned": 29,
+    "hit_rate": 0.448,
+    "prior": 1.5,
+    "t": -3.6,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.49
+   },
    "product": {
-    "n": 102,
-    "excess_move": -0.045,
-    "se": 0.092,
-    "n_toned": 9,
-    "hit_rate": 0.778,
+    "n": 250,
+    "excess_move": -0.096,
+    "se": 0.076,
+    "n_toned": 14,
+    "hit_rate": 0.5,
     "prior": 0.4,
-    "t": -0.49,
+    "t": -1.26,
     "significant": false,
     "measured": null,
     "weight": 0.4
    },
-   "expansion": {
-    "n": 30,
-    "excess_move": -0.325,
-    "se": 0.15,
+   "award": {
+    "n": 110,
+    "excess_move": -0.075,
+    "se": 0.101,
     "n_toned": 1,
-    "hit_rate": 0.0,
-    "prior": 1.0,
-    "t": -2.17,
-    "significant": true,
-    "measured": 0.0,
-    "weight": 0.33
-   },
-   "csr": {
-    "n": 10,
-    "excess_move": -0.46,
-    "se": 0.18,
-    "n_toned": 0,
-    "hit_rate": null,
+    "hit_rate": 1.0,
     "prior": 0.2,
-    "t": -2.56,
+    "t": -0.74,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
-   "award": {
-    "n": 42,
-    "excess_move": -0.27,
-    "se": 0.121,
-    "n_toned": 0,
-    "hit_rate": null,
+   "csr": {
+    "n": 33,
+    "excess_move": -0.202,
+    "se": 0.162,
+    "n_toned": 2,
+    "hit_rate": 0.5,
     "prior": 0.2,
-    "t": -2.23,
-    "significant": true,
-    "measured": 0.0,
-    "weight": 0.05
+    "t": -1.25,
+    "significant": false,
+    "measured": null,
+    "weight": 0.2
    }
   }
  },
@@ -5319,7 +5369,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.9,
+  "usd_lkr": 332.96,
   "usd_lkr_date": "2026-12-07",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
@@ -5328,242 +5378,252 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 107.27408594204454,
-   "p25": 109.33277781784267,
-   "p50": 111.68505306420494,
-   "p75": 114.18665843098069,
-   "p90": 116.3476822392199,
+   "p10": 106.58049903678703,
+   "p25": 108.60172709064467,
+   "p50": 110.91065144087685,
+   "p75": 113.36552995103031,
+   "p90": 115.48568155390775,
    "fair_value": 104.45164638505021
   },
   {
    "week": 2,
-   "p10": 105.0799126401294,
-   "p25": 108.09093920094423,
-   "p50": 111.6378361058517,
-   "p75": 114.98328942250077,
-   "p90": 118.13464494153648,
+   "p10": 104.63242398117399,
+   "p25": 107.59506169697552,
+   "p50": 111.08372163022352,
+   "p75": 114.37305653053392,
+   "p90": 117.47052495148411,
    "fair_value": 104.64083481881912
   },
   {
    "week": 3,
-   "p10": 104.15818486222537,
-   "p25": 107.75086835738063,
-   "p50": 111.81522933149519,
-   "p75": 115.96773541619905,
-   "p90": 119.70982744255686,
+   "p10": 103.67264548560081,
+   "p25": 107.20604373782524,
+   "p50": 111.20167691411082,
+   "p75": 115.28221040419038,
+   "p90": 118.9579773016481,
    "fair_value": 104.8303659208437
   },
   {
    "week": 4,
-   "p10": 103.36872578305416,
-   "p25": 107.34965995163495,
-   "p50": 111.88055887768579,
-   "p75": 116.69464822904405,
-   "p90": 121.12460841899957,
+   "p10": 102.85352852389259,
+   "p25": 106.76741219733823,
+   "p50": 111.21993510440207,
+   "p75": 115.94844031019272,
+   "p90": 120.29762692313724,
    "fair_value": 105.02024031178317
   },
   {
    "week": 5,
-   "p10": 102.62875662487693,
-   "p25": 106.92233338735375,
-   "p50": 112.14861342153466,
-   "p75": 117.59062515166218,
-   "p90": 122.39088858655171,
+   "p10": 102.09178027001802,
+   "p25": 106.31190806859186,
+   "p50": 111.44611602907295,
+   "p75": 116.78928204944681,
+   "p90": 121.49995040757878,
    "fair_value": 105.21045861342081
   },
   {
    "week": 6,
-   "p10": 102.02095016922809,
-   "p25": 106.59662873124586,
-   "p50": 112.43588600129092,
-   "p75": 118.29172770779849,
-   "p90": 123.64944149087485,
+   "p10": 101.4671505062324,
+   "p25": 105.96359076050075,
+   "p50": 111.69846124462765,
+   "p75": 117.4461202715906,
+   "p90": 122.70193367395247,
    "fair_value": 105.40102144866617
   },
   {
    "week": 7,
-   "p10": 101.33454985861998,
-   "p25": 106.44790440189777,
-   "p50": 112.50481168049608,
-   "p75": 118.94944322047967,
-   "p90": 124.80145582608948,
+   "p10": 100.77122270926053,
+   "p25": 105.79520730132042,
+   "p50": 111.74261094935342,
+   "p75": 118.0666200282721,
+   "p90": 123.80562342072044,
    "fair_value": 105.59192944155703
   },
   {
    "week": 8,
-   "p10": 100.6109746947053,
-   "p25": 106.42549458382103,
-   "p50": 112.6658058362057,
-   "p75": 119.34550009758449,
-   "p90": 125.78730682985994,
+   "p10": 100.04371134304174,
+   "p25": 105.7559155911189,
+   "p50": 111.88236160881635,
+   "p75": 118.43577938517042,
+   "p90": 124.75173893685734,
    "fair_value": 105.78318321726145
   },
   {
    "week": 9,
-   "p10": 99.94477638224973,
-   "p25": 105.94974234320561,
-   "p50": 112.80786282314861,
-   "p75": 119.83461306927211,
-   "p90": 126.9970676316323,
+   "p10": 99.37668371651232,
+   "p25": 105.27563458778579,
+   "p50": 112.00790526453622,
+   "p75": 118.9007463322505,
+   "p90": 125.92184017745288,
    "fair_value": 105.97478340207986
   },
   {
    "week": 10,
-   "p10": 99.64997806537224,
-   "p25": 105.92055024569052,
-   "p50": 112.88326197245482,
-   "p75": 120.33466037190146,
-   "p90": 127.90222413988522,
+   "p10": 99.07677954655215,
+   "p25": 105.23612747535637,
+   "p50": 112.07034964265388,
+   "p75": 119.37878382440122,
+   "p90": 126.79573614289674,
    "fair_value": 106.16673062344704
   },
   {
    "week": 11,
-   "p10": 99.06286260826285,
-   "p25": 105.61479293990789,
-   "p50": 112.98450994133111,
-   "p75": 120.72393223451928,
-   "p90": 128.57181401074234,
+   "p10": 98.49244113733641,
+   "p25": 104.92800144026715,
+   "p50": 112.16125481305448,
+   "p75": 119.75143039284785,
+   "p90": 127.4421611909354,
    "fair_value": 106.35902550993423
   },
   {
    "week": 12,
-   "p10": 98.7889558080443,
-   "p25": 105.36317488565001,
-   "p50": 113.22304849343561,
-   "p75": 121.50787870177088,
-   "p90": 129.3929030784546,
+   "p10": 98.2201036959396,
+   "p25": 104.67754155401012,
+   "p50": 112.3916326926477,
+   "p75": 120.5160222113148,
+   "p90": 128.24232080702384,
    "fair_value": 106.5516686912512
   },
   {
    "week": 13,
-   "p10": 98.3289727394497,
-   "p25": 105.26517712441392,
-   "p50": 113.66691216473815,
-   "p75": 122.28475318391787,
-   "p90": 129.96782812284908,
+   "p10": 97.7666311603833,
+   "p25": 104.57974114361973,
+   "p50": 112.82536937280855,
+   "p75": 121.27568184526982,
+   "p90": 128.80350850760087,
    "fair_value": 106.74466079824825
   },
   {
    "week": 14,
-   "p10": 98.32332554214794,
-   "p25": 105.21395119430838,
-   "p50": 113.79283712293488,
-   "p75": 122.7772870446678,
-   "p90": 131.0574330521004,
+   "p10": 97.76105347316556,
+   "p25": 104.52941355027781,
+   "p50": 112.94886612268974,
+   "p75": 121.75839026706132,
+   "p90": 129.8706296939943,
    "fair_value": 106.9380024629183
   },
   {
    "week": 15,
-   "p10": 98.00064178205692,
-   "p25": 105.09751797392072,
-   "p50": 113.99834396212611,
-   "p75": 123.228959448311,
-   "p90": 132.08788290898482,
+   "p10": 97.44515805375099,
+   "p25": 104.41637171855018,
+   "p50": 113.15184893902955,
+   "p75": 122.20256447317588,
+   "p90": 130.88136257064448,
    "fair_value": 107.131694318399
   },
   {
    "week": 16,
-   "p10": 97.15341138532234,
-   "p25": 104.15546539670859,
-   "p50": 113.18054978139682,
-   "p75": 122.6769818153434,
-   "p90": 131.5055267077323,
+   "p10": 96.60523145044944,
+   "p25": 103.48349326114425,
+   "p50": 112.34108717592306,
+   "p75": 121.65236670685087,
+   "p90": 130.3011999328484,
    "fair_value": 105.29114240438015
   },
   {
    "week": 17,
-   "p10": 96.46736251430151,
-   "p25": 104.23323375240602,
-   "p50": 113.34465293121693,
-   "p75": 123.00234778947113,
-   "p90": 132.331993613011,
+   "p10": 95.93395393024804,
+   "p25": 103.56303795438446,
+   "p50": 112.50552338248858,
+   "p75": 121.97498381888327,
+   "p90": 131.1145174514335,
    "fair_value": 105.48185137844257
   },
   {
    "week": 18,
-   "p10": 96.23052578286573,
-   "p25": 104.13193688619565,
-   "p50": 113.40176016042719,
-   "p75": 123.27506669475136,
-   "p90": 132.7564905566146,
+   "p10": 95.70483912290463,
+   "p25": 103.46752653724724,
+   "p50": 112.5658498246494,
+   "p75": 122.246933223947,
+   "p90": 131.5352116880104,
    "fair_value": 105.67290577484496
   },
   {
    "week": 19,
-   "p10": 96.00004015140833,
-   "p25": 104.17214664279396,
-   "p50": 113.56981293940403,
-   "p75": 123.53055300253318,
-   "p90": 133.2490847104802,
+   "p10": 95.48137072478801,
+   "p25": 103.51035094697531,
+   "p50": 112.73434716475975,
+   "p75": 122.50127307292617,
+   "p90": 132.02181257739315,
    "fair_value": 105.86430621923483
   },
   {
    "week": 20,
-   "p10": 95.67206814525892,
-   "p25": 103.95219530411578,
-   "p50": 113.44896179749999,
-   "p75": 123.89335852044512,
-   "p90": 134.01355689953672,
+   "p10": 95.1625487661138,
+   "p25": 103.29822459075996,
+   "p50": 112.62001082370408,
+   "p75": 122.86144781227927,
+   "p90": 132.77533681064216,
    "fair_value": 106.05605333839287
   },
   {
    "week": 21,
-   "p10": 95.80815932602208,
-   "p25": 104.06733012071562,
-   "p50": 113.71612734949666,
-   "p75": 124.36122363895353,
-   "p90": 134.26889343255533,
+   "p10": 95.30217552098298,
+   "p25": 103.41763869978925,
+   "p50": 112.88904172047587,
+   "p75": 123.3275421286979,
+   "p90": 133.03351109386227,
    "fair_value": 106.24814776023506
   },
   {
    "week": 22,
-   "p10": 95.34918483907323,
-   "p25": 104.0918867487025,
-   "p50": 113.92519080102264,
-   "p75": 124.48832752224536,
-   "p90": 135.3944294083837,
+   "p10": 94.85691257458907,
+   "p25": 103.44825558476576,
+   "p50": 113.10125999207412,
+   "p75": 123.45987052620643,
+   "p90": 134.1440189940039,
    "fair_value": 106.44059011381468
   },
   {
    "week": 23,
-   "p10": 94.91745964766723,
-   "p25": 103.99673689670288,
-   "p50": 113.99804197545248,
-   "p75": 125.0824152987967,
-   "p90": 136.06868635801746,
+   "p10": 94.43850145642561,
+   "p25": 103.36144546588079,
+   "p50": 113.1800149067025,
+   "p75": 124.05011740852868,
+   "p90": 134.81288271898933,
    "fair_value": 106.6333810293244
   },
   {
    "week": 24,
-   "p10": 95.02114334466602,
-   "p25": 103.95693452173518,
-   "p50": 114.18918813161517,
-   "p75": 125.49442987884959,
-   "p90": 136.7816148142367,
+   "p10": 94.54666267225285,
+   "p25": 103.32913380447908,
+   "p50": 113.37501204241565,
+   "p75": 124.4621162619731,
+   "p90": 135.5198454926607,
    "fair_value": 106.82652113809827
   },
   {
    "week": 25,
-   "p10": 94.78803969352168,
-   "p25": 103.88190007420317,
-   "p50": 114.48156378516356,
-   "p75": 126.11443114260317,
-   "p90": 137.30467726743166,
+   "p10": 94.32374165658187,
+   "p25": 103.26233109932333,
+   "p50": 113.66950528638127,
+   "p75": 125.07817202403771,
+   "p90": 136.04110759361308,
    "fair_value": 107.02001107261395
   },
   {
    "week": 26,
-   "p10": 94.66816916776723,
-   "p25": 103.72317276319973,
-   "p50": 114.56948165406803,
-   "p75": 126.76953475496757,
-   "p90": 138.61492781685055,
+   "p10": 94.21225320622902,
+   "p25": 103.11339992181696,
+   "p50": 113.7635065130886,
+   "p75": 125.72881402987889,
+   "p90": 137.33337194282444,
    "fair_value": 107.21385146649457
   }
  ],
  "data_status": {
   "rows": 2381,
   "first": "2016-12-07",
-  "last": "2026-12-07"
+  "last": "2026-12-07",
+  "traded_today": true,
+  "backfilled_cse": 0,
+  "yahoo": {
+   "tried": "2026-12-07",
+   "rows": 2187,
+   "dividends": 10,
+   "first": "2016-12-07",
+   "overlap_days": 0,
+   "median_abs_diff_pct": null
+  }
  }
 }
