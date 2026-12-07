@@ -108,6 +108,13 @@
   <section class="card news">
     <h2>News <span class="meta" id="sent"></span></h2>
     <ul id="news"></ul>
+    <details class="note"><summary>How the news score works</summary>
+      <p><b>1. Collect.</b> Google News headlines for the company's name and aliases, every run. Junk pages (quote and chart sites) are dropped, and the same story from several outlets is counted once.</p>
+      <p><b>2. Tone (−1 to +1) per headline.</b> Clear finance words count (upgrade, record, oversubscribed / fraud, downgrade, loss, probe). Phrases are read by what moves: "profit up", "lower impairment" are positive; "profit falls", "impairment charges rise" are negative. Tone = (positive − negative) ÷ (positive + negative); a headline with no clear signal scores 0. Optional: FinBERT, a finance language model, when the run is started with that box ticked.</p>
+      <p><b>3. Importance weight by type.</b> Results, ratings, legal 1.5 · dividend 1.2 · capital raise, expansion, regulatory 1.0 · management, index 0.8 · product 0.4 · award, CSR 0.2 · market recaps ("shares close lower, dragged by …") 0, because they only repeat the price move.</p>
+      <p><b>4. Index.</b> Weighted average of tone over the last 30 days, each headline's weight halving every 7 days, plus a neutral "anchor" worth one important headline, so one stray item cannot swing the score to ±1. In the forecast, +1 adds up to the stock's sentiment drift (e.g. +4% for COMB) over about a month, then fades; −1 does the reverse.</p>
+      <p>Headlines only, not the full article, so read the items behind any big score before acting on it.</p>
+    </details>
   </section>
 
   <section class="card full">
@@ -183,13 +190,15 @@ function renderHistory() {
     : '<p class="meta">Long history not loaded yet.</p>';
 }
 
+function monthName(ym) { const [y, m] = ym.split('-'); return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m - 1] + ' ' + y; }
+
 const SLIDERS = [
   {id: 'opr', label: 'Policy rate (OPR) change', unit: ' pp', min: -2, max: 2, step: 0.25, def: 0,
    hint: d => `Today ${d.macro.opr.toFixed(2)}% → ${(d.macro.opr + +$('#s_opr').value).toFixed(2)}%`},
   {id: 'ccpi', label: 'Inflation (CCPI) change', unit: ' pp', min: -4, max: 6, step: 0.5, def: 0,
-   hint: d => `Today ${d.macro.ccpi_yoy}% → ${(d.macro.ccpi_yoy + +$('#s_ccpi').value).toFixed(1)}%`},
+   hint: d => `${d.macro.ccpi_month ? monthName(d.macro.ccpi_month) + ' ' : 'Today '}${d.macro.ccpi_yoy}% → ${(d.macro.ccpi_yoy + +$('#s_ccpi').value).toFixed(1)}%${d.macro.ccpi_core != null ? ` · core ${d.macro.ccpi_core}%` : ''}`},
   {id: 'lkr', label: 'LKR vs USD (+ = weaker)', unit: '%', min: -10, max: 20, step: 1, def: 0,
-   hint: () => 'Change in the rupee from today'},
+   hint: d => d.macro.usd_lkr ? `Today Rs ${d.macro.usd_lkr.toFixed(2)}/USD → Rs ${(d.macro.usd_lkr * (1 + $('#s_lkr').value / 100)).toFixed(2)} · ${d.macro.usd_lkr_ytd_pct >= 0 ? '+' : ''}${d.macro.usd_lkr_ytd_pct}% YTD` : 'Change in the rupee from today'},
   {id: 'sent', label: 'News sentiment', unit: '', min: -1, max: 1, step: 0.05, def: null,
    hint: d => `Today's 30-day news tone: ${d.sentiment >= 0 ? '+' : ''}${d.sentiment.toFixed(2)}`},
 ];
@@ -326,7 +335,7 @@ function renderNews() {
   $('#sent').textContent = `· 30-day tone ${D.sentiment >= 0 ? '+' : ''}${D.sentiment.toFixed(2)}`;
   const safeUrl = u => /^https?:\/\//.test(u || '') ? esc(u) : '#';
   $('#news').innerHTML = D.news.length ? D.news.map(n => `<li><a href="${safeUrl(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>
-    <div class="meta">${esc(n.date)} · ${esc(n.source || '')} · <span class="${n.tone > 0.1 ? 'pos' : n.tone < -0.1 ? 'neg' : ''}">tone ${n.tone >= 0 ? '+' : ''}${n.tone.toFixed(2)}</span>
+    <div class="meta">${esc(n.date)} · ${esc(n.source || '')} · <span class="${n.tone > 0.1 ? 'pos' : n.tone < -0.1 ? 'neg' : ''}">tone ${n.tone >= 0 ? '+' : ''}${n.tone.toFixed(2)}</span> · weight ${(n.weight ?? 0).toFixed(1)}${n.weight === 0 ? ' (price recap, ignored)' : ''}
     ${n.tags.map(t => `<span class="chip">${t}</span>`).join('')}</div></li>`).join('') : '<li class="meta">No news fetched yet.</li>';
 }
 
@@ -338,7 +347,10 @@ function renderModel() {
     ['Dividend run-up', pctf(m.runup_share, 0) + ' of yield', `${es.method}${es.events_used ? `, ${es.events_used} past XDs` : ''}`],
     ['Results reaction', `run-up ${pctf(m.results_runup || 0)} · vol ×${m.results_week_vol_multiplier}`, (m.results_study || {}).method || 'prior'],
     ['Price history stored', `${s.rows} days`, `${s.first || '–'} → ${s.last || '–'}`],
-    ['Macro inputs', `OPR ${D.macro.opr}% · CCPI ${D.macro.ccpi_yoy}% · SRR ${D.macro.srr}%`, `as of ${D.macro.as_of}`],
+    ['Policy rates', `OPR ${D.macro.opr}% · SRR ${D.macro.srr}%`, `as of ${D.macro.as_of}`],
+    ['Inflation (CCPI y/y)', `${D.macro.ccpi_yoy}%${D.macro.ccpi_core != null ? ` · core ${D.macro.ccpi_core}% · food ${D.macro.ccpi_food}% · non-food ${D.macro.ccpi_nonfood}%` : ''}`, `${D.macro.ccpi_month ? monthName(D.macro.ccpi_month) : ''} · ${D.macro.ccpi_source || ''}`],
+    ['USD/LKR', D.macro.usd_lkr ? `Rs ${D.macro.usd_lkr.toFixed(2)} · ${D.macro.usd_lkr_ytd_pct >= 0 ? '+' : ''}${D.macro.usd_lkr_ytd_pct}% YTD (+ = rupee weaker)` : '–', `${D.macro.usd_lkr_date || ''} · ${D.macro.usd_lkr_source || ''}`],
+    ['News sentiment', `${D.sentiment >= 0 ? '+' : ''}${D.sentiment.toFixed(2)} (−1 to +1)`, 'headline tone × importance × recency (7-day half-life, last 30 days); see How the news score works'],
   ];
   $('#modelinfo').innerHTML = `<table>${rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td class="meta">${r[2]}</td></tr>`).join('')}</table>
     <p class="note">Forecasts are probability ranges, not promises. Price paths include scheduled dividends; they are price-only, not total return. Research tool, not investment advice.</p>`;

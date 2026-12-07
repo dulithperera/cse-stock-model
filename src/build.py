@@ -14,7 +14,7 @@ import yaml
 
 import pandas as pd
 
-from . import history, model, news, prices
+from . import history, macro as macro_mod, model, news, prices
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "data"
@@ -42,7 +42,7 @@ def weekly(px: pd.DataFrame) -> list[dict]:
 
 def run(offline: bool = False) -> None:
     site = load_yaml(ROOT / "config" / "site.yaml")
-    macro = load_yaml(ROOT / "config" / "macro.yaml")
+    macro = macro_mod.load(load_yaml(ROOT / "config" / "macro.yaml"), offline=offline)
     stocks = {s: load_yaml(ROOT / "config" / "stocks" / f"{s}.yaml") for s in site["stocks"]}
     now = datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)
     OUT.mkdir(parents=True, exist_ok=True)

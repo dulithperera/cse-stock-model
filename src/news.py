@@ -28,7 +28,7 @@ KEEP_DAYS = 730
 # so a profit announcement counts far more than an award or a CSR event.
 TAGS = {
     "results": (["profit", "results", "earnings", "quarter", "nine months", "9-month", "6-month", "half year",
-                 "topline", "net interest income", "deposits past"], 1.5),
+                 "topline", "net interest income", "deposits past", "pat", "pbt", "9m", "1h", "q3", "q4"], 1.5),
     "rating": (["fitch", "icra", "lra ", "rating", "upgrade", "downgrade"], 1.5),
     "legal": (["sues", "lawsuit", "probe", "investigation", "fraud", "cid ", "court", "alleged", "accused"], 1.5),
     "dividend": (["dividend", "xd", "ex-dividend", "scrip", "payout"], 1.2),
@@ -39,8 +39,8 @@ TAGS = {
     "regulatory": (["central bank", "cbsl", "regulator", "directive", "penalty", "policy rate", "srr", "opr"], 1.0),
     "management": (["ceo", "chairman", "appoint", "resign", "executive director", "coo", "cfo"], 0.8),
     "index": (["s&p sri lanka 20", "s&p sl20", "index"], 0.8),
-    "market_move": (["stocks open", "stocks close", "shares close", "shares slide", "shares slides", "stocks close down",
-                     "drag", "dragged", "gain"], 0.5),
+    "market_move": (["stocks open", "stocks close", "shares close", "shares open", "shares slide", "shares slides",
+                     "stocks close down", "stocks end", "shares end", "drag", "dragged", "aspi", "bourse"], 0.0),
     "product": (["launch", "unveils", "partners", "partnership", "google pay", "paypal", "card", "digital", "loan scheme"], 0.4),
     "award": (["award", "awards", "best bank", "crowned", "named", "ranking", "ranked", "most loved", "strongest",
                "top 1000", "top corporates", "brand"], 0.2),
@@ -54,20 +54,47 @@ JUNK_TITLES = ["seasonal returns", "revenue breakdown", "number of employees", "
                "complete & trusted", "price chart"]
 PREFIXES = ["Sri Lanka Latest Breaking News and Headlines - Print Edition "]
 
-POS = {"growth", "grow", "grows", "rise", "rises", "rose", "increase", "increased", "record", "strong", "stronger",
-       "improve", "improved", "upgrade", "upgrades", "upgraded", "oversubscribed", "gain", "gains", "profit", "beat",
-       "surge", "expand", "expands", "expansion", "milestone", "award", "best", "higher", "robust", "resilient",
-       "positive", "boost", "solid", "past", "first", "wins", "up", "reaffirming", "highest-rated"}
-NEG = {"fall", "falls", "fell", "decline", "declined", "drop", "drops", "loss", "losses", "weak", "weaker",
-       "downgrade", "downgraded", "impairment", "default", "fraud", "penalty", "fine", "lower", "cut", "risk",
-       "concern", "pressure", "slump", "negative", "probe", "investigation", "dilution", "delay", "delayed",
-       "drag", "dragged", "slides", "slide", "down", "sues", "accused", "alleged", "exhaust"}
+# Single words whose direction is clear in a bank/company headline. Words that flip with context
+# ("lower", "higher", "up", "down", "cut", "risk", "profit", "first", "past") are NOT here; they are
+# handled by the phrase rules below, which look at what is going up or down.
+POS = {"growth", "grows", "grew", "record", "strong", "stronger", "improve", "improved", "improves",
+       "upgrade", "upgrades", "upgraded", "oversubscribed", "beats", "surges", "surged",
+       "robust", "resilient", "boosts", "solid", "jumps", "jumped", "soars",
+       "milestone", "tops", "highest-rated", "outperform", "outperforms", "turnaround", "rebound", "rebounds"}
+NEG = {"decline", "declined", "declines", "loss", "losses", "weak", "weaker", "downgrade", "downgraded",
+       "downgrades", "default", "defaults", "fraud", "penalty", "penalised", "penalized", "slump", "slumps",
+       "probe", "investigation", "dilution", "delay", "delayed", "sues", "accused", "alleged", "plunge",
+       "plunges", "plunged", "warning", "suspended", "suspends", "restated", "restatement", "misconduct"}
+
+UP = r"(?:up|rises?|rose|grows?|grew|increases?|increased|jumps?|jumped|surges?|surged|climbs?|higher|soars?)"
+DOWN = r"(?:down|falls?|fell|drops?|dropped|declines?|declined|slips?|slipped|lower|dips?|dipped|shrinks?)"
+GOOD_THING = r"(?:profit|profits|pat|pbt|earnings|eps|income|revenue|topline|nii|deposits|loans|assets|dividend|margin|nim|capital)"
+BAD_THING = r"(?:impairment|impairments|provisions?|npl|npls|stage 3|non-performing|costs?|expenses|losses)"
+PHRASES = [  # (regex, +1/-1)
+    (rf"\b{GOOD_THING}\b[^.,;]{{0,25}}\b{UP}\b", 1), (rf"\b{UP}\b[^.,;]{{0,10}}\b{GOOD_THING}\b", 1),
+    (rf"\b{GOOD_THING}\b[^.,;]{{0,25}}\b{DOWN}\b", -1), (rf"\b{DOWN}\b[^.,;]{{0,10}}\b{GOOD_THING}\b", -1),
+    (rf"\b{BAD_THING}\b[^.,;]{{0,25}}\b{DOWN}\b", 1), (rf"\b{DOWN}\b[^.,;]{{0,10}}\b{BAD_THING}\b", 1),
+    (rf"\b{BAD_THING}\b[^.,;]{{0,25}}\b{UP}\b", -1), (rf"\b{UP}\b[^.,;]{{0,10}}\b{BAD_THING}\b", -1),
+    (r"\b(?:outlook|watch)\s+positive\b|\bpositive\s+(?:outlook|watch)\b", 1),
+    (r"\b(?:outlook|watch)\s+negative\b|\bnegative\s+(?:outlook|watch)\b", -1),
+    (r"\bno\.?\s*1\b|\bnumber one\b", 1),
+    (r"\b(?:dividend cut|cuts? dividend|skips? dividend|no dividend)\b", -1),
+    (r"\b(?:higher|record|bumper|increased)\s+dividend\b", 1),
+]
 
 
 def _score_wordlist(text: str) -> float:
-    words = re.findall(r"[a-z\-]+", text.lower())
+    """Headline tone in [-1, 1]: (positive hits - negative hits) / all hits. 0 when nothing clear is said."""
+    t = text.lower()
+    words = re.findall(r"[a-z0-9\-]+", t)
     p = sum(w in POS for w in words)
     n = sum(w in NEG for w in words)
+    for rx, sign in PHRASES:
+        k = len(re.findall(rx, t))
+        if sign > 0:
+            p += k
+        else:
+            n += k
     return 0.0 if p + n == 0 else round((p - n) / (p + n), 3)
 
 
@@ -103,6 +130,10 @@ def tag(text: str) -> list[str]:
 
 
 def weight(tags: list[str]) -> float:
+    """Importance of an item in the sentiment index. Market-wrap headlines ("stocks close down, dragged by X")
+    only describe yesterday's price move, which the model already has, so they get zero weight."""
+    if "market_move" in tags:
+        return 0.0
     return max((TAGS[t][1] for t in tags if t in TAGS), default=0.5)
 
 
@@ -143,10 +174,14 @@ def dedupe(items: list[dict], days: int = 4, threshold: float = 0.6) -> list[dic
         for k in kept[-60:]:
             if abs(datetime.strptime(k["date"], "%Y-%m-%d").toordinal() - d) <= days:
                 kt = _tokens(k["title"])
-                if tk and kt and len(tk & kt) / len(tk | kt) >= threshold:
+                # same story if titles overlap a lot, or one (shortened) title sits inside the other
+                if tk and kt and (len(tk & kt) / len(tk | kt) >= threshold
+                                  or (min(len(tk), len(kt)) >= 3 and len(tk & kt) / min(len(tk), len(kt)) >= 0.85)):
                     dup = k
                     break
         if dup:
+            if len(it["title"]) > len(dup["title"]):      # keep the fuller headline
+                dup["title"], dup["url"] = it["title"], it.get("url", dup.get("url"))
             dup["also_in"] = sorted(set(dup.get("also_in", [])) | {it.get("source", "")} - {dup.get("source", "")})
         else:
             kept.append(it)
@@ -209,8 +244,11 @@ def update(symbol: str, cfg: dict, log=print) -> dict:
     return {"new": len(new), "total": len(archive), "items": archive, "sentiment": sentiment_index(archive)}
 
 
-def sentiment_index(archive: list[dict], half_life_days: float = 7.0, window_days: int = 30) -> float:
-    """Recency- and importance-weighted average tone over the last `window_days`, in [-1, 1]."""
+def sentiment_index(archive: list[dict], half_life_days: float = 7.0, window_days: int = 30,
+                    prior_weight: float = 1.5) -> float:
+    """Recency- and importance-weighted average tone over the last `window_days`, in [-1, 1].
+    `prior_weight` acts like one neutral, important headline published today, so a single
+    stray headline cannot push the index to +-1 on its own; it takes several items to get there."""
     today = datetime.now(timezone.utc).toordinal()
     num = den = 0.0
     for a in archive:
@@ -220,4 +258,4 @@ def sentiment_index(archive: list[dict], half_life_days: float = 7.0, window_day
         w = math.exp(-math.log(2) * age / half_life_days) * a.get("weight", 0.5)
         num += w * a["tone"]
         den += w
-    return round(num / den, 3) if den else 0.0
+    return round(num / (den + prior_weight), 3) if den else 0.0

@@ -1,8 +1,24 @@
 # Current macro backdrop. The dashboard sliders move these as "change from today".
-# Update when CBSL/DCS publish new figures (the daily news feed flags policy news).
-as_of: "2026-11-20"
-opr: 9.00          # % — raised 25 bp on 20 Nov 2026 (was 7.75% end-2025; tightening began May 2026)
+# Hand-checked values below; the daily run refreshes USD/LKR (Yahoo) and CCPI (news headlines on the
+# DCS release) automatically when a newer reading appears — see src/macro.py.
+as_of: "2026-12-07"
+
+opr: 9.00          # % — raised 25 bp on 19 Nov 2026 (MPR No. 6/2026); was 7.75% end-2025, 8.75% after May 2026
 srr: 3.00          # % — from 9 Dec 2026 (was 2%)
-ccpi_yoy: 8.3      # % — as reported with the Nov 2026 policy review; target 5%
-lkr_note: "Broadly stable per CBSL (Nov 2026)"
 next_policy_review: "2027-01 (TBC)"
+
+# CCPI (2021=100), year-on-year — Department of Census and Statistics, released 30 Nov 2026
+ccpi_yoy: 9.4      # Nov 2026 headline (Oct 2026: 8.3%) — 41-month high, energy prices (Middle East conflict)
+ccpi_month: "2026-11"
+ccpi_core: 6.1     # Nov 2026 core (Oct: 5.6%)
+ccpi_food: 11.4    # Nov 2026 food (Oct: 8.8%)
+ccpi_nonfood: 8.5  # Nov 2026 non-food (Oct: 8.0%)
+ccpi_target: 5.0
+ccpi_source: "DCS / CBSL, 30 Nov 2026"
+
+# USD/LKR — CBSL TT rates 3 Dec 2026: buying 328.6, selling 337.5 (mid ~333). End-2025 indicative: 309.99.
+usd_lkr: 333.0
+usd_lkr_date: "2026-12-03"
+usd_lkr_ytd_pct: 7.4     # + = rupee weaker vs end-2025 (CBSL: ~8% weaker in 2026, Middle East pressures)
+usd_lkr_1m_pct: null
+usd_lkr_source: "CBSL TT mid-rate (buying/selling average)"
