@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 14:48 (Colombo)",
+ "generated": "2026-12-07 14:49 (Colombo)",
  "symbol": "LPL.N0000",
  "name": "LAUGFS Power PLC",
  "sector": "Power - solar, mini-hydro",
@@ -1221,7 +1221,7 @@
   "roe": 0.035,
   "payout_cash": 0.0,
   "long_run_growth": 0.03,
-  "cost_of_equity": 0.1131,
+  "cost_of_equity": 0.1126,
   "coe_fallback": 0.15,
   "coe_premium": 0.01,
   "roe_incremental": 0.16,
@@ -1237,7 +1237,7 @@
   "mode": "neutral",
   "pb_override": 1.4923,
   "neutral_reason": "Reported TTM profit (Rs 525 mn) is mostly one quarter (Jan-Mar 2026, Rs 444 mn) driven by non-operating income: operating profit is only Rs 116 mn. Normalised EPS ~Rs 0.25 (ROE ~3.5%), so no reliable value call.",
-  "reference_fair_value": 2.45,
+  "reference_fair_value": 2.47,
   "coe_basis": "sector-relative: Power median implied 10.3% + premium +1.0%",
   "dividend_yield": 0.0
  },
@@ -1376,7 +1376,7 @@
  "sector_coe": {
   "members": {
    "VLL.N0000": {
-    "implied": 0.1055,
+    "implied": 0.1053,
     "used": true
    },
    "VPEL.N0000": {
@@ -1384,7 +1384,7 @@
     "used": true
    },
    "PAP.N0000": {
-    "implied": 0.1031,
+    "implied": 0.1026,
     "used": true
    },
    "LPL.N0000": {
@@ -1392,7 +1392,7 @@
     "used": false
    }
   },
-  "median": 0.1031,
+  "median": 0.1026,
   "n": 3
  },
  "sector_pb_fit": null,
@@ -1431,7 +1431,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-11-09",
@@ -1442,7 +1443,8 @@
     "product"
    ],
    "weight": 0.4,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-10-30",
@@ -1464,7 +1466,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-10-10",
@@ -1475,7 +1478,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-06-10",
@@ -1486,7 +1490,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-05-08",
@@ -1497,7 +1502,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -1559,12 +1565,12 @@
    },
    "capital_raise": {
     "n": 20,
-    "excess_move": -0.025,
+    "excess_move": -0.024,
     "se": 0.199,
     "n_toned": 5,
     "hit_rate": 0.4,
     "prior": 1.0,
-    "t": -0.13,
+    "t": -0.12,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -1924,6 +1930,16 @@
  "data_status": {
   "rows": 244,
   "first": "2025-12-08",
-  "last": "2026-12-07"
+  "last": "2026-12-07",
+  "traded_today": true,
+  "backfilled_cse": 0,
+  "yahoo": {
+   "tried": "2026-12-07",
+   "rows": 0,
+   "dividends": 0,
+   "first": null,
+   "overlap_days": 0,
+   "median_abs_diff_pct": null
+  }
  }
 }
