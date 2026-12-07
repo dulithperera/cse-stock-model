@@ -256,7 +256,9 @@ function kpis(sim, sc) {
     ['Median in 6 months', 'Rs ' + fmt(end.p50), `<span class="${ret >= 0 ? 'pos' : 'neg'}">${ret >= 0 ? '+' : ''}${pctf(ret)}</span> price only`],
     ['80% range in 6 months', `${fmt(end.p10, 0)} – ${fmt(end.p90, 0)}`, '1 in 10 chance below / above'],
     ['P/E · P/B', `${D.valuation.pe}× · ${D.valuation.pb}×`, D.valuation.implied_coe != null ? `market-implied required return ${pctf(D.valuation.implied_coe)}` : `dividend yield ${pctf(D.valuation.dividend_yield)}`],
-    ['Required return used', pctf(sc.coe), `ROE ${pctf(sc.roe)} · growth ${pctf(D.fundamentals.long_run_growth)}`],
+    D.valuation.mode === 'pb_roe_fit'
+      ? ['Valuation basis', 'Peer P/B vs ROE', `${esc(D.valuation.coe_basis || '')} · ROE ${pctf(sc.roe)}`]
+      : ['Required return used', pctf(sc.coe), `ROE ${pctf(sc.roe)} · growth ${pctf(D.fundamentals.long_run_growth)}${D.valuation.coe_basis && D.valuation.coe_basis !== 'prior' ? ' · ' + esc(D.valuation.coe_basis) : ''}`],
   ];
   $('#kpis').innerHTML = items.map(([l, v, s]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
   const xd = D.schedule.find(e => e.type === 'xd');
@@ -396,6 +398,13 @@ const PEER_COLS = {
     ['interest_cover', 'Int. cover', r => r.peer.interest_cover != null ? `<span class="${r.peer.interest_cover < 1.5 ? 'warn' : ''}">${r.peer.interest_cover.toFixed(1)}×</span>` : '–'],
     ['ebitda_margin', 'EBITDA margin', r => pctCell(r.peer.ebitda_margin, 0)],
     ['overseas_share', 'Overseas', r => r.peer.overseas_share != null ? `<span title="${esc(r.peer.overseas_note || '')}">${r.peer.overseas_share}%</span>` : '–'],
+  ],
+  Hotels: [
+    ['rev_growth_q', 'Revenue Jul-Sep y/y', r => r.peer.rev_growth_q != null ? `<span class="${r.peer.rev_growth_q >= 0 ? 'pos' : 'neg'}">${r.peer.rev_growth_q >= 0 ? '+' : ''}${pctf(r.peer.rev_growth_q, 0)}</span>` : '–'],
+    ['ev_ebitda', 'EV/EBITDA', r => r.peer.ev_ebitda != null ? r.peer.ev_ebitda.toFixed(1) + '×' : '–'],
+    ['net_debt_ebitda', 'Net debt/EBITDA', r => r.peer.net_debt_ebitda != null ? `<span class="${r.peer.net_debt_ebitda > 5 ? 'warn' : ''}">${r.peer.net_debt_ebitda.toFixed(1)}×</span>` : '<span class="meta">net cash / n.m.</span>'],
+    ['interest_cover', 'Int. cover', r => r.peer.interest_cover != null ? `<span class="${r.peer.interest_cover < 1.5 ? 'warn' : ''}">${r.peer.interest_cover.toFixed(1)}×</span>` : '–'],
+    ['debt_equity', 'Debt/equity', r => r.peer.debt_equity != null ? r.peer.debt_equity.toFixed(2) + '×' : '–'],
   ],
 };
 function renderPeers() {

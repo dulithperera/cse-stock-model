@@ -59,6 +59,43 @@ def sector_required_returns(stocks: dict) -> dict:
     return out
 
 
+def sector_pb_fits(stocks: dict) -> dict:
+    """For asset-heavy sectors priced on book (hotels): fit log(P/B) = a + b x ROE across the sector's
+    profitable members, drop outliers (> 2.5 robust SDs), refit. A company's fair P/B is the fitted value
+    at its own ROE: what peers with the same profitability trade at."""
+    import numpy as np
+    pts: dict = {}
+    for cfg in stocks.values():
+        f = cfg["fundamentals"]
+        if f.get("cost_of_equity") != "sector_pb_roe" or cfg.get("valuation_confidence") == "low" or f["roe"] <= 0:
+            continue
+        px = prices.load(cfg["symbol"])
+        if not len(px) or f["nav_per_share"] <= 0:
+            continue
+        pts.setdefault(cfg.get("sector_group", "Banks"), {})[cfg["symbol"]] = (f["roe"], float(px.iloc[-1]["close"]) / f["nav_per_share"])
+    out = {}
+    for g, d in pts.items():
+        keys = list(d)
+        x = np.array([d[k][0] for k in keys]); y = np.log([d[k][1] for k in keys])
+        keep = np.ones(len(keys), bool)
+        for _ in range(2):
+            if keep.sum() < 6:
+                break
+            b, a = np.polyfit(x[keep], y[keep], 1)
+            res = y - (a + b * x)
+            mad = np.median(np.abs(res[keep] - np.median(res[keep]))) * 1.4826
+            keep = np.abs(res) <= 2.5 * max(mad, 0.05)
+        if keep.sum() < 6:
+            continue
+        b, a = np.polyfit(x[keep], y[keep], 1)
+        b = max(b, 0.0)
+        pred = a + b * x[keep]
+        r2 = 1 - ((y[keep] - pred) ** 2).sum() / max(((y[keep] - y[keep].mean()) ** 2).sum(), 1e-9)
+        out[g] = {"a": round(float(a), 4), "b": round(float(b), 3), "r2": round(float(r2), 2), "n": int(keep.sum()),
+                  "excluded": [k for k, kp in zip(keys, keep) if not kp]}
+    return out
+
+
 def weekly(px: pd.DataFrame) -> list[dict]:
     """Friday-ending weekly closes for the full stored history (for the long-history chart)."""
     s = px.assign(date=pd.to_datetime(px["date"])).set_index("date")["close"].astype(float)
@@ -81,6 +118,7 @@ def run(offline: bool = False) -> None:
     news.CALIBRATED = calibrate.load_weights()
 
     sector_coe = sector_required_returns(stocks)
+    pb_fits = sector_pb_fits(stocks)
 
     index = []
     for name, cfg in stocks.items():
@@ -115,6 +153,21 @@ def run(offline: bool = False) -> None:
             coe_basis = (f"sector-relative: {group} median implied {base:.1%} + premium {f.get('coe_premium', 0):+.1%}"
                          if base else f"fallback {f['coe_fallback']:.1%} (sector median unavailable)")
             cfg = {**cfg, "fundamentals": f}
+        pb_fit = None
+        if f["cost_of_equity"] == "sector_pb_roe":
+            fit = pb_fits.get(group)
+            f["cost_of_equity"] = f["coe_fallback"]      # used only to scale the scenario sliders
+            coe_basis = (f"{group} P/B-vs-ROE fit: log P/B = {fit['a']} + {fit['b']} x ROE (R2 {fit['r2']}, n {fit['n']})"
+                         if fit else "sector fit unavailable")
+            if fit and sym in fit["excluded"]:
+                cfg = {**cfg, "valuation_confidence": "low",
+                       "valuation_note": cfg.get("valuation_note") or
+                       f"Priced far from what peers with the same ROE trade at (left out of the sector fit as an outlier); "
+                       f"usually thin trading or a special situation, so no value call."}
+            elif fit and f["roe"] > 0 and cfg.get("valuation_confidence") != "low":
+                import math
+                pb_fit = round(math.exp(fit["a"] + fit["b"] * f["roe"]), 4)
+            cfg = {**cfg, "fundamentals": f}
         roe_inc = f.get("roe_incremental")
         vol = model.estimate_vol(px, mcfg["vol_prior_annual"])
         divs = history.adjust_dividends(
@@ -138,8 +191,10 @@ def run(offline: bool = False) -> None:
         neutral = roe <= f["long_run_growth"] or low_conf
         neutral_reason = (cfg.get("valuation_note") or "valuation marked unreliable in the research") if low_conf \
             else (f"ROE {roe:.1%} is at or below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B" if neutral else None)
-        pb_override = round(s0 / f["nav_per_share"], 4) if neutral else None
-        if neutral:
+        if pb_fit is not None:                       # peer-relative P/B: valued, not neutral
+            neutral, neutral_reason = False, None
+        pb_override = round(s0 / f["nav_per_share"], 4) if neutral else pb_fit
+        if pb_override is not None:
             pb = pb_override
         base = model.simulate(s0, f["nav_per_share"], roe, coe, f["long_run_growth"], vol["sigma"],
                               mcfg["mean_reversion_half_life_months"], schedule, study["runup_share"],
@@ -161,10 +216,11 @@ def run(offline: bool = False) -> None:
                 "pe_basis": "normalised EPS (one-offs removed)" if "eps_normalised" in f else "reported TTM EPS", "pb": round(s0 / f["nav_per_share"], 2),
                 "fair_pb": round(pb, 3), "fair_value": round(pb * f["nav_per_share"], 2),
                 "implied_coe": (round(model.implied_coe(roe, f["long_run_growth"], s0 / f["nav_per_share"], roe_inc), 4)
-                                if roe > f["long_run_growth"] else None),
-                "mode": "neutral" if neutral else "justified_pb",
+                                if roe > f["long_run_growth"] and pb_fit is None else None),
+                "mode": "neutral" if neutral else ("pb_roe_fit" if pb_fit is not None else "justified_pb"),
                 "pb_override": pb_override, "neutral_reason": neutral_reason,
-                "reference_fair_value": reference_fv if low_conf and (roe_inc or roe > f["long_run_growth"]) and roe > 0 else None,
+                "reference_fair_value": (reference_fv if low_conf and (roe_inc or roe > f["long_run_growth"]) and roe > 0
+                                         and cfg["fundamentals"].get("coe_fallback") is None or (low_conf and coe_basis.startswith("sector-relative")) else None),
                 "coe_basis": coe_basis,
                 "dividend_yield": round(latest_dps(cfg) / s0, 4),
             },
@@ -178,7 +234,7 @@ def run(offline: bool = False) -> None:
             "schedule": schedule,
             "events": cfg.get("events", []),
             "bank_metrics": cfg.get("bank_metrics"), "sector_metrics": cfg.get("sector_metrics"),
-            "sector_coe": sector_coe.get(group),
+            "sector_coe": sector_coe.get(group), "sector_pb_fit": pb_fits.get(group),
             "peer_metrics": cfg.get("peer_metrics"),
             "sources": cfg.get("sources"),
             "dossier": cfg.get("dossier", []), "debt_verdict": cfg.get("debt_verdict"),
