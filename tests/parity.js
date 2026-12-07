@@ -3,7 +3,7 @@ const fs = require('fs'), path = require('path');
 const dir = path.join(__dirname, '../docs/data'), idxFile = path.join(dir, 'index.json');
 if (!fs.existsSync(idxFile)) { console.log('no index.json yet; skipping parity'); process.exit(0); }
 const M = require('../docs/model.js');
-let worstAll = 0;
+let failed = false;
 for (const s of JSON.parse(fs.readFileSync(idxFile)).stocks) {
   const d = JSON.parse(fs.readFileSync(path.join(dir, s.name + '.json')));
   const f = d.fundamentals, sc = M.scenario(f, d.sensitivities, {opr: 0, ccpi: 0, lkr: 0});
@@ -13,7 +13,12 @@ for (const s of JSON.parse(fs.readFileSync(idxFile)).stocks) {
     resultsRunup: d.model.results_runup || 0, xdDropRatio: d.model.xd_drop_ratio, pbOverride: d.valuation.pb_override, roeInc: f.roe_incremental, n: 5000});
   let worst = 0;
   r.bands.forEach((b, i) => { const py = d.baseline[i]; worst = Math.max(worst, Math.abs(b.p50 / py.p50 - 1), Math.abs(b.p90 / py.p90 - 1)); });
-  console.log(`${s.name.padEnd(5)} max gap JS vs Python (p50/p90): ${(worst * 100).toFixed(2)}%`);
-  worstAll = Math.max(worstAll, worst);
+  // The two sides use different random numbers, so their percentiles differ by Monte Carlo noise, which
+  // grows with volatility (p90 of 5,000 paths over 6 months: ~3 standard errors = ~0.07 x sigma).
+  // A real logic mismatch shows up as a gap well above that.
+  const tol = Math.max(0.02, 0.07 * d.model.sigma);
+  const ok = worst < tol;
+  console.log(`${s.name.padEnd(5)} max gap JS vs Python (p50/p90): ${(worst * 100).toFixed(2)}%  (allowed ${(tol * 100).toFixed(1)}%, sigma ${(d.model.sigma * 100).toFixed(0)}%)${ok ? '' : '  <-- FAIL'}`);
+  if (!ok) failed = true;
 }
-process.exit(worstAll < 0.02 ? 0 : 1);
+process.exit(failed ? 1 : 0);
