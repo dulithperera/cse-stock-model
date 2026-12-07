@@ -88,6 +88,34 @@ def load_dividends(symbol: str) -> list[dict]:
             for r in pd.read_csv(f).itertuples()]
 
 
+def apply_splits(px: pd.DataFrame, splits: list[dict] | None) -> pd.DataFrame:
+    """Adjust prices before each split/bonus ex-date (config `splits: [{date, ratio}]`, ratio = new shares per old).
+    Needed because Yahoo's CSE history is not always split-adjusted (e.g. Resus 5-for-1, Dec 2025)."""
+    if not splits or px.empty:
+        return px
+    px = px.copy()
+    for sp in splits:
+        before = px["date"] < str(sp["date"])
+        for c in ("open", "high", "low", "close"):
+            if c in px:
+                px.loc[before, c] = px.loc[before, c].astype(float) / float(sp["ratio"])
+    return px
+
+
+def adjust_dividends(divs: list[dict], splits: list[dict] | None) -> list[dict]:
+    """Per-share dividends paid before a split, restated on today's share count."""
+    if not splits:
+        return divs
+    out = []
+    for d in divs:
+        k = 1.0
+        for sp in splits:
+            if str(d["xd"]) < str(sp["date"]):
+                k *= float(sp["ratio"])
+        out.append({**d, "cash": d["cash"] / k, "scrip": d.get("scrip", 0.0) / k})
+    return out
+
+
 # ---------------------------------------------------------------- market regimes
 REGIMES = [
     ("Pre-COVID", "2016-01-01", "2020-02-29"),

@@ -85,7 +85,7 @@ def run(offline: bool = False) -> None:
     index = []
     for name, cfg in stocks.items():
         sym = cfg["symbol"]
-        px = prices.load(sym)
+        px = history.apply_splits(prices.load(sym), cfg.get("splits"))
         if offline:
             nws = json.loads((ROOT / "data" / "news" / f"{sym}.json").read_text()) \
                 if (ROOT / "data" / "news" / f"{sym}.json").exists() else []
@@ -117,7 +117,8 @@ def run(offline: bool = False) -> None:
             cfg = {**cfg, "fundamentals": f}
         roe_inc = f.get("roe_incremental")
         vol = model.estimate_vol(px, mcfg["vol_prior_annual"])
-        divs = model.merge_dividends(cfg.get("dividend_history", []), history.load_dividends(sym))
+        divs = history.adjust_dividends(
+            model.merge_dividends(cfg.get("dividend_history", []), history.load_dividends(sym)), cfg.get("splits"))
         study = model.event_study(px, divs, mcfg["dividend_runup_share"])
         rstudy = model.results_study(px, mcfg["results_week_vol_multiplier"])
         regimes = history.regime_stats(px)

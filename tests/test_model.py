@@ -88,3 +88,13 @@ def test_value_driver_form_and_implied_return_are_inverses():
     assert abs(model.implied_coe(roe, g, pb, ri) - coe) < 1e-9
     # with ROE_inc = ROE it reduces to the bank formula
     assert abs(model.fair_pb(0.2, 0.15, 0.05, 0.2) - model.fair_pb(0.2, 0.15, 0.05)) < 1e-12
+
+
+def test_split_adjustment():
+    import pandas as pd
+    from src import history
+    px = pd.DataFrame({"date": ["2025-12-30", "2025-12-31"], "close": [46.8, 9.36]})
+    adj = history.apply_splits(px, [{"date": "2025-12-31", "ratio": 5}])
+    assert abs(adj.close.iloc[0] - 9.36) < 1e-9 and adj.close.iloc[1] == 9.36
+    d = history.adjust_dividends([{"xd": "2025-08-19", "cash": 0.15, "scrip": 0.0}], [{"date": "2025-12-31", "ratio": 5}])
+    assert abs(d[0]["cash"] - 0.03) < 1e-12

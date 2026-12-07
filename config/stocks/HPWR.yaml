@@ -16,8 +16,11 @@ fundamentals:
   coe_fallback: 0.15
   coe_premium: 0.01
   roe_incremental: 0.16
-  dps_annual: 0.15
+  dps_annual: 0.03
 valuation_confidence: normal
+splits:   # Yahoo history is not split-adjusted; prices/dividends before the ex-date are divided by ratio
+- date: '2025-12-31'
+  ratio: 5
 sector_metrics:
 - - Installed capacity (MW)
   - 30
