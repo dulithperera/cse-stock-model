@@ -24,6 +24,15 @@ def load_yaml(p: Path) -> dict:
     return yaml.safe_load(p.read_text())
 
 
+def latest_dps(cfg: dict) -> float:
+    """Most recent full-year cash dividend per share (from the dividend history in the config)."""
+    h = sorted(cfg.get("dividend_history", []), key=lambda d: d["xd"])
+    if not h:
+        return 0.0
+    # ignore stale dividends (no payment in the last ~2 years)
+    return float(h[-1]["cash"]) if h[-1]["xd"] >= "2025-01-01" else 0.0
+
+
 def weekly(px: pd.DataFrame) -> list[dict]:
     """Friday-ending weekly closes for the full stored history (for the long-history chart)."""
     s = px.assign(date=pd.to_datetime(px["date"])).set_index("date")["close"].astype(float)
@@ -76,12 +85,19 @@ def run(offline: bool = False) -> None:
         schedule = model.build_schedule(cfg, start)
         roe, coe = f["roe"], f["cost_of_equity"]
         pb = model.fair_pb(roe, coe, f["long_run_growth"])
+        # Neutral mode: when ROE is below long-run growth the formula says the bank is worth a fraction of
+        # book, which the market clearly doesn't believe (it is pricing a turnaround). Anchor fair P/B to
+        # today's P/B instead, so the forecast shows volatility and events without a spurious valuation call.
+        neutral = roe <= f["long_run_growth"]
+        pb_override = round(s0 / f["nav_per_share"], 4) if neutral else None
+        if neutral:
+            pb = pb_override
         base = model.simulate(s0, f["nav_per_share"], roe, coe, f["long_run_growth"], vol["sigma"],
                               mcfg["mean_reversion_half_life_months"], schedule, study["runup_share"],
                               sentiment=news_out["sentiment"],
                               sent_drift=cfg["sensitivities"]["sentiment"]["drift_1m"],
                               vol_mult=rstudy["vol_multiplier"], results_runup=rstudy["runup"],
-                              xd_drop_ratio=study.get("xd_drop_ratio", 1.0))
+                              xd_drop_ratio=study.get("xd_drop_ratio", 1.0), pb_override=pb_override)
 
         payload = {
             "generated": now.strftime("%Y-%m-%d %H:%M") + " (Colombo)",
@@ -94,7 +110,11 @@ def run(offline: bool = False) -> None:
             "valuation": {
                 "pe": round(s0 / f["eps_ttm"], 2), "pb": round(s0 / f["nav_per_share"], 2),
                 "fair_pb": round(pb, 3), "fair_value": round(pb * f["nav_per_share"], 2),
-                "implied_coe": round(f["long_run_growth"] + (roe - f["long_run_growth"]) / (s0 / f["nav_per_share"]), 4),
+                "implied_coe": (round(f["long_run_growth"] + (roe - f["long_run_growth"]) / (s0 / f["nav_per_share"]), 4)
+                                if not neutral else None),
+                "mode": "neutral" if neutral else "justified_pb",
+                "pb_override": pb_override,
+                "dividend_yield": round(latest_dps(cfg) / s0, 4),
             },
             "model": {"sigma": vol["sigma"], "vol_method": vol["method"],
                       "half_life_months": mcfg["mean_reversion_half_life_months"],
@@ -106,6 +126,8 @@ def run(offline: bool = False) -> None:
             "schedule": schedule,
             "events": cfg.get("events", []),
             "bank_metrics": cfg.get("bank_metrics"),
+            "peer_metrics": cfg.get("peer_metrics"),
+            "sources": cfg.get("sources"),
             "dossier": cfg.get("dossier", []), "debt_verdict": cfg.get("debt_verdict"),
             "news": news_out["items"][:40], "sentiment": news_out["sentiment"],
             "macro": macro,
@@ -113,7 +135,14 @@ def run(offline: bool = False) -> None:
             "data_status": status.get(sym, {"rows": int(len(px)), "first": px["date"].iloc[0], "last": last["date"]}),
         }
         (OUT / f"{name}.json").write_text(json.dumps(payload, indent=1, default=str))
-        index.append({"name": name, "symbol": sym, "label": cfg["name"], "last": s0, "date": last["date"]})
+        index.append({
+            "name": name, "symbol": sym, "label": cfg["name"], "sector": cfg["sector"], "last": s0, "date": last["date"],
+            "pe": payload["valuation"]["pe"], "pb": payload["valuation"]["pb"], "roe": roe,
+            "dividend_yield": payload["valuation"]["dividend_yield"],
+            "fair_value": round(pb * f["nav_per_share"], 2), "mode": payload["valuation"]["mode"],
+            "median_6m": round(base[-1]["p50"], 2), "p10_6m": round(base[-1]["p10"], 2), "p90_6m": round(base[-1]["p90"], 2),
+            "sigma": vol["sigma"], "sentiment": news_out["sentiment"], "peer": cfg.get("peer_metrics") or {},
+        })
         print(f"{sym}: wrote forecast; median in 26w = {base[-1]['p50']:.2f}")
 
     (OUT / "index.json").write_text(json.dumps({

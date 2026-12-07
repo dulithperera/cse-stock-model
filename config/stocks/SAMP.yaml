@@ -1,0 +1,136 @@
+# Sampath Bank PLC - research inputs (researched 2026-12-07).
+# 'prior' numbers are model starting assumptions; bank_metrics rows are [label, latest, prior, note].
+symbol: SAMP.N0000
+other_classes: []
+name: Sampath Bank PLC
+sector: banks
+as_of: '2026-12-07'
+fundamentals:
+  eps_ttm: 30.66
+  nav_per_share: 173.18
+  roe: 0.1812
+  payout_cash: 0.371
+  long_run_growth: 0.075
+  cost_of_equity: 0.17
+bank_metrics:
+- - Gross loans (Rs tn, bank)
+  - 1.5
+  - null
+  - +22% YTD (+Rs 273 bn)
+- - Deposits (Rs tn, bank)
+  - 1.86
+  - null
+  - +Rs 209 bn YTD
+- - NIM (%)
+  - 4.22
+  - null
+  - up 11 bp
+- - Stage 3 ratio (%)
+  - null
+  - 3.31
+  - Sep 2026 n/a; prior = Dec 2025
+- - Impairment charge 9M (Rs bn)
+  - 8.1
+  - 2.3
+  - prior = 9M 2025
+- - Tier 1 capital (%)
+  - 12.27
+  - 14.75
+  - prior = Dec 2025
+- - Total capital (%)
+  - 15.32
+  - 17.65
+  - prior = Dec 2025
+- - Cost to income (%)
+  - 44.3
+  - 41.5
+peer_metrics:
+  nim: 4.22
+  stage3: null
+  stage3_def: n/a for Sep 2026
+  tier1: 12.27
+  total_car: 15.32
+  casa: null
+  loan_growth_ytd: 0.2082
+  deposit_growth_ytd: 0.1132
+  loans_to_deposits: 0.849
+model:
+  mean_reversion_half_life_months: 18
+  vol_prior_annual: 0.28
+  results_week_vol_multiplier: 1.6
+  dividend_runup_share: 0.5
+sensitivities:
+  opr_pp:
+    cost_of_equity: 0.01
+    roe: -0.003
+  ccpi_pp:
+    cost_of_equity: 0.003
+    roe: 0.0005
+  lkr_depr_pct:
+    cost_of_equity: 0.0005
+    roe: 0.0002
+  sentiment:
+    drift_1m: 0.04
+events:
+- date: '2027-02-20'
+  type: results
+  label: FY2026 results + dividend (est.)
+- date: '2027-03-31'
+  type: xd
+  label: XD - final dividend (est. = FY2025 Rs 10.30)
+  dps_cash: 10.3
+  dps_scrip: 0
+- date: '2027-05-13'
+  type: results
+  label: Q1 2027 results (est.)
+dividend_history:
+- fy: 2025
+  xd: '2026-03-31'
+  cash: 10.3
+  scrip: 0.0
+- fy: 2024
+  xd: '2025-04-01'
+  cash: 9.35
+  scrip: 0.0
+- fy: 2023
+  xd: '2024-04-01'
+  cash: 5.85
+  scrip: 0.0
+- fy: 2022
+  xd: '2023-03-31'
+  cash: 3.45
+  scrip: 0.0
+- fy: 2021
+  xd: '2022-03-31'
+  cash: 4.14734
+  scrip: 0.0
+- fy: 2020
+  xd: '2021-03-31'
+  cash: 2.68357
+  scrip: 0.0
+dossier:
+- date: 2025-12
+  type: capital
+  item: Two-year Rs 20 bn Tier 2 programme (green/sustainability bonds)
+  status: Rs 10 bn green bond Jul 2026; Rs 10 bn debenture Oct 2026 oversubscribed 22.7%
+- date: '2026'
+  type: growth
+  item: Loan book +22% YTD; capital ratios fell (Tier 1 14.75% -> 12.27%)
+  status: Capital is the constraint on growth
+- date: 2026-Q1
+  type: credit
+  item: Q1 PAT -26% on Rs 4.5 bn provisions; Q2 helped by >Rs 3 bn recovery reversal
+  status: Provisions volatile
+- date: '-'
+  type: ownership
+  item: Vallibel One holds ~14.95%
+  status: '-'
+debt_verdict: 'Growth-type: Tier 2 debentures/green bonds to support loan growth and capital ratios.'
+news:
+  queries:
+  - '"Sampath Bank"'
+  must_mention:
+  - Sampath Bank
+  - Sampath
+sources: StockAnalysis.com (S&P Global) TTM to Sep 2026 & balance sheet Sep 2026; 9M 2026 results releases via Daily FT, Sunday Times, The Morning,
+  Newswire, EconomyNext; researched 2026-12-07

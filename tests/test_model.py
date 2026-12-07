@@ -12,6 +12,8 @@ def synthetic(n=600, s0=150.0, sigma=0.28, seed=1):
 
 def test_fair_pb():
     assert abs(model.fair_pb(0.173, 0.17, 0.075) - 1.0316) < 1e-3
+    assert abs(model.fair_pb(0.094, 0.18, 0.07) - 0.094 / 0.18) < 1e-9   # ROE < COE: no-growth form
+    assert abs(model.fair_pb(0.17, 0.17, 0.075) - 1.0) < 1e-9           # continuous at ROE = COE
 
 def test_vol_recovers_sigma():
     v = model.estimate_vol(synthetic(sigma=0.30), 0.28)

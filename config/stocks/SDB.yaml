@@ -1,0 +1,95 @@
+# SANASA Development Bank PLC - research inputs (researched 2026-12-07).
+# 'prior' numbers are model starting assumptions; bank_metrics rows are [label, latest, prior, note].
+symbol: SDB.N0000
+other_classes: []
+name: SANASA Development Bank PLC
+sector: banks
+as_of: '2026-12-07'
+fundamentals:
+  eps_ttm: 1.93
+  nav_per_share: 91.19
+  roe: 0.0213
+  payout_cash: 0.0
+  long_run_growth: 0.06
+  cost_of_equity: 0.2
+bank_metrics:
+- - Gross loans (Rs bn)
+  - 122.4
+  - 121.9
+  - SA; prior = Dec 2025
+- - Deposits (Rs bn)
+  - 112.8
+  - 105.7
+  - SA; prior = Dec 2025
+- - Total capital (%)
+  - 15.15
+  - 14.9
+  - latest = Mar 2026; prior = Sep 2025
+- - TTM net income (Rs m)
+  - 317
+  - 405
+  - SA; prior = FY2025
+peer_metrics:
+  nim: null
+  stage3: null
+  stage3_def: n/a
+  tier1: null
+  total_car: 15.15
+  casa: null
+  loan_growth_ytd: 0.0046
+  deposit_growth_ytd: 0.0677
+  loans_to_deposits: 1.085
+model:
+  mean_reversion_half_life_months: 24
+  vol_prior_annual: 0.35
+  results_week_vol_multiplier: 1.6
+  dividend_runup_share: 0.5
+sensitivities:
+  opr_pp:
+    cost_of_equity: 0.01
+    roe: -0.003
+  ccpi_pp:
+    cost_of_equity: 0.003
+    roe: 0.0005
+  lkr_depr_pct:
+    cost_of_equity: 0.0005
+    roe: 0.0002
+  sentiment:
+    drift_1m: 0.04
+events:
+- date: '2027-02-27'
+  type: results
+  label: FY2026 results (est.)
+- date: '2027-05-14'
+  type: results
+  label: Q1 2027 results (est.)
+dividend_history:
+- fy: 2021
+  xd: '2022-05-31'
+  cash: 1.46832
+  scrip: 0.0
+- fy: 2020
+  xd: '2021-05-31'
+  cash: 2.20247
+  scrip: 0.0
+dossier:
+- date: 2026-10
+  type: management
+  item: CBSL approved Manoj Akmeemana as CEO
+  status: New leadership
+- date: '2026'
+  type: earnings
+  item: Loans flat YTD; profits falling (TTM Rs 317 m vs Rs 405 m FY2025)
+  status: Low ROE (~2%)
+debt_verdict: Co-operative sector lender; deposits < loans (LDR ~108%); weak profitability.
+news:
+  queries:
+  - '"SDB bank"'
+  - '"Sanasa Development Bank"'
+  must_mention:
+  - SDB bank
+  - SDB Bank
+  - Sanasa Development Bank
+  - SANASA Development Bank
+sources: StockAnalysis.com (S&P Global) TTM to Sep 2026 & balance sheet Sep 2026; 9M 2026 results releases via Daily FT, Sunday Times, The Morning,
+  Newswire, EconomyNext; researched 2026-12-07

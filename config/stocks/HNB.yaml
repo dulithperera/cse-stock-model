@@ -1,0 +1,133 @@
+# Hatton National Bank PLC - research inputs (researched 2026-12-07).
+# 'prior' numbers are model starting assumptions; bank_metrics rows are [label, latest, prior, note].
+symbol: HNB.N0000
+other_classes:
+- HNB.X0000
+name: Hatton National Bank PLC
+sector: banks
+as_of: '2026-12-07'
+fundamentals:
+  eps_ttm: 80.58
+  nav_per_share: 554.63
+  roe: 0.1493
+  payout_cash: 0.18
+  long_run_growth: 0.075
+  cost_of_equity: 0.17
+bank_metrics:
+- - Gross loans (Rs tn, bank)
+  - 1.82
+  - null
+  - +20.7% YTD
+- - Deposits (Rs tn, bank)
+  - 2.21
+  - null
+  - +12.8% YTD
+- - CASA ratio (%)
+  - 32.0
+  - null
+- - NIM (%)
+  - 4.5
+  - null
+- - Net Stage 3 ratio (%)
+  - 1.09
+  - null
+- - Stage 3 provision cover (%)
+  - 73.46
+  - null
+- - Tier 1 capital (%)
+  - 14.26
+  - 16.74
+  - prior = Sep 2025
+- - Total capital (%)
+  - 16.59
+  - 20.13
+  - prior = Sep 2025
+- - Cost to income (%)
+  - 36.1
+  - null
+- - LCR, all currency (%)
+  - 165.32
+  - null
+peer_metrics:
+  nim: 4.5
+  stage3: 1.09
+  stage3_def: net Stage 3
+  tier1: 14.26
+  total_car: 16.59
+  casa: 32.0
+  loan_growth_ytd: 0.1753
+  deposit_growth_ytd: 0.1285
+  loans_to_deposits: 0.843
+model:
+  mean_reversion_half_life_months: 18
+  vol_prior_annual: 0.28
+  results_week_vol_multiplier: 1.6
+  dividend_runup_share: 0.5
+sensitivities:
+  opr_pp:
+    cost_of_equity: 0.01
+    roe: -0.003
+  ccpi_pp:
+    cost_of_equity: 0.003
+    roe: 0.0005
+  lkr_depr_pct:
+    cost_of_equity: 0.0005
+    roe: 0.0002
+  sentiment:
+    drift_1m: 0.04
+events:
+- date: '2027-02-25'
+  type: results
+  label: FY2026 results + dividend (est.)
+- date: '2027-04-01'
+  type: xd
+  label: XD - final dividend (est. = FY2025 Rs 15.00)
+  dps_cash: 15.0
+  dps_scrip: 0
+- date: '2027-05-14'
+  type: results
+  label: Q1 2027 results (est.)
+dividend_history:
+- fy: 2025
+  xd: '2026-04-02'
+  cash: 15.0
+  scrip: 0.0
+- fy: 2024
+  xd: '2025-03-28'
+  cash: 14.86149
+  scrip: 0.0
+- fy: 2023
+  xd: '2024-04-01'
+  cash: 3.96306
+  scrip: 0.0
+- fy: 2021
+  xd: '2022-03-31'
+  cash: 6.05122
+  scrip: 0.0
+dossier:
+- date: '2026'
+  type: strategy
+  item: '''OneHNB'' transformation: digital, infrastructure, governance investment'
+  status: Ongoing (9M 2026 CEO statement)
+- date: '2026'
+  type: capital
+  item: Capital ratios eased with 20.7% YTD loan growth (Tier 1 16.74% -> 14.26% YoY)
+  status: 'Watch: further Tier 2/equity raise likely if growth continues'
+- date: '-'
+  type: holding
+  item: HNB is DFCC Bank's largest shareholder (12.47%)
+  status: Exposure to DFCC's Standard Chartered retail integration
+- date: '2026'
+  type: group
+  item: HNB Finance Rs 2.5 bn rights issue oversubscribed; HNB Life GWP +41% (9M 2026)
+  status: Subsidiaries growing
+debt_verdict: 'Growth-type: subordinated Tier 2 debentures fund loan growth; no distress signals (net Stage 3 1.09%, LCR 165%).'
+news:
+  queries:
+  - '"Hatton National Bank"'
+  - HNB bank Sri Lanka
+  must_mention:
+  - Hatton National Bank
+  - HNB
+sources: StockAnalysis.com (S&P Global) TTM to Sep 2026 & balance sheet Sep 2026; 9M 2026 results releases via Daily FT, Sunday Times, The Morning,
+  Newswire, EconomyNext; researched 2026-12-07

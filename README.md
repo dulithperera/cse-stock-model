@@ -14,7 +14,7 @@ S_t = FV_t × exp(x_t + bump_t)
 
 | Piece | What it is | Where it comes from |
 |---|---|---|
-| `FV_t` fair value | Fair P/B × NAV per share. Fair P/B = (ROE − g) ÷ (required return − g) | Latest results (`config/stocks/*.yaml`) |
+| `FV_t` fair value | Fair P/B × NAV per share. Fair P/B = (ROE − g) ÷ (required return − g) when ROE ≥ required return, else ROE ÷ required return. Banks with ROE below long-run growth use today's P/B ("neutral": no valuation call) | Latest results (`config/stocks/*.yaml`) |
 | NAV path | Grows with ROE; falls by the dividend (cash + scrip) on the XD date → the XD price drop | Event calendar |
 | `x_t` gap | Log gap between price and fair value; closes with a half-life (Ornstein–Uhlenbeck) and carries random shocks | Volatility from stored daily prices (EWMA + sample) |
 | Dividend run-up | Temporary premium from the dividend announcement to XD, gone after XD | Event study on the stock's own past XD dates (prior until ≥2 events) |
@@ -36,6 +36,10 @@ S_t = FV_t × exp(x_t + bump_t)
 4. writes `docs/data/*.json`, runs the tests, commits, and deploys the dashboard to GitHub Pages.
 
 **Manual run:** Actions → *Daily model run* → **Run workflow**. This also works from the GitHub mobile app, and the dashboard's **Run now** button opens that page. Tick *FinBERT* for model-based news scoring.
+
+## Coverage
+
+All 13 CSE-listed banks: COMB, HNB, SAMP, NTB, SEYB, DFCC, NDB, PABC, ABL, UBC, CBNK, SDB, HDFC. The dashboard's peer table compares valuation, forecast and bank ratios side by side.
 
 ## Adding a stock
 

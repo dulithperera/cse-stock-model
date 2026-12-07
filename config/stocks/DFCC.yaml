@@ -1,0 +1,122 @@
+# DFCC Bank PLC - research inputs (researched 2026-12-07).
+# 'prior' numbers are model starting assumptions; bank_metrics rows are [label, latest, prior, note].
+symbol: DFCC.N0000
+other_classes: []
+name: DFCC Bank PLC
+sector: banks
+as_of: '2026-12-07'
+fundamentals:
+  eps_ttm: 22.92
+  nav_per_share: 246.64
+  roe: 0.0937
+  payout_cash: 0.099
+  long_run_growth: 0.07
+  cost_of_equity: 0.18
+bank_metrics:
+- - Loans (Rs bn, bank)
+  - 610
+  - 516
+  - +18% YTD
+- - Deposits (Rs bn, bank)
+  - 694
+  - 565
+  - +23% YTD
+- - CASA ratio (%)
+  - 26.15
+  - null
+  - CASA balances +31% YTD
+- - NIM (%)
+  - 3.64
+  - null
+- - Net Stage 3 ratio (%)
+  - 3.44
+  - 4.55
+  - prior = Dec 2025
+- - Tier 1 capital (%)
+  - 10.44
+  - 13.55
+  - prior = Dec 2025
+- - Total capital (%)
+  - 14.02
+  - 15.93
+  - prior = Dec 2025
+- - ROE (%)
+  - 8.68
+  - null
+peer_metrics:
+  nim: 3.64
+  stage3: 3.44
+  stage3_def: net Stage 3
+  tier1: 10.44
+  total_car: 14.02
+  casa: 26.15
+  loan_growth_ytd: 0.1836
+  deposit_growth_ytd: 0.2284
+  loans_to_deposits: 0.977
+model:
+  mean_reversion_half_life_months: 18
+  vol_prior_annual: 0.3
+  results_week_vol_multiplier: 1.6
+  dividend_runup_share: 0.5
+sensitivities:
+  opr_pp:
+    cost_of_equity: 0.01
+    roe: -0.003
+  ccpi_pp:
+    cost_of_equity: 0.003
+    roe: 0.0005
+  lkr_depr_pct:
+    cost_of_equity: 0.0005
+    roe: 0.0002
+  sentiment:
+    drift_1m: 0.04
+events:
+- date: '2027-02-25'
+  type: results
+  label: FY2026 results + dividend (est.)
+- date: '2027-03-09'
+  type: xd
+  label: XD - dividend (est. = FY2025 Rs 2.50)
+  dps_cash: 2.5
+  dps_scrip: 0
+- date: '2027-05-12'
+  type: results
+  label: Q1 2027 results (est.)
+dividend_history:
+- fy: 2025
+  xd: '2026-03-09'
+  cash: 2.5
+  scrip: 0.0
+- fy: 2024
+  xd: '2025-03-03'
+  cash: 3.89074
+  scrip: 0.0
+- fy: 2023
+  xd: '2024-02-29'
+  cash: 2.87981
+  scrip: 0.0
+dossier:
+- date: 2026-Q3
+  type: acquisition
+  item: Standard Chartered Sri Lanka wealth & retail business acquired (~50,000 accounts, ~260 staff)
+  status: Completed in Q3 2026; integration costs lifted opex to Rs 16.9 bn
+- date: '2026'
+  type: capital
+  item: Tier 1 fell 13.55% -> 10.44% (thinnest buffer of the big banks)
+  status: 'Watch: capital raise likely'
+- date: '2025'
+  type: disposal
+  item: Sold Acuity Partners stake (one-off gain in 2025 profit)
+  status: 2025 base includes one-off
+- date: '-'
+  type: ownership
+  item: HNB 12.47%, Bank of Ceylon ~10.5%, LOLC ~10%
+  status: '-'
+debt_verdict: Growth/acquisition-type, but capital is now thin (Tier 1 10.44%); a capital raise would dilute.
+news:
+  queries:
+  - '"DFCC Bank"'
+  must_mention:
+  - DFCC
+sources: StockAnalysis.com (S&P Global) TTM to Sep 2026 & balance sheet Sep 2026; 9M 2026 results releases via Daily FT, Sunday Times, The Morning,
+  Newswire, EconomyNext; researched 2026-12-07

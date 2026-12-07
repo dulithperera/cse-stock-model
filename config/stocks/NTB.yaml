@@ -1,0 +1,130 @@
+# Nations Trust Bank PLC - research inputs (researched 2026-12-07).
+# 'prior' numbers are model starting assumptions; bank_metrics rows are [label, latest, prior, note].
+symbol: NTB.N0000
+other_classes:
+- NTB.X0000
+name: Nations Trust Bank PLC
+sector: banks
+as_of: '2026-12-07'
+fundamentals:
+  # Pro-forma for the Rs 13.87 bn rights issue (45.47 m new shares at Rs 305, closes 14 Dec 2026):
+  # TTM net income Rs 24,327 m / 378.90 m shares; NAV (Sep 2026 equity + proceeds) / shares; ROE on equity incl. proceeds.
+  # TTM profit also includes a one-off tax credit linked to the HSBC acquisition (1H 2026), so ROE may be overstated.
+  eps_ttm: 64.2
+  nav_per_share: 323.9
+  roe: 0.208
+  payout_cash: 0.061
+  long_run_growth: 0.075
+  cost_of_equity: 0.175
+bank_metrics:
+- - Loan growth (YoY, %)
+  - 36
+  - null
+  - +Rs 155 bn
+- - NIM (%)
+  - 5.4
+  - 5.66
+  - prior = Q1 2026
+- - Net Stage 3 ratio (%)
+  - 0.72
+  - 0.91
+  - prior = Dec 2025
+- - ROE (%)
+  - 26.11
+  - 21.86
+  - prior = FY2025
+- - Tier 1 capital (%)
+  - 12.8
+  - 19.61
+  - prior = Dec 2025
+- - Total capital (%)
+  - 16.41
+  - 20.72
+  - latest = Jun 2026; prior = Dec 2025
+peer_metrics:
+  nim: 5.4
+  stage3: 0.72
+  stage3_def: net Stage 3
+  tier1: 12.8
+  total_car: 16.41
+  casa: null
+  loan_growth_ytd: 0.3297
+  deposit_growth_ytd: 0.339
+  loans_to_deposits: 0.901
+model:
+  mean_reversion_half_life_months: 18
+  vol_prior_annual: 0.28
+  results_week_vol_multiplier: 1.6
+  dividend_runup_share: 0.5
+sensitivities:
+  opr_pp:
+    cost_of_equity: 0.01
+    roe: -0.003
+  ccpi_pp:
+    cost_of_equity: 0.003
+    roe: 0.0005
+  lkr_depr_pct:
+    cost_of_equity: 0.0005
+    roe: 0.0002
+  sentiment:
+    drift_1m: 0.04
+events:
+- date: '2026-12-14'
+  type: capital
+  label: Rights issue closes (3:22 non-voting convertible at Rs 305)
+- date: '2027-02-24'
+  type: results
+  label: FY2026 results + dividend (est.)
+- date: '2027-03-05'
+  type: xd
+  label: XD - final dividend (est. = FY2025 Rs 3.50)
+  dps_cash: 3.5
+  dps_scrip: 0
+- date: '2027-05-14'
+  type: results
+  label: Q1 2027 results (est.)
+dividend_history:
+- fy: 2025
+  xd: '2026-03-05'
+  cash: 3.5
+  scrip: 0.0
+- fy: 2024
+  xd: '2025-03-06'
+  cash: 3.22207
+  scrip: 0.0
+- fy: 2023
+  xd: '2024-03-06'
+  cash: 2.4435
+  scrip: 0.0
+- fy: 2020
+  xd: '2021-03-09'
+  cash: 1.69945
+  scrip: 0.0
+dossier:
+- date: '2026-05-01'
+  type: acquisition
+  item: HSBC Sri Lanka retail business acquired (~200,000 accounts, cards, premium banking)
+  status: Completed; Day-1 provisions and integration costs in 2026; one-off tax credit in 1H
+- date: 2026-06
+  type: capital
+  item: Rs 15 bn Basel III Tier 2 debenture (13.75-13.95%)
+  status: Fully allotted
+- date: '2026-11-17'
+  type: capital
+  item: 'Rs 13.87 bn rights issue: 45.47 m non-voting convertible shares at Rs 305 (3:22)'
+  status: Ex-rights 17 Nov; closes 14 Dec 2026; issue price ~ book, so NAV/share ~unchanged, EPS diluted ~12%
+- date: '2026'
+  type: growth
+  item: Tier 1 fell 19.61% -> 12.80% after acquisition and 36% loan growth
+  status: Rights issue restores CET1
+debt_verdict: 'Acquisition/growth-type: Tier 2 debt plus a rights issue fund the HSBC retail acquisition and loan growth. Expect ~12% EPS dilution
+  from new shares.'
+news:
+  queries:
+  - '"Nations Trust Bank"'
+  must_mention:
+  - Nations Trust Bank
+  - Nations Trust
+  - NTB
+sources: StockAnalysis.com (S&P Global) TTM to Sep 2026 & balance sheet Sep 2026; 9M 2026 results releases via Daily FT, Sunday Times, The Morning,
+  Newswire, EconomyNext; researched 2026-12-07

@@ -1,0 +1,103 @@
+# Union Bank of Colombo PLC - research inputs (researched 2026-12-07).
+# 'prior' numbers are model starting assumptions; bank_metrics rows are [label, latest, prior, note].
+symbol: UBC.N0000
+other_classes: []
+name: Union Bank of Colombo PLC
+sector: banks
+as_of: '2026-12-07'
+fundamentals:
+  eps_ttm: 0.94
+  nav_per_share: 19.03
+  roe: 0.0495
+  payout_cash: 0.0
+  long_run_growth: 0.065
+  cost_of_equity: 0.195
+bank_metrics:
+- - Gross loans (Rs bn)
+  - 145.4
+  - null
+- - Net loans (Rs bn)
+  - 138.3
+  - null
+  - +25%
+- - Deposits (Rs bn)
+  - 138.1
+  - null
+  - +16%
+- - Net Stage 3 ratio (%)
+  - 8.0
+  - null
+  - '''improved'''
+- - 9M PAT (Rs m, bank)
+  - 701
+  - 344
+  - +104%
+- - 9M PBT (Rs bn)
+  - 1.7
+  - null
+  - +48%
+peer_metrics:
+  nim: null
+  stage3: 8.0
+  stage3_def: net Stage 3
+  tier1: null
+  total_car: null
+  casa: null
+  loan_growth_ytd: 0.2073
+  deposit_growth_ytd: 0.1313
+  loans_to_deposits: 1.111
+model:
+  mean_reversion_half_life_months: 24
+  vol_prior_annual: 0.35
+  results_week_vol_multiplier: 1.6
+  dividend_runup_share: 0.5
+sensitivities:
+  opr_pp:
+    cost_of_equity: 0.01
+    roe: -0.003
+  ccpi_pp:
+    cost_of_equity: 0.003
+    roe: 0.0005
+  lkr_depr_pct:
+    cost_of_equity: 0.0005
+    roe: 0.0002
+  sentiment:
+    drift_1m: 0.04
+events:
+- date: '2027-02-27'
+  type: results
+  label: FY2026 results (est.)
+- date: '2027-04-29'
+  type: results
+  label: Q1 2027 results (est.)
+dividend_history:
+- fy: 2020
+  xd: '2021-04-12'
+  cash: 0.13
+  scrip: 0.0
+- fy: 2019
+  xd: '2020-03-06'
+  cash: 0.14
+  scrip: 0.0
+dossier:
+- date: '2026'
+  type: capital
+  item: Up to Rs 3 bn Basel III Tier 2 debenture
+  status: For growth
+- date: '2026'
+  type: turnaround
+  item: PAT doubling from a low base; leasing hubs and card platform upgrades
+  status: Asset quality still weak (net Stage 3 8%)
+- date: '-'
+  type: ownership
+  item: Culture Financial Holdings ~70.8%; group includes UB Finance and NAMAL
+  status: '-'
+debt_verdict: Growth-type Tier 2, but asset quality weak; low ROE (~5%).
+news:
+  queries:
+  - '"Union Bank" Sri Lanka'
+  - '"Union Bank of Colombo"'
+  must_mention:
+  - Union Bank
+sources: StockAnalysis.com (S&P Global) TTM to Sep 2026 & balance sheet Sep 2026; 9M 2026 results releases via Daily FT, Sunday Times, The Morning,
+  Newswire, EconomyNext; researched 2026-12-07

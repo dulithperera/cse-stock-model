@@ -6,12 +6,12 @@ symbol: COMB.N0000
 other_classes: [COMB.X0000]
 name: Commercial Bank of Ceylon PLC
 sector: banks
-as_of: "2026-12-04"
+as_of: "2026-12-07"
 
 fundamentals:
-  eps_ttm: 38.75          # Rs, 12 months to Sep 2026 (equitylk)
+  eps_ttm: 38.83          # Rs, TTM to Sep 2026 (StockAnalysis / S&P Global; same source as peers)
   nav_per_share: 224.63   # Rs, 30 Sep 2026 (StockAnalysis / S&P Global)
-  roe: 0.173              # trailing
+  roe: 0.182              # TTM net income / average equity Dec 2025-Sep 2026 (same method as peers)
   payout_cash: 0.22       # FY2025 cash DPS 8.00 / EPS 36.37
   long_run_growth: 0.075  # g in the justified P/B formula (prior)
   cost_of_equity: 0.17    # base required return (prior; market-implied is ~18% at Rs 211)
@@ -26,6 +26,17 @@ bank_metrics:             # Sep 2026 vs Dec 2025, from 9M 2026 results
   - [Provision coverage (%), 72.35, 73.50]
   - [Tier 1 capital (%), 12.50, 13.03]
   - [Total capital (%), 16.35, 16.69]
+
+peer_metrics:
+  nim: 4.45
+  stage3: 5.31
+  stage3_def: gross impaired loans
+  tier1: 12.50
+  total_car: 16.35
+  casa: 37.08
+  loan_growth_ytd: 0.1549
+  deposit_growth_ytd: 0.1552
+  loans_to_deposits: 0.780
 
 model:
   mean_reversion_half_life_months: 18   # prior; how fast price closes the gap to fair value

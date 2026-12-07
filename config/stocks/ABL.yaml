@@ -1,0 +1,106 @@
+# Amana Bank PLC - research inputs (researched 2026-12-07).
+# 'prior' numbers are model starting assumptions; bank_metrics rows are [label, latest, prior, note].
+symbol: ABL.N0000
+other_classes: []
+name: Amana Bank PLC
+sector: banks
+as_of: '2026-12-07'
+fundamentals:
+  eps_ttm: 4.59
+  nav_per_share: 48.36
+  roe: 0.0979
+  payout_cash: 0.289
+  long_run_growth: 0.065
+  cost_of_equity: 0.19
+bank_metrics:
+- - Customer advances (Rs bn)
+  - 160.4
+  - null
+  - +6% YTD
+- - Deposits (Rs bn)
+  - 179.7
+  - null
+- - CASA ratio (%)
+  - 43
+  - null
+- - Financing margin (%)
+  - 4.3
+  - null
+- - Net impaired (Stage 3) ratio (%)
+  - 1.3
+  - null
+- - CET1 (%)
+  - 12.2
+  - 12.7
+  - prior = Sep 2025
+- - Total capital (%)
+  - 13.6
+  - 14.6
+  - prior = Sep 2025
+- - ROE (%)
+  - 8.6
+  - null
+- - Cost to income (%)
+  - 52
+  - null
+peer_metrics:
+  nim: 4.3
+  stage3: 1.3
+  stage3_def: net impaired financing
+  tier1: 12.2
+  total_car: 13.6
+  casa: 43.0
+  loan_growth_ytd: 0.0409
+  deposit_growth_ytd: 0.0446
+  loans_to_deposits: 0.925
+model:
+  mean_reversion_half_life_months: 24
+  vol_prior_annual: 0.3
+  results_week_vol_multiplier: 1.6
+  dividend_runup_share: 0.5
+sensitivities:
+  opr_pp:
+    cost_of_equity: 0.01
+    roe: -0.003
+  ccpi_pp:
+    cost_of_equity: 0.003
+    roe: 0.0005
+  lkr_depr_pct:
+    cost_of_equity: 0.0005
+    roe: 0.0002
+  sentiment:
+    drift_1m: 0.04
+events:
+- date: '2027-02-25'
+  type: results
+  label: FY2026 results (est.)
+- date: '2027-05-14'
+  type: results
+  label: Q1 2027 results (est.)
+dividend_history:
+- fy: 2024
+  xd: '2025-09-30'
+  cash: 1.3
+  scrip: 0.0
+- fy: 2023
+  xd: '2024-10-09'
+  cash: 1.2
+  scrip: 0.0
+dossier:
+- date: '2026'
+  type: growth
+  item: Slower growth (+6% advances YTD) after +30% in 2025
+  status: 'Total capital 13.6%: limited headroom'
+- date: '-'
+  type: model
+  item: Islamic (non-interest) banking; SME & retail focus; 15 years of operation
+  status: Highest CASA of the listed banks (43%)
+debt_verdict: Normal funding; capital headroom modest.
+news:
+  queries:
+  - '"Amana Bank"'
+  must_mention:
+  - Amana Bank
+  - Amãna Bank
+sources: StockAnalysis.com (S&P Global) TTM to Sep 2026 & balance sheet Sep 2026; 9M 2026 results releases via Daily FT, Sunday Times, The Morning,
+  Newswire, EconomyNext; researched 2026-12-07

@@ -1,0 +1,133 @@
+# National Development Bank PLC - research inputs (researched 2026-12-07).
+# 'prior' numbers are model starting assumptions; bank_metrics rows are [label, latest, prior, note].
+symbol: NDB.N0000
+other_classes: []
+name: National Development Bank PLC
+sector: banks
+as_of: '2026-12-07'
+fundamentals:
+  eps_ttm: 19.7
+  nav_per_share: 204.98
+  roe: 0.0941
+  payout_cash: 0.3
+  long_run_growth: 0.07
+  cost_of_equity: 0.185
+bank_metrics:
+- - Net loans (Rs bn, bank)
+  - 599.7
+  - 593.6
+  - prior = Dec 2025
+- - Deposits (Rs bn, bank)
+  - 717.5
+  - 707.2
+  - prior = Dec 2025
+- - CASA ratio (%)
+  - 20.7
+  - 23.9
+  - prior = Dec 2025
+- - NIM (%)
+  - 3.6
+  - 4.1
+  - prior = FY2025
+- - Net Stage 3 ratio (%)
+  - 3.0
+  - 3.8
+  - prior = Dec 2025
+- - Stage 3 provision cover (%)
+  - 65.4
+  - 59.1
+- - CET1 / Tier 1 (%)
+  - 9.5
+  - 11.3
+  - prior = restated Dec 2025
+- - Total capital (%)
+  - 14.8
+  - 14.8
+- - ROE (%)
+  - 12.9
+  - null
+  - bank; group 11.8%
+peer_metrics:
+  nim: 3.6
+  stage3: 3.0
+  stage3_def: net Stage 3
+  tier1: 9.5
+  total_car: 14.8
+  casa: 20.7
+  loan_growth_ytd: 0.0096
+  deposit_growth_ytd: 0.0147
+  loans_to_deposits: 0.915
+model:
+  mean_reversion_half_life_months: 18
+  vol_prior_annual: 0.32
+  results_week_vol_multiplier: 1.6
+  dividend_runup_share: 0.5
+sensitivities:
+  opr_pp:
+    cost_of_equity: 0.01
+    roe: -0.003
+  ccpi_pp:
+    cost_of_equity: 0.003
+    roe: 0.0005
+  lkr_depr_pct:
+    cost_of_equity: 0.0005
+    roe: 0.0002
+  sentiment:
+    drift_1m: 0.04
+events:
+- date: '2027-02-25'
+  type: results
+  label: FY2026 results + dividend (est.)
+- date: '2027-03-27'
+  type: xd
+  label: XD - dividend (est.; FY2025 Rs 6.46 was paid pre-fraud - may be cut)
+  dps_cash: 4.0
+  dps_scrip: 0
+- date: '2027-04-30'
+  type: results
+  label: Q1 2027 results (est.)
+dividend_history:
+- fy: 2025
+  xd: '2026-03-27'
+  cash: 6.46
+  scrip: 0.0
+- fy: 2024
+  xd: '2025-03-12'
+  cash: 4.93859
+  scrip: 0.0
+- fy: 2023
+  xd: '2024-03-26'
+  cash: 1.93174
+  scrip: 0.0
+- fy: 2021
+  xd: '2022-04-01'
+  cash: 0.88354
+  scrip: 0.0
+dossier:
+- date: 2026-04
+  type: risk
+  item: Internal fraud disclosed; final forensic amount ~Rs 13.64 bn (CEFT settlement balances)
+  status: 'FY2024/FY2025 restated: FY2025 PAT Rs 11.04 bn -> Rs 5.9 bn; bank pursuing legal remedies'
+- date: '2026'
+  type: earnings
+  item: 9M 2026 PAT Rs 7.7 bn after Rs 2.6 bn fraud charge (Rs 9.1 bn ex-fraud)
+  status: Core franchise intact; fraud costs end
+- date: '2026'
+  type: capital
+  item: CET1/Tier 1 9.5% - lowest of the major banks
+  status: High risk of capital raise / dividend cut
+- date: '2026'
+  type: strategy
+  item: '''Recalibrate the balance sheet'': loans +1%, CASA down to 20.7%'
+  status: Growth on hold
+debt_verdict: 'Distress-adjacent: not funding growth; capital thinned by fraud losses. EPS here uses restated figures (StockAnalysis TTM still
+  shows unrestated Rs 31.93).'
+news:
+  queries:
+  - '"National Development Bank" Sri Lanka'
+  - NDB Bank Sri Lanka
+  must_mention:
+  - National Development Bank
+  - NDB
+sources: StockAnalysis.com (S&P Global) TTM to Sep 2026 & balance sheet Sep 2026; 9M 2026 results releases via Daily FT, Sunday Times, The Morning,
+  Newswire, EconomyNext; researched 2026-12-07

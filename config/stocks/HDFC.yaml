@@ -1,0 +1,86 @@
+# Housing Development Finance Corporation Bank of Sri Lanka - research inputs (researched 2026-12-07).
+# 'prior' numbers are model starting assumptions; bank_metrics rows are [label, latest, prior, note].
+symbol: HDFC.N0000
+other_classes: []
+name: Housing Development Finance Corporation Bank of Sri Lanka
+sector: banks
+as_of: '2026-12-07'
+fundamentals:
+  eps_ttm: 0.8
+  nav_per_share: 120.35
+  roe: 0.0068
+  payout_cash: 0.0
+  long_run_growth: 0.05
+  cost_of_equity: 0.2
+bank_metrics:
+- - Gross loans (Rs bn)
+  - 34.8
+  - 34.5
+  - SA; prior = Dec 2025
+- - Deposits (Rs bn)
+  - 51.3
+  - 50.6
+  - SA; prior = Dec 2025
+- - TTM net income (Rs m)
+  - 52
+  - -93
+  - SA; prior = FY2025
+peer_metrics:
+  nim: null
+  stage3: null
+  stage3_def: n/a
+  tier1: null
+  total_car: null
+  casa: null
+  loan_growth_ytd: 0.0071
+  deposit_growth_ytd: 0.0144
+  loans_to_deposits: 0.678
+model:
+  mean_reversion_half_life_months: 24
+  vol_prior_annual: 0.4
+  results_week_vol_multiplier: 1.6
+  dividend_runup_share: 0.5
+sensitivities:
+  opr_pp:
+    cost_of_equity: 0.01
+    roe: -0.003
+  ccpi_pp:
+    cost_of_equity: 0.003
+    roe: 0.0005
+  lkr_depr_pct:
+    cost_of_equity: 0.0005
+    roe: 0.0002
+  sentiment:
+    drift_1m: 0.04
+events:
+- date: '2027-02-27'
+  type: results
+  label: FY2026 results (est.)
+dividend_history:
+- fy: 2020
+  xd: '2021-09-21'
+  cash: 0.25
+  scrip: 0.0
+dossier:
+- date: '2025-11-11'
+  type: restructuring
+  item: Cabinet approved transfer of all state-held HDFC shares to Bank of Ceylon (HDFC to become a BOC subsidiary)
+  status: Terms, price and timeline not disclosed; CBSL called the business model unsustainable
+- date: 2025-11
+  type: rating
+  item: Fitch placed HDFC's BB+(lka) on Rating Watch Positive
+  status: Possible multi-notch upgrade on completion
+- date: '-'
+  type: risk
+  item: Minority shareholders' outcome (mandatory offer or not) unknown
+  status: Event-driven stock; fundamentals weak
+debt_verdict: 'Weak: limited deposit-raising and capital; outcome depends on BOC transaction terms.'
+news:
+  queries:
+  - '"HDFC Bank" Sri Lanka housing'
+  - '"Housing Development Finance Corporation" Sri Lanka'
+  must_mention:
+  - Housing Development Finance Corporation
+  - HDFC Bank of Sri Lanka
+sources: StockAnalysis.com (S&P Global) TTM to Sep 2026 & balance sheet Sep 2026; 9M 2026 results releases via Daily FT, Sunday Times, The Morning,
+  Newswire, EconomyNext; researched 2026-12-07

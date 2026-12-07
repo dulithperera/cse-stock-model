@@ -24,7 +24,12 @@ DT = 1 / 52
 
 # ---------------------------------------------------------------- fair value
 def fair_pb(roe: float, coe: float, g: float) -> float:
-    """Justified P/B = (ROE - g) / (COE - g), guarded against a near-zero denominator."""
+    """Justified P/B = (ROE - g) / (COE - g), guarded against a near-zero denominator.
+    When ROE < COE, use the no-growth form ROE / COE (growth below the cost of equity adds no value)."""
+    if roe < coe:
+        # Growth at a return below the cost of equity destroys value, so it is given none:
+        # no-growth form ROE / COE (continuous with the formula at ROE = COE).
+        return max(0.05, roe / coe)
     return max(0.1, (roe - g) / max(coe - g, 0.01))
 
 
@@ -179,10 +184,11 @@ def results_bump(k: int, schedule: list[dict], runup: float) -> float:
 
 def simulate(s0, nav0, roe, coe, g, sigma, half_life_m, schedule, runup_share,
              sentiment=0.0, sent_drift=0.04, vol_mult=1.6, n=5000, seed=7, results_runup=0.0,
-             xd_drop_ratio=1.0):
-    """Monte Carlo weekly paths -> percentile bands. Mirrors docs/model.js."""
+             xd_drop_ratio=1.0, pb_override=None):
+    """Monte Carlo weekly paths -> percentile bands. Mirrors docs/model.js.
+    pb_override: fair P/B to use instead of the formula (neutral mode for low-ROE banks)."""
     rng = np.random.default_rng(seed)
-    pb = fair_pb(roe, coe, g)
+    pb = pb_override if pb_override else fair_pb(roe, coe, g)
     kappa = math.log(2) / (half_life_m / 12)
     x = np.full(n, math.log(s0 / (pb * nav0)))
     nav = nav0

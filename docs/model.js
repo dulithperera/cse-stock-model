@@ -16,7 +16,8 @@
     };
   }
 
-  const fairPB = (roe, coe, g) => Math.max(0.1, (roe - g) / Math.max(coe - g, 0.01));
+  // mirrors fair_pb() in src/model.py: no-growth form ROE / COE when ROE < COE
+  const fairPB = (roe, coe, g) => roe < coe ? Math.max(0.05, roe / coe) : Math.max(0.1, (roe - g) / Math.max(coe - g, 0.01));
 
   function scenario(f, s, d) {               // d = {opr, ccpi, lkr}
     const roe = f.roe + s.opr_pp.roe * d.opr + s.ccpi_pp.roe * d.ccpi + s.lkr_depr_pct.roe * d.lkr;
@@ -45,7 +46,7 @@
   function simulate(p) {
     // p: s0, nav0, roe, coe, g, sigma, halfLifeM, schedule, runupShare, sentiment, sentDrift, volMult, resultsRunup, n, seed
     const n = p.n || 4000, z = rng(p.seed || 7);
-    const pb = fairPB(p.roe, p.coe, p.g), kappa = Math.log(2) / (p.halfLifeM / 12);
+    const pb = p.pbOverride || fairPB(p.roe, p.coe, p.g), kappa = Math.log(2) / (p.halfLifeM / 12);
     const x = new Float64Array(n).fill(Math.log(p.s0 / (pb * p.nav0)));
     let nav = p.nav0;
     const xd = p.schedule.find(e => e.type === 'xd');
