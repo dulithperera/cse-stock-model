@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 06:17 (Colombo)",
+ "generated": "2026-12-08 08:34 (Colombo)",
  "symbol": "PEG.N0000",
  "name": "Pegasus Hotels of Ceylon PLC",
  "sector": "Hotels & travel",
@@ -4637,17 +4637,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.339,
-  "events": 2487,
+  "events": 2540,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 59,
-    "excess_move": -0.176,
-    "se": 0.106,
-    "n_toned": 45,
-    "hit_rate": 0.444,
+    "n": 60,
+    "excess_move": -0.186,
+    "se": 0.104,
+    "n_toned": 46,
+    "hit_rate": 0.457,
     "prior": 1.5,
-    "t": -1.66,
+    "t": -1.79,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4665,13 +4665,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 73,
-    "excess_move": 0.162,
-    "se": 0.148,
-    "n_toned": 36,
-    "hit_rate": 0.583,
+    "n": 75,
+    "excess_move": 0.161,
+    "se": 0.144,
+    "n_toned": 38,
+    "hit_rate": 0.605,
     "prior": 1.5,
-    "t": 1.09,
+    "t": 1.12,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4701,13 +4701,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 91,
-    "excess_move": -0.168,
-    "se": 0.124,
+    "n": 96,
+    "excess_move": -0.161,
+    "se": 0.121,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -1.35,
+    "t": -1.33,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4737,19 +4737,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 88,
-    "excess_move": -0.113,
-    "se": 0.102,
+    "n": 91,
+    "excess_move": -0.145,
+    "se": 0.1,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.11,
+    "t": -1.45,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 1620,
+    "n": 1650,
     "excess_move": -0.039,
     "se": 0.032,
     "n_toned": 80,
@@ -4760,22 +4760,10 @@
     "measured": null,
     "weight": 0.5
    },
-   "product": {
-    "n": 303,
-    "excess_move": -0.112,
-    "se": 0.062,
-    "n_toned": 17,
-    "hit_rate": 0.471,
-    "prior": 0.4,
-    "t": -1.81,
-    "significant": false,
-    "measured": null,
-    "weight": 0.4
-   },
    "award": {
-    "n": 147,
+    "n": 151,
     "excess_move": -0.009,
-    "se": 0.098,
+    "se": 0.096,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 0.2,
@@ -4785,16 +4773,28 @@
     "weight": 0.2
    },
    "csr": {
-    "n": 54,
-    "excess_move": -0.254,
-    "se": 0.133,
+    "n": 55,
+    "excess_move": -0.251,
+    "se": 0.131,
     "n_toned": 3,
     "hit_rate": 0.0,
     "prior": 0.2,
-    "t": -1.91,
+    "t": -1.92,
     "significant": false,
     "measured": null,
     "weight": 0.2
+   },
+   "product": {
+    "n": 310,
+    "excess_move": -0.125,
+    "se": 0.061,
+    "n_toned": 17,
+    "hit_rate": 0.471,
+    "prior": 0.4,
+    "t": -2.05,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.02
    }
   }
  },
@@ -4821,7 +4821,7 @@
    "week": 1,
    "p10": 14.730704792495347,
    "p25": 15.359225043451202,
-   "p50": 16.09493243478423,
+   "p50": 16.094932434784234,
    "p75": 16.897975029400726,
    "p90": 17.608876785645784,
    "fair_value": 20.616997581957833
@@ -4892,7 +4892,7 @@
   {
    "week": 9,
    "p10": 12.175031941104944,
-   "p25": 13.858123692790151,
+   "p25": 13.858123692790153,
    "p50": 15.92764426518158,
    "p75": 18.211742299755773,
    "p90": 20.728522288791922,
@@ -4919,7 +4919,7 @@
   {
    "week": 12,
    "p10": 12.012436537891505,
-   "p25": 13.865177197841318,
+   "p25": 13.865177197841321,
    "p50": 16.27237770609964,
    "p75": 19.03098260798224,
    "p90": 21.892166207293,
@@ -4930,7 +4930,7 @@
    "p10": 11.886295830721448,
    "p25": 13.827436386798833,
    "p50": 16.41013546417023,
-   "p75": 19.316119414606977,
+   "p75": 19.31611941460698,
    "p90": 22.09573687053237,
    "fair_value": 20.66176914985682
   },
@@ -5036,7 +5036,7 @@
   {
    "week": 25,
    "p10": 10.821955173760896,
-   "p25": 13.28102813063148,
+   "p25": 13.281028130631482,
    "p50": 16.558819125549444,
    "p75": 20.584297424404888,
    "p90": 24.942969608533748,
@@ -5056,7 +5056,7 @@
   "rows": 2067,
   "first": "2016-12-07",
   "last": "2026-12-07",
-  "traded_today": true,
+  "traded_today": false,
   "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-07",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 06:17 (Colombo)",
+ "generated": "2026-12-08 08:34 (Colombo)",
  "symbol": "LHL.N0000",
  "name": "The Lighthouse Hotel PLC",
  "sector": "Hotels & travel",
@@ -4611,15 +4611,14 @@
   },
   {
    "date": "2025-12-17",
-   "title": "PR News | Accounts in Transit: Brandman Agency Tends to Lighthouse Hotel Mgmt. - Wed., Dec. 17, 2025",
+   "title": "PR News | Accounts in Transit: Brandman Agency Tends to Lighthouse Hotel Mgmt.",
    "source": "O'Dwyer's PR News",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdXBFVHRCQXZyVms4NE5MSGp0eE5wbGlYV1dHU003M2V6X3NxcVBUZHY1STM1WkNOeTFySVBMRUhOVzM0VVpBY1ItS2ZDdHpSNDJVRzB1aUN1RklkOV9lYTR3NmFxeEdoVGs0ZFlXREpRUW5JUzdFeWJDMXRITFBrWExscFN3RG9LTVVSa3BSdnFmZFdLQl9reXVSY00zdjlEYjIxRThrV04xQU9xTlV4LWVQc2pZVHY3TUhpZQ?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2025-09-16",
@@ -4678,7 +4677,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-08-10",
@@ -4771,17 +4771,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.339,
-  "events": 2487,
+  "events": 2540,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 59,
-    "excess_move": -0.176,
-    "se": 0.106,
-    "n_toned": 45,
-    "hit_rate": 0.444,
+    "n": 60,
+    "excess_move": -0.186,
+    "se": 0.104,
+    "n_toned": 46,
+    "hit_rate": 0.457,
     "prior": 1.5,
-    "t": -1.66,
+    "t": -1.79,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4799,13 +4799,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 73,
-    "excess_move": 0.162,
-    "se": 0.148,
-    "n_toned": 36,
-    "hit_rate": 0.583,
+    "n": 75,
+    "excess_move": 0.161,
+    "se": 0.144,
+    "n_toned": 38,
+    "hit_rate": 0.605,
     "prior": 1.5,
-    "t": 1.09,
+    "t": 1.12,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4835,13 +4835,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 91,
-    "excess_move": -0.168,
-    "se": 0.124,
+    "n": 96,
+    "excess_move": -0.161,
+    "se": 0.121,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -1.35,
+    "t": -1.33,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4871,19 +4871,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 88,
-    "excess_move": -0.113,
-    "se": 0.102,
+    "n": 91,
+    "excess_move": -0.145,
+    "se": 0.1,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.11,
+    "t": -1.45,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 1620,
+    "n": 1650,
     "excess_move": -0.039,
     "se": 0.032,
     "n_toned": 80,
@@ -4894,22 +4894,10 @@
     "measured": null,
     "weight": 0.5
    },
-   "product": {
-    "n": 303,
-    "excess_move": -0.112,
-    "se": 0.062,
-    "n_toned": 17,
-    "hit_rate": 0.471,
-    "prior": 0.4,
-    "t": -1.81,
-    "significant": false,
-    "measured": null,
-    "weight": 0.4
-   },
    "award": {
-    "n": 147,
+    "n": 151,
     "excess_move": -0.009,
-    "se": 0.098,
+    "se": 0.096,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 0.2,
@@ -4919,16 +4907,28 @@
     "weight": 0.2
    },
    "csr": {
-    "n": 54,
-    "excess_move": -0.254,
-    "se": 0.133,
+    "n": 55,
+    "excess_move": -0.251,
+    "se": 0.131,
     "n_toned": 3,
     "hit_rate": 0.0,
     "prior": 0.2,
-    "t": -1.91,
+    "t": -1.92,
     "significant": false,
     "measured": null,
     "weight": 0.2
+   },
+   "product": {
+    "n": 310,
+    "excess_move": -0.125,
+    "se": 0.061,
+    "n_toned": 17,
+    "hit_rate": 0.471,
+    "prior": 0.4,
+    "t": -2.05,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.02
    }
   }
  },
@@ -4990,7 +4990,7 @@
   {
    "week": 5,
    "p10": 54.44753923381817,
-   "p25": 58.780612312734235,
+   "p25": 58.78061231273424,
    "p50": 64.26540850290061,
    "p75": 70.20151522593129,
    "p90": 75.62849659323865,
@@ -5036,7 +5036,7 @@
    "week": 10,
    "p10": 51.068624486220486,
    "p25": 57.22053181482169,
-   "p50": 64.50564505778235,
+   "p50": 64.50564505778236,
    "p75": 72.71838041845727,
    "p90": 81.5596107676921,
    "fair_value": 63.28666838710229
@@ -5053,7 +5053,7 @@
   {
    "week": 12,
    "p10": 50.02915658792936,
-   "p25": 56.47943030642345,
+   "p25": 56.47943030642346,
    "p50": 64.66527962273003,
    "p75": 73.8194510142193,
    "p90": 83.09938789649152,
@@ -5061,7 +5061,7 @@
   },
   {
    "week": 13,
-   "p10": 49.454663587073995,
+   "p10": 49.454663587074,
    "p25": 56.20172173528817,
    "p50": 64.95710009344117,
    "p75": 74.55752108955814,
@@ -5124,7 +5124,7 @@
   },
   {
    "week": 20,
-   "p10": 47.27387891145194,
+   "p10": 47.273878911451945,
    "p25": 55.24532093765383,
    "p50": 65.19257744838879,
    "p75": 77.03421045268993,
@@ -5137,7 +5137,7 @@
    "p25": 55.18725180540578,
    "p50": 65.33223385177459,
    "p75": 77.43640078863638,
-   "p90": 89.52811617932342,
+   "p90": 89.52811617932343,
    "fair_value": 64.00697134304781
   },
   {
@@ -5178,7 +5178,7 @@
   },
   {
    "week": 26,
-   "p10": 45.66618309640022,
+   "p10": 45.666183096400225,
    "p25": 54.290179505211384,
    "p50": 65.7138636687892,
    "p75": 79.67851543173104,

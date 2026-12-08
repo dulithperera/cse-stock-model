@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 06:17 (Colombo)",
+ "generated": "2026-12-08 08:34 (Colombo)",
  "symbol": "KHC.N0000",
  "name": "The Kandy Hotels Co. (1938) PLC",
  "sector": "Hotels & travel",
@@ -4710,17 +4710,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.339,
-  "events": 2487,
+  "events": 2540,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 59,
-    "excess_move": -0.176,
-    "se": 0.106,
-    "n_toned": 45,
-    "hit_rate": 0.444,
+    "n": 60,
+    "excess_move": -0.186,
+    "se": 0.104,
+    "n_toned": 46,
+    "hit_rate": 0.457,
     "prior": 1.5,
-    "t": -1.66,
+    "t": -1.79,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4738,13 +4738,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 73,
-    "excess_move": 0.162,
-    "se": 0.148,
-    "n_toned": 36,
-    "hit_rate": 0.583,
+    "n": 75,
+    "excess_move": 0.161,
+    "se": 0.144,
+    "n_toned": 38,
+    "hit_rate": 0.605,
     "prior": 1.5,
-    "t": 1.09,
+    "t": 1.12,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4774,13 +4774,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 91,
-    "excess_move": -0.168,
-    "se": 0.124,
+    "n": 96,
+    "excess_move": -0.161,
+    "se": 0.121,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -1.35,
+    "t": -1.33,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4810,19 +4810,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 88,
-    "excess_move": -0.113,
-    "se": 0.102,
+    "n": 91,
+    "excess_move": -0.145,
+    "se": 0.1,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.11,
+    "t": -1.45,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 1620,
+    "n": 1650,
     "excess_move": -0.039,
     "se": 0.032,
     "n_toned": 80,
@@ -4833,22 +4833,10 @@
     "measured": null,
     "weight": 0.5
    },
-   "product": {
-    "n": 303,
-    "excess_move": -0.112,
-    "se": 0.062,
-    "n_toned": 17,
-    "hit_rate": 0.471,
-    "prior": 0.4,
-    "t": -1.81,
-    "significant": false,
-    "measured": null,
-    "weight": 0.4
-   },
    "award": {
-    "n": 147,
+    "n": 151,
     "excess_move": -0.009,
-    "se": 0.098,
+    "se": 0.096,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 0.2,
@@ -4858,16 +4846,28 @@
     "weight": 0.2
    },
    "csr": {
-    "n": 54,
-    "excess_move": -0.254,
-    "se": 0.133,
+    "n": 55,
+    "excess_move": -0.251,
+    "se": 0.131,
     "n_toned": 3,
     "hit_rate": 0.0,
     "prior": 0.2,
-    "t": -1.91,
+    "t": -1.92,
     "significant": false,
     "measured": null,
     "weight": 0.2
+   },
+   "product": {
+    "n": 310,
+    "excess_move": -0.125,
+    "se": 0.061,
+    "n_toned": 17,
+    "hit_rate": 0.471,
+    "prior": 0.4,
+    "t": -2.05,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.02
    }
   }
  },
@@ -4931,7 +4931,7 @@
    "p10": 8.824368380959054,
    "p25": 9.71696498819572,
    "p50": 10.871326302765572,
-   "p75": 12.149652770962431,
+   "p75": 12.149652770962435,
    "p90": 13.343112488084138,
    "fair_value": 10.044225776580307
   },
@@ -5020,7 +5020,7 @@
    "week": 15,
    "p10": 7.599332586085437,
    "p25": 8.966000194350523,
-   "p50": 10.881874184310773,
+   "p50": 10.881874184310774,
    "p75": 13.103413800117679,
    "p90": 15.441507556681222,
    "fair_value": 10.092631590475413
@@ -5099,7 +5099,7 @@
   },
   {
    "week": 24,
-   "p10": 6.88988111192446,
+   "p10": 6.889881111924462,
    "p25": 8.528899456676264,
    "p50": 10.678148405928514,
    "p75": 13.411529236789532,
@@ -5109,7 +5109,7 @@
   {
    "week": 25,
    "p10": 6.853496857995867,
-   "p25": 8.521531742152984,
+   "p25": 8.521531742152986,
    "p50": 10.775407235776095,
    "p75": 13.582392859940791,
    "p90": 16.66156234434958,
@@ -5129,7 +5129,7 @@
   "rows": 2244,
   "first": "2016-12-07",
   "last": "2026-12-07",
-  "traded_today": true,
+  "traded_today": false,
   "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-07",

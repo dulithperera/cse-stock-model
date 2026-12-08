@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 06:17 (Colombo)",
+ "generated": "2026-12-08 08:34 (Colombo)",
  "symbol": "ABL.N0000",
  "name": "Amana Bank PLC",
  "sector": "banks",
@@ -4671,7 +4671,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0,
    "also_in": []
   },
@@ -5061,6 +5061,7 @@
    "weight": 0.2,
    "tone": 0.0,
    "also_in": [
+    "Daily Mirror - Sri Lanka",
     "dailynews.lk"
    ]
   },
@@ -5142,17 +5143,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.339,
-  "events": 2487,
+  "events": 2540,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 59,
-    "excess_move": -0.176,
-    "se": 0.106,
-    "n_toned": 45,
-    "hit_rate": 0.444,
+    "n": 60,
+    "excess_move": -0.186,
+    "se": 0.104,
+    "n_toned": 46,
+    "hit_rate": 0.457,
     "prior": 1.5,
-    "t": -1.66,
+    "t": -1.79,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5170,13 +5171,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 73,
-    "excess_move": 0.162,
-    "se": 0.148,
-    "n_toned": 36,
-    "hit_rate": 0.583,
+    "n": 75,
+    "excess_move": 0.161,
+    "se": 0.144,
+    "n_toned": 38,
+    "hit_rate": 0.605,
     "prior": 1.5,
-    "t": 1.09,
+    "t": 1.12,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5206,13 +5207,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 91,
-    "excess_move": -0.168,
-    "se": 0.124,
+    "n": 96,
+    "excess_move": -0.161,
+    "se": 0.121,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -1.35,
+    "t": -1.33,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5242,19 +5243,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 88,
-    "excess_move": -0.113,
-    "se": 0.102,
+    "n": 91,
+    "excess_move": -0.145,
+    "se": 0.1,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.11,
+    "t": -1.45,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 1620,
+    "n": 1650,
     "excess_move": -0.039,
     "se": 0.032,
     "n_toned": 80,
@@ -5265,22 +5266,10 @@
     "measured": null,
     "weight": 0.5
    },
-   "product": {
-    "n": 303,
-    "excess_move": -0.112,
-    "se": 0.062,
-    "n_toned": 17,
-    "hit_rate": 0.471,
-    "prior": 0.4,
-    "t": -1.81,
-    "significant": false,
-    "measured": null,
-    "weight": 0.4
-   },
    "award": {
-    "n": 147,
+    "n": 151,
     "excess_move": -0.009,
-    "se": 0.098,
+    "se": 0.096,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 0.2,
@@ -5290,16 +5279,28 @@
     "weight": 0.2
    },
    "csr": {
-    "n": 54,
-    "excess_move": -0.254,
-    "se": 0.133,
+    "n": 55,
+    "excess_move": -0.251,
+    "se": 0.131,
     "n_toned": 3,
     "hit_rate": 0.0,
     "prior": 0.2,
-    "t": -1.91,
+    "t": -1.92,
     "significant": false,
     "measured": null,
     "weight": 0.2
+   },
+   "product": {
+    "n": 310,
+    "excess_move": -0.125,
+    "se": 0.061,
+    "n_toned": 17,
+    "hit_rate": 0.471,
+    "prior": 0.4,
+    "t": -2.05,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.02
    }
   }
  },
@@ -5335,8 +5336,8 @@
    "week": 2,
    "p10": 21.665880518342025,
    "p25": 22.378303571900112,
-   "p50": 23.22231787464232,
-   "p75": 24.022275468708397,
+   "p50": 23.222317874642325,
+   "p75": 24.0222754687084,
    "p90": 24.777234390611408,
    "fair_value": 25.012129513294298
   },
@@ -5353,7 +5354,7 @@
    "week": 4,
    "p10": 21.25779438045595,
    "p25": 22.198723313459222,
-   "p50": 23.28096824744008,
+   "p50": 23.280968247440082,
    "p75": 24.43435872066931,
    "p90": 25.5019703821282,
    "fair_value": 25.10648733622437
@@ -5381,7 +5382,7 @@
    "p10": 20.787515617075023,
    "p25": 22.008373147484594,
    "p50": 23.45430861369035,
-   "p75": 25.01169199476463,
+   "p75": 25.011691994764632,
    "p90": 26.431198924956202,
    "fair_value": 25.248691921148716
   },
@@ -5415,7 +5416,7 @@
   {
    "week": 11,
    "p10": 20.359806234225566,
-   "p25": 21.925169808465238,
+   "p25": 21.92516980846524,
    "p50": 23.72057996427937,
    "p75": 25.593678294508614,
    "p90": 27.522785243172535,
@@ -5444,7 +5445,7 @@
    "p10": 20.156404046291666,
    "p25": 21.816431151625054,
    "p50": 23.887450926696964,
-   "p75": 26.114385457153357,
+   "p75": 26.11438545715336,
    "p90": 28.171751291860122,
    "fair_value": 25.58364283293356
   },
@@ -5561,7 +5562,7 @@
   "rows": 2343,
   "first": "2016-12-07",
   "last": "2026-12-07",
-  "traded_today": true,
+  "traded_today": false,
   "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-07",

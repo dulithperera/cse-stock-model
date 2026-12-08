@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 06:17 (Colombo)",
+ "generated": "2026-12-08 08:34 (Colombo)",
  "symbol": "SEYB.N0000",
  "name": "Seylan Bank PLC",
  "sector": "banks",
@@ -4696,10 +4696,7 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0,
-   "also_in": [
-    "Colombo Gazette"
-   ]
+   "tone": 0.0
   },
   {
    "date": "2026-12-05",
@@ -4720,7 +4717,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0
   },
   {
@@ -4732,7 +4729,7 @@
     "product",
     "csr"
    ],
-   "weight": 0.4,
+   "weight": 0.2,
    "tone": 0.0
   },
   {
@@ -4744,8 +4741,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-01",
@@ -4768,8 +4764,7 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-20",
@@ -4852,6 +4847,18 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-10-28",
+   "title": "Seylan Athletes Secure 32 Medals at 2026 Mercantile Athletics Championships",
+   "source": "Colombo Gazette",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaE9iSl9Eb3otY0FsTlFzTlZCRjFFYjRucFFVRXBCaUtSWWdCVWZTa3Z2Rm0wUlhWeU1sekhVX29KLWdLSmtiR09Ebzh5dHp0eWl1T1lPLUVIaEw2MzRrc3ZEdkhWVlV0SmhDU3c2aVFDcmEtSWlIelRNcGFyWWFPYmRDTTZtX0lYaEFoVlZMbHNsRWU2YXBSMURzZDhDWUFnUWxKQ3FkVFNYVzFfTF9zWjVoZw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
    "tone": 0.0
   },
   {
@@ -4862,7 +4869,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0,
    "also_in": []
   },
@@ -4874,7 +4881,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0,
    "also_in": []
   },
@@ -4887,7 +4894,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-26",
@@ -4897,7 +4905,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0,
    "also_in": []
   },
@@ -5021,7 +5029,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0,
    "also_in": []
   },
@@ -5046,7 +5054,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0
   },
   {
@@ -5092,7 +5100,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0,
    "also_in": []
   },
@@ -5116,7 +5124,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0
   },
   {
@@ -5139,7 +5147,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0
   },
   {
@@ -5152,18 +5160,6 @@
    ],
    "weight": 0.5,
    "tone": 0.0
-  },
-  {
-   "date": "2026-02-18",
-   "title": "Seylan Bank appoints two new directors",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PTExmOU50MjhSTmxsaGFBd0V1S2wwNmVCRTNNUlZRR0FjTjJrNHh2cVAwQmI1a2k3UEdDd3JpS0xEUjU1MGpRYWFuNHZwbzRQUDk4ejctZ3pnaW1uOHNUSWVYNUFleTZ5?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5172,17 +5168,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.339,
-  "events": 2487,
+  "events": 2540,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 59,
-    "excess_move": -0.176,
-    "se": 0.106,
-    "n_toned": 45,
-    "hit_rate": 0.444,
+    "n": 60,
+    "excess_move": -0.186,
+    "se": 0.104,
+    "n_toned": 46,
+    "hit_rate": 0.457,
     "prior": 1.5,
-    "t": -1.66,
+    "t": -1.79,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5200,13 +5196,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 73,
-    "excess_move": 0.162,
-    "se": 0.148,
-    "n_toned": 36,
-    "hit_rate": 0.583,
+    "n": 75,
+    "excess_move": 0.161,
+    "se": 0.144,
+    "n_toned": 38,
+    "hit_rate": 0.605,
     "prior": 1.5,
-    "t": 1.09,
+    "t": 1.12,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5236,13 +5232,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 91,
-    "excess_move": -0.168,
-    "se": 0.124,
+    "n": 96,
+    "excess_move": -0.161,
+    "se": 0.121,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -1.35,
+    "t": -1.33,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5272,19 +5268,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 88,
-    "excess_move": -0.113,
-    "se": 0.102,
+    "n": 91,
+    "excess_move": -0.145,
+    "se": 0.1,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.11,
+    "t": -1.45,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 1620,
+    "n": 1650,
     "excess_move": -0.039,
     "se": 0.032,
     "n_toned": 80,
@@ -5295,22 +5291,10 @@
     "measured": null,
     "weight": 0.5
    },
-   "product": {
-    "n": 303,
-    "excess_move": -0.112,
-    "se": 0.062,
-    "n_toned": 17,
-    "hit_rate": 0.471,
-    "prior": 0.4,
-    "t": -1.81,
-    "significant": false,
-    "measured": null,
-    "weight": 0.4
-   },
    "award": {
-    "n": 147,
+    "n": 151,
     "excess_move": -0.009,
-    "se": 0.098,
+    "se": 0.096,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 0.2,
@@ -5320,16 +5304,28 @@
     "weight": 0.2
    },
    "csr": {
-    "n": 54,
-    "excess_move": -0.254,
-    "se": 0.133,
+    "n": 55,
+    "excess_move": -0.251,
+    "se": 0.131,
     "n_toned": 3,
     "hit_rate": 0.0,
     "prior": 0.2,
-    "t": -1.91,
+    "t": -1.92,
     "significant": false,
     "measured": null,
     "weight": 0.2
+   },
+   "product": {
+    "n": 310,
+    "excess_move": -0.125,
+    "se": 0.061,
+    "n_toned": 17,
+    "hit_rate": 0.471,
+    "prior": 0.4,
+    "t": -2.05,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.02
    }
   }
  },
@@ -5410,7 +5406,7 @@
    "week": 7,
    "p10": 88.68112462926851,
    "p25": 93.872043270014,
-   "p50": 100.07109222723926,
+   "p50": 100.07109222723928,
    "p75": 106.72417765592226,
    "p90": 112.81434168706194,
    "fair_value": 121.94314124815641
@@ -5462,11 +5458,11 @@
   },
   {
    "week": 13,
-   "p10": 87.20159507210826,
+   "p10": 87.20159507210828,
    "p25": 94.3479163703522,
-   "p50": 103.1024543053251,
+   "p50": 103.10245430532511,
    "p75": 112.1873807066442,
-   "p90": 120.3715507769702,
+   "p90": 120.37155077697021,
    "fair_value": 124.06204505721304
   },
   {
@@ -5555,7 +5551,7 @@
    "p10": 86.54587740957915,
    "p25": 96.1813923231365,
    "p50": 106.94772467895035,
-   "p75": 119.05256066034363,
+   "p75": 119.05256066034364,
    "p90": 131.21628377961935,
    "fair_value": 124.20381676218248
   },
@@ -5565,7 +5561,7 @@
    "p25": 96.38980054965947,
    "p50": 107.43466808123392,
    "p75": 119.81776401223851,
-   "p90": 132.3556285362532,
+   "p90": 132.35562853625322,
    "fair_value": 124.56093745728711
   },
   {
@@ -5591,7 +5587,7 @@
   "rows": 2324,
   "first": "2016-12-07",
   "last": "2026-12-07",
-  "traded_today": true,
+  "traded_today": false,
   "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-07",

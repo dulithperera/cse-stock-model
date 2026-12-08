@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 06:17 (Colombo)",
+ "generated": "2026-12-08 08:34 (Colombo)",
  "symbol": "SDB.N0000",
  "name": "SANASA Development Bank PLC",
  "sector": "banks",
@@ -4657,7 +4657,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-02",
@@ -4824,7 +4825,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0,
    "also_in": []
   },
@@ -4860,7 +4861,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0,
    "also_in": []
   },
@@ -4959,7 +4960,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0,
    "also_in": []
   },
@@ -5018,7 +5019,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0,
    "also_in": [
     "Daily Mirror - Sri Lanka"
@@ -5032,7 +5033,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.4,
+   "weight": 0.02,
    "tone": 0.0,
    "also_in": []
   },
@@ -5115,17 +5116,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.339,
-  "events": 2487,
+  "events": 2540,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 59,
-    "excess_move": -0.176,
-    "se": 0.106,
-    "n_toned": 45,
-    "hit_rate": 0.444,
+    "n": 60,
+    "excess_move": -0.186,
+    "se": 0.104,
+    "n_toned": 46,
+    "hit_rate": 0.457,
     "prior": 1.5,
-    "t": -1.66,
+    "t": -1.79,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5143,13 +5144,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 73,
-    "excess_move": 0.162,
-    "se": 0.148,
-    "n_toned": 36,
-    "hit_rate": 0.583,
+    "n": 75,
+    "excess_move": 0.161,
+    "se": 0.144,
+    "n_toned": 38,
+    "hit_rate": 0.605,
     "prior": 1.5,
-    "t": 1.09,
+    "t": 1.12,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5179,13 +5180,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 91,
-    "excess_move": -0.168,
-    "se": 0.124,
+    "n": 96,
+    "excess_move": -0.161,
+    "se": 0.121,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -1.35,
+    "t": -1.33,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5215,19 +5216,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 88,
-    "excess_move": -0.113,
-    "se": 0.102,
+    "n": 91,
+    "excess_move": -0.145,
+    "se": 0.1,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.11,
+    "t": -1.45,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 1620,
+    "n": 1650,
     "excess_move": -0.039,
     "se": 0.032,
     "n_toned": 80,
@@ -5238,22 +5239,10 @@
     "measured": null,
     "weight": 0.5
    },
-   "product": {
-    "n": 303,
-    "excess_move": -0.112,
-    "se": 0.062,
-    "n_toned": 17,
-    "hit_rate": 0.471,
-    "prior": 0.4,
-    "t": -1.81,
-    "significant": false,
-    "measured": null,
-    "weight": 0.4
-   },
    "award": {
-    "n": 147,
+    "n": 151,
     "excess_move": -0.009,
-    "se": 0.098,
+    "se": 0.096,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 0.2,
@@ -5263,16 +5252,28 @@
     "weight": 0.2
    },
    "csr": {
-    "n": 54,
-    "excess_move": -0.254,
-    "se": 0.133,
+    "n": 55,
+    "excess_move": -0.251,
+    "se": 0.131,
     "n_toned": 3,
     "hit_rate": 0.0,
     "prior": 0.2,
-    "t": -1.91,
+    "t": -1.92,
     "significant": false,
     "measured": null,
     "weight": 0.2
+   },
+   "product": {
+    "n": 310,
+    "excess_move": -0.125,
+    "se": 0.061,
+    "n_toned": 17,
+    "hit_rate": 0.471,
+    "prior": 0.4,
+    "t": -2.05,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.02
    }
   }
  },
@@ -5327,7 +5328,7 @@
    "p10": 35.42632978704338,
    "p25": 38.00349413431917,
    "p50": 41.052714341239735,
-   "p75": 44.40073842475744,
+   "p75": 44.40073842475745,
    "p90": 47.588640192820755,
    "fair_value": 41.16672787325367
   },
@@ -5409,7 +5410,7 @@
    "p25": 35.76537926166017,
    "p50": 41.327318022446846,
    "p75": 47.424673503665545,
-   "p90": 53.12375914840532,
+   "p90": 53.123759148405334,
    "fair_value": 41.31877068253061
   },
   {
@@ -5441,7 +5442,7 @@
   },
   {
    "week": 17,
-   "p10": 30.53420285290607,
+   "p10": 30.534202852906063,
    "p25": 35.330527542101585,
    "p50": 41.40465399639181,
    "p75": 48.29305032040213,
@@ -5451,7 +5452,7 @@
   {
    "week": 18,
    "p10": 30.33758559062184,
-   "p25": 35.237179439066246,
+   "p25": 35.23717943906625,
    "p50": 41.38476521306059,
    "p75": 48.446839706727786,
    "p90": 55.71744173033634,
@@ -5507,13 +5508,13 @@
    "p10": 29.23393962156982,
    "p25": 34.62748972154383,
    "p50": 41.386581800439544,
-   "p75": 49.589819461101875,
+   "p75": 49.58981946110188,
    "p90": 58.33125459384275,
    "fair_value": 41.50536358472056
   },
   {
    "week": 25,
-   "p10": 29.014924845441406,
+   "p10": 29.01492484544141,
    "p25": 34.48909245979297,
    "p50": 41.547253835092064,
    "p75": 49.924439051592884,
@@ -5534,7 +5535,7 @@
   "rows": 2360,
   "first": "2016-12-07",
   "last": "2026-12-07",
-  "traded_today": true,
+  "traded_today": false,
   "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-07",
