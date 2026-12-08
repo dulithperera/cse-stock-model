@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 13:46 (Colombo)",
+ "generated": "2026-12-08 14:12 (Colombo)",
  "symbol": "LLUB.N0000",
  "name": "Chevron Lubricants Lanka PLC",
  "sector": "Lubricants",
@@ -4873,7 +4873,7 @@
     "used": true
    },
    "RICH.N0000": {
-    "implied": 0.0817,
+    "implied": 0.0815,
     "used": false
    },
    "SUN.N0000": {
@@ -4885,11 +4885,11 @@
     "used": true
    },
    "SINS.N0000": {
-    "implied": 0.1434,
+    "implied": 0.1433,
     "used": true
    },
    "RAL.N0000": {
-    "implied": 0.0889,
+    "implied": 0.0895,
     "used": false
    }
   },
@@ -4926,6 +4926,18 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-01-06",
+   "title": "Ching San Lim joins Chevron Lubricants Lanka Board",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUlZ2SjhaVllYUUd1QkhYbzkwWkV6WFpwRlE5c25OdURlb0Q5X0xuLTRpMWFXRlE5SUhnMGtuUDd4azFZQnkxYnY3SENtNjFacDVKOEhKdl9XQzJtclhidGtNbHl0NDVqX3F0SGkxUENwQXBfck01dE5uY2VSUHR0WG5EV3RRVVh2QXFHS3hqaWo?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
    "tone": 0.0
   },
   {
@@ -4933,6 +4945,18 @@
    "title": "New Chairman, MD/CEO at Chevron Lubricants Lanka",
    "source": "Daily FT",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVFlSVi16U0lEcTJjLWEyXzV6N1RUNzEyeWJUOThaSWRqYkRlRmNjVi1yV0tSbndZYy1lc1JiWUxudVhCVmJ0N1VkM0ZRZFdCYXU0bkVhT2Eyb0liU2tGaWsySEJrSzNJT01kWlhJbUVYSFJVLUM4WkJQeklXbWpIbnFKZGd6ZTRRS1dOXw?oc=5",
+   "tags": [
+    "management"
+   ],
+   "weight": 0.8,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2020-09-22",
+   "title": "Chevron Lubricants Lanka appoints new MD and CEO",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kcmpaUGRpQXlvWjZSbjFUVXFQcjkyb0dNWXNTZ2wybFZuS0czQks4eU54MXBlZUE4WGZiNk5WamY4YjNUNmRaTzd2ZHBJN1ZaRW84dGh4ZDlsWVl3RXBrVDFGdFFMWFNWQjVNd0pfLTMwRXJJeGc?oc=5",
    "tags": [
     "management"
    ],
@@ -4948,7 +4972,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -4957,65 +4982,65 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.348,
-  "events": 3886,
+  "events": 4234,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
-    "n": 21,
-    "excess_move": -0.214,
-    "se": 0.206,
+    "n": 23,
+    "excess_move": 0.008,
+    "se": 0.254,
     "n_toned": 11,
     "hit_rate": 0.545,
     "prior": 1.5,
-    "t": -1.04,
+    "t": 0.03,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 98,
-    "excess_move": 0.088,
-    "se": 0.119,
-    "n_toned": 48,
-    "hit_rate": 0.583,
+    "n": 127,
+    "excess_move": 0.109,
+    "se": 0.124,
+    "n_toned": 67,
+    "hit_rate": 0.642,
     "prior": 1.5,
-    "t": 0.74,
+    "t": 0.88,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 4,
-    "excess_move": -0.437,
-    "se": 0.627,
+    "n": 5,
+    "excess_move": -0.462,
+    "se": 0.486,
     "n_toned": 0,
     "hit_rate": null,
     "prior": 1.2,
-    "t": -0.7,
+    "t": -0.95,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 22,
-    "excess_move": -0.117,
-    "se": 0.185,
+    "n": 23,
+    "excess_move": -0.115,
+    "se": 0.177,
     "n_toned": 5,
     "hit_rate": 0.4,
     "prior": 1.0,
-    "t": -0.63,
+    "t": -0.65,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 137,
-    "excess_move": 0.027,
-    "se": 0.114,
+    "n": 158,
+    "excess_move": 0.02,
+    "se": 0.111,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 1.0,
-    "t": 0.24,
+    "t": 0.18,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5034,87 +5059,87 @@
    },
    "index": {
     "n": 6,
-    "excess_move": -0.462,
+    "excess_move": -0.463,
     "se": 0.271,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.7,
+    "t": -1.71,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 121,
-    "excess_move": -0.013,
-    "se": 0.113,
+    "n": 126,
+    "excess_move": -0.034,
+    "se": 0.109,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.12,
+    "t": -0.31,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 2758,
-    "excess_move": -0.038,
-    "se": 0.025,
-    "n_toned": 111,
-    "hit_rate": 0.523,
+    "n": 2970,
+    "excess_move": -0.046,
+    "se": 0.024,
+    "n_toned": 127,
+    "hit_rate": 0.512,
     "prior": 0.5,
-    "t": -1.52,
+    "t": -1.92,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "legal": {
-    "n": 72,
-    "excess_move": -0.212,
-    "se": 0.101,
+    "n": 73,
+    "excess_move": -0.222,
+    "se": 0.1,
     "n_toned": 57,
     "hit_rate": 0.561,
     "prior": 1.5,
-    "t": -2.1,
+    "t": -2.22,
     "significant": true,
     "measured": 0.0,
     "weight": 0.26
    },
    "award": {
-    "n": 196,
-    "excess_move": -0.037,
-    "se": 0.083,
-    "n_toned": 1,
+    "n": 230,
+    "excess_move": -0.1,
+    "se": 0.074,
+    "n_toned": 2,
     "hit_rate": 1.0,
     "prior": 0.2,
-    "t": -0.45,
+    "t": -1.35,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
-    "n": 76,
-    "excess_move": -0.103,
-    "se": 0.139,
+    "n": 83,
+    "excess_move": -0.108,
+    "se": 0.131,
     "n_toned": 3,
     "hit_rate": 0.333,
     "prior": 0.2,
-    "t": -0.74,
+    "t": -0.82,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 369,
-    "excess_move": -0.14,
-    "se": 0.057,
+    "n": 404,
+    "excess_move": -0.151,
+    "se": 0.053,
     "n_toned": 19,
-    "hit_rate": 0.368,
+    "hit_rate": 0.421,
     "prior": 0.4,
-    "t": -2.46,
+    "t": -2.85,
     "significant": true,
     "measured": 0.0,
-    "weight": 0.02
+    "weight": 0.01
    }
   }
  },
@@ -5130,7 +5155,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.0,
+  "usd_lkr": 333.02,
   "usd_lkr_date": "2026-12-08",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -5141,9 +5166,9 @@
    "week": 1,
    "p10": 200.35586359684984,
    "p25": 202.89659712375678,
-   "p50": 205.78000057803123,
+   "p50": 205.78000057803126,
    "p75": 208.8240809151452,
-   "p90": 211.43566779290205,
+   "p90": 211.43566779290208,
    "fair_value": 216.71118616569842
   },
   {
@@ -5168,9 +5193,9 @@
    "week": 4,
    "p10": 200.69182858917023,
    "p25": 205.79115008275696,
-   "p50": 211.54517503398745,
+   "p50": 211.54517503398748,
    "p75": 217.5549236917493,
-   "p90": 223.012197440326,
+   "p90": 223.01219744032602,
    "fair_value": 222.63567288982273
   },
   {
@@ -5256,7 +5281,7 @@
   },
   {
    "week": 14,
-   "p10": 182.54442032457985,
+   "p10": 182.54442032457987,
    "p25": 191.01638590488855,
    "p50": 201.39039491946778,
    "p75": 211.89957118662355,
@@ -5294,7 +5319,7 @@
    "week": 18,
    "p10": 186.8831532748352,
    "p25": 197.1525864832172,
-   "p50": 208.81262682076428,
+   "p50": 208.8126268207643,
    "p75": 220.90505568417046,
    "p90": 232.22209592246787,
    "fair_value": 218.19326341146487
@@ -5339,14 +5364,14 @@
    "week": 23,
    "p10": 193.29653785636236,
    "p25": 205.5475011465573,
-   "p50": 218.88127721048156,
+   "p50": 218.88127721048158,
    "p75": 233.07665123401924,
    "p90": 246.66515526359717,
    "fair_value": 228.22525974077374
   },
   {
    "week": 24,
-   "p10": 195.20282367819993,
+   "p10": 195.20282367819996,
    "p25": 207.37690282970456,
    "p50": 221.0191602170528,
    "p75": 235.7710708328924,
@@ -5356,7 +5381,7 @@
   {
    "week": 25,
    "p10": 196.3342670612679,
-   "p25": 208.84105685366595,
+   "p25": 208.84105685366598,
    "p50": 223.20716992058794,
    "p75": 238.34774277996337,
    "p90": 252.56191404058094,
@@ -5377,7 +5402,7 @@
   "first": "2016-12-08",
   "last": "2026-12-08",
   "traded_today": true,
-  "backfilled_cse": 243,
+  "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-08",
    "rows": 2185,

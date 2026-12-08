@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 13:46 (Colombo)",
+ "generated": "2026-12-08 14:12 (Colombo)",
  "symbol": "UBC.N0000",
  "name": "Union Bank of Colombo PLC",
  "sector": "banks",
@@ -4640,7 +4640,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.02,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   },
@@ -4665,7 +4665,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-19",
@@ -4700,7 +4701,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-10-23",
@@ -4722,7 +4724,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.02,
+   "weight": 0.01,
    "tone": 1.0,
    "also_in": []
   },
@@ -4734,7 +4736,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.02,
+   "weight": 0.01,
    "tone": 1.0,
    "also_in": []
   },
@@ -4758,7 +4760,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.02,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": [
     "Newswire"
@@ -4798,7 +4800,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.02,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   },
@@ -4811,7 +4813,8 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-09",
@@ -4821,8 +4824,9 @@
    "tags": [
     "product"
    ],
-   "weight": 0.02,
-   "tone": 0.0
+   "weight": 0.01,
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-07",
@@ -4832,7 +4836,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.02,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   },
@@ -4844,7 +4848,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.02,
+   "weight": 0.01,
    "tone": 1.0,
    "also_in": []
   },
@@ -4883,7 +4887,8 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-07",
@@ -4941,7 +4946,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.02,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   },
@@ -4979,6 +4984,7 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": [
+    "Island.lk",
     "dailynews.lk"
    ]
   },
@@ -5038,7 +5044,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.02,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   },
@@ -5073,7 +5079,7 @@
    "tags": [
     "product"
    ],
-   "weight": 0.02,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   },
@@ -5086,7 +5092,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-09-15",
@@ -5118,65 +5125,65 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.348,
-  "events": 3886,
+  "events": 4234,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
-    "n": 21,
-    "excess_move": -0.214,
-    "se": 0.206,
+    "n": 23,
+    "excess_move": 0.008,
+    "se": 0.254,
     "n_toned": 11,
     "hit_rate": 0.545,
     "prior": 1.5,
-    "t": -1.04,
+    "t": 0.03,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 98,
-    "excess_move": 0.088,
-    "se": 0.119,
-    "n_toned": 48,
-    "hit_rate": 0.583,
+    "n": 127,
+    "excess_move": 0.109,
+    "se": 0.124,
+    "n_toned": 67,
+    "hit_rate": 0.642,
     "prior": 1.5,
-    "t": 0.74,
+    "t": 0.88,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 4,
-    "excess_move": -0.437,
-    "se": 0.627,
+    "n": 5,
+    "excess_move": -0.462,
+    "se": 0.486,
     "n_toned": 0,
     "hit_rate": null,
     "prior": 1.2,
-    "t": -0.7,
+    "t": -0.95,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 22,
-    "excess_move": -0.117,
-    "se": 0.185,
+    "n": 23,
+    "excess_move": -0.115,
+    "se": 0.177,
     "n_toned": 5,
     "hit_rate": 0.4,
     "prior": 1.0,
-    "t": -0.63,
+    "t": -0.65,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 137,
-    "excess_move": 0.027,
-    "se": 0.114,
+    "n": 158,
+    "excess_move": 0.02,
+    "se": 0.111,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 1.0,
-    "t": 0.24,
+    "t": 0.18,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5195,87 +5202,87 @@
    },
    "index": {
     "n": 6,
-    "excess_move": -0.462,
+    "excess_move": -0.463,
     "se": 0.271,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.7,
+    "t": -1.71,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 121,
-    "excess_move": -0.013,
-    "se": 0.113,
+    "n": 126,
+    "excess_move": -0.034,
+    "se": 0.109,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.12,
+    "t": -0.31,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 2758,
-    "excess_move": -0.038,
-    "se": 0.025,
-    "n_toned": 111,
-    "hit_rate": 0.523,
+    "n": 2970,
+    "excess_move": -0.046,
+    "se": 0.024,
+    "n_toned": 127,
+    "hit_rate": 0.512,
     "prior": 0.5,
-    "t": -1.52,
+    "t": -1.92,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "legal": {
-    "n": 72,
-    "excess_move": -0.212,
-    "se": 0.101,
+    "n": 73,
+    "excess_move": -0.222,
+    "se": 0.1,
     "n_toned": 57,
     "hit_rate": 0.561,
     "prior": 1.5,
-    "t": -2.1,
+    "t": -2.22,
     "significant": true,
     "measured": 0.0,
     "weight": 0.26
    },
    "award": {
-    "n": 196,
-    "excess_move": -0.037,
-    "se": 0.083,
-    "n_toned": 1,
+    "n": 230,
+    "excess_move": -0.1,
+    "se": 0.074,
+    "n_toned": 2,
     "hit_rate": 1.0,
     "prior": 0.2,
-    "t": -0.45,
+    "t": -1.35,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
-    "n": 76,
-    "excess_move": -0.103,
-    "se": 0.139,
+    "n": 83,
+    "excess_move": -0.108,
+    "se": 0.131,
     "n_toned": 3,
     "hit_rate": 0.333,
     "prior": 0.2,
-    "t": -0.74,
+    "t": -0.82,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 369,
-    "excess_move": -0.14,
-    "se": 0.057,
+    "n": 404,
+    "excess_move": -0.151,
+    "se": 0.053,
     "n_toned": 19,
-    "hit_rate": 0.368,
+    "hit_rate": 0.421,
     "prior": 0.4,
-    "t": -2.46,
+    "t": -2.85,
     "significant": true,
     "measured": 0.0,
-    "weight": 0.02
+    "weight": 0.01
    }
   }
  },
@@ -5291,7 +5298,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.0,
+  "usd_lkr": 333.02,
   "usd_lkr_date": "2026-12-08",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -5319,7 +5326,7 @@
   {
    "week": 3,
    "p10": 10.479778683919434,
-   "p25": 10.969272013510379,
+   "p25": 10.96927201351038,
    "p50": 11.530643360382665,
    "p75": 12.112446382816035,
    "p90": 12.64326138086966,
@@ -5337,7 +5344,7 @@
   {
    "week": 5,
    "p10": 10.235423631134916,
-   "p25": 10.818466879512986,
+   "p25": 10.818466879512988,
    "p50": 11.539728056281177,
    "p75": 12.301409667460916,
    "p90": 12.982294138240116,
@@ -5382,8 +5389,8 @@
   {
    "week": 10,
    "p10": 9.746007769388106,
-   "p25": 10.58193185899694,
-   "p50": 11.540350783044783,
+   "p25": 10.581931858996942,
+   "p50": 11.540350783044785,
    "p75": 12.585588408460147,
    "p90": 13.674931198036655,
    "fair_value": 11.609821216117338
@@ -5392,16 +5399,16 @@
    "week": 11,
    "p10": 9.627329280619898,
    "p25": 10.502740896390101,
-   "p50": 11.52032240280847,
+   "p50": 11.520322402808471,
    "p75": 12.596391352572788,
-   "p90": 13.71913316658291,
+   "p90": 13.719133166582912,
    "fair_value": 11.620878134684942
   },
   {
    "week": 12,
    "p10": 9.59447731106906,
    "p25": 10.474296473392945,
-   "p50": 11.551850375618715,
+   "p50": 11.551850375618717,
    "p75": 12.713095986422886,
    "p90": 13.850251860800578,
    "fair_value": 11.631945583599734
@@ -5417,7 +5424,7 @@
   },
   {
    "week": 14,
-   "p10": 9.531131638706663,
+   "p10": 9.531131638706665,
    "p25": 10.449663547455366,
    "p50": 11.632795046935446,
    "p75": 12.896967113352362,
@@ -5454,7 +5461,7 @@
   {
    "week": 18,
    "p10": 9.33360423368519,
-   "p25": 10.40320028772837,
+   "p25": 10.403200287728371,
    "p50": 11.688986165755711,
    "p75": 13.102729271142039,
    "p90": 14.49997815179138,

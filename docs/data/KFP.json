@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 13:46 (Colombo)",
+ "generated": "2026-12-08 14:12 (Colombo)",
  "symbol": "KFP.N0000",
  "name": "Keells Food Products PLC",
  "sector": "Processed meats",
@@ -4772,7 +4772,7 @@
     "used": true
    },
    "RICH.N0000": {
-    "implied": 0.0817,
+    "implied": 0.0815,
     "used": false
    },
    "SUN.N0000": {
@@ -4784,11 +4784,11 @@
     "used": true
    },
    "SINS.N0000": {
-    "implied": 0.1434,
+    "implied": 0.1433,
     "used": true
    },
    "RAL.N0000": {
-    "implied": 0.0889,
+    "implied": 0.0895,
     "used": false
    }
   },
@@ -4854,7 +4854,8 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-01-04",
@@ -4950,9 +4951,7 @@
    ],
    "weight": 1.0,
    "tone": 0.0,
-   "also_in": [
-    "The Sunday Times, Sri Lanka"
-   ]
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -4961,65 +4960,65 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.348,
-  "events": 3886,
+  "events": 4234,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
-    "n": 21,
-    "excess_move": -0.214,
-    "se": 0.206,
+    "n": 23,
+    "excess_move": 0.008,
+    "se": 0.254,
     "n_toned": 11,
     "hit_rate": 0.545,
     "prior": 1.5,
-    "t": -1.04,
+    "t": 0.03,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 98,
-    "excess_move": 0.088,
-    "se": 0.119,
-    "n_toned": 48,
-    "hit_rate": 0.583,
+    "n": 127,
+    "excess_move": 0.109,
+    "se": 0.124,
+    "n_toned": 67,
+    "hit_rate": 0.642,
     "prior": 1.5,
-    "t": 0.74,
+    "t": 0.88,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 4,
-    "excess_move": -0.437,
-    "se": 0.627,
+    "n": 5,
+    "excess_move": -0.462,
+    "se": 0.486,
     "n_toned": 0,
     "hit_rate": null,
     "prior": 1.2,
-    "t": -0.7,
+    "t": -0.95,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 22,
-    "excess_move": -0.117,
-    "se": 0.185,
+    "n": 23,
+    "excess_move": -0.115,
+    "se": 0.177,
     "n_toned": 5,
     "hit_rate": 0.4,
     "prior": 1.0,
-    "t": -0.63,
+    "t": -0.65,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 137,
-    "excess_move": 0.027,
-    "se": 0.114,
+    "n": 158,
+    "excess_move": 0.02,
+    "se": 0.111,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 1.0,
-    "t": 0.24,
+    "t": 0.18,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5038,87 +5037,87 @@
    },
    "index": {
     "n": 6,
-    "excess_move": -0.462,
+    "excess_move": -0.463,
     "se": 0.271,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.7,
+    "t": -1.71,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 121,
-    "excess_move": -0.013,
-    "se": 0.113,
+    "n": 126,
+    "excess_move": -0.034,
+    "se": 0.109,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.12,
+    "t": -0.31,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 2758,
-    "excess_move": -0.038,
-    "se": 0.025,
-    "n_toned": 111,
-    "hit_rate": 0.523,
+    "n": 2970,
+    "excess_move": -0.046,
+    "se": 0.024,
+    "n_toned": 127,
+    "hit_rate": 0.512,
     "prior": 0.5,
-    "t": -1.52,
+    "t": -1.92,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "legal": {
-    "n": 72,
-    "excess_move": -0.212,
-    "se": 0.101,
+    "n": 73,
+    "excess_move": -0.222,
+    "se": 0.1,
     "n_toned": 57,
     "hit_rate": 0.561,
     "prior": 1.5,
-    "t": -2.1,
+    "t": -2.22,
     "significant": true,
     "measured": 0.0,
     "weight": 0.26
    },
    "award": {
-    "n": 196,
-    "excess_move": -0.037,
-    "se": 0.083,
-    "n_toned": 1,
+    "n": 230,
+    "excess_move": -0.1,
+    "se": 0.074,
+    "n_toned": 2,
     "hit_rate": 1.0,
     "prior": 0.2,
-    "t": -0.45,
+    "t": -1.35,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
-    "n": 76,
-    "excess_move": -0.103,
-    "se": 0.139,
+    "n": 83,
+    "excess_move": -0.108,
+    "se": 0.131,
     "n_toned": 3,
     "hit_rate": 0.333,
     "prior": 0.2,
-    "t": -0.74,
+    "t": -0.82,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 369,
-    "excess_move": -0.14,
-    "se": 0.057,
+    "n": 404,
+    "excess_move": -0.151,
+    "se": 0.053,
     "n_toned": 19,
-    "hit_rate": 0.368,
+    "hit_rate": 0.421,
     "prior": 0.4,
-    "t": -2.46,
+    "t": -2.85,
     "significant": true,
     "measured": 0.0,
-    "weight": 0.02
+    "weight": 0.01
    }
   }
  },
@@ -5134,7 +5133,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.0,
+  "usd_lkr": 333.02,
   "usd_lkr_date": "2026-12-08",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -5144,7 +5143,7 @@
   {
    "week": 1,
    "p10": 152.04411282475553,
-   "p25": 155.8310171891591,
+   "p25": 155.83101718915913,
    "p50": 160.18369455640817,
    "p75": 164.84237136258412,
    "p90": 168.89106086094114,
@@ -5191,7 +5190,7 @@
    "p10": 142.43005289986337,
    "p25": 150.79329702487732,
    "p50": 161.62650216609495,
-   "p75": 172.69398132264544,
+   "p75": 172.69398132264547,
    "p90": 182.9321885618849,
    "fair_value": 162.32608875364764
   },
@@ -5199,7 +5198,7 @@
    "week": 7,
    "p10": 140.62598157483504,
    "p25": 150.00235337518131,
-   "p50": 161.19561203191236,
+   "p50": 161.1956120319124,
    "p75": 173.35306949353202,
    "p90": 184.5211519116197,
    "fair_value": 162.7170779896809
@@ -5226,7 +5225,7 @@
    "week": 10,
    "p10": 136.9305579804353,
    "p25": 148.21855598726972,
-   "p50": 161.11983153883338,
+   "p50": 161.1198315388334,
    "p75": 175.14424378473893,
    "p90": 189.71416964762165,
    "fair_value": 160.74753067161842
@@ -5237,7 +5236,7 @@
    "p25": 148.02967509637506,
    "p50": 161.81150048530475,
    "p75": 176.33605514543044,
-   "p90": 191.44122275885715,
+   "p90": 191.44122275885718,
    "fair_value": 161.13471768939291
   },
   {
@@ -5246,7 +5245,7 @@
    "p25": 147.62048041683522,
    "p50": 162.21220363472034,
    "p75": 177.88042706807903,
-   "p90": 193.17175112194192,
+   "p90": 193.17175112194195,
    "fair_value": 161.52283731114653
   },
   {
@@ -5261,7 +5260,7 @@
   {
    "week": 14,
    "p10": 134.93129211351177,
-   "p25": 147.4269116596163,
+   "p25": 147.42691165961634,
    "p50": 163.4621332650256,
    "p75": 180.52850284507085,
    "p90": 196.70746697359647,
@@ -5332,7 +5331,7 @@
   },
   {
    "week": 22,
-   "p10": 131.59428816034534,
+   "p10": 131.59428816034537,
    "p25": 147.76687060946472,
    "p50": 166.64595537805621,
    "p75": 187.25478535708206,
@@ -5381,7 +5380,7 @@
   "first": "2016-12-08",
   "last": "2026-12-07",
   "traded_today": false,
-  "backfilled_cse": 233,
+  "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-08",
    "rows": 1768,
