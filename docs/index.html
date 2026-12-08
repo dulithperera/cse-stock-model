@@ -407,6 +407,16 @@ const PEER_COLS = {
     ['debt_equity', 'Debt/equity', r => r.peer.debt_equity != null ? r.peer.debt_equity.toFixed(2) + '×' : '–'],
   ],
 };
+const GROWTH_COLS = [
+  ['rev_growth_q', 'Revenue Jul-Sep y/y', r => r.peer.rev_growth_q != null ? `<span class="${r.peer.rev_growth_q >= 0 ? 'pos' : 'neg'}">${r.peer.rev_growth_q >= 0 ? '+' : ''}${pctf(r.peer.rev_growth_q, 0)}</span>` : '–'],
+  ['ebitda_margin', 'EBITDA margin', r => pctCell(r.peer.ebitda_margin, 0)],
+  ['ev_ebitda', 'EV/EBITDA', r => r.peer.ev_ebitda != null ? r.peer.ev_ebitda.toFixed(1) + '×' : '–'],
+  ['net_debt_ebitda', 'Net debt/EBITDA', r => r.peer.net_debt_ebitda != null ? `<span class="${r.peer.net_debt_ebitda > 3.5 ? 'warn' : ''}">${r.peer.net_debt_ebitda.toFixed(1)}×</span>` : '<span class="meta">net cash</span>'],
+  ['interest_cover', 'Int. cover', r => r.peer.interest_cover != null ? `<span class="${r.peer.interest_cover < 2 ? 'warn' : ''}">${r.peer.interest_cover >= 100 ? '100+' : r.peer.interest_cover.toFixed(1)}×</span>` : '–'],
+  ['fx', 'FX exposure', r => `<span class="meta">${esc(r.peer.fx || '–')}</span>`],
+];
+PEER_COLS.Consumer = GROWTH_COLS;
+PEER_COLS.Manufacturing = GROWTH_COLS;
 function renderPeers() {
   const groups = [...new Set(IDX.stocks.map(s => s.sector_group || 'Banks'))];
   if (!peerGroup || !groups.includes(peerGroup)) peerGroup = (D && D.sector_group) || groups[0];
