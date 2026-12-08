@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 14:12 (Colombo)",
+ "generated": "2026-12-09 04:07 (Colombo)",
  "symbol": "HPFL.N0000",
  "name": "Lotus Hydro Power PLC",
  "sector": "Power - mini-hydro",
@@ -4245,7 +4245,7 @@
   "roe": -0.018,
   "payout_cash": 0.0,
   "long_run_growth": 0.02,
-  "cost_of_equity": 0.1236,
+  "cost_of_equity": 0.1242,
   "coe_fallback": 0.15,
   "coe_premium": 0.02,
   "roe_incremental": 0.16,
@@ -4639,15 +4639,15 @@
  "sector_coe": {
   "members": {
    "VLL.N0000": {
-    "implied": 0.1049,
+    "implied": 0.1055,
     "used": true
    },
    "VPEL.N0000": {
-    "implied": 0.0901,
+    "implied": 0.0889,
     "used": true
    },
    "PAP.N0000": {
-    "implied": 0.1036,
+    "implied": 0.1042,
     "used": true
    },
    "LPL.N0000": {
@@ -4655,7 +4655,7 @@
     "used": false
    }
   },
-  "median": 0.1036,
+  "median": 0.1042,
   "n": 3
  },
  "sector_pb_fit": null,
@@ -4701,7 +4701,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.348,
-  "events": 4234,
+  "events": 4256,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -4717,13 +4717,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 127,
-    "excess_move": 0.109,
-    "se": 0.124,
-    "n_toned": 67,
-    "hit_rate": 0.642,
+    "n": 130,
+    "excess_move": 0.111,
+    "se": 0.122,
+    "n_toned": 69,
+    "hit_rate": 0.638,
     "prior": 1.5,
-    "t": 0.88,
+    "t": 0.91,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4753,13 +4753,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 158,
-    "excess_move": 0.02,
-    "se": 0.111,
+    "n": 161,
+    "excess_move": 0.028,
+    "se": 0.109,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 1.0,
-    "t": 0.18,
+    "t": 0.26,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4789,25 +4789,25 @@
     "weight": 0.8
    },
    "management": {
-    "n": 126,
-    "excess_move": -0.034,
+    "n": 128,
+    "excess_move": -0.029,
     "se": 0.109,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.31,
+    "t": -0.27,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 2970,
-    "excess_move": -0.046,
+    "n": 2983,
+    "excess_move": -0.045,
     "se": 0.024,
-    "n_toned": 127,
+    "n_toned": 129,
     "hit_rate": 0.512,
     "prior": 0.5,
-    "t": -1.92,
+    "t": -1.88,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -4849,11 +4849,11 @@
     "weight": 0.2
    },
    "product": {
-    "n": 404,
+    "n": 405,
     "excess_move": -0.151,
     "se": 0.053,
-    "n_toned": 19,
-    "hit_rate": 0.421,
+    "n_toned": 20,
+    "hit_rate": 0.4,
     "prior": 0.4,
     "t": -2.85,
     "significant": true,
@@ -4874,7 +4874,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.02,
+  "usd_lkr": 333.01,
   "usd_lkr_date": "2026-12-08",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -4895,7 +4895,7 @@
    "p10": 10.53740452837226,
    "p25": 10.975614656109745,
    "p50": 11.499462319070055,
-   "p75": 12.000548510046807,
+   "p75": 12.000548510046805,
    "p90": 12.477437264269938,
    "fair_value": 11.492048211975275
   },
@@ -5018,7 +5018,7 @@
   },
   {
    "week": 16,
-   "p10": 9.156092187957285,
+   "p10": 9.156092187957283,
    "p25": 10.137308239683662,
    "p50": 11.454665639560517,
    "p75": 12.886654462769506,
@@ -5039,7 +5039,7 @@
    "p10": 8.98205272536185,
    "p25": 10.089724911000687,
    "p50": 11.43210849017613,
-   "p75": 12.920363351454911,
+   "p75": 12.92036335145491,
    "p90": 14.402663351534166,
    "fair_value": 11.428575876747534
   },

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 14:12 (Colombo)",
+ "generated": "2026-12-09 04:07 (Colombo)",
  "symbol": "ABL.N0000",
  "name": "Amana Bank PLC",
  "sector": "banks",
@@ -4672,8 +4672,7 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-17",
@@ -4745,9 +4744,7 @@
    ],
    "weight": 1.0,
    "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-09-28",
@@ -4760,8 +4757,7 @@
    "weight": 0.2,
    "tone": 0.0,
    "also_in": [
-    "Daily FT",
-    "dailynews.lk"
+    "Daily FT"
    ]
   },
   {
@@ -4800,8 +4796,7 @@
    "weight": 0.2,
    "tone": 0.0,
    "also_in": [
-    "Daily FT",
-    "Daily Mirror - Sri Lanka"
+    "Daily FT"
    ]
   },
   {
@@ -4814,9 +4809,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-08-20",
@@ -4901,8 +4894,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-06-26",
@@ -4957,14 +4949,16 @@
   {
    "date": "2026-05-18",
    "title": "Amana Bank records best-ever PBT & PAT for Q1",
-   "source": "dailynews.lk",
+   "source": "Ceylon Daily News",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSEtCcXY1RE85R0FDdHVZNDR1YUNnQXM2bVRiYmphcFFWQmxGNDFuS0ZSTklZZUFkSjRHbU5hcFNUamtkb04zYm1SZFp5ZzluQmlKb05tTWN1VnlkTUVUd1c2TGZGbGk0QXo2M2VtWXVGMXE1bXNhRUU4NFBDbHZ3cGpqbnlNYVZ1QmtoSThCTjBLclJfZHVn?oc=5",
    "tags": [
     "results"
    ],
    "weight": 1.5,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-02-09",
@@ -5061,6 +5055,7 @@
    "weight": 0.2,
    "tone": 0.0,
    "also_in": [
+    "Daily Mirror - Sri Lanka",
     "dailynews.lk"
    ]
   },
@@ -5143,7 +5138,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.348,
-  "events": 4234,
+  "events": 4256,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -5159,13 +5154,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 127,
-    "excess_move": 0.109,
-    "se": 0.124,
-    "n_toned": 67,
-    "hit_rate": 0.642,
+    "n": 130,
+    "excess_move": 0.111,
+    "se": 0.122,
+    "n_toned": 69,
+    "hit_rate": 0.638,
     "prior": 1.5,
-    "t": 0.88,
+    "t": 0.91,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5195,13 +5190,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 158,
-    "excess_move": 0.02,
-    "se": 0.111,
+    "n": 161,
+    "excess_move": 0.028,
+    "se": 0.109,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 1.0,
-    "t": 0.18,
+    "t": 0.26,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5231,25 +5226,25 @@
     "weight": 0.8
    },
    "management": {
-    "n": 126,
-    "excess_move": -0.034,
+    "n": 128,
+    "excess_move": -0.029,
     "se": 0.109,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.31,
+    "t": -0.27,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 2970,
-    "excess_move": -0.046,
+    "n": 2983,
+    "excess_move": -0.045,
     "se": 0.024,
-    "n_toned": 127,
+    "n_toned": 129,
     "hit_rate": 0.512,
     "prior": 0.5,
-    "t": -1.92,
+    "t": -1.88,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -5291,11 +5286,11 @@
     "weight": 0.2
    },
    "product": {
-    "n": 404,
+    "n": 405,
     "excess_move": -0.151,
     "se": 0.053,
-    "n_toned": 19,
-    "hit_rate": 0.421,
+    "n_toned": 20,
+    "hit_rate": 0.4,
     "prior": 0.4,
     "t": -2.85,
     "significant": true,
@@ -5316,7 +5311,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.02,
+  "usd_lkr": 333.01,
   "usd_lkr_date": "2026-12-08",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -5325,7 +5320,7 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 22.003189104822845,
+   "p10": 22.00318910482284,
    "p25": 22.48185566590342,
    "p50": 23.030242050955092,
    "p75": 23.615118336011832,
@@ -5400,7 +5395,7 @@
    "p10": 20.424169668713304,
    "p25": 21.832807044226072,
    "p50": 23.455498404645535,
-   "p75": 25.131724255965143,
+   "p75": 25.13172425596514,
    "p90": 26.864480679154145,
    "fair_value": 25.343942171642
   },
@@ -5488,7 +5483,7 @@
   {
    "week": 19,
    "p10": 19.841031093962254,
-   "p25": 21.787202063797885,
+   "p25": 21.78720206379788,
    "p50": 24.091024724607315,
    "p75": 26.557349656380417,
    "p90": 28.9840852488063,
@@ -5497,7 +5492,7 @@
   {
    "week": 20,
    "p10": 19.795538568776635,
-   "p25": 21.799653541343254,
+   "p25": 21.79965354134325,
    "p50": 24.105855709627313,
    "p75": 26.709650827296443,
    "p90": 29.237979025731864,
@@ -5505,7 +5500,7 @@
   },
   {
    "week": 21,
-   "p10": 19.81792922461652,
+   "p10": 19.817929224616517,
    "p25": 21.831547283243943,
    "p50": 24.1960834067333,
    "p75": 26.83331451332291,

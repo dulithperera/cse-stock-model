@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 14:12 (Colombo)",
+ "generated": "2026-12-09 04:07 (Colombo)",
  "symbol": "HPWR.N0000",
  "name": "Resus Energy PLC",
  "sector": "Power - mini-hydro, solar",
@@ -4233,7 +4233,7 @@
   "roe": 0.028,
   "payout_cash": 0.0,
   "long_run_growth": 0.03,
-  "cost_of_equity": 0.1136,
+  "cost_of_equity": 0.1142,
   "coe_fallback": 0.15,
   "coe_premium": 0.01,
   "roe_incremental": 0.16,
@@ -4624,15 +4624,15 @@
  "sector_coe": {
   "members": {
    "VLL.N0000": {
-    "implied": 0.1049,
+    "implied": 0.1055,
     "used": true
    },
    "VPEL.N0000": {
-    "implied": 0.0901,
+    "implied": 0.0889,
     "used": true
    },
    "PAP.N0000": {
-    "implied": 0.1036,
+    "implied": 0.1042,
     "used": true
    },
    "LPL.N0000": {
@@ -4640,7 +4640,7 @@
     "used": false
    }
   },
-  "median": 0.1036,
+  "median": 0.1042,
   "n": 3
  },
  "sector_pb_fit": null,
@@ -4752,7 +4752,8 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-06-25",
@@ -4800,8 +4801,7 @@
     "capital_raise"
    ],
    "weight": 1.0,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2022-05-31",
@@ -4874,7 +4874,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.348,
-  "events": 4234,
+  "events": 4256,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -4890,13 +4890,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 127,
-    "excess_move": 0.109,
-    "se": 0.124,
-    "n_toned": 67,
-    "hit_rate": 0.642,
+    "n": 130,
+    "excess_move": 0.111,
+    "se": 0.122,
+    "n_toned": 69,
+    "hit_rate": 0.638,
     "prior": 1.5,
-    "t": 0.88,
+    "t": 0.91,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4926,13 +4926,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 158,
-    "excess_move": 0.02,
-    "se": 0.111,
+    "n": 161,
+    "excess_move": 0.028,
+    "se": 0.109,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 1.0,
-    "t": 0.18,
+    "t": 0.26,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4962,25 +4962,25 @@
     "weight": 0.8
    },
    "management": {
-    "n": 126,
-    "excess_move": -0.034,
+    "n": 128,
+    "excess_move": -0.029,
     "se": 0.109,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.31,
+    "t": -0.27,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 2970,
-    "excess_move": -0.046,
+    "n": 2983,
+    "excess_move": -0.045,
     "se": 0.024,
-    "n_toned": 127,
+    "n_toned": 129,
     "hit_rate": 0.512,
     "prior": 0.5,
-    "t": -1.92,
+    "t": -1.88,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -5022,11 +5022,11 @@
     "weight": 0.2
    },
    "product": {
-    "n": 404,
+    "n": 405,
     "excess_move": -0.151,
     "se": 0.053,
-    "n_toned": 19,
-    "hit_rate": 0.421,
+    "n_toned": 20,
+    "hit_rate": 0.4,
     "prior": 0.4,
     "t": -2.85,
     "significant": true,
@@ -5047,7 +5047,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.02,
+  "usd_lkr": 333.01,
   "usd_lkr_date": "2026-12-08",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -5095,7 +5095,7 @@
    "p10": 7.924069315532944,
    "p25": 8.45160743460717,
    "p50": 9.110641894978219,
-   "p75": 9.81395098457377,
+   "p75": 9.813950984573768,
    "p90": 10.448723051751454,
    "fair_value": 9.124820784120693
   },
@@ -5200,7 +5200,7 @@
   },
   {
    "week": 17,
-   "p10": 7.107106016626147,
+   "p10": 7.107106016626145,
    "p25": 8.0373394169932,
    "p50": 9.187526535969056,
    "p75": 10.460325304803472,
@@ -5273,7 +5273,7 @@
   {
    "week": 25,
    "p10": 6.823855391854694,
-   "p25": 7.894242528960041,
+   "p25": 7.89424252896004,
    "p50": 9.235939688697433,
    "p75": 10.782836896975049,
    "p90": 12.362034991217488,
@@ -5284,7 +5284,7 @@
    "p10": 6.800620084655736,
    "p25": 7.866501757473394,
    "p50": 9.23820620305714,
-   "p75": 10.86484833672512,
+   "p75": 10.864848336725117,
    "p90": 12.53771662565301,
    "fair_value": 9.228587022597994
   }

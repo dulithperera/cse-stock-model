@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08 14:12 (Colombo)",
+ "generated": "2026-12-09 04:07 (Colombo)",
  "symbol": "CARG.N0000",
  "name": "Cargills (Ceylon) PLC",
  "sector": "Supermarkets & food manufacturing",
  "sector_group": "Consumer",
  "as_of": "2026-12-08",
  "price": {
-  "last": 664.0,
+  "last": 640.25,
   "date": "2026-12-08"
  },
  "history": [
@@ -2088,7 +2088,7 @@
   },
   {
    "date": "2026-12-08",
-   "close": 664.0
+   "close": 640.25
   }
  ],
  "history_weekly": [
@@ -4182,7 +4182,7 @@
   },
   {
    "date": "2026-12-11",
-   "close": 664.0
+   "close": 640.25
   }
  ],
  "regimes": [
@@ -4236,9 +4236,9 @@
    "to": "2026-12-08",
    "days": 465,
    "start": 426.0,
-   "end": 664.0,
-   "ann_return": 0.2585,
-   "ann_vol": 0.2625,
+   "end": 640.25,
+   "ann_return": 0.235,
+   "ann_vol": 0.261,
    "max_drawdown": -0.2679
   }
  ],
@@ -4249,153 +4249,153 @@
   "roe": 0.2546,
   "payout_cash": 0.43,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.119,
+  "cost_of_equity": 0.1191,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "roe_incremental": 0.255,
   "dps_annual": 19.75
  },
  "valuation": {
-  "pe": 15.46,
+  "pe": 14.91,
   "pe_basis": "reported TTM EPS",
-  "pb": 3.93,
-  "fair_pb": 3.3,
-  "fair_value": 557.58,
-  "implied_coe": 0.1095,
+  "pb": 3.79,
+  "fair_pb": 3.294,
+  "fair_value": 556.64,
+  "implied_coe": 0.1114,
   "mode": "justified_pb",
   "pb_override": null,
   "neutral_reason": null,
   "reference_fair_value": null,
   "coe_basis": "sector-relative: Consumer median implied 11.9% + premium +0.0%",
-  "dividend_yield": 0.0297
+  "dividend_yield": 0.0308
  },
  "model": {
-  "sigma": 0.2316,
+  "sigma": 0.2008,
   "vol_method": "50% EWMA + 50% last 756 days",
   "half_life_months": 24,
-  "runup_share": 1.074,
+  "runup_share": 1.088,
   "event_study": {
-   "runup_share": 1.074,
+   "runup_share": 1.088,
    "events_used": 20,
    "detail": [
     {
      "xd": "2017-03-16",
      "yield": 0.0203,
-     "runup": -0.0815,
+     "runup": -0.0811,
      "xd_return": -0.0005
     },
     {
      "xd": "2017-09-20",
      "yield": 0.0099,
-     "runup": -0.0885,
+     "runup": -0.0881,
      "xd_return": 0.0413
     },
     {
      "xd": "2018-02-28",
      "yield": 0.0198,
-     "runup": 0.0387,
+     "runup": 0.0391,
      "xd_return": -0.0043
     },
     {
      "xd": "2018-11-15",
      "yield": 0.0095,
-     "runup": -0.0154,
+     "runup": -0.015,
      "xd_return": 0.0
     },
     {
      "xd": "2019-07-26",
      "yield": 0.0211,
-     "runup": -0.0195,
+     "runup": -0.0191,
      "xd_return": -0.0211
     },
     {
      "xd": "2019-12-02",
      "yield": 0.0097,
-     "runup": 0.0188,
+     "runup": 0.0192,
      "xd_return": -0.0086
     },
     {
      "xd": "2020-08-28",
      "yield": 0.0169,
-     "runup": 0.0077,
+     "runup": 0.0081,
      "xd_return": -0.0885
     },
     {
      "xd": "2020-12-15",
      "yield": 0.0094,
-     "runup": 0.0264,
+     "runup": 0.0268,
      "xd_return": -0.0247
     },
     {
      "xd": "2021-06-30",
      "yield": 0.0168,
-     "runup": 0.0314,
+     "runup": 0.0318,
      "xd_return": -0.0154
     },
     {
      "xd": "2021-11-30",
      "yield": 0.0092,
-     "runup": -0.0828,
+     "runup": -0.0824,
      "xd_return": -0.0288
     },
     {
      "xd": "2022-08-01",
      "yield": 0.0312,
-     "runup": -0.0159,
+     "runup": -0.0155,
      "xd_return": -0.0297
     },
     {
      "xd": "2022-11-17",
      "yield": 0.0165,
-     "runup": -0.0041,
+     "runup": -0.0037,
      "xd_return": -0.0118
     },
     {
      "xd": "2023-05-26",
      "yield": 0.034,
-     "runup": 0.0428,
+     "runup": 0.0432,
      "xd_return": -0.06
     },
     {
      "xd": "2023-11-07",
      "yield": 0.012,
-     "runup": 0.0425,
+     "runup": 0.0429,
      "xd_return": 0.0007
     },
     {
      "xd": "2024-05-29",
      "yield": 0.028,
-     "runup": 0.0249,
+     "runup": 0.0253,
      "xd_return": 0.0127
     },
     {
      "xd": "2024-10-25",
      "yield": 0.0122,
-     "runup": 0.0488,
+     "runup": 0.0492,
      "xd_return": -0.0342
     },
     {
      "xd": "2025-05-29",
      "yield": 0.0213,
-     "runup": 0.1687,
+     "runup": 0.1691,
      "xd_return": -0.0159
     },
     {
      "xd": "2025-11-17",
      "yield": 0.0069,
-     "runup": 0.0882,
+     "runup": 0.0886,
      "xd_return": -0.0099
     },
     {
      "xd": "2026-05-25",
      "yield": 0.0186,
-     "runup": -0.0454,
+     "runup": -0.045,
      "xd_return": 0.0088
     },
     {
      "xd": "2026-11-17",
      "yield": 0.0103,
-     "runup": 0.0258,
+     "runup": 0.0262,
      "xd_return": 0.0
     }
    ],
@@ -4404,213 +4404,213 @@
   },
   "xd_drop_ratio": 0.821,
   "results_week_vol_multiplier": 1.0,
-  "results_runup": -0.0053,
+  "results_runup": -0.0051,
   "results_study": {
-   "runup": -0.0053,
-   "post": -0.007,
+   "runup": -0.0051,
+   "post": -0.0068,
    "vol_multiplier": 1.0,
    "events_used": 40,
    "method": "median of 40 past results",
    "detail": [
     {
      "day": "2017-02-20",
-     "runup": -0.0089,
-     "post": -0.0706
+     "runup": -0.0087,
+     "post": -0.0705
     },
     {
      "day": "2017-05-08",
-     "runup": 0.0796,
-     "post": 0.035
+     "runup": 0.0798,
+     "post": 0.0352
     },
     {
      "day": "2017-08-15",
-     "runup": -0.0359,
-     "post": -0.007
+     "runup": -0.0358,
+     "post": -0.0068
     },
     {
      "day": "2017-11-17",
-     "runup": -0.0074,
-     "post": 0.0216
+     "runup": -0.0072,
+     "post": 0.0218
     },
     {
      "day": "2018-03-02",
-     "runup": -0.0165,
-     "post": -0.0133
+     "runup": -0.0163,
+     "post": -0.0131
     },
     {
      "day": "2018-05-08",
-     "runup": 0.0402,
-     "post": 0.0019
+     "runup": 0.0404,
+     "post": 0.002
     },
     {
      "day": "2018-08-07",
-     "runup": -0.0419,
-     "post": 0.0255
+     "runup": -0.0417,
+     "post": 0.0257
     },
     {
      "day": "2018-11-15",
-     "runup": 0.0123,
-     "post": -0.007
+     "runup": 0.0125,
+     "post": -0.0068
     },
     {
      "day": "2019-02-15",
-     "runup": -0.0064,
-     "post": 0.0015
+     "runup": -0.0062,
+     "post": 0.0017
     },
     {
      "day": "2019-05-13",
-     "runup": 0.0233,
-     "post": -0.0163
+     "runup": 0.0235,
+     "post": -0.0161
     },
     {
      "day": "2019-08-02",
-     "runup": -0.0116,
-     "post": -0.0229
+     "runup": -0.0114,
+     "post": -0.0227
     },
     {
      "day": "2019-11-15",
-     "runup": -0.0345,
-     "post": 0.0314
+     "runup": -0.0343,
+     "post": 0.0315
     },
     {
      "day": "2020-02-10",
-     "runup": 0.0359,
-     "post": -0.0492
+     "runup": 0.0361,
+     "post": -0.0491
     },
     {
      "day": "2020-05-12",
-     "runup": -0.0064,
-     "post": 0.0786
+     "runup": -0.0062,
+     "post": 0.0788
     },
     {
      "day": "2020-08-11",
-     "runup": 0.0471,
-     "post": -0.0175
+     "runup": 0.0473,
+     "post": -0.0173
     },
     {
      "day": "2020-11-05",
-     "runup": 0.0072,
-     "post": -0.044
+     "runup": 0.0074,
+     "post": -0.0438
     },
     {
      "day": "2021-02-10",
-     "runup": 0.0709,
-     "post": -0.0295
+     "runup": 0.071,
+     "post": -0.0294
     },
     {
      "day": "2021-05-13",
-     "runup": -0.0042,
-     "post": 0.053
+     "runup": -0.004,
+     "post": 0.0532
     },
     {
      "day": "2021-08-20",
-     "runup": -0.0252,
-     "post": -0.0327
+     "runup": -0.0251,
+     "post": -0.0326
     },
     {
      "day": "2021-11-08",
-     "runup": -0.0282,
-     "post": -0.0384
+     "runup": -0.028,
+     "post": -0.0382
     },
     {
      "day": "2022-03-03",
-     "runup": -0.0305,
-     "post": -0.007
+     "runup": -0.0303,
+     "post": -0.0068
     },
     {
      "day": "2022-05-17",
-     "runup": -0.0332,
-     "post": -0.0377
+     "runup": -0.0331,
+     "post": -0.0375
     },
     {
      "day": "2022-08-19",
-     "runup": 0.0588,
-     "post": 0.1263
+     "runup": 0.0589,
+     "post": 0.1265
     },
     {
      "day": "2022-11-18",
-     "runup": 0.0424,
-     "post": 0.062
+     "runup": 0.0426,
+     "post": 0.0622
     },
     {
      "day": "2023-03-02",
-     "runup": -0.0266,
-     "post": 0.0536
+     "runup": -0.0264,
+     "post": 0.0537
     },
     {
      "day": "2023-05-18",
-     "runup": 0.0125,
-     "post": 0.0156
+     "runup": 0.0127,
+     "post": 0.0158
     },
     {
      "day": "2023-08-10",
-     "runup": -0.0174,
-     "post": -0.0078
-    },
-    {
-     "day": "2023-11-07",
-     "runup": -0.0462,
-     "post": -0.0198
-    },
-    {
-     "day": "2024-02-15",
-     "runup": 0.0004,
-     "post": 0.0393
-    },
-    {
-     "day": "2024-05-14",
-     "runup": 0.0071,
-     "post": 0.0056
-    },
-    {
-     "day": "2024-08-08",
-     "runup": -0.0454,
-     "post": 0.0314
-    },
-    {
-     "day": "2024-11-08",
-     "runup": -0.0114,
+     "runup": -0.0172,
      "post": -0.0076
     },
     {
+     "day": "2023-11-07",
+     "runup": -0.0461,
+     "post": -0.0196
+    },
+    {
+     "day": "2024-02-15",
+     "runup": 0.0006,
+     "post": 0.0395
+    },
+    {
+     "day": "2024-05-14",
+     "runup": 0.0072,
+     "post": 0.0058
+    },
+    {
+     "day": "2024-08-08",
+     "runup": -0.0453,
+     "post": 0.0316
+    },
+    {
+     "day": "2024-11-08",
+     "runup": -0.0112,
+     "post": -0.0074
+    },
+    {
      "day": "2025-03-03",
-     "runup": 0.0141,
-     "post": -0.0459
+     "runup": 0.0142,
+     "post": -0.0458
     },
     {
      "day": "2025-05-02",
-     "runup": 0.0446,
-     "post": 0.0717
+     "runup": 0.0448,
+     "post": 0.0719
     },
     {
      "day": "2025-08-11",
-     "runup": 0.0334,
-     "post": 0.1257
+     "runup": 0.0336,
+     "post": 0.1259
     },
     {
      "day": "2025-11-04",
-     "runup": 0.0192,
-     "post": -0.0143
+     "runup": 0.0194,
+     "post": -0.0141
     },
     {
      "day": "2026-02-10",
-     "runup": -0.0333,
-     "post": -0.0137
+     "runup": -0.0331,
+     "post": -0.0135
     },
     {
      "day": "2026-05-04",
-     "runup": -0.0042,
-     "post": -0.0343
+     "runup": -0.0041,
+     "post": -0.0341
     },
     {
      "day": "2026-08-05",
-     "runup": -0.0139,
-     "post": 0.0905
+     "runup": -0.0138,
+     "post": 0.0907
     },
     {
      "day": "2026-11-16",
-     "runup": 0.0482,
-     "post": -0.0403
+     "runup": 0.0483,
+     "post": -0.0401
     }
    ]
   }
@@ -4775,11 +4775,11 @@
     "used": true
    },
    "DIST.N0000": {
-    "implied": 0.1061,
+    "implied": 0.1065,
     "used": true
    },
    "LION.N0000": {
-    "implied": 0.1173,
+    "implied": 0.1157,
     "used": true
    },
    "CCS.N0000": {
@@ -4787,7 +4787,7 @@
     "used": true
    },
    "CARG.N0000": {
-    "implied": 0.1095,
+    "implied": 0.1114,
     "used": true
    },
    "KFP.N0000": {
@@ -4803,19 +4803,19 @@
     "used": false
    },
    "LLUB.N0000": {
-    "implied": 0.1237,
+    "implied": 0.1239,
     "used": true
    },
    "RICH.N0000": {
-    "implied": 0.0815,
+    "implied": 0.0817,
     "used": false
    },
    "SUN.N0000": {
-    "implied": 0.1173,
+    "implied": 0.1175,
     "used": true
    },
    "HHL.N0000": {
-    "implied": 0.1224,
+    "implied": 0.1226,
     "used": true
    },
    "SINS.N0000": {
@@ -4823,11 +4823,11 @@
     "used": true
    },
    "RAL.N0000": {
-    "implied": 0.0895,
+    "implied": 0.0892,
     "used": false
    }
   },
-  "median": 0.119,
+  "median": 0.1191,
   "n": 10
  },
  "sector_pb_fit": null,
@@ -4852,6 +4852,28 @@
  "debt_verdict": "Net debt Rs 42.8 bn (Food City store roll-out); interest cover 4.5x.",
  "news": [
   {
+   "date": "2026-12-03",
+   "title": "Cargills and Convenience Foods block trades drive CSE turnover past Rs. 10.4B amid index fall",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93N0Vzei1jbXVlWVdOUjd0Z2RqbkFwVHphbmFpWU00ejRaZk5fS1d3WFZyY01KMlNWOXJPN1RNdXZxQTkyUVFiQlhQR1I4cmpNeGt4cnBB?oc=5",
+   "tags": [
+    "index"
+   ],
+   "weight": 0.8,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Senerath to retire from Cargills Bank, Mathavan to succeed as MD/CEO",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ2ctaldIT3lCSUx5OVJiR05EbldjMmZTc2xMSnZZZVlmc0k4NE91cnM3eTNCX2lZZllrMnFONmpvMVJkNXVVRGZLd1Y2YnJPUzdvVnJ3aFoyS1RhTDd3d0dvS0tCZTR1NDlaSWNwMFdXVE1nNmNlYlFVem8yMmhuUzQ3enlFV2FMSUZkZENsdmpmdmZkSWtmREp1cmhKNVBaNkVRWThXYnl0Zzk4UnJOZUtUMGtDQQ?oc=5",
+   "tags": [
+    "management"
+   ],
+   "weight": 0.8,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-02",
    "title": "Cargills Renews : Title sponsorship for Int\u2019l Masters Hockey Cup 2026",
    "source": "The Morning",
@@ -4862,6 +4884,17 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-11-21",
+   "title": "Cargills Bank-Mastercard introduce Sri Lanka\u2019s 1st ocean plastic debit card",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbW1oZkl6ckF5YndUd3hzeEhWRzliVGdOR0wtN0JucnNEc3pVSGlQMjBCcHlsR3dncTNfNWZVMkhrcDAtcms4T3NXVkQtSnJRR3VCNmlxLUwwYU9ZMENEcy1aOTE1QkFWUWh0T0Mta3dhSnFMWnpEUGVVQ3JQNXZjMUl3ak0tZzRZM01rNDc5c1dEc3ZiWkpTQm9WMVhTcUlmSks3Wl8xYzNucS1oNzhkTWFSMDVmS1NEbjFuMHFn?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
   },
   {
    "date": "2026-11-18",
@@ -4876,17 +4909,39 @@
    "also_in": []
   },
   {
-   "date": "2026-11-12",
+   "date": "2026-11-15",
+   "title": "Cargills Bank, Mastercard launch Lanka\u2019s first ocean plastic debit card",
+   "source": "The Sunday Times, Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTS1YSUNqbEtPcEFfVDIyOEtnQTFtclYxSWtHdkFMNUk3MmJScG9LRjVPRmxhalpCMTBFSW9nMzJuT0RlN0x0Yy10aGt5aWZNUFBNUHpPQV9XYnNIc1RfRjZERW41Qi1TQUVNNFM0UFJINUh1bmUxNlg5a0QxR2tyb3VpMlIxeGVHam83S3h0dDYwVk93NGthbGQ4eGk3SF95MTF5WHpQMFg0U1duS2NJNTdQSTRKRk82ZVI1d0RWcFFjbjA3cElxNk53?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-11-11",
+   "title": "Cargills Bank and Toyota Lanka sign MoU to bring customers closer to their dream Toyota vehicle",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONklsRkR6a0Q1Y09VcjlManp6ajBqZUZkNFd1aWk4WkR1VGk4MDlLWUlLV1VMWUFldkhfMlJ5UXZoYXJ0YW9pRnMyWjhjcnNNbjBlQlk5SEU5UDBxT09zVUpQZjU3UE9xTkY2U3YzbU9aX2pPWEE0cnExWFJqZ2llQ2RsdzRkNjlMR3FFSkQxakVlMHZ4YklReWZlZk1GWlFmZ29lQUhxRWRNVWs2R0hfZDZOV0E4R1lsdGtnWWtwb2J6OG5veVQ1T3EwQXBQTFdKd2pmb2ZMNVJDci1CUEE?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-11-10",
    "title": "Cargills Bank and Mastercard collaborate to introduce Sri Lanka\u2019s first ocean plastic debit card",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSnhvQy1lTi1YSVQ1LWtTR3c5Q1R6S1I3UjB2LTU4dWFfa25VYlZ6VHVqRFRCR2xKUVV0dXF0QnUyMllGTENSNERXUW15NlFUMlJaNzZ5ZFlKdm01YTFOLURRc3A3eHMyVWpEcTdpM2pkQ0FYQVBZWFA3QjNFRVl1TVljaGxhWDhpcFN1cEhkaTlEQWtjZF9NRC05TjA5eTdvSG04QkFMckVIeEhfUUFLa2FyNjY?oc=5",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56bHlJNGhaSlpQdkZoUjBCX1A1TVVyN2dROHdYTFJBcFFCWW5VakQwVG0tR01FYXNlT3paQ0pjMGl6QWl3WmROTDRlNXRWelgxaHRDSlZ3?oc=5",
    "tags": [
     "product"
    ],
    "weight": 0.01,
    "tone": 0.0,
    "also_in": [
-    "The Sunday Times, Sri Lanka"
+    "Island.lk"
    ]
   },
   {
@@ -4902,6 +4957,31 @@
    "also_in": []
   },
   {
+   "date": "2026-10-23",
+   "title": "Cargills Bank introduces Sri Lanka\u2019s first \u2018Ocean Plastic Debit Card\u2019 to support marine conservation",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNakt4NGdLWjRqT1hDT1R0SVlNa3daOWNnRUxYODFreld5T0JmMGwwN183SVlHYmw4U1dROGtnNThpMmNtNl95WEZRVW90cGk3NVAyZm9vdDlTLS1yNmFPT0kxak02YWRNWEZkQk02ZlNUN2x3SnFrMFg5cXh1a2NmdlYtSzFMY3BnX3doZHdZd2sxV2t0Z0VVaU9hNExvRktNdDZlajFrY3B1M3hmSE1OeEljb2YzMHJuRFBhZG55aWcyNWZkMVY4ZUxjazltMTJFVVpkT2Q4MmlvN3NES3FYZw?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "title": "Cargills Food City launches Rs.10 Mn instant bill discount promotion to mark 43rd anniversary",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeDBlMWxZVWhrMWhCWmpaNllvQ3dOWHVVbjgwUEU2UnVjWE0xZDN3VUtlMEJFdzZRUXJhdFpfUWxpVHF1bS1fck1ra28wTGQ5eUZHaGxkbkFMaWgyYWZKcEVzcjhtQ3NJaS1DdVRDcjl5aFZLeHMtdEhQeW91VU41QVJkTWk3aGZ5ZnA3dzdZc2U0eWhoZ2RRU1NDM1phMHQ5QUEzX211MDRZY2RFX1RhRHZqeHRJbi1DbHg1S2VzWVdNRlhoUjluQUw3VlY0RkV0NkZJWWRacE8yZzQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-10-21",
    "title": "Waltons, Cargills Back $160 Million Kenya Conservation Plan",
    "source": "Bloomberg",
@@ -4911,18 +4991,6 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-09-24",
-   "title": "Cargills Bank expands partnership with Intellect, upgrades core banking architecture",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT090eXExWFNfRHpiU2oxVVhWZDNoVXlCUkxURUhzdl9aNEhSVVNreVJ6UExaNlZ5ZE9KSzFFaGhYbTNiR19YeWlDQ0pTYTFRZEpNbFhuRi10cEZVYmlMYnlJUE54SWg2TE5CWkRCd1JWZzR1QURoVGdHVzlsd2Y4NHFtUnNuRG94R2ZvWHJyc3FMR1U4TzRrQ0ZPY1R1OVU1VE1Xdg?oc=5",
-   "tags": [
-    "product"
-   ],
-   "weight": 0.01,
-   "tone": 1.0,
    "also_in": []
   },
   {
@@ -4939,6 +5007,21 @@
   },
   {
    "date": "2026-09-23",
+   "title": "Cargills Bank Expands Strategic Partnership with Intellect, Upgrades to Composable eMACH.ai Core Banking Architecture to Power the Next Decade of Banking",
+   "source": "Colombo Gazette",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNZTVxeEhjQmtLeXM4ckUyWHlHWWI2MHNoT0trOGk4WjV4dy1ETjlTSXp6eTJXRkRmdkFGTnRQU2daQ3pNZkRPQlk3Q1hUdWpYeHdlaFBuN0cwaE9pVWdwY0xPaTNPQmpGLU1fdE5GQXRwdTlKTTdnQ3ZnRndoTS1xTjBmVVg3MFNtNzZxVUJqNXJGSjVORl9qYlZtOEJUeTYyNmluSWoyUjRoTkE3aUJId3BQa0w2LV9RVGhDdDJ3TWJ5TUlfVkQ4M2c5empSM3hUN2p0Z3hmMjhTenFEMzRsMnZfTzdsVWdWRjJBb3Rxc3Q5dDR5TUs2TjQ3S3lidWJYVU1ZYzFMZFJWVVV1S3p4bTZob3JvTHQ0MUE?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 1.0,
+   "also_in": [
+    "Island.lk",
+    "dailynews.lk"
+   ]
+  },
+  {
+   "date": "2026-09-23",
    "title": "Cargills Bank Partners with Intellect Design Arena for eMACH.ai Core Banking Modernisation",
    "source": "FF News",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUI3bEVFNUJFZHZ1ZldWemM5Y3RMcDMtQVFHSGF6OFE4YzBIN2VZQldLbFh6WGtxSEVJRExYbWtyUFRyT2xDQkxaQVU2ejZjLWFrN1gyeVBlbjByeDhqdzdsMFo5OTJzTC1iXzNiaF9vTnpjbXpPSkxoOUxrZ05Gc1VrR0lpT0M3aWJRZmtNcXhiRGFOaE5IV2ctSDdFSkdadE9mU0c3OUNZclNWRTk1V2p2bw?oc=5",
@@ -4948,6 +5031,39 @@
    "weight": 0.01,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-09-22",
+   "title": "Cargills Bank recognizes 12th anniversary Spend Campaign winners",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUpjRnFvYmllMDBNN05FdWp0UlNxdk80WGRlMDlRYXY5VUFwdnY0SGZVcXRBdHRIclFBbnd4cWZ4SmhmU3d2TEpTdHRnVlE3X1NrbVRKT3FpMkhVTWdFbExXeUo0ZWN0VWRCWU5mdTdneEN3Vm5EUzBfcUQ1WUF3cThyc2VpSFJCek1CTnZ2eVFPZFd0R0ZRcWgzU25pNFhhYi15VGpDTmxaYTEtOUQ0c0pKZXdrSGs?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-09-18",
+   "title": "Cargills Food City partners Shakthi FM bringing devotees together on \u2018Nallur Pilgrimage",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0JiWmdyeFhiS1A2ZGhnSGJjdnhJYWJ3MGJvVTJiQ1laak1kM2NSbkJrMm9GWDVDUFg2cWpnazBJLUQ5ZkQ3SXpDQUh0NTAyTXhIYmhqWHlwLVVoNW5XTzBabzRveTU3c045OEhpQktCUWlIbE5abmtmRU93aEdWYjJhVUpyY0w5U3Y0X1hseFJHMnZ5bVAtalY2TUpqQU9YT09hOTQ1cDFsbmR4WTZqeFRXYkZvLUhNckxVMWc2eWhjQzc3T0xwRVhMdlhWemZBdUE?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-09-07",
+   "title": "Empowering next generation: Cargills Bank launches \u2018Junior Kotipathi\u2019 investment savings account",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSnRmaHpXMkFVaDRMMDVJaktjclVpZTgyOG1DNGNlYXJGMDJhQW5senNaa1BjVGs4bjE4bXFUTjdrR0ZKTDM3MmdYUkdCZG9XcU9zQUc1SzN4SEFBbkJxTXdsLTZBeHlPNmZwMGRpT0J3MVNEdFIwbE5ISkh3WWozY2otZlNaOW9PX3RZNzlYOWZCUk9NY2xGR1JCNzZfNzJsNlQyVl9ab3E4VXJkLS03TGxocHdFZmpFd3U1ZG5wcGR4Rk1yY25rOG1FUlI2UGlOdFBVaWRDYw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-08-24",
@@ -4975,6 +5091,17 @@
   },
   {
    "date": "2026-08-17",
+   "title": "Cargills Bank 2Q profit slips despite stronger core income",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnBGNG1mcmxHNmZHblNKeU16X1FBUTBQUGxIZUZNS2diWGpiU05QUnJTVWF4ZVNrblpON3pDaW9JUU54SG1XZEdFNFNCYlc1LV93ZC1CNmhFTVNVZlJ3ZVBVNlRWRGY4S3FsNkFEbkxuelU5c2JhMzBmZThCd19PRVJnUDBvYmQtQldrQkFxNzhNOHNqVHkxR2MwTXpJaFBuOUIwaUtuQjVMUC1oYUk4?oc=5",
+   "tags": [
+    "results"
+   ],
+   "weight": 1.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-08-17",
    "title": "Cargills Bank posts Rs 181 m PAT",
    "source": "The Morning",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94ZUlNY2ItbktlbW1GbGItaHgtZDNlOENVd2sybTZLZHNZakJHWlJuanV5VGFqZVhuZjAydVJ4MjZzX2M3RG1Kb1RLbXlMZy13WFdvUXNWQVIyaElzWHFTUFNqckRmUQ?oc=5",
@@ -4984,6 +5111,28 @@
    "weight": 1.5,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-08-13",
+   "title": "Cargills Food City \u2018Shop & Win\u2019 promotion concludes",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQODhXemN5bjBzcFV1OVYtd2w3emZWWWNnNDB0OVRKN1F2c00yejFkTGJNUFhvM2FncDFyZTBaa0FaM2JtZHNaVnQzZUlMUGJBMjJpdFJNeUJScmZvazI3TUNkOU1oc3hnbzVheEhFQ2NjaE0ya2UtcEo5YXZ5UkNsSVYtdmRiRGtITGZZQ3J1RnZoV3Q3aXNoTVVHWE9Bdw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-08-13",
+   "title": "Cargills Food City\u2019s \u2018Shop & Win\u2019 winner drives away in brand-new BAW E7 electric car",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcHBXMXdBR2dwQ0c0dThrVXNzU3A5Y21PMTZEZ2pOcGlkUnA1eFJfUFRuQjh5eE5hblhGbE5vVTZUYVdSSnVVZlAwbFZWYUxzYTRiREJkbVJ6TFQxZ2NFN2hhbVc5eE81Z3B2MVY0MVFPa1RHZmU0bGd4S3RXQWFYdGd4ejYyVzktdzFsN256ellvUUlqSEV6Ukh3b1V0MTRqN2lZYTJJWWdScERaTU1uVU81aEpqSk9pOXAta3Zza3YxRElHTkVvSDJ6M25DVTBRbmUyag?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.2,
+   "tone": 0.0
   },
   {
    "date": "2026-08-06",
@@ -5058,15 +5207,40 @@
    "also_in": []
   },
   {
+   "date": "2026-05-21",
+   "title": "Cargills Bank posts Rs. 105 m PAT in 1Q 2026",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQU0xTlgtMHFkNDNSckUxTjZWRWpldUk4LS1nbnV2Qi1rSVdWQ3BUT2xMa1NPOUotckdNUFhsa1NmLWU3SWNzd1F6T0lfV05XS19LWEVsNHVPc1lRN1VETWI5MXRPbGlMaWk4ejVGeDRyWlFia3JEZHJ3cUxhMHAtMGdHLWJ3UVNMZ2lXY0J4dEZPRGE3?oc=5",
+   "tags": [
+    "results"
+   ],
+   "weight": 1.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-05-20",
+   "title": "Cargills Bank posts Rs. 105 Mn PAT for quarter ended March 31, 2026",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTEZWM2x5VEE4NmVld05oakZvS2w0SG9wUENWQVBYRkd1RjJoa2dxdUUxblo0dFdobU5QZ2dlM3hxd0w4Y0UwSWViRnJzbkxIa0FNbEtyUXJmUF82MkNrY3lJdDBXbGJNSHd3aWhFMHp0bHNVR2NLNHdtNjZuN1ZubTRfQXFBR3ZjRVdwcmpqS2ZhV2VsSUY4eU9ERVFFZmNSY2VZV1NDbDZsUUpvNDI2dGUwSEo?oc=5",
+   "tags": [
+    "results"
+   ],
+   "weight": 1.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-04-23",
-   "title": "Cargills Dairies strengthens research and learning facilities at Peradeniya University",
+   "title": "Cargills Dairies strengthens research and learning facilities at University of Peradeniya",
    "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdWhObGZFNkNiN2ZBVEN4cVMtV05raHNpTzVNa0d2b2E0eV9vaVBFYXZjMXB0Sm8ycG9UMlRVb1ZESy1fRGkzbFJDTmlIR1dVY1Z2M2RzZnV5ZEV5akFHVlBHNW92UFFRa3dHSWExRGFqYlVYODlGOG1iNXVGYWFfOGxfUktIVERPU0VpRjl1VW0wbzB5dVd4T29GX1hfck5QOEt0dDB1SVNXbElaeWpONWV4Q2MwajNGanBhOU9vcE5vOFZIYzBIQ3IxNVRHN1ZUVFZJMUVSTEpVeG8w?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMGdjWExQQ0FkQUpkVnROV0NMM3lWNEl1bEcwTWl4SEtURThBTkVFQTdmTElUY2pnUzJyWGkwcTROc1g2NTNna1NvVU1ORGh1cjJZQnFSck41ZXBsWnlaeE84VUVtbjRQUzZ5X3ZwZ01HX05RcUxMQWZmTlVTMG5YSjZrR2VRSE0xNVFRdG1yeE9CeExFYTZsY3NWaDVZbGhJUE1qbW1QZmpkeHludUxsT3FMNVFuWW41YXB5VGFiT2ZHNmEt?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily FT"
+   ]
   },
   {
    "date": "2026-04-10",
@@ -5077,19 +5251,44 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-07",
    "title": "Cargills Bank Introduces Sri Lanka\u2019s First Ocean Plastic Debit Card to Support Marine Conservation",
-   "source": "The Morning",
+   "source": "Daily FT",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41M2FsajJ6QlJoNEJiRFhBZXFTcXhHb1NXdHlGbEFUVXZvdmRha3FfZG11V3loWGJ3aFp4UV9icWt6UHhsUEI1NkpsWWtlRk11SG5yaDRZZGdtN0FsNFZGRVZWSC1uZw?oc=5",
    "tags": [
     "product"
    ],
    "weight": 0.01,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "The Morning"
+   ]
+  },
+  {
+   "date": "2026-03-26",
+   "title": "Cargills Bank \u2018Wasi Litha\u2019 offers wonderful savings for Avurudu",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ2hPWTZrTHFlQXBwX0N4a0QwNVM2dVlDdWFiSEtOTUlId0YxUGxUYU1ZTFNGUS1tMjRmcjNDbnNmWnVwT2xFUVlpWERucHpmV2hiMnVEM256S2s5NGJsVUpYbmNNTjNldXRjMWxvalNnR0Nvb21aMmVJRWhsNEs5SkZERDJCTWMyY0ZRZlFDQ2pTdkgxU1JMVVpJZlhXOTJyRWs3dHZkQXZxak9qa3BHTFRBNA?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-01-14",
+   "title": "Rajitha Basnayake joins Cargills Bank Board",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNajlqNkREYTF1SHdCaExaX2JqWnBWb21QbHlHNVFRRU11UUxmclFMVjNSZko3OFZWX1QxTTFvXzdvUUczN1FEVWRTU053emF5Nk0yQ3BfVVFYenB2NFNoTWs1UjYyM2R4ckhFc0kwcjlHMVYwcFVMVDQ3bDNDOUstUVFNd2V6MDlfQm1zVWhKcVU4QnZX?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2025-12-25",
@@ -5112,7 +5311,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-12-23",
@@ -5123,203 +5323,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-12-19",
-   "title": "Zakir Mohamedally appointed to Cargills, CT Holdings Boards",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTWhtb3BiOWp1RHZfc0FRek5SbnNGcVYyenpncGZ4SldQM2ZIaThQUE5oa0pKOTJHWXZXQXJqV3hHald6dkkxLTl4VV9pRW5aWXdMNFdxc3hwbDlLdi1Qd3ctNG1PMFFYQzQ2MWZCY3hYN2xCTlFrTFV4WktLSkhXQW5kcXd2Y3Q2MV9Peld1MDNDaFQ5OWZ2ZGJoRQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-12-11",
-   "title": "Sri Lanka\u2019s Cargills Bank to raise Rs2.5bn in rights issue",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVBmb0lIZnllZjNSZWNEeVo2RGxtVS1TeWQ2X2ZMWDZxbjJQM0gyNzJUdFNCcHNFblo5UXRYMlQ3alM2aDJnTk9oTWVlNmpKSXQ0MkllVVo2LTJvTXJZQlJ4eFBtUXc5MWtGRk1PbE1Ea1NDNmpwMnRsZkZJaW4zb05tOGl0LU8tR1BmOGIzWjh3VFU?oc=5",
-   "tags": [
-    "capital_raise"
-   ],
-   "weight": 1.0,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2025-12-10",
-   "title": "Arrested Cargills bigwig, remanded",
-   "source": "Sri Lanka Mirror",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc2t1SDBQOFRrUG9EbDZ2RF9iQ3BvSkhnZFVqRkY4NVJETXc5NUpjcVdfQ2UxQktsUlM1UUR4Q0p1clEtV1BmenRUM0dnUjRsallzYjFPa0Z2eHlXdFhTWU5xbGp2YVZGWXBYYzN0cFpzZmJ0N1lCTjRBeEgwUEpVTlB3?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2025-12-03",
-   "title": "Cargills \u2018Heart for the Nation\u2019 programme supports flood-affected communities",
-   "source": "Ceylon Daily News",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNclNfRkhmVDhNTGEyQmxpSTVLWE16U3hYNjFhTnJBUVpmMDJDc09fZjZHMW5qVGdaWUgtbERmR3d5NGRudFZVc2NjaVZENm9Cd0FBaXlKQ1lnYTJCOWthdjlWcHJ4SWFtT2ZtZGl6YmtXTTQwczVQREFYaDhMeHhzblQyVmtVcjlpbUIwazhndVZKVE5YWk9tX0VhNlV3MURDeU1pMkI1UFFVWjJkd2FHX19Bd0tiRTNPbHRvYV9hRlBQUQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-11-12",
-   "title": "Cargills Agri Solutions bigwig files anticipatory bail application",
-   "source": "Sri Lanka Mirror",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLUVQakxzUzdWRmpmdTZLVi1uWUhzdnNYdnN3WHpQNnJxOGJWcExha0tvTGxaQmxla1N0WTBxLVVMVFpQam93U3pXU0Jrc3BxNUdFQVRPMlNIcF9oRWJKcG9YOUp0RFFNa3VJNi0wNzR3eTJJS3Z0RzF5Q0FKbE1lNVJRaHJVMGY0cTg4Tk9QSUM1eTVvUW8yVkd6b0xyMUMtZS1neVdvZ21YWmct?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2025-10-11",
-   "title": "Cargills celebrates World Children\u2019s Day",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZm01QXByZWwzNWFhYXhUZnZkaTRuYWlpdnVTLTJpbHVwSjVHNXRVTGRFWDJBQ2YydGlHRlpEMmVaRURGakFCNGpZSTB5TjBXeHduZ09ZT3BJcVQ2RGt1OXpvZ1VRaFZrZU1SczFPRjVNOERjNWtTS3NmRUdmWVVmWEN0X3o0czVmU2I4bTBvRGE0QjRzNlE?oc=5",
-   "tags": [
-    "csr"
-   ],
-   "weight": 0.2,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-09-07",
-   "title": "Cargills Strengthens Rural Sri Lanka through Educational Scholarships and Community Development Projects",
-   "source": "The Sunday Times, Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQWU3bW9mRDRVcGJvdmVBSE5ubFFPM25CaHFjaUpGdnVuLUUyN0RhYmh0SHRkU2RndDNCQUdaS2xiT2J3MG82dEM3TWZVV3lSMXRYaHVRdjBLdkxhWFVhZlhYakVUaTl3bnNtVGt0X0JtaEVFSlh5dWJyNnprOEYzRnU1ZzJKMkNuVVA3eG03c3VQSUo4RF9ZTnM2a3FiSVpHdVY3dGFJQzlFaXdtREJoTHNuMVRfckYxM0ZUY210Q09UaVRKekJmcm16ZGwybGlReWZjRkNNRVRyZzVKcGJicU4zWFA1azFXM2VpVHVSZHhBZw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2025-09-05",
-   "title": "Cargills relaunches value-added confectionaries at Profood, Propack & AgBiz",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOFF6dlVESnN1dTlzTDVjSS1DTmhGbVVKT3Y0dWp2VXZjWlJWdVd4dkhya2l3aVl5akpqRjZjVHdzQ0Q0UjJRZ2ZhQk43MVlvSllOQkJFT1E4Z0pHUW1nMk1sQ19xVTVOLUd1OGU4NDFUNkZKRGpZVkkwQlZCRTRRZWVvaklzSEcyV0o2QjFKRFhyUkxGRm1OQXJaU2NsTVRjVlpiNEdmV09sZUxNYTh3WlJJVGpHeUVnZXBxNGxkdnNrNUdfZ0NfX1dR?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-09-01",
-   "title": "From farm to future: Cargills nurtures Sri Lanka\u2019s next generation",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnVyZGNIVUFtazNHSmRMT0lkN040Y3hwWWRFanV2TUhBTl9JcnVGci1Mc1ppZnRGOWpyS2VTZlgyNFFCUkVjVmRLcHhsSWVFU3k4dmVxNEhHdlR5aU9yR2FQRFMwcWV1a1dxb1U5OVp4dm5vVFZVaHRTd2FPNTlwaloxY0w0V3RSOE1R?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2025-07-31",
-   "title": "Sri Lanka\u2019s Cargills Bank to raise Rs2.5bn, reduce group stake",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHVrNFFpelBHSGUwU1M2TzNtcmJjMmozVFJGb3NXb3pTaVl5SlpRcHNiUE81ZUo3WktWeGFUOVQtSjk4d24zREJSM2hkMkk3a1pKMFBsRDU2N1pVSy1GLXRZXzNGVkJZMWt5WHIyc2VZVnZJZHl5bWI5SjdGellRVGdjZUdYVU9jMlpEOUltcWVuakR0S1FR?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2025-07-16",
-   "title": "Cargills appoints Chulantha Wickramaratne to board",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDZ1OC04RTNuZ0NaUmZ3REQtc0ExQjBFYm94bHp0TkVrVlNFRHVvV3g2X0Y3NnhYcWZDdmY1ZGVoUHAtUFc4ZHhtY0FtZ1JfeENjTnRiVC1PNmpHYnNkenU4Mk5RbUZRcjYyNGZZR3BfYlpWU3kxel83cFRLcVZXQjRsM2V3Z2EzblpnU21IVENxUWNwZEstM1RpRHZwMFpfT1Nodl9LTG4zSXg1?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-07-01",
-   "title": "From Supermarkets to Smart Banking: Cargills Bank Marks 11 Years of Innovation",
-   "source": "Newswire",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNXzdfb2tSVC1tRTNETUF1cGRBdE96NnJVZ1JJTkdTeHlhVGJXRVRaNHhNa0lQQUwzRzVvdTROUW1jYW9pTTAtUlVJUnRacHJtMWxVYnIzNk40M2FjbV8waXdVaG1jaEpoWGc4ZWF1UFhxZmhRNUZRTnU2UlF1Zjc5bWcwcTZSUjhhY2lkTmZHV0xuY0RwYW1ZRTltWEtCdWNfN2xIb1JOMmZWdVRtME9Nag?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2025-05-30",
-   "title": "Cargills reports strong FY25 performance; 22.5% increase in Profit After Tax",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOODhjR3hVOUJJeTlUR0Nwcjd2eTlQdVVaYkJ2eFV5TG1fbzE5LXJZQ0trQjg5VUpkeHRsclBwUW1CZjludUV1eFlfbmZaUUJndVgyanNNRHdIZnhjbU5DdmNfRlNWZ1UzSTVIUzlIOUE4LWxxalc5YnZ2U3RUcktwRjBLVzFraUxnNXhDMHdrdFJFRm5tQkRFTU1jVkk0MmNJSnVEYjR4UWRZdHdRQ1VvOEhzWQ?oc=5",
-   "tags": [
-    "results"
-   ],
-   "weight": 1.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2025-05-24",
-   "title": "Cargills Food City concludes \u2018Avurudu Wasana Promo\u2019 turning shoppers into millionaires",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbEhqQXRNQmV0c1VsZlRtaGczVy1aZlV4b0g1MHJyMFBFeEY0WnNiU2FCR1JZa0oyLTFHelFTTzF0VWtEdkdLSU1IV0JYOWlvUEhmY211VlBGdEZkbFdBUVlFTUx5SGNuSkl3cnpPVVA3OVlPZ3Zhb0JydWpCZnRYcThIQ0dSUjFCUnA0bmo0emhrN0Y2enRfbFd6UXBpalltSEhwRWlvTlZxdVpkMDFvVzJfbWVleU1STllEaXZn?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-05-11",
-   "title": "Sri Lanka Maroons win Cargills International Masters Cup",
-   "source": "The Sunday Times, Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNm03V1BodXhPTnlkSmpiQ0J0RTNoYnBrYm5mazZxQlF5UkV4a083dFNXQmNTTnBCS1JQS0dlLWFFVmNDTEZpTzlYMWMwY1F0dTdNdWNNR0RJUlEyT25NekRlQWZ4Um9HUkJpSFhfLVBtWlJiLXJrY3ZrNHNrVEpqTzV1VjljTHQ5WjV5MGhNNFF5Wi13QUNVbXF2R2NTbTJLMEJ3ZmxIZmNGMkFiamc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2025-04-17",
-   "title": "Sri Lanka\u2019s Cargills Bank urges public not to share breached data",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPazV0MWdOUkFCOExqX1FtVDNhbW1iUzRiamJ1emJEU0VmVzNKX3RHLU45Q21FT2ROb1pZRk9sbTJrZ0Y5Q0R6R29DUEcyamRvNlNKSmRKRGJSLVBDaW5ZZ3E4cEIyTVJuNWp0Q0w0VDJUU0RxTXJ1bVpfWks5ZnI0SEJFaVhSZ01OcHVVWnFBbWpoSTNLdzlrQTJSSDM?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2025-04-11",
-   "title": "Cargills Food City celebrates Sinhala and Tamil New Year with \u2018Aluth Irai Avuruddai\u2019 festival",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPREJvM1c4Tjl6c2h6bVJpd3ZIbUdRWG1JMHpaMU5sNXhjTU93aTZ0eTRic2Z5NlZaQzBhRW8wdHBMZVVHSzcxU1VCUmxRQ3RBVVZieldiVlFqRWIwM05IbnVhVTg5OXozU3FZdW5KcnloVFhmNFNEN3BZdWp3Y1JHZWNhUkpyOWNlck9GQ0VKMmdwV1hpMFdZZnQ3Q1RHRWl5T2tjckpZRy1yRmVPZmVtM1lsQk4yd2pBam5XRlJhVV9uX2FxbDl2MG53NXM3RFgxQnBacFQwa3F6d2pHX1pHbF9HRQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
@@ -5328,7 +5333,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.348,
-  "events": 4234,
+  "events": 4256,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -5344,13 +5349,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 127,
-    "excess_move": 0.109,
-    "se": 0.124,
-    "n_toned": 67,
-    "hit_rate": 0.642,
+    "n": 130,
+    "excess_move": 0.111,
+    "se": 0.122,
+    "n_toned": 69,
+    "hit_rate": 0.638,
     "prior": 1.5,
-    "t": 0.88,
+    "t": 0.91,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5380,13 +5385,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 158,
-    "excess_move": 0.02,
-    "se": 0.111,
+    "n": 161,
+    "excess_move": 0.028,
+    "se": 0.109,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 1.0,
-    "t": 0.18,
+    "t": 0.26,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5416,25 +5421,25 @@
     "weight": 0.8
    },
    "management": {
-    "n": 126,
-    "excess_move": -0.034,
+    "n": 128,
+    "excess_move": -0.029,
     "se": 0.109,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.31,
+    "t": -0.27,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 2970,
-    "excess_move": -0.046,
+    "n": 2983,
+    "excess_move": -0.045,
     "se": 0.024,
-    "n_toned": 127,
+    "n_toned": 129,
     "hit_rate": 0.512,
     "prior": 0.5,
-    "t": -1.92,
+    "t": -1.88,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -5476,11 +5481,11 @@
     "weight": 0.2
    },
    "product": {
-    "n": 404,
+    "n": 405,
     "excess_move": -0.151,
     "se": 0.053,
-    "n_toned": 19,
-    "hit_rate": 0.421,
+    "n_toned": 20,
+    "hit_rate": 0.4,
     "prior": 0.4,
     "t": -2.85,
     "significant": true,
@@ -5501,7 +5506,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.02,
+  "usd_lkr": 333.01,
   "usd_lkr_date": "2026-12-08",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -5510,237 +5515,237 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 639.449035788174,
-   "p25": 651.7636147706284,
-   "p50": 665.8353189767022,
-   "p75": 680.8014677711576,
-   "p90": 693.7309632125396,
-   "fair_value": 560.3208655517009
+   "p10": 620.1251900096277,
+   "p25": 630.4662647145958,
+   "p50": 642.251132018183,
+   "p75": 654.7488042924969,
+   "p90": 665.5163339338052,
+   "fair_value": 559.3727761006827
   },
   {
    "week": 2,
-   "p10": 629.7817257506937,
-   "p25": 647.9056780239605,
-   "p50": 669.2857694547524,
-   "p75": 689.4616889243484,
-   "p90": 708.4269397145348,
-   "fair_value": 563.0710097833374
+   "p10": 612.4336772934417,
+   "p25": 627.685583789397,
+   "p50": 645.6049561271063,
+   "p75": 662.4453449643776,
+   "p90": 678.2155275388704,
+   "fair_value": 562.1182669579849
   },
   {
    "week": 3,
-   "p10": 625.1826255292104,
-   "p25": 646.8510578924866,
-   "p50": 671.4018089792403,
-   "p75": 696.5282659429872,
-   "p90": 719.1867017671541,
-   "fair_value": 565.8346521617678
+   "p10": 608.9964383356497,
+   "p25": 627.2552010966469,
+   "p50": 647.8448019073745,
+   "p75": 668.8138067680051,
+   "p90": 687.6369653428699,
+   "fair_value": 564.877233122577
   },
   {
    "week": 4,
-   "p10": 621.4392617046992,
-   "p25": 645.496305636744,
-   "p50": 673.0119698769338,
-   "p75": 702.1638368238822,
-   "p90": 728.9969178444387,
-   "fair_value": 568.6118589380507
+   "p10": 606.273667562452,
+   "p25": 626.5707739829376,
+   "p50": 649.6631291017327,
+   "p75": 673.9921341499795,
+   "p90": 696.2673916351051,
+   "fair_value": 567.6497407334177
   },
   {
    "week": 5,
-   "p10": 618.0312629698346,
-   "p25": 644.1220075398876,
-   "p50": 675.9100529813186,
-   "p75": 708.937165280606,
-   "p90": 738.023756400841,
-   "fair_value": 571.4026966884152
+   "p10": 603.8278755452905,
+   "p25": 625.8679258362631,
+   "p50": 652.561209773877,
+   "p75": 680.1187342661962,
+   "p90": 704.2470246585159,
+   "fair_value": 570.4358562540863
   },
   {
    "week": 6,
-   "p10": 615.5104401524177,
-   "p25": 643.3527372825941,
-   "p50": 678.9083704968261,
-   "p75": 714.6840695071345,
-   "p90": 747.3226123954975,
-   "fair_value": 574.2072323158579
+   "p10": 602.1283392655363,
+   "p25": 625.6732729134969,
+   "p50": 655.5453614715142,
+   "p75": 685.3930019952928,
+   "p90": 712.4502073040708,
+   "fair_value": 573.2356464743759
   },
   {
    "week": 7,
-   "p10": 612.4749974921409,
-   "p25": 643.9077392413861,
-   "p50": 680.859700420554,
-   "p75": 720.3477308884374,
-   "p90": 756.0765741531047,
-   "fair_value": 577.0255330517455
+   "p10": 599.987499753382,
+   "p25": 626.5950403992265,
+   "p50": 657.6549761826375,
+   "p75": 690.5999185438471,
+   "p90": 720.201844675099,
+   "fair_value": 576.0491785118948
   },
   {
    "week": 8,
-   "p10": 607.7955975747824,
-   "p25": 643.4258586811637,
-   "p50": 681.3038476278541,
-   "p75": 722.3187198065845,
-   "p90": 761.6068901354114,
-   "fair_value": 579.857666457427
+   "p10": 596.2922584508735,
+   "p25": 626.4838546969912,
+   "p50": 658.3373337899009,
+   "p75": 692.564477224886,
+   "p90": 725.10887222956,
+   "fair_value": 578.8765198136749
   },
   {
    "week": 9,
-   "p10": 603.3223098889285,
-   "p25": 640.0623770909091,
-   "p50": 682.0535888621627,
-   "p75": 725.0847795647724,
-   "p90": 769.2255901542237,
-   "fair_value": 582.7037004258532
+   "p10": 592.7646115879305,
+   "p25": 623.937366892018,
+   "p50": 659.2759502559857,
+   "p75": 695.1907684471973,
+   "p90": 731.7383304290071,
+   "fair_value": 581.7177381577891
   },
   {
    "week": 10,
-   "p10": 605.5618837458959,
-   "p25": 643.9210448021848,
-   "p50": 686.9682100613364,
-   "p75": 732.8937349287507,
-   "p90": 779.7385771739217,
-   "fair_value": 585.5637031832048
+   "p10": 595.3369496242908,
+   "p25": 627.8987162637421,
+   "p50": 664.1346223115853,
+   "p75": 702.462182922253,
+   "p90": 741.2292014505925,
+   "fair_value": 584.5729016549759
   },
   {
    "week": 11,
-   "p10": 605.3082277143716,
-   "p25": 645.9325392236973,
-   "p50": 692.0907439064733,
-   "p75": 739.7901960429405,
-   "p90": 788.4688315510459,
-   "fair_value": 588.4377432905269
+   "p10": 595.7587648239705,
+   "p25": 630.2739525953237,
+   "p50": 669.142798040866,
+   "p75": 708.948900029392,
+   "p90": 749.2216589327038,
+   "fair_value": 587.4420787502722
   },
   {
    "week": 12,
-   "p10": 606.0877359048988,
-   "p25": 647.105375662805,
-   "p50": 696.1708677044463,
-   "p75": 747.7645165149991,
-   "p90": 797.1402120764491,
-   "fair_value": 591.3258896453736
+   "p10": 597.0433194874628,
+   "p25": 631.9216626399406,
+   "p50": 673.2601876210865,
+   "p75": 716.3129428835744,
+   "p90": 757.1459553205239,
+   "fair_value": 590.3253382246538
   },
   {
    "week": 13,
-   "p10": 605.6753564562573,
-   "p25": 648.9810364029781,
-   "p50": 701.7537002206986,
-   "p75": 755.9810041032422,
-   "p90": 803.835717628299,
-   "fair_value": 594.2282114834591
+   "p10": 597.2961745537705,
+   "p25": 634.1518290347524,
+   "p50": 678.6262502380195,
+   "p75": 723.8654301476865,
+   "p90": 763.4300872908228,
+   "fair_value": 593.222749196685
   },
   {
    "week": 14,
-   "p10": 608.1670652351203,
-   "p25": 651.3979829141281,
-   "p50": 705.6898205637485,
-   "p75": 762.1738665390677,
-   "p90": 814.6210798646387,
-   "fair_value": 597.1447783803172
+   "p10": 600.0230109977888,
+   "p25": 636.8325474119893,
+   "p50": 682.6043399079986,
+   "p75": 729.7298361714222,
+   "p90": 773.0723345446316,
+   "fair_value": 596.1343811241745
   },
   {
    "week": 15,
-   "p10": 608.3396327765068,
-   "p25": 653.081597749597,
-   "p50": 709.6744647024098,
-   "p75": 768.5665750637058,
-   "p90": 824.670612810694,
-   "fair_value": 600.07566025297
+   "p10": 600.7601377497866,
+   "p25": 638.8863046350937,
+   "p50": 686.6185728435968,
+   "p75": 735.7554907409874,
+   "p90": 782.1017127741804,
+   "fair_value": 599.0603038058414
   },
   {
    "week": 16,
-   "p10": 610.5275566290072,
-   "p25": 655.3779765368397,
-   "p50": 713.5740556494004,
-   "p75": 774.5720779134633,
-   "p90": 831.2812590367487,
-   "fair_value": 603.0209273616031
+   "p10": 603.2186470426534,
+   "p25": 641.4563202133925,
+   "p50": 690.5589603036061,
+   "p75": 741.4573089573995,
+   "p90": 788.2997988030644,
+   "fair_value": 602.0005873829878
   },
   {
    "week": 17,
-   "p10": 608.558787900348,
-   "p25": 658.5274680953304,
-   "p50": 717.5286247867014,
-   "p75": 779.8093761278014,
-   "p90": 840.1585016217832,
-   "fair_value": 605.9806503112505
+   "p10": 602.1114133836268,
+   "p25": 644.7487962398058,
+   "p50": 694.5444373315624,
+   "p75": 746.520690849032,
+   "p90": 796.3599953693259,
+   "fair_value": 604.9553023411806
   },
   {
    "week": 18,
-   "p10": 609.6108831340526,
-   "p25": 661.0283294526802,
-   "p50": 721.0975143729883,
-   "p75": 785.2409133947791,
-   "p90": 846.9300870252135,
-   "fair_value": 608.9549000534871
+   "p10": 603.5909239294512,
+   "p25": 647.4902432267768,
+   "p50": 698.2061651963297,
+   "p75": 751.7455419283407,
+   "p90": 802.6894645457231,
+   "fair_value": 607.9245195119414
   },
   {
    "week": 19,
-   "p10": 611.5185557092354,
-   "p25": 664.3077101672739,
-   "p50": 725.9190952253485,
-   "p75": 790.9610446590841,
-   "p90": 854.6942738036929,
-   "fair_value": 611.9437478881291
+   "p10": 605.8041557060571,
+   "p25": 650.8931516622545,
+   "p50": 702.9202880610264,
+   "p75": 757.2109902513292,
+   "p90": 809.8354936000367,
+   "fair_value": 610.9083100744435
   },
   {
    "week": 20,
-   "p10": 612.6550549085746,
-   "p25": 666.4371291246928,
-   "p50": 728.7618201286573,
-   "p75": 797.4927786873386,
-   "p90": 864.3456870699238,
-   "fair_value": 614.9472654649439
+   "p10": 607.354783608267,
+   "p25": 653.3198028243,
+   "p50": 705.9741580183891,
+   "p75": 763.3516559931264,
+   "p90": 818.5326556189023,
+   "fair_value": 613.9067455572199
   },
   {
    "week": 21,
-   "p10": 614.1247770218885,
-   "p25": 669.3516311963841,
-   "p50": 733.211419804863,
-   "p75": 803.6921371769173,
-   "p90": 869.1936642861318,
-   "fair_value": 617.9655247853674
+   "p10": 609.1917058713661,
+   "p25": 656.4146203928922,
+   "p50": 710.3790703277693,
+   "p75": 769.2184492935763,
+   "p90": 823.2872070820047,
+   "fair_value": 616.9198978398761
   },
   {
    "week": 22,
-   "p10": 613.9796709224393,
-   "p25": 671.7159129275946,
-   "p50": 737.3490901796276,
-   "p75": 807.1159634884588,
-   "p90": 879.5427149146485,
-   "fair_value": 620.9985982042298
+   "p10": 609.6389988696003,
+   "p25": 659.0428447415555,
+   "p50": 714.5239849948783,
+   "p75": 772.7840035929405,
+   "p90": 832.5606505177648,
+   "fair_value": 619.9478391548148
   },
   {
    "week": 23,
-   "p10": 612.1649836216669,
-   "p25": 671.8417375983408,
-   "p50": 738.9010065562675,
-   "p75": 812.6360051075787,
-   "p90": 885.4160365242907,
-   "fair_value": 624.0465584314903
+   "p10": 608.4919848522181,
+   "p25": 659.6003037276253,
+   "p50": 716.3168374373809,
+   "p75": 777.8954982785983,
+   "p90": 837.9509650726656,
+   "fair_value": 622.9906420889666
   },
   {
    "week": 24,
-   "p10": 561.334924416047,
-   "p25": 615.1685490621096,
-   "p50": 677.4515071072419,
-   "p75": 747.0578693111098,
-   "p90": 815.6244647721,
-   "fair_value": 585.0357497204212
+   "p10": 557.989840864994,
+   "p25": 604.10043576557,
+   "p50": 656.7849018829122,
+   "p75": 714.9083901872891,
+   "p90": 771.4624035816462,
+   "fair_value": 584.0458415144645
   },
   {
    "week": 25,
-   "p10": 561.8509012701405,
-   "p25": 616.9058117658024,
-   "p50": 682.2661271399879,
-   "p75": 753.5279752183937,
-   "p90": 822.5833126850783,
-   "fair_value": 587.9071985478902
+   "p10": 558.9157623998258,
+   "p25": 606.1011716975657,
+   "p50": 661.3994853462054,
+   "p75": 720.8942865790891,
+   "p90": 777.8356610460332,
+   "fair_value": 586.9124317144758
   },
   {
    "week": 26,
-   "p10": 563.2320854710999,
-   "p25": 618.3789259766784,
-   "p50": 685.5494900020034,
-   "p75": 760.7240146959382,
-   "p90": 833.9274425332196,
-   "fair_value": 590.7927409044687
+   "p10": 560.564871905423,
+   "p25": 607.8525078983918,
+   "p50": 664.7014043032814,
+   "p75": 727.4537903912728,
+   "p90": 787.7713482695634,
+   "fair_value": 589.7930915966776
   }
  ],
  "data_status": {

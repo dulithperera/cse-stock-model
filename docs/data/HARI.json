@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 14:12 (Colombo)",
+ "generated": "2026-12-09 04:07 (Colombo)",
  "symbol": "HARI.N0000",
  "name": "Harischandra Mills PLC",
  "sector": "Consumer foods & soaps",
@@ -3953,7 +3953,7 @@
   "roe": 0.1936,
   "payout_cash": 0.21,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.129,
+  "cost_of_equity": 0.1291,
   "coe_fallback": 0.14,
   "coe_premium": 0.01,
   "roe_incremental": 0.194,
@@ -3969,7 +3969,7 @@
   "mode": "neutral",
   "pb_override": 4.0899,
   "neutral_reason": "Only ~54,000 shares float; trades rarely and a 40% block changed hands in Oct 2025 at Rs 3,300; no value call.",
-  "reference_fair_value": 1990.29,
+  "reference_fair_value": 1987.41,
   "coe_basis": "sector-relative: Consumer median implied 11.9% + premium +1.0%",
   "dividend_yield": 0.0174
  },
@@ -4358,11 +4358,11 @@
     "used": true
    },
    "DIST.N0000": {
-    "implied": 0.1061,
+    "implied": 0.1065,
     "used": true
    },
    "LION.N0000": {
-    "implied": 0.1173,
+    "implied": 0.1157,
     "used": true
    },
    "CCS.N0000": {
@@ -4370,7 +4370,7 @@
     "used": true
    },
    "CARG.N0000": {
-    "implied": 0.1095,
+    "implied": 0.1114,
     "used": true
    },
    "KFP.N0000": {
@@ -4386,19 +4386,19 @@
     "used": false
    },
    "LLUB.N0000": {
-    "implied": 0.1237,
+    "implied": 0.1239,
     "used": true
    },
    "RICH.N0000": {
-    "implied": 0.0815,
+    "implied": 0.0817,
     "used": false
    },
    "SUN.N0000": {
-    "implied": 0.1173,
+    "implied": 0.1175,
     "used": true
    },
    "HHL.N0000": {
-    "implied": 0.1224,
+    "implied": 0.1226,
     "used": true
    },
    "SINS.N0000": {
@@ -4406,11 +4406,11 @@
     "used": true
    },
    "RAL.N0000": {
-    "implied": 0.0895,
+    "implied": 0.0892,
     "used": false
    }
   },
-  "median": 0.119,
+  "median": 0.1191,
   "n": 10
  },
  "sector_pb_fit": null,
@@ -4619,7 +4619,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.348,
-  "events": 4234,
+  "events": 4256,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -4635,13 +4635,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 127,
-    "excess_move": 0.109,
-    "se": 0.124,
-    "n_toned": 67,
-    "hit_rate": 0.642,
+    "n": 130,
+    "excess_move": 0.111,
+    "se": 0.122,
+    "n_toned": 69,
+    "hit_rate": 0.638,
     "prior": 1.5,
-    "t": 0.88,
+    "t": 0.91,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4671,13 +4671,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 158,
-    "excess_move": 0.02,
-    "se": 0.111,
+    "n": 161,
+    "excess_move": 0.028,
+    "se": 0.109,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 1.0,
-    "t": 0.18,
+    "t": 0.26,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4707,25 +4707,25 @@
     "weight": 0.8
    },
    "management": {
-    "n": 126,
-    "excess_move": -0.034,
+    "n": 128,
+    "excess_move": -0.029,
     "se": 0.109,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.31,
+    "t": -0.27,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 2970,
-    "excess_move": -0.046,
+    "n": 2983,
+    "excess_move": -0.045,
     "se": 0.024,
-    "n_toned": 127,
+    "n_toned": 129,
     "hit_rate": 0.512,
     "prior": 0.5,
-    "t": -1.92,
+    "t": -1.88,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -4767,11 +4767,11 @@
     "weight": 0.2
    },
    "product": {
-    "n": 404,
+    "n": 405,
     "excess_move": -0.151,
     "se": 0.053,
-    "n_toned": 19,
-    "hit_rate": 0.421,
+    "n_toned": 20,
+    "hit_rate": 0.4,
     "prior": 0.4,
     "t": -2.85,
     "significant": true,
@@ -4792,7 +4792,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.02,
+  "usd_lkr": 333.01,
   "usd_lkr_date": "2026-12-08",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -4811,7 +4811,7 @@
   {
    "week": 2,
    "p10": 3842.0668352947428,
-   "p25": 4020.4176732663846,
+   "p25": 4020.417673266384,
    "p50": 4234.685095815208,
    "p75": 4440.6841674721445,
    "p90": 4637.646386972941,
@@ -4819,7 +4819,7 @@
   },
   {
    "week": 3,
-   "p10": 3788.6583451689226,
+   "p10": 3788.658345168922,
    "p25": 4000.8387576824553,
    "p50": 4246.440223614767,
    "p75": 4503.435768853655,
@@ -4900,7 +4900,7 @@
   },
   {
    "week": 12,
-   "p10": 3505.6055356349298,
+   "p10": 3505.6055356349293,
    "p25": 3892.6612939713496,
    "p50": 4375.322093622735,
    "p75": 4905.316013950001,
@@ -4913,7 +4913,7 @@
    "p25": 3890.2127553108903,
    "p50": 4408.33129165756,
    "p75": 4965.623264574253,
-   "p90": 5477.793049416948,
+   "p90": 5477.793049416947,
    "fair_value": 4408.494460978219
   },
   {
@@ -4954,7 +4954,7 @@
   },
   {
    "week": 18,
-   "p10": 3431.8772478299065,
+   "p10": 3431.877247829906,
    "p25": 3906.3865747815785,
    "p50": 4489.390722935378,
    "p75": 5144.890202522559,
@@ -4963,7 +4963,7 @@
   },
   {
    "week": 19,
-   "p10": 3432.077095077457,
+   "p10": 3432.0770950774568,
    "p25": 3918.0289422615256,
    "p50": 4515.1409368145105,
    "p75": 5179.317848948678,
@@ -4975,7 +4975,7 @@
    "p10": 3425.405575417915,
    "p25": 3918.82442925342,
    "p50": 4521.174455120379,
-   "p75": 5222.1586358185305,
+   "p75": 5222.15863581853,
    "p90": 5939.679943953857,
    "fair_value": 4524.89683304235
   },

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 14:12 (Colombo)",
+ "generated": "2026-12-09 04:07 (Colombo)",
  "symbol": "LVEF.N0000",
  "name": "LVL Energy Fund PLC",
  "sector": "Power - investment holding (Sri Lanka, Nepal, Bangladesh)",
@@ -4017,7 +4017,7 @@
   "roe": 0.0005,
   "payout_cash": 0.0,
   "long_run_growth": 0.03,
-  "cost_of_equity": 0.1136,
+  "cost_of_equity": 0.1142,
   "coe_fallback": 0.15,
   "coe_premium": 0.01,
   "roe_incremental": 0.16,
@@ -4379,15 +4379,15 @@
  "sector_coe": {
   "members": {
    "VLL.N0000": {
-    "implied": 0.1049,
+    "implied": 0.1055,
     "used": true
    },
    "VPEL.N0000": {
-    "implied": 0.0901,
+    "implied": 0.0889,
     "used": true
    },
    "PAP.N0000": {
-    "implied": 0.1036,
+    "implied": 0.1042,
     "used": true
    },
    "LPL.N0000": {
@@ -4395,7 +4395,7 @@
     "used": false
    }
   },
-  "median": 0.1036,
+  "median": 0.1042,
   "n": 3
  },
  "sector_pb_fit": null,
@@ -4445,6 +4445,17 @@
    "also_in": []
   },
   {
+   "date": "2025-10-23",
+   "title": "Kusal Jayawardana appointed as Lanka Ventures and LVL Energy Fund Chairman",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcUs5OUNSRHRiUUVaaTNCTGpjdFhWaDhLV3hkQlZqZUQwZjhpM1VHNzhJeWRlRUdZSUVWTkVEMzJCTWhpZ2JIQzNaVnNrYmVycE1MdUU4U1QxaF9rQl9PMk16QVF3STBHRmJVOGhpSmcwSWZ2S1VpQ2l2R1UxbVA4RVZVYVpCWlFVNWhmclYzaWxnbzZ5aGowSUlQcF9rSWtnbU4xQnFJaEFqel9MUEw1LXk5UEozS1pmYVdMZU5vaTNURlEzTkt6VjFMNXY?oc=5",
+   "tags": [
+    "management"
+   ],
+   "weight": 0.8,
+   "tone": 0.0
+  },
+  {
    "date": "2025-10-14",
    "title": "PE veteran Nissanka Weerasekera joins Lanka Ventures, LVL Energy Fund Boards",
    "source": "Daily FT",
@@ -4478,9 +4489,7 @@
    ],
    "weight": 0.8,
    "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
+   "also_in": []
   },
   {
    "date": "2021-06-18",
@@ -4525,7 +4534,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.348,
-  "events": 4234,
+  "events": 4256,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -4541,13 +4550,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 127,
-    "excess_move": 0.109,
-    "se": 0.124,
-    "n_toned": 67,
-    "hit_rate": 0.642,
+    "n": 130,
+    "excess_move": 0.111,
+    "se": 0.122,
+    "n_toned": 69,
+    "hit_rate": 0.638,
     "prior": 1.5,
-    "t": 0.88,
+    "t": 0.91,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4577,13 +4586,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 158,
-    "excess_move": 0.02,
-    "se": 0.111,
+    "n": 161,
+    "excess_move": 0.028,
+    "se": 0.109,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 1.0,
-    "t": 0.18,
+    "t": 0.26,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4613,25 +4622,25 @@
     "weight": 0.8
    },
    "management": {
-    "n": 126,
-    "excess_move": -0.034,
+    "n": 128,
+    "excess_move": -0.029,
     "se": 0.109,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.31,
+    "t": -0.27,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 2970,
-    "excess_move": -0.046,
+    "n": 2983,
+    "excess_move": -0.045,
     "se": 0.024,
-    "n_toned": 127,
+    "n_toned": 129,
     "hit_rate": 0.512,
     "prior": 0.5,
-    "t": -1.92,
+    "t": -1.88,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -4673,11 +4682,11 @@
     "weight": 0.2
    },
    "product": {
-    "n": 404,
+    "n": 405,
     "excess_move": -0.151,
     "se": 0.053,
-    "n_toned": 19,
-    "hit_rate": 0.421,
+    "n_toned": 20,
+    "hit_rate": 0.4,
     "prior": 0.4,
     "t": -2.85,
     "significant": true,
@@ -4698,7 +4707,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.02,
+  "usd_lkr": 333.01,
   "usd_lkr_date": "2026-12-08",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -4716,7 +4725,7 @@
   },
   {
    "week": 2,
-   "p10": 5.159981548868928,
+   "p10": 5.159981548868927,
    "p25": 5.451418618267701,
    "p50": 5.805160169359438,
    "p75": 6.148831790187854,
@@ -4764,7 +4773,7 @@
    "p10": 4.714062536062413,
    "p25": 5.193813269105657,
    "p50": 5.7865023210926765,
-   "p75": 6.454033064889052,
+   "p75": 6.454033064889051,
    "p90": 7.088330624100277,
    "fair_value": 5.80019938489742
   },
@@ -4896,7 +4905,7 @@
   },
   {
    "week": 22,
-   "p10": 4.073183986928073,
+   "p10": 4.073183986928072,
    "p25": 4.8475235047057605,
    "p50": 5.80664320779119,
    "p75": 6.91765106696371,
@@ -4906,7 +4915,7 @@
   {
    "week": 23,
    "p10": 4.028562105740247,
-   "p25": 4.823729025139206,
+   "p25": 4.8237290251392055,
    "p50": 5.799611084497515,
    "p75": 6.972627626127046,
    "p90": 8.232556580738695,

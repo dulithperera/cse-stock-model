@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 14:12 (Colombo)",
+ "generated": "2026-12-09 04:07 (Colombo)",
  "symbol": "WIND.N0000",
  "name": "WindForce PLC",
  "sector": "Power - wind, solar, hydro, BESS",
@@ -3326,7 +3326,7 @@
   "roe": 0.062,
   "payout_cash": 0.0,
   "long_run_growth": 0.08,
-  "cost_of_equity": 0.1036,
+  "cost_of_equity": 0.1042,
   "coe_fallback": 0.15,
   "coe_premium": 0.0,
   "roe_incremental": 0.17,
@@ -3343,7 +3343,7 @@
   "mode": "neutral",
   "pb_override": 1.8424,
   "neutral_reason": "Earnings are about to change step-wise: 100 MW Siyambalanduwa solar (USD 133 mn, due May 2027), 13 grid-scale BESS (130 MW/520 MWh, 15-year contracts) and a 50 MW wind project are not yet in today's profit, while Rs 13 bn of capex already sits in book value. A book/ROE fair value would be misleading, so the path is anchored to today's P/B.",
-  "reference_fair_value": 27.71,
+  "reference_fair_value": 27.02,
   "coe_basis": "sector-relative: Power median implied 10.4% + premium +0.0%",
   "dividend_yield": 0.0
  },
@@ -3648,15 +3648,15 @@
  "sector_coe": {
   "members": {
    "VLL.N0000": {
-    "implied": 0.1049,
+    "implied": 0.1055,
     "used": true
    },
    "VPEL.N0000": {
-    "implied": 0.0901,
+    "implied": 0.0889,
     "used": true
    },
    "PAP.N0000": {
-    "implied": 0.1036,
+    "implied": 0.1042,
     "used": true
    },
    "LPL.N0000": {
@@ -3664,7 +3664,7 @@
     "used": false
    }
   },
-  "median": 0.1036,
+  "median": 0.1042,
   "n": 3
  },
  "sector_pb_fit": null,
@@ -4200,15 +4200,14 @@
   },
   {
    "date": "2025-07-28",
-   "title": "WindForce-Vidullanka commission 10 MW Sooryashakthi Solar Power Project - Business News",
+   "title": "WindForce-Vidullanka commission 10 MW Sooryashakthi Solar Power Project",
    "source": "Daily Mirror - Sri Lanka",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQakpuRTFVaEhpbHVZN2pUWHVQb1U0YzZZQ3lrZWpFTm5tNTgwRVVVb0xWZ0hNMzdoSDJ5azFaX3h5bXdyU2V3VXlvNldPVHZQS1dJemFjTDdxUEJkcXVwOWdsUDB1N0tENFlSbUhTTHJxUDhQQUI4SkM1Q25xQTE4V0VybHhFOVBIYkZtVE5kM2M4Mjc1YW0tWl9BZi05WHB4U2ktSll4N3VNalB2eUJZU0FaSWpRdmVLMFdwLTgzVVE?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   }
  ],
  "sentiment": 0.097,
@@ -4217,7 +4216,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.348,
-  "events": 4234,
+  "events": 4256,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -4233,13 +4232,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 127,
-    "excess_move": 0.109,
-    "se": 0.124,
-    "n_toned": 67,
-    "hit_rate": 0.642,
+    "n": 130,
+    "excess_move": 0.111,
+    "se": 0.122,
+    "n_toned": 69,
+    "hit_rate": 0.638,
     "prior": 1.5,
-    "t": 0.88,
+    "t": 0.91,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4269,13 +4268,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 158,
-    "excess_move": 0.02,
-    "se": 0.111,
+    "n": 161,
+    "excess_move": 0.028,
+    "se": 0.109,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 1.0,
-    "t": 0.18,
+    "t": 0.26,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4305,25 +4304,25 @@
     "weight": 0.8
    },
    "management": {
-    "n": 126,
-    "excess_move": -0.034,
+    "n": 128,
+    "excess_move": -0.029,
     "se": 0.109,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.31,
+    "t": -0.27,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 2970,
-    "excess_move": -0.046,
+    "n": 2983,
+    "excess_move": -0.045,
     "se": 0.024,
-    "n_toned": 127,
+    "n_toned": 129,
     "hit_rate": 0.512,
     "prior": 0.5,
-    "t": -1.92,
+    "t": -1.88,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -4365,11 +4364,11 @@
     "weight": 0.2
    },
    "product": {
-    "n": 404,
+    "n": 405,
     "excess_move": -0.151,
     "se": 0.053,
-    "n_toned": 19,
-    "hit_rate": 0.421,
+    "n_toned": 20,
+    "hit_rate": 0.4,
     "prior": 0.4,
     "t": -2.85,
     "significant": true,
@@ -4390,7 +4389,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.02,
+  "usd_lkr": 333.01,
   "usd_lkr_date": "2026-12-08",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -4427,7 +4426,7 @@
   {
    "week": 4,
    "p10": 33.513217168764534,
-   "p25": 35.09028048736788,
+   "p25": 35.09028048736787,
    "p50": 36.909299291810704,
    "p75": 38.85364802066956,
    "p90": 40.65845656058049,
@@ -4466,7 +4465,7 @@
    "p25": 34.516810770469284,
    "p50": 36.991971106228036,
    "p75": 39.70497853893795,
-   "p90": 42.334425113171555,
+   "p90": 42.33442511317154,
    "fair_value": 37.052350210766534
   },
   {
@@ -4490,7 +4489,7 @@
   {
    "week": 11,
    "p10": 31.58528880699896,
-   "p25": 34.16957975415228,
+   "p25": 34.169579754152274,
    "p50": 37.14767834462146,
    "p75": 40.26950259609194,
    "p90": 43.499450718242095,
@@ -4526,7 +4525,7 @@
   {
    "week": 15,
    "p10": 31.031823646382062,
-   "p25": 33.81605485061124,
+   "p25": 33.81605485061123,
    "p50": 37.395512754676844,
    "p75": 41.18480455943367,
    "p90": 44.85217398219338,
@@ -4546,7 +4545,7 @@
    "p10": 30.701493004210725,
    "p25": 33.77941352242273,
    "p50": 37.47740833396362,
-   "p75": 41.45106624446918,
+   "p75": 41.451066244469175,
    "p90": 45.365916233313754,
    "fair_value": 37.452091359523216
   },
