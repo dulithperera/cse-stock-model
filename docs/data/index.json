@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 14:49",
+ "generated": "2026-12-08 06:17",
  "stocks": [
   {
    "name": "COMB",
@@ -18,9 +18,9 @@
    "mode": "justified_pb",
    "median_6m": 231.73,
    "p10_6m": 193.71,
-   "p90_6m": 277.15,
+   "p90_6m": 277.14,
    "sigma": 0.2168,
-   "sentiment": 0.145,
+   "sentiment": 0.139,
    "peer": {
     "nim": 4.45,
     "stage3": 5.31,
@@ -48,11 +48,11 @@
    "dividend_yield": 0.0376,
    "fair_value": 487.1,
    "mode": "justified_pb",
-   "median_6m": 440.46,
-   "p10_6m": 365.24,
-   "p90_6m": 531.01,
+   "median_6m": 440.54,
+   "p10_6m": 365.31,
+   "p90_6m": 531.11,
    "sigma": 0.2265,
-   "sentiment": 0.0,
+   "sentiment": 0.292,
    "peer": {
     "nim": 4.5,
     "stage3": 1.09,
@@ -81,10 +81,10 @@
    "fair_value": 193.6,
    "mode": "justified_pb",
    "median_6m": 163.32,
-   "p10_6m": 138.95,
+   "p10_6m": 138.94,
    "p90_6m": 191.92,
    "sigma": 0.1955,
-   "sentiment": 0.112,
+   "sentiment": 0.096,
    "peer": {
     "nim": 4.22,
     "stage3": null,
@@ -116,7 +116,7 @@
    "p10_6m": 302.64,
    "p90_6m": 426.89,
    "sigma": 0.2082,
-   "sentiment": 0.034,
+   "sentiment": 0.032,
    "peer": {
     "nim": 5.4,
     "stage3": 0.72,
@@ -180,7 +180,7 @@
    "p10_6m": 103.57,
    "p90_6m": 170.21,
    "sigma": 0.3007,
-   "sentiment": 0.018,
+   "sentiment": 0.017,
    "peer": {
     "nim": 3.64,
     "stage3": 3.44,
@@ -212,7 +212,7 @@
    "p10_6m": 94.2,
    "p90_6m": 137.32,
    "sigma": 0.2281,
-   "sentiment": -0.196,
+   "sentiment": -0.182,
    "peer": {
     "nim": 3.6,
     "stage3": 3.0,
@@ -436,7 +436,7 @@
    "p10_6m": 29.52,
    "p90_6m": 47.72,
    "sigma": 0.2834,
-   "sentiment": 0.138,
+   "sentiment": 0.127,
    "peer": {
     "capacity_mw": 268,
     "mix": "wind, solar, hydro, BESS",
@@ -679,7 +679,7 @@
    "p10_6m": 3.02,
    "p90_6m": 8.78,
    "sigma": 0.6292,
-   "sentiment": 0.059,
+   "sentiment": 0.054,
    "peer": {
     "capacity_mw": null,
     "mix": "small renewable",
@@ -1652,11 +1652,11 @@
   }
  ],
  "news_calibration": {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.339,
-  "events": 2483,
+  "events": 2487,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -1768,13 +1768,13 @@
     "weight": 0.8
    },
    "general": {
-    "n": 1616,
-    "excess_move": -0.038,
+    "n": 1620,
+    "excess_move": -0.039,
     "se": 0.032,
     "n_toned": 80,
     "hit_rate": 0.487,
     "prior": 0.5,
-    "t": -1.19,
+    "t": -1.22,
     "significant": false,
     "measured": null,
     "weight": 0.5

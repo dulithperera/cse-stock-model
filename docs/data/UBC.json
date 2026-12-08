@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 14:49 (Colombo)",
+ "generated": "2026-12-08 06:17 (Colombo)",
  "symbol": "UBC.N0000",
  "name": "Union Bank of Colombo PLC",
  "sector": "banks",
@@ -4665,7 +4665,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-19",
@@ -4700,7 +4701,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-10-23",
@@ -4799,7 +4801,8 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-09",
@@ -4810,7 +4813,8 @@
     "product"
    ],
    "weight": 0.4,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-07",
@@ -4956,6 +4960,7 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": [
+    "Island.lk",
     "dailynews.lk"
    ]
   },
@@ -5063,7 +5068,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-09-15",
@@ -5110,17 +5116,16 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.339,
-  "events": 2483,
+  "events": 2487,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5232,13 +5237,13 @@
     "weight": 0.8
    },
    "general": {
-    "n": 1616,
-    "excess_move": -0.038,
+    "n": 1620,
+    "excess_move": -0.039,
     "se": 0.032,
     "n_toned": 80,
     "hit_rate": 0.487,
     "prior": 0.5,
-    "t": -1.19,
+    "t": -1.22,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -5293,10 +5298,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 321.91,
   "usd_lkr_date": "2026-12-07",
-  "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_ytd_pct": 4.8,
+  "usd_lkr_1m_pct": -0.3,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
