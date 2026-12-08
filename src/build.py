@@ -219,7 +219,7 @@ def run(offline: bool = False) -> None:
             "regimes": regimes, "market_regimes": mkt_regimes,
             "fundamentals": f,
             "valuation": {
-                "pe": round(s0 / f.get("eps_normalised", f["eps_ttm"]), 2),
+                "pe": (round(s0 / f.get("eps_normalised", f["eps_ttm"]), 2) if f.get("eps_normalised", f["eps_ttm"]) else None),
                 "pe_basis": "normalised EPS (one-offs removed)" if "eps_normalised" in f else "reported TTM EPS", "pb": round(s0 / f["nav_per_share"], 2),
                 "fair_pb": round(pb, 3), "fair_value": round(pb * f["nav_per_share"], 2),
                 "implied_coe": (round(model.implied_coe(roe, f["long_run_growth"], s0 / f["nav_per_share"], roe_inc), 4)
