@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 08:34 (Colombo)",
+ "generated": "2026-12-08 13:05 (Colombo)",
  "symbol": "PALM.N0000",
  "name": "Palm Garden Hotels PLC",
  "sector": "Hotels & travel",
@@ -4210,7 +4210,7 @@
   "pb_override": 1.7819,
   "neutral_reason": "ROE -18.4% is at or below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B",
   "reference_fair_value": null,
-  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.499 + 7.536 x ROE (R2 0.54, n 18)",
+  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.4999 + 7.533 x ROE (R2 0.53, n 18)",
   "dividend_yield": 0.0
  },
  "model": {
@@ -4573,9 +4573,9 @@
  ],
  "sector_coe": null,
  "sector_pb_fit": {
-  "a": -0.499,
-  "b": 7.536,
-  "r2": 0.54,
+  "a": -0.4999,
+  "b": 7.533,
+  "r2": 0.53,
   "n": 18,
   "excluded": [
    "BRR.N0000"
@@ -4620,17 +4620,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.339,
-  "events": 2540,
+  "events": 2574,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 60,
-    "excess_move": -0.186,
-    "se": 0.104,
-    "n_toned": 46,
-    "hit_rate": 0.457,
+    "n": 62,
+    "excess_move": -0.19,
+    "se": 0.102,
+    "n_toned": 48,
+    "hit_rate": 0.458,
     "prior": 1.5,
-    "t": -1.79,
+    "t": -1.86,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4648,13 +4648,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 75,
-    "excess_move": 0.161,
-    "se": 0.144,
-    "n_toned": 38,
-    "hit_rate": 0.605,
+    "n": 76,
+    "excess_move": 0.152,
+    "se": 0.142,
+    "n_toned": 39,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 1.12,
+    "t": 1.07,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4673,24 +4673,24 @@
    },
    "capital_raise": {
     "n": 20,
-    "excess_move": -0.024,
+    "excess_move": -0.025,
     "se": 0.199,
     "n_toned": 5,
     "hit_rate": 0.4,
     "prior": 1.0,
-    "t": -0.12,
+    "t": -0.13,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 96,
+    "n": 97,
     "excess_move": -0.161,
-    "se": 0.121,
+    "se": 0.12,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -1.33,
+    "t": -1.34,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4720,33 +4720,33 @@
     "weight": 0.8
    },
    "management": {
-    "n": 91,
-    "excess_move": -0.145,
-    "se": 0.1,
+    "n": 92,
+    "excess_move": -0.15,
+    "se": 0.099,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.45,
+    "t": -1.52,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 1650,
-    "excess_move": -0.039,
-    "se": 0.032,
+    "n": 1669,
+    "excess_move": -0.036,
+    "se": 0.031,
     "n_toned": 80,
     "hit_rate": 0.487,
     "prior": 0.5,
-    "t": -1.22,
+    "t": -1.16,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 151,
+    "n": 154,
     "excess_move": -0.009,
-    "se": 0.096,
+    "se": 0.095,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 0.2,
@@ -4756,25 +4756,25 @@
     "weight": 0.2
    },
    "csr": {
-    "n": 55,
-    "excess_move": -0.251,
-    "se": 0.131,
+    "n": 56,
+    "excess_move": -0.245,
+    "se": 0.129,
     "n_toned": 3,
     "hit_rate": 0.0,
     "prior": 0.2,
-    "t": -1.92,
+    "t": -1.9,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 310,
-    "excess_move": -0.125,
-    "se": 0.061,
+    "n": 316,
+    "excess_move": -0.147,
+    "se": 0.06,
     "n_toned": 17,
     "hit_rate": 0.471,
     "prior": 0.4,
-    "t": -2.05,
+    "t": -2.45,
     "significant": true,
     "measured": 0.0,
     "weight": 0.02
@@ -4793,10 +4793,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 321.91,
-  "usd_lkr_date": "2026-12-07",
-  "usd_lkr_ytd_pct": 4.8,
-  "usd_lkr_1m_pct": -0.3,
+  "usd_lkr": 333.01,
+  "usd_lkr_date": "2026-12-08",
+  "usd_lkr_ytd_pct": 8.4,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -4822,9 +4822,9 @@
    "week": 3,
    "p10": 39.54134946033848,
    "p25": 42.45890963775542,
-   "p50": 45.89562052584041,
+   "p50": 45.8956205258404,
    "p75": 49.55755402816092,
-   "p90": 52.98565241303958,
+   "p90": 52.985652413039574,
    "fair_value": 45.91019037785006
   },
   {
@@ -4856,7 +4856,7 @@
   },
   {
    "week": 7,
-   "p10": 36.189258991240905,
+   "p10": 36.1892589912409,
    "p25": 40.17842563550403,
    "p50": 45.14678962644386,
    "p75": 50.79072203313657,
@@ -4893,7 +4893,7 @@
   {
    "week": 11,
    "p10": 33.471195476898565,
-   "p25": 38.336618947503375,
+   "p25": 38.33661894750337,
    "p50": 44.2837872354426,
    "p75": 50.90060182327992,
    "p90": 58.149831792008484,
@@ -4984,7 +4984,7 @@
    "week": 21,
    "p10": 29.752096903624768,
    "p25": 35.616852220890706,
-   "p50": 43.086623082276574,
+   "p50": 43.08662308227656,
    "p75": 52.19466523628796,
    "p90": 61.47818576426632,
    "fair_value": 43.07425843317706
@@ -5022,7 +5022,7 @@
    "p25": 34.17303236077078,
    "p50": 42.175706614322834,
    "p75": 51.905070561166475,
-   "p90": 62.34108866247107,
+   "p90": 62.341088662471066,
    "fair_value": 42.468232922015204
   },
   {

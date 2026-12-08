@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 08:34 (Colombo)",
+ "generated": "2026-12-08 13:05 (Colombo)",
  "symbol": "LPL.N0000",
  "name": "LAUGFS Power PLC",
  "sector": "Power - solar, mini-hydro",
@@ -1221,7 +1221,7 @@
   "roe": 0.035,
   "payout_cash": 0.0,
   "long_run_growth": 0.03,
-  "cost_of_equity": 0.1126,
+  "cost_of_equity": 0.1136,
   "coe_fallback": 0.15,
   "coe_premium": 0.01,
   "roe_incremental": 0.16,
@@ -1237,8 +1237,8 @@
   "mode": "neutral",
   "pb_override": 1.4923,
   "neutral_reason": "Reported TTM profit (Rs 525 mn) is mostly one quarter (Jan-Mar 2026, Rs 444 mn) driven by non-operating income: operating profit is only Rs 116 mn. Normalised EPS ~Rs 0.25 (ROE ~3.5%), so no reliable value call.",
-  "reference_fair_value": 2.47,
-  "coe_basis": "sector-relative: Power median implied 10.3% + premium +1.0%",
+  "reference_fair_value": 2.44,
+  "coe_basis": "sector-relative: Power median implied 10.4% + premium +1.0%",
   "dividend_yield": 0.0
  },
  "model": {
@@ -1376,15 +1376,15 @@
  "sector_coe": {
   "members": {
    "VLL.N0000": {
-    "implied": 0.1053,
+    "implied": 0.1049,
     "used": true
    },
    "VPEL.N0000": {
-    "implied": 0.0905,
+    "implied": 0.0889,
     "used": true
    },
    "PAP.N0000": {
-    "implied": 0.1026,
+    "implied": 0.1036,
     "used": true
    },
    "LPL.N0000": {
@@ -1392,7 +1392,7 @@
     "used": false
    }
   },
-  "median": 0.1026,
+  "median": 0.1036,
   "n": 3
  },
  "sector_pb_fit": null,
@@ -1443,7 +1443,8 @@
     "product"
    ],
    "weight": 0.02,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-10-30",
@@ -1454,8 +1455,7 @@
     "product"
    ],
    "weight": 0.02,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2025-10-17",
@@ -1512,17 +1512,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.339,
-  "events": 2540,
+  "events": 2574,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 60,
-    "excess_move": -0.186,
-    "se": 0.104,
-    "n_toned": 46,
-    "hit_rate": 0.457,
+    "n": 62,
+    "excess_move": -0.19,
+    "se": 0.102,
+    "n_toned": 48,
+    "hit_rate": 0.458,
     "prior": 1.5,
-    "t": -1.79,
+    "t": -1.86,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -1540,13 +1540,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 75,
-    "excess_move": 0.161,
-    "se": 0.144,
-    "n_toned": 38,
-    "hit_rate": 0.605,
+    "n": 76,
+    "excess_move": 0.152,
+    "se": 0.142,
+    "n_toned": 39,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 1.12,
+    "t": 1.07,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -1565,24 +1565,24 @@
    },
    "capital_raise": {
     "n": 20,
-    "excess_move": -0.024,
+    "excess_move": -0.025,
     "se": 0.199,
     "n_toned": 5,
     "hit_rate": 0.4,
     "prior": 1.0,
-    "t": -0.12,
+    "t": -0.13,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 96,
+    "n": 97,
     "excess_move": -0.161,
-    "se": 0.121,
+    "se": 0.12,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -1.33,
+    "t": -1.34,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -1612,33 +1612,33 @@
     "weight": 0.8
    },
    "management": {
-    "n": 91,
-    "excess_move": -0.145,
-    "se": 0.1,
+    "n": 92,
+    "excess_move": -0.15,
+    "se": 0.099,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.45,
+    "t": -1.52,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 1650,
-    "excess_move": -0.039,
-    "se": 0.032,
+    "n": 1669,
+    "excess_move": -0.036,
+    "se": 0.031,
     "n_toned": 80,
     "hit_rate": 0.487,
     "prior": 0.5,
-    "t": -1.22,
+    "t": -1.16,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 151,
+    "n": 154,
     "excess_move": -0.009,
-    "se": 0.096,
+    "se": 0.095,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 0.2,
@@ -1648,25 +1648,25 @@
     "weight": 0.2
    },
    "csr": {
-    "n": 55,
-    "excess_move": -0.251,
-    "se": 0.131,
+    "n": 56,
+    "excess_move": -0.245,
+    "se": 0.129,
     "n_toned": 3,
     "hit_rate": 0.0,
     "prior": 0.2,
-    "t": -1.92,
+    "t": -1.9,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 310,
-    "excess_move": -0.125,
-    "se": 0.061,
+    "n": 316,
+    "excess_move": -0.147,
+    "se": 0.06,
     "n_toned": 17,
     "hit_rate": 0.471,
     "prior": 0.4,
-    "t": -2.05,
+    "t": -2.45,
     "significant": true,
     "measured": 0.0,
     "weight": 0.02
@@ -1685,10 +1685,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 321.91,
-  "usd_lkr_date": "2026-12-07",
-  "usd_lkr_ytd_pct": 4.8,
-  "usd_lkr_1m_pct": -0.3,
+  "usd_lkr": 333.01,
+  "usd_lkr_date": "2026-12-08",
+  "usd_lkr_ytd_pct": 8.4,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -1776,7 +1776,7 @@
   {
    "week": 10,
    "p10": 8.059790293093549,
-   "p25": 9.248102620060175,
+   "p25": 9.248102620060173,
    "p50": 10.761445755746731,
    "p75": 12.457074865629705,
    "p90": 14.297980666037997,
@@ -1785,7 +1785,7 @@
   {
    "week": 11,
    "p10": 8.006181442272137,
-   "p25": 9.21396249360662,
+   "p25": 9.213962493606617,
    "p50": 10.807360324736392,
    "p75": 12.548942908782529,
    "p90": 14.423400658332342,
@@ -1829,7 +1829,7 @@
   },
   {
    "week": 16,
-   "p10": 7.666955488367076,
+   "p10": 7.666955488367075,
    "p25": 8.969114587561162,
    "p50": 10.816173649364522,
    "p75": 12.97970677977953,
@@ -1842,21 +1842,21 @@
    "p25": 8.992245147586752,
    "p50": 10.835460395416828,
    "p75": 13.047040888708876,
-   "p90": 15.357043321762351,
+   "p90": 15.35704332176235,
    "fair_value": 10.822924422671667
   },
   {
    "week": 18,
    "p10": 7.479509139644537,
    "p25": 8.939831620244878,
-   "p50": 10.836113734438532,
+   "p50": 10.83611373443853,
    "p75": 13.086267589888982,
    "p90": 15.508355759420994,
    "fair_value": 10.830211535459393
   },
   {
    "week": 19,
-   "p10": 7.46658030882826,
+   "p10": 7.4665803088282585,
    "p25": 8.943307604158646,
    "p50": 10.852815064884648,
    "p75": 13.131004836627849,
@@ -1866,7 +1866,7 @@
   {
    "week": 20,
    "p10": 7.390079952692649,
-   "p25": 8.907239743811978,
+   "p25": 8.907239743811976,
    "p50": 10.85902258055474,
    "p75": 13.245784956834779,
    "p90": 15.755354262037857,
