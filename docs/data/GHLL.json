@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 14:00 (Colombo)",
+ "generated": "2026-12-10 14:12 (Colombo)",
  "symbol": "GHLL.N0000",
  "name": "Galadari Hotels (Lanka) PLC",
  "sector": "Hotels & travel",
@@ -4266,7 +4266,7 @@
   "pb_override": 1.5105,
   "neutral_reason": "Hotel was closed for a USD 48.5 mn refurbishment and reopens as Radisson Blu Hotel Galadari Colombo (450 rooms) in December 2026; trailing losses say nothing about the reopened hotel, so no value call.",
   "reference_fair_value": null,
-  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.517 + 7.653 x ROE (R2 0.53, n 18)",
+  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.5192 + 7.681 x ROE (R2 0.53, n 18)",
   "earnings_check": {
    "ttm": -992.29,
    "fy": [
@@ -4646,8 +4646,8 @@
  ],
  "sector_coe": null,
  "sector_pb_fit": {
-  "a": -0.517,
-  "b": 7.653,
+  "a": -0.5192,
+  "b": 7.681,
   "r2": 0.53,
   "n": 18,
   "excluded": [
@@ -4955,7 +4955,9 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "Island.lk"
+   ]
   },
   {
    "date": "2025-03-26",
@@ -5166,7 +5168,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 7857,
+  "events": 7858,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5194,13 +5196,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 260,
-    "excess_move": 0.042,
+    "n": 261,
+    "excess_move": 0.036,
     "se": 0.087,
-    "n_toned": 145,
-    "hit_rate": 0.593,
+    "n_toned": 146,
+    "hit_rate": 0.596,
     "prior": 1.5,
-    "t": 0.48,
+    "t": 0.41,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5278,11 +5280,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5600,
+    "n": 5599,
     "excess_move": 0.001,
     "se": 0.02,
-    "n_toned": 279,
-    "hit_rate": 0.491,
+    "n_toned": 278,
+    "hit_rate": 0.489,
     "prior": 0.5,
     "t": 0.05,
     "significant": false,
@@ -5314,13 +5316,13 @@
     "weight": 0.01
    },
    "product": {
-    "n": 629,
-    "excess_move": -0.127,
+    "n": 630,
+    "excess_move": -0.129,
     "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.76,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01

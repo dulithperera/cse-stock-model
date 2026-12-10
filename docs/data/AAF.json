@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 14:00 (Colombo)",
+ "generated": "2026-12-10 14:12 (Colombo)",
  "symbol": "AAF.N0000",
  "name": "Asia Asset Finance PLC",
  "sector": "Licensed finance company",
@@ -4241,7 +4241,7 @@
   "roe": 0.264,
   "payout_cash": 0.09,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.2014,
+  "cost_of_equity": 0.1983,
   "coe_fallback": 0.15,
   "coe_premium": 0.01,
   "dps_annual": 0.57
@@ -4256,8 +4256,8 @@
   "mode": "neutral",
   "pb_override": 1.375,
   "neutral_reason": "Free float worth only about Rs 52 mn; the price is too thinly traded to judge value.",
-  "reference_fair_value": 45.43,
-  "coe_basis": "sector-relative: Finance companies median implied 19.1% + premium +1.0%",
+  "reference_fair_value": 46.45,
+  "coe_basis": "sector-relative: Finance companies median implied 18.8% + premium +1.0%",
   "earnings_check": {
    "ttm": 1477,
    "fy": [
@@ -4667,11 +4667,11 @@
     "used": false
    },
    "COCR.N0000": {
-    "implied": 0.3226,
+    "implied": 0.3229,
     "used": true
    },
    "CFIN.N0000": {
-    "implied": 0.1931,
+    "implied": 0.1941,
     "used": true
    },
    "VFIN.N0000": {
@@ -4687,7 +4687,7 @@
     "used": true
    },
    "LFIN.N0000": {
-    "implied": 0.2163,
+    "implied": 0.2157,
     "used": true
    },
    "LCBF.N0000": {
@@ -4715,7 +4715,7 @@
     "used": false
    },
    "CDB.N0000": {
-    "implied": 0.1896,
+    "implied": 0.1797,
     "used": true
    },
    "PMB.N0000": {
@@ -4723,7 +4723,7 @@
     "used": false
    }
   },
-  "median": 0.19135,
+  "median": 0.1883,
   "n": 12
  },
  "sector_pb_fit": null,
@@ -4831,7 +4831,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-23",
@@ -4842,8 +4843,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-20",
@@ -5065,7 +5065,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-07-07",
@@ -5195,7 +5196,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-11-13",
@@ -5252,7 +5254,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 7857,
+  "events": 7858,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5280,13 +5282,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 260,
-    "excess_move": 0.042,
+    "n": 261,
+    "excess_move": 0.036,
     "se": 0.087,
-    "n_toned": 145,
-    "hit_rate": 0.593,
+    "n_toned": 146,
+    "hit_rate": 0.596,
     "prior": 1.5,
-    "t": 0.48,
+    "t": 0.41,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5364,11 +5366,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5600,
+    "n": 5599,
     "excess_move": 0.001,
     "se": 0.02,
-    "n_toned": 279,
-    "hit_rate": 0.491,
+    "n_toned": 278,
+    "hit_rate": 0.489,
     "prior": 0.5,
     "t": 0.05,
     "significant": false,
@@ -5400,13 +5402,13 @@
     "weight": 0.01
    },
    "product": {
-    "n": 629,
-    "excess_move": -0.127,
+    "n": 630,
+    "excess_move": -0.129,
     "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.76,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
