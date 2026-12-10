@@ -102,6 +102,18 @@ def apply_splits(px: pd.DataFrame, splits: list[dict] | None) -> pd.DataFrame:
     return px
 
 
+def drop_bad_prints(px: pd.DataFrame, jump: float = 0.35, agree: float = 0.10) -> pd.DataFrame:
+    """Remove isolated one-day bad prints: a close more than `jump` away from both neighbours while the two
+    neighbours agree with each other within `agree` (e.g. CINS 2,272 -> 842 -> 2,460 on 28 Mar-2 Apr 2024).
+    Real moves (splits, takeovers) don't snap back the next day, so they are kept."""
+    if len(px) < 3:
+        return px
+    c = px["close"].astype(float).to_numpy()
+    bad = [i for i in range(1, len(c) - 1)
+           if abs(c[i] / c[i - 1] - 1) > jump and abs(c[i] / c[i + 1] - 1) > jump and abs(c[i + 1] / c[i - 1] - 1) < agree]
+    return px.drop(px.index[bad]).reset_index(drop=True) if bad else px
+
+
 def adjust_dividends(divs: list[dict], splits: list[dict] | None) -> list[dict]:
     """Per-share dividends paid before a split, restated on today's share count."""
     if not splits:

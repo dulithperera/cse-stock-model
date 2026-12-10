@@ -123,7 +123,7 @@ def run(offline: bool = False) -> None:
     index = []
     for name, cfg in stocks.items():
         sym = cfg["symbol"]
-        px = history.apply_splits(prices.load(sym), cfg.get("splits"))
+        px = history.drop_bad_prints(history.apply_splits(prices.load(sym), cfg.get("splits")))
         if offline:
             nws = json.loads((ROOT / "data" / "news" / f"{sym}.json").read_text()) \
                 if (ROOT / "data" / "news" / f"{sym}.json").exists() else []

@@ -46,7 +46,7 @@ def run(stocks: dict, log=print) -> dict:
         f = ROOT / "data" / "prices" / f"{cfg['symbol']}.csv"
         if f.exists():
             from . import history
-            raw = history.apply_splits(pd.read_csv(f), cfg.get("splits"))
+            raw = history.drop_bad_prints(history.apply_splits(pd.read_csv(f), cfg.get("splits")))
             px = raw.assign(date=pd.to_datetime(raw["date"])).drop_duplicates("date", keep="last").set_index("date")["close"]
             closes[cfg["symbol"]] = px.astype(float)
     if len(closes) < 3:

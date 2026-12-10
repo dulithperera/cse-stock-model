@@ -98,3 +98,11 @@ def test_split_adjustment():
     assert abs(adj.close.iloc[0] - 9.36) < 1e-9 and adj.close.iloc[1] == 9.36
     d = history.adjust_dividends([{"xd": "2025-08-19", "cash": 0.15, "scrip": 0.0}], [{"date": "2025-12-31", "ratio": 5}])
     assert abs(d[0]["cash"] - 0.03) < 1e-12
+
+
+def test_drop_bad_prints_removes_snapback_only():
+    import pandas as pd
+    from src import history
+    px = pd.DataFrame({"date": ["d1", "d2", "d3", "d4", "d5"], "close": [2272.0, 842.0, 2460.0, 2470.0, 494.0]})
+    out = history.drop_bad_prints(px)
+    assert list(out["close"]) == [2272.0, 2460.0, 2470.0, 494.0]   # bad print gone, final real drop kept

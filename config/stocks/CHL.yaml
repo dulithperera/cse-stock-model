@@ -120,10 +120,6 @@ dividend_history:
   xd: '2026-06-01'
   cash: 1.1
   scrip: 0.0
-- fy: 2025
-  xd: '2025-06-23'
-  cash: 1
-  scrip: 0.0
 dossier: []
 debt_verdict: Net cash.
 news:
@@ -136,3 +132,6 @@ news:
 sources: StockAnalysis.com (S&P Global) TTM to Sep 2026; CBSL; IRCSL; Forbes & Walker; Daily FT, Daily Mirror, EconomyNext; researched 2026-12-10
 valuation_note: ROE 9.2% is only just above long-run growth (6%), so an earnings-based fair value would treat a weak year as permanent; anchored
   to today's P/B until earnings recover.
+splits:
+- date: '2026-03-02'
+  ratio: 4
