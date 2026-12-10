@@ -417,6 +417,16 @@ const GROWTH_COLS = [
 ];
 PEER_COLS.Consumer = GROWTH_COLS;
 PEER_COLS.Manufacturing = GROWTH_COLS;
+const OPS_COLS = [...GROWTH_COLS.slice(0, 5), ['debt_equity', 'Debt/equity', r => r.peer.debt_equity != null ? r.peer.debt_equity.toFixed(2) + '×' : '–']];
+const FIN_COLS = [
+  GROWTH_COLS[0],
+  ['roa', 'ROA', r => pctCell(r.peer.roa)],
+  ['debt_equity', 'Borrowings/equity', r => r.peer.debt_equity != null ? r.peer.debt_equity.toFixed(2) + '×' : '–'],
+  ['payout', 'Payout', r => r.peer.payout != null ? r.peer.payout + '%' : '–'],
+];
+['Plantations', 'Diversified', 'Healthcare', 'Real estate', 'Telecom, energy & motors'].forEach(g => PEER_COLS[g] = OPS_COLS);
+PEER_COLS['Finance companies'] = FIN_COLS;
+PEER_COLS.Insurance = FIN_COLS;
 function renderPeers() {
   const groups = [...new Set(IDX.stocks.map(s => s.sector_group || 'Banks'))];
   if (!peerGroup || !groups.includes(peerGroup)) peerGroup = (D && D.sector_group) || groups[0];
