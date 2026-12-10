@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 12:05 (Colombo)",
+ "generated": "2026-12-10 13:05 (Colombo)",
  "symbol": "TJL.N0000",
  "name": "Teejay Lanka PLC",
  "sector": "Weft-knit fabric (exporter)",
@@ -4249,7 +4249,7 @@
   "roe": -0.0117,
   "payout_cash": 0.3,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1229,
+  "cost_of_equity": 0.1231,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "roe_incremental": 0.12,
@@ -4726,15 +4726,15 @@
  "sector_coe": {
   "members": {
    "RCL.N0000": {
-    "implied": 0.1414,
+    "implied": 0.1427,
     "used": true
    },
    "TILE.N0000": {
-    "implied": 0.1201,
+    "implied": 0.1183,
     "used": false
    },
    "LWL.N0000": {
-    "implied": 0.1366,
+    "implied": 0.1369,
     "used": false
    },
    "CERA.N0000": {
@@ -4746,15 +4746,15 @@
     "used": true
    },
    "HAYC.N0000": {
-    "implied": 0.1062,
+    "implied": 0.1061,
     "used": true
    },
    "ACL.N0000": {
-    "implied": 0.1229,
+    "implied": 0.1231,
     "used": true
    },
    "KCAB.N0000": {
-    "implied": 0.1288,
+    "implied": 0.1286,
     "used": true
    },
    "TKYO.N0000": {
@@ -4762,7 +4762,7 @@
     "used": false
    },
    "ALUM.N0000": {
-    "implied": 0.1372,
+    "implied": 0.1378,
     "used": true
    },
    "CIND.N0000": {
@@ -4778,11 +4778,11 @@
     "used": false
    },
    "PARQ.N0000": {
-    "implied": 0.131,
+    "implied": 0.1314,
     "used": true
    },
    "APLA.N0000": {
-    "implied": 0.165,
+    "implied": 0.1677,
     "used": true
    },
    "BOGA.N0000": {
@@ -4790,11 +4790,11 @@
     "used": true
    },
    "CSLK.N0000": {
-    "implied": 0.0969,
+    "implied": 0.0966,
     "used": true
    },
    "SIRA.N0000": {
-    "implied": 0.1926,
+    "implied": 0.1914,
     "used": true
    },
    "JAT.N0000": {
@@ -4810,7 +4810,7 @@
     "used": false
    }
   },
-  "median": 0.1229,
+  "median": 0.1231,
   "n": 15
  },
  "sector_pb_fit": null,
@@ -4871,7 +4871,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-10-29",
@@ -5058,7 +5059,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-07-31",
@@ -5317,161 +5321,161 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 5532,
+  "events": 7722,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 95,
-    "excess_move": -0.166,
-    "se": 0.096,
-    "n_toned": 69,
-    "hit_rate": 0.551,
+    "n": 111,
+    "excess_move": -0.09,
+    "se": 0.091,
+    "n_toned": 76,
+    "hit_rate": 0.553,
     "prior": 1.5,
-    "t": -1.73,
+    "t": -0.99,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
-    "n": 30,
-    "excess_move": -0.174,
-    "se": 0.217,
-    "n_toned": 16,
-    "hit_rate": 0.312,
+    "n": 49,
+    "excess_move": -0.18,
+    "se": 0.141,
+    "n_toned": 23,
+    "hit_rate": 0.348,
     "prior": 1.5,
-    "t": -0.8,
+    "t": -1.28,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 156,
-    "excess_move": -0.009,
-    "se": 0.099,
-    "n_toned": 78,
-    "hit_rate": 0.641,
+    "n": 254,
+    "excess_move": 0.057,
+    "se": 0.088,
+    "n_toned": 141,
+    "hit_rate": 0.596,
     "prior": 1.5,
-    "t": -0.09,
+    "t": 0.65,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 6,
-    "excess_move": 0.214,
-    "se": 0.699,
-    "n_toned": 0,
-    "hit_rate": null,
+    "n": 8,
+    "excess_move": 0.43,
+    "se": 0.576,
+    "n_toned": 1,
+    "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 0.31,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 37,
-    "excess_move": -0.217,
-    "se": 0.13,
-    "n_toned": 10,
-    "hit_rate": 0.3,
+    "n": 54,
+    "excess_move": -0.001,
+    "se": 0.168,
+    "n_toned": 14,
+    "hit_rate": 0.429,
     "prior": 1.0,
-    "t": -1.67,
+    "t": -0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 202,
-    "excess_move": -0.053,
-    "se": 0.092,
-    "n_toned": 3,
-    "hit_rate": 0.333,
+    "n": 294,
+    "excess_move": 0.035,
+    "se": 0.082,
+    "n_toned": 4,
+    "hit_rate": 0.25,
     "prior": 1.0,
-    "t": -0.58,
+    "t": 0.43,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
-    "n": 13,
-    "excess_move": -0.624,
-    "se": 0.169,
+    "n": 18,
+    "excess_move": -0.37,
+    "se": 0.2,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -3.69,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
-    "n": 8,
-    "excess_move": -0.487,
-    "se": 0.236,
+    "n": 10,
+    "excess_move": -0.54,
+    "se": 0.209,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -2.06,
+    "t": -2.58,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 175,
-    "excess_move": -0.071,
-    "se": 0.091,
+    "n": 248,
+    "excess_move": -0.095,
+    "se": 0.074,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.78,
+    "t": -1.28,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 3950,
-    "excess_move": -0.04,
-    "se": 0.022,
-    "n_toned": 175,
-    "hit_rate": 0.503,
+    "n": 5520,
+    "excess_move": 0.006,
+    "se": 0.02,
+    "n_toned": 273,
+    "hit_rate": 0.495,
     "prior": 0.5,
-    "t": -1.82,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 102,
-    "excess_move": -0.178,
-    "se": 0.122,
+    "n": 158,
+    "excess_move": -0.095,
+    "se": 0.107,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.46,
+    "t": -0.89,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 281,
-    "excess_move": -0.165,
-    "se": 0.063,
-    "n_toned": 7,
-    "hit_rate": 0.714,
+    "n": 388,
+    "excess_move": -0.147,
+    "se": 0.061,
+    "n_toned": 12,
+    "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.62,
+    "t": -2.41,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 477,
-    "excess_move": -0.152,
-    "se": 0.052,
-    "n_toned": 21,
-    "hit_rate": 0.381,
+    "n": 610,
+    "excess_move": -0.128,
+    "se": 0.047,
+    "n_toned": 25,
+    "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.92,
+    "t": -2.72,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5490,7 +5494,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.98,
   "usd_lkr_date": "2026-12-10",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -5634,7 +5638,7 @@
   },
   {
    "week": 16,
-   "p10": 28.255924781085834,
+   "p10": 28.25592478108583,
    "p25": 30.69589957511329,
    "p50": 33.903868413637134,
    "p75": 37.31390449913792,
@@ -5671,9 +5675,9 @@
   {
    "week": 20,
    "p10": 27.624236890545763,
-   "p25": 30.478044083998178,
+   "p25": 30.478044083998174,
    "p50": 33.833867830583785,
-   "p75": 37.591003689965085,
+   "p75": 37.59100368996508,
    "p90": 41.29826416341086,
    "fair_value": 33.8493984670721
   },
@@ -5698,7 +5702,7 @@
   {
    "week": 23,
    "p10": 27.1757203712875,
-   "p25": 30.295799460802172,
+   "p25": 30.29579946080217,
    "p50": 33.857867843346256,
    "p75": 37.83778636190096,
    "p90": 41.82634692973868,
@@ -5716,7 +5720,7 @@
   {
    "week": 25,
    "p10": 26.990549619610555,
-   "p25": 30.105505365816693,
+   "p25": 30.10550536581669,
    "p50": 33.86456986681161,
    "p75": 38.032649407485586,
    "p90": 42.13564208049846,

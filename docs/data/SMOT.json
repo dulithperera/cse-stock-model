@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 12:05 (Colombo)",
+ "generated": "2026-12-10 13:05 (Colombo)",
  "symbol": "SMOT.N0000",
  "name": "Sathosa Motors PLC",
  "sector": "Vehicle distribution (Toyota)",
@@ -4089,7 +4089,7 @@
   "roe": 0.6583,
   "payout_cash": 0.1,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1312,
+  "cost_of_equity": 0.1309,
   "coe_fallback": 0.14,
   "coe_premium": 0.01,
   "dps_annual": 65,
@@ -4105,7 +4105,7 @@
   "mode": "neutral",
   "pb_override": 1.9556,
   "neutral_reason": "ROE 66% and P/E 3.6 come from the 2025-26 vehicle-import boom (Toyota distribution); treating peak profits as normal would overstate value.",
-  "reference_fair_value": 5803.97,
+  "reference_fair_value": 5825.49,
   "coe_basis": "sector-relative: Telecom, energy & motors median implied 12.1% + premium +1.0%",
   "dividend_yield": 0.0387
  },
@@ -4479,11 +4479,11 @@
  "sector_coe": {
   "members": {
    "DIAL.N0000": {
-    "implied": 0.1212,
+    "implied": 0.1209,
     "used": true
    },
    "SLTL.N0000": {
-    "implied": 0.107,
+    "implied": 0.1071,
     "used": true
    },
    "UML.N0000": {
@@ -4491,11 +4491,11 @@
     "used": true
    },
    "LIOC.N0000": {
-    "implied": 0.1201,
+    "implied": 0.1202,
     "used": false
    },
    "ASHO.N0000": {
-    "implied": 0.3832,
+    "implied": 0.3961,
     "used": false
    },
    "SMOT.N0000": {
@@ -4503,11 +4503,11 @@
     "used": false
    },
    "PKME.N0000": {
-    "implied": 0.0924,
+    "implied": 0.0922,
     "used": false
    }
   },
-  "median": 0.1212,
+  "median": 0.1209,
   "n": 3
  },
  "sector_pb_fit": null,
@@ -4546,10 +4546,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "Newswire"
-   ]
+   "tone": 0.0
   },
   {
    "date": "2026-09-14",
@@ -4604,10 +4601,7 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
+   "tone": 0.0
   },
   {
    "date": "2024-11-05",
@@ -4662,10 +4656,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "Island.lk"
-   ]
+   "tone": 0.0
   },
   {
    "date": "2021-11-16",
@@ -4691,14 +4682,15 @@
   },
   {
    "date": "2021-06-30",
-   "title": "Sathosa Motors - the market leader for 'ISUZU' and 'OPEL",
+   "title": "Sathosa Motors",
    "source": "The Sunday Times, Sri Lanka",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVY2FoaTU0WTZBUXRuV09BRU0wYVZjSU5JaThHMmVtaVJ1SGJQY2NvR1BGY21LaUptcXJ5bE5lZkMyYVkwSVkwT1cwa2E4VWFqUVM0ZXRobGU1Zw?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2021-06-30",
@@ -4795,161 +4787,161 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 5532,
+  "events": 7722,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 95,
-    "excess_move": -0.166,
-    "se": 0.096,
-    "n_toned": 69,
-    "hit_rate": 0.551,
+    "n": 111,
+    "excess_move": -0.09,
+    "se": 0.091,
+    "n_toned": 76,
+    "hit_rate": 0.553,
     "prior": 1.5,
-    "t": -1.73,
+    "t": -0.99,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
-    "n": 30,
-    "excess_move": -0.174,
-    "se": 0.217,
-    "n_toned": 16,
-    "hit_rate": 0.312,
+    "n": 49,
+    "excess_move": -0.18,
+    "se": 0.141,
+    "n_toned": 23,
+    "hit_rate": 0.348,
     "prior": 1.5,
-    "t": -0.8,
+    "t": -1.28,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 156,
-    "excess_move": -0.009,
-    "se": 0.099,
-    "n_toned": 78,
-    "hit_rate": 0.641,
+    "n": 254,
+    "excess_move": 0.057,
+    "se": 0.088,
+    "n_toned": 141,
+    "hit_rate": 0.596,
     "prior": 1.5,
-    "t": -0.09,
+    "t": 0.65,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 6,
-    "excess_move": 0.214,
-    "se": 0.699,
-    "n_toned": 0,
-    "hit_rate": null,
+    "n": 8,
+    "excess_move": 0.43,
+    "se": 0.576,
+    "n_toned": 1,
+    "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 0.31,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 37,
-    "excess_move": -0.217,
-    "se": 0.13,
-    "n_toned": 10,
-    "hit_rate": 0.3,
+    "n": 54,
+    "excess_move": -0.001,
+    "se": 0.168,
+    "n_toned": 14,
+    "hit_rate": 0.429,
     "prior": 1.0,
-    "t": -1.67,
+    "t": -0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 202,
-    "excess_move": -0.053,
-    "se": 0.092,
-    "n_toned": 3,
-    "hit_rate": 0.333,
+    "n": 294,
+    "excess_move": 0.035,
+    "se": 0.082,
+    "n_toned": 4,
+    "hit_rate": 0.25,
     "prior": 1.0,
-    "t": -0.58,
+    "t": 0.43,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
-    "n": 13,
-    "excess_move": -0.624,
-    "se": 0.169,
+    "n": 18,
+    "excess_move": -0.37,
+    "se": 0.2,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -3.69,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
-    "n": 8,
-    "excess_move": -0.487,
-    "se": 0.236,
+    "n": 10,
+    "excess_move": -0.54,
+    "se": 0.209,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -2.06,
+    "t": -2.58,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 175,
-    "excess_move": -0.071,
-    "se": 0.091,
+    "n": 248,
+    "excess_move": -0.095,
+    "se": 0.074,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.78,
+    "t": -1.28,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 3950,
-    "excess_move": -0.04,
-    "se": 0.022,
-    "n_toned": 175,
-    "hit_rate": 0.503,
+    "n": 5520,
+    "excess_move": 0.006,
+    "se": 0.02,
+    "n_toned": 273,
+    "hit_rate": 0.495,
     "prior": 0.5,
-    "t": -1.82,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 102,
-    "excess_move": -0.178,
-    "se": 0.122,
+    "n": 158,
+    "excess_move": -0.095,
+    "se": 0.107,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.46,
+    "t": -0.89,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 281,
-    "excess_move": -0.165,
-    "se": 0.063,
-    "n_toned": 7,
-    "hit_rate": 0.714,
+    "n": 388,
+    "excess_move": -0.147,
+    "se": 0.061,
+    "n_toned": 12,
+    "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.62,
+    "t": -2.41,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 477,
-    "excess_move": -0.152,
-    "se": 0.052,
-    "n_toned": 21,
-    "hit_rate": 0.381,
+    "n": 610,
+    "excess_move": -0.128,
+    "se": 0.047,
+    "n_toned": 25,
+    "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.92,
+    "t": -2.72,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -4968,7 +4960,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.98,
   "usd_lkr_date": "2026-12-10",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -4978,9 +4970,9 @@
   {
    "week": 1,
    "p10": 1559.4606699068686,
-   "p25": 1623.3091637529237,
+   "p25": 1623.3091637529235,
    "p50": 1697.915179001636,
-   "p75": 1779.1955338517998,
+   "p75": 1779.1955338517996,
    "p90": 1851.0219306361164,
    "fair_value": 1701.4402148558065
   },
@@ -5005,7 +4997,7 @@
   {
    "week": 4,
    "p10": 1489.659820622923,
-   "p25": 1613.5654426270723,
+   "p25": 1613.5654426270721,
    "p50": 1761.6648731925663,
    "p75": 1926.0297646347683,
    "p90": 2084.132206135998,
@@ -5025,7 +5017,7 @@
    "p10": 1473.7930141988952,
    "p25": 1617.5399374667252,
    "p50": 1811.3399523569192,
-   "p75": 2017.9808022742416,
+   "p75": 2017.9808022742413,
    "p90": 2216.7402909169646,
    "fair_value": 1812.6197137584013
   },
@@ -5049,9 +5041,9 @@
   },
   {
    "week": 9,
-   "p10": 1443.8671246795213,
+   "p10": 1443.867124679521,
    "p25": 1635.059128277795,
-   "p50": 1868.8978726348294,
+   "p50": 1868.8978726348291,
    "p75": 2125.590242817267,
    "p90": 2406.96068767435,
    "fair_value": 1882.7848814491483
@@ -5076,7 +5068,7 @@
   },
   {
    "week": 12,
-   "p10": 1471.1493017691178,
+   "p10": 1471.1493017691175,
    "p25": 1688.4292689959184,
    "p50": 1969.036442698084,
    "p75": 2288.5967790653904,
@@ -5097,7 +5089,7 @@
    "p10": 1453.2368041523978,
    "p25": 1679.0898256262212,
    "p50": 1987.0631108112693,
-   "p75": 2336.4547155274267,
+   "p75": 2336.4547155274263,
    "p90": 2687.543699759887,
    "fair_value": 1976.1065113487737
   },
@@ -5179,7 +5171,7 @@
    "p25": 1812.770451938306,
    "p50": 2214.4361949828826,
    "p75": 2704.976982061423,
-   "p90": 3239.8616476651123,
+   "p90": 3239.8616476651114,
    "fair_value": 2214.5850261591654
   },
   {
@@ -5215,7 +5207,7 @@
   "first": "2016-12-14",
   "last": "2026-12-10",
   "traded_today": true,
-  "backfilled_cse": 239,
+  "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-10",
    "rows": 1451,

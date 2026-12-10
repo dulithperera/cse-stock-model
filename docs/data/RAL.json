@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 12:05 (Colombo)",
+ "generated": "2026-12-10 13:05 (Colombo)",
  "symbol": "RAL.N0000",
  "name": "Renuka Agri Foods PLC",
  "sector": "Coconut & food exports",
@@ -2640,7 +2640,7 @@
   "roe": 0.0847,
   "payout_cash": 0.3,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.1322,
+  "cost_of_equity": 0.1324,
   "coe_fallback": 0.14,
   "coe_premium": 0.01,
   "roe_incremental": 0.12,
@@ -2656,7 +2656,7 @@
   "mode": "neutral",
   "pb_override": 1.4354,
   "neutral_reason": "Revenue fell 39% y/y in Jul-Sep 2026 as coconut prices swung; earnings too volatile for an earnings-based call.",
-  "reference_fair_value": 3.68,
+  "reference_fair_value": 3.67,
   "coe_basis": "sector-relative: Consumer median implied 12.2% + premium +1.0%",
   "dividend_yield": 0.0
  },
@@ -2878,11 +2878,11 @@
     "used": true
    },
    "LION.N0000": {
-    "implied": 0.1173,
+    "implied": 0.119,
     "used": true
    },
    "CCS.N0000": {
-    "implied": 0.1125,
+    "implied": 0.1126,
     "used": true
    },
    "CARG.N0000": {
@@ -2890,11 +2890,11 @@
     "used": true
    },
    "KFP.N0000": {
-    "implied": 0.0927,
+    "implied": 0.0942,
     "used": false
    },
    "BFL.N0000": {
-    "implied": 0.1577,
+    "implied": 0.1595,
     "used": true
    },
    "HARI.N0000": {
@@ -2906,7 +2906,7 @@
     "used": true
    },
    "RICH.N0000": {
-    "implied": 0.0815,
+    "implied": 0.0817,
     "used": false
    },
    "SUN.N0000": {
@@ -2914,11 +2914,11 @@
     "used": true
    },
    "HHL.N0000": {
-    "implied": 0.1222,
+    "implied": 0.1224,
     "used": true
    },
    "SINS.N0000": {
-    "implied": 0.1428,
+    "implied": 0.1444,
     "used": true
    },
    "RAL.N0000": {
@@ -2926,7 +2926,7 @@
     "used": false
    },
    "LMF.N0000": {
-    "implied": 0.1037,
+    "implied": 0.1038,
     "used": false
    },
    "LAMB.N0000": {
@@ -2934,7 +2934,7 @@
     "used": false
    },
    "CTEA.N0000": {
-    "implied": 0.1051,
+    "implied": 0.1048,
     "used": true
    },
    "GRAN.N0000": {
@@ -2942,7 +2942,7 @@
     "used": true
    },
    "TAFL.N0000": {
-    "implied": 0.1731,
+    "implied": 0.173,
     "used": true
    },
    "SOY.N0000": {
@@ -2954,7 +2954,7 @@
     "used": true
    }
   },
-  "median": 0.1222,
+  "median": 0.1224,
   "n": 15
  },
  "sector_pb_fit": null,
@@ -2977,161 +2977,161 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 5532,
+  "events": 7722,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 95,
-    "excess_move": -0.166,
-    "se": 0.096,
-    "n_toned": 69,
-    "hit_rate": 0.551,
+    "n": 111,
+    "excess_move": -0.09,
+    "se": 0.091,
+    "n_toned": 76,
+    "hit_rate": 0.553,
     "prior": 1.5,
-    "t": -1.73,
+    "t": -0.99,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
-    "n": 30,
-    "excess_move": -0.174,
-    "se": 0.217,
-    "n_toned": 16,
-    "hit_rate": 0.312,
+    "n": 49,
+    "excess_move": -0.18,
+    "se": 0.141,
+    "n_toned": 23,
+    "hit_rate": 0.348,
     "prior": 1.5,
-    "t": -0.8,
+    "t": -1.28,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 156,
-    "excess_move": -0.009,
-    "se": 0.099,
-    "n_toned": 78,
-    "hit_rate": 0.641,
+    "n": 254,
+    "excess_move": 0.057,
+    "se": 0.088,
+    "n_toned": 141,
+    "hit_rate": 0.596,
     "prior": 1.5,
-    "t": -0.09,
+    "t": 0.65,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 6,
-    "excess_move": 0.214,
-    "se": 0.699,
-    "n_toned": 0,
-    "hit_rate": null,
+    "n": 8,
+    "excess_move": 0.43,
+    "se": 0.576,
+    "n_toned": 1,
+    "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 0.31,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 37,
-    "excess_move": -0.217,
-    "se": 0.13,
-    "n_toned": 10,
-    "hit_rate": 0.3,
+    "n": 54,
+    "excess_move": -0.001,
+    "se": 0.168,
+    "n_toned": 14,
+    "hit_rate": 0.429,
     "prior": 1.0,
-    "t": -1.67,
+    "t": -0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 202,
-    "excess_move": -0.053,
-    "se": 0.092,
-    "n_toned": 3,
-    "hit_rate": 0.333,
+    "n": 294,
+    "excess_move": 0.035,
+    "se": 0.082,
+    "n_toned": 4,
+    "hit_rate": 0.25,
     "prior": 1.0,
-    "t": -0.58,
+    "t": 0.43,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
-    "n": 13,
-    "excess_move": -0.624,
-    "se": 0.169,
+    "n": 18,
+    "excess_move": -0.37,
+    "se": 0.2,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -3.69,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
-    "n": 8,
-    "excess_move": -0.487,
-    "se": 0.236,
+    "n": 10,
+    "excess_move": -0.54,
+    "se": 0.209,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -2.06,
+    "t": -2.58,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 175,
-    "excess_move": -0.071,
-    "se": 0.091,
+    "n": 248,
+    "excess_move": -0.095,
+    "se": 0.074,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.78,
+    "t": -1.28,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 3950,
-    "excess_move": -0.04,
-    "se": 0.022,
-    "n_toned": 175,
-    "hit_rate": 0.503,
+    "n": 5520,
+    "excess_move": 0.006,
+    "se": 0.02,
+    "n_toned": 273,
+    "hit_rate": 0.495,
     "prior": 0.5,
-    "t": -1.82,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 102,
-    "excess_move": -0.178,
-    "se": 0.122,
+    "n": 158,
+    "excess_move": -0.095,
+    "se": 0.107,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.46,
+    "t": -0.89,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 281,
-    "excess_move": -0.165,
-    "se": 0.063,
-    "n_toned": 7,
-    "hit_rate": 0.714,
+    "n": 388,
+    "excess_move": -0.147,
+    "se": 0.061,
+    "n_toned": 12,
+    "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.62,
+    "t": -2.41,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 477,
-    "excess_move": -0.152,
-    "se": 0.052,
-    "n_toned": 21,
-    "hit_rate": 0.381,
+    "n": 610,
+    "excess_move": -0.128,
+    "se": 0.047,
+    "n_toned": 25,
+    "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.92,
+    "t": -2.72,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -3150,7 +3150,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.98,
   "usd_lkr_date": "2026-12-10",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -3206,23 +3206,23 @@
    "week": 6,
    "p10": 7.507674314637652,
    "p25": 8.18143537173999,
-   "p50": 9.082636295600393,
+   "p50": 9.082636295600391,
    "p75": 10.035453895556142,
    "p90": 10.944888188397101,
    "fair_value": 9.088346492084632
   },
   {
    "week": 7,
-   "p10": 7.438396592053417,
+   "p10": 7.438396592053416,
    "p25": 8.197882884251493,
    "p50": 9.136460939745431,
    "p75": 10.193916293203404,
-   "p90": 11.199043433803013,
+   "p90": 11.199043433803011,
    "fair_value": 9.103162073188583
   },
   {
    "week": 8,
-   "p10": 7.368568519503591,
+   "p10": 7.36856851950359,
    "p25": 8.230841870496185,
    "p50": 9.198188579520462,
    "p75": 10.304345653966957,
@@ -3252,7 +3252,7 @@
    "p10": 7.083007106170639,
    "p25": 8.035609269908008,
    "p50": 9.188595946975255,
-   "p75": 10.458706422488078,
+   "p75": 10.458706422488076,
    "p90": 11.8369701780738,
    "fair_value": 9.162666311313133
   },
@@ -3366,7 +3366,7 @@
   },
   {
    "week": 24,
-   "p10": 6.541769987639739,
+   "p10": 6.541769987639738,
    "p25": 7.815475708993324,
    "p50": 9.425802608982998,
    "p75": 11.39806538075402,

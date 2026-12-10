@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10 12:05 (Colombo)",
+ "generated": "2026-12-10 13:05 (Colombo)",
  "symbol": "UAL.N0000",
  "name": "Union Assurance PLC",
  "sector": "Insurance",
  "sector_group": "Insurance",
  "as_of": "2026-12-10",
  "price": {
-  "last": 69.2,
+  "last": 69.5,
   "date": "2026-12-10"
  },
  "history": [
@@ -2088,7 +2088,7 @@
   },
   {
    "date": "2026-12-10",
-   "close": 69.2
+   "close": 69.5
   }
  ],
  "history_weekly": [
@@ -4166,7 +4166,7 @@
   },
   {
    "date": "2026-12-11",
-   "close": 69.2
+   "close": 69.5
   }
  ],
  "regimes": [
@@ -4220,9 +4220,9 @@
    "to": "2026-12-10",
    "days": 467,
    "start": 65.2,
-   "end": 69.2,
-   "ann_return": 0.0312,
-   "ann_vol": 0.3207,
+   "end": 69.5,
+   "ann_return": 0.0335,
+   "ann_vol": 0.3208,
    "max_drawdown": -0.2746
   }
  ],
@@ -4233,33 +4233,33 @@
   "roe": 0.1692,
   "payout_cash": 0.88,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.1405,
+  "cost_of_equity": 0.1369,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "dps_annual": 5,
   "roe_incremental": 0.169
  },
  "valuation": {
-  "pe": 12.2,
+  "pe": 12.26,
   "pe_basis": "reported TTM EPS",
-  "pb": 2.17,
-  "fair_pb": 1.356,
-  "fair_value": 43.23,
-  "implied_coe": 0.1103,
+  "pb": 2.18,
+  "fair_pb": 1.419,
+  "fair_value": 45.26,
+  "implied_coe": 0.1101,
   "mode": "justified_pb",
   "pb_override": null,
   "neutral_reason": null,
   "reference_fair_value": null,
-  "coe_basis": "sector-relative: Insurance median implied 14.0% + premium +0.0%",
-  "dividend_yield": 0.0723
+  "coe_basis": "sector-relative: Insurance median implied 13.7% + premium +0.0%",
+  "dividend_yield": 0.0719
  },
  "model": {
-  "sigma": 0.2958,
+  "sigma": 0.2972,
   "vol_method": "50% EWMA + 50% last 756 days",
   "half_life_months": 24,
-  "runup_share": 0.145,
+  "runup_share": 0.144,
   "event_study": {
-   "runup_share": 0.145,
+   "runup_share": 0.144,
    "events_used": 9,
    "detail": [
     {
@@ -4277,19 +4277,19 @@
     {
      "xd": "2019-03-15",
      "yield": 0.0625,
-     "runup": -0.0363,
+     "runup": -0.0364,
      "xd_return": -0.0456
     },
     {
      "xd": "2020-03-10",
      "yield": 0.06,
-     "runup": 0.0087,
+     "runup": 0.0086,
      "xd_return": -0.0851
     },
     {
      "xd": "2021-04-09",
      "yield": 0.0447,
-     "runup": 0.02,
+     "runup": 0.0199,
      "xd_return": -0.0351
     },
     {
@@ -4313,7 +4313,7 @@
     {
      "xd": "2026-03-11",
      "yield": 0.0619,
-     "runup": -0.0012,
+     "runup": -0.0013,
      "xd_return": -0.0396
     }
    ],
@@ -4362,13 +4362,13 @@
     },
     {
      "day": "2019-05-07",
-     "runup": 0.0063,
+     "runup": 0.0062,
      "post": -0.0722
     },
     {
      "day": "2019-08-20",
      "runup": -0.0511,
-     "post": 0.0001
+     "post": 0.0
     },
     {
      "day": "2019-11-13",
@@ -4397,18 +4397,18 @@
     },
     {
      "day": "2021-02-25",
-     "runup": 0.0099,
+     "runup": 0.0098,
      "post": -0.0221
     },
     {
      "day": "2021-05-06",
      "runup": -0.0724,
-     "post": -0.0112
+     "post": -0.0113
     },
     {
      "day": "2021-08-20",
      "runup": -0.0212,
-     "post": -0.0403
+     "post": -0.0404
     },
     {
      "day": "2021-11-12",
@@ -4418,11 +4418,11 @@
     {
      "day": "2022-03-04",
      "runup": -0.0814,
-     "post": 0.0374
+     "post": 0.0373
     },
     {
      "day": "2022-05-17",
-     "runup": 0.4108,
+     "runup": 0.4107,
      "post": -0.0481
     },
     {
@@ -4452,43 +4452,43 @@
     },
     {
      "day": "2023-11-10",
-     "runup": -0.0018,
-     "post": -0.0231
+     "runup": -0.0019,
+     "post": -0.0232
     },
     {
      "day": "2024-03-01",
-     "runup": 0.0756,
+     "runup": 0.0755,
      "post": 0.0051
     },
     {
      "day": "2024-05-08",
-     "runup": 0.0073,
+     "runup": 0.0072,
      "post": 0.0004
     },
     {
      "day": "2024-08-14",
      "runup": -0.0092,
-     "post": 0.0056
+     "post": 0.0055
     },
     {
      "day": "2024-11-06",
      "runup": -0.0444,
-     "post": -0.023
+     "post": -0.0231
     },
     {
      "day": "2025-02-28",
      "runup": 0.0373,
-     "post": -0.2237
+     "post": -0.2238
     },
     {
      "day": "2025-05-14",
-     "runup": 0.0317,
+     "runup": 0.0316,
      "post": 0.0704
     },
     {
      "day": "2025-08-05",
      "runup": -0.0258,
-     "post": -0.0535
+     "post": -0.0536
     },
     {
      "day": "2025-11-07",
@@ -4503,7 +4503,7 @@
     {
      "day": "2026-05-07",
      "runup": 0.0061,
-     "post": -0.0904
+     "post": -0.0905
     },
     {
      "day": "2026-08-05",
@@ -4512,8 +4512,8 @@
     },
     {
      "day": "2026-11-10",
-     "runup": 0.056,
-     "post": -0.0306
+     "runup": 0.0559,
+     "post": -0.0307
     }
    ]
   }
@@ -4652,7 +4652,7 @@
  "sector_coe": {
   "members": {
    "CINS.N0000": {
-    "implied": 0.1408,
+    "implied": 0.1415,
     "used": true
    },
    "PINS.N0000": {
@@ -4660,7 +4660,7 @@
     "used": false
    },
    "UAL.N0000": {
-    "implied": 0.1103,
+    "implied": 0.1101,
     "used": true
    },
    "AAIC.N0000": {
@@ -4668,11 +4668,11 @@
     "used": true
    },
    "HASU.N0000": {
-    "implied": 0.1401,
+    "implied": 0.1324,
     "used": true
    }
   },
-  "median": 0.14045000000000002,
+  "median": 0.13695,
   "n": 4
  },
  "sector_pb_fit": null,
@@ -4707,6 +4707,18 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-11-15",
+   "title": "DASL and Union Assurance Light Up the Lotus Tower to Mark World Diabetes Day",
+   "source": "Newswire",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZHJ5dWQwOUtsYU16dWl1bnotMEhiVzJYQjdwVHFZTFQzUmJ0N0V0OFBYdUdRSGo1dGdMajBoRlVEbG9MbzhIVE1wTzNTbFh3Zm1ONzdKYVB6SGx1TlZRblBYY2tnNF9wQndwY1cxcU5YbEZjTjRsRzgzOEpFVjAyV1A5eVpnalZYd1RrUXZuUDRzeXVqMDBUamFMWGhNN0RFTWpqVmtMQnc5S3AwbHNN?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
    "tone": 0.0
   },
   {
@@ -4718,7 +4730,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-04",
@@ -4729,7 +4742,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-02",
@@ -4740,7 +4754,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-02",
@@ -4751,7 +4766,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-31",
@@ -4762,6 +4778,18 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-10-26",
+   "title": "Union Assurance-NTB strengthen bancassurance partnership",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb1dobE9HZ3NvY3ZQenkzbkc5Mld1Z2RKU29ibTNNeHdTckVfN0daOFNZcHhYdUN3ZVh2MHlpT0RnUHFVQk94b2cxYTJHZ3RLRzVPRzdaLV9NbWlVcHZQUXNiWE5LWHhFbDd6QUMtbXdWa0N3VTN1T2pXMWloMUd1eWJUeG1SZkJ0RHRWR2dNVlpEekY3RnlaVHlCNE44Uzl6eVUzSmhR?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
    "tone": 0.0
   },
   {
@@ -4770,9 +4798,9 @@
    "source": "Daily FT",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTHpTU0tWYTFyUW5DUE1hdDAtQmFWa1lEejg4VXF4RTFwTDRKcmRxM0tkeTFlbGFPX2FzdVJzSkx3dmFXNkEzS2FCZTdtZDFDajJ4MWVwVko2VDJac0lzVE1lODZqRk8wMGk4aW9KVERwY1I4UHhaQjVaZm9zN2xicGh5V3dfMkstRjNITUNfcDRKampkUUFCb25wYnB6ZkYtQ2hTc0xTWXJ2TndSYnJwNjgtTDh3a3dWY2Z0V0g0b2RfdnRzVEJVZDY3T0dZWTRmcW0tenBpenlZUQ?oc=5",
    "tags": [
-    "general"
+    "product"
    ],
-   "weight": 0.5,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": [
     "Newswire"
@@ -4787,7 +4815,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-14",
@@ -4798,13 +4827,40 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-10-08",
+   "title": "Union Assurance celebrates top advisers at \u2018Half Time \u2013 Full Force\u2019 mid-year Awards 2026",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdDFWODJKNDgwM3ZPQm53YW9YZlR2WDByOXkxbndXSGg0eE5xNlluVl9RalZQRTc4b2w3NU5udW1QejRPa3NxOFN6TVhDZVkzSzRSUDBxNFZ3cHlQUm1HSVV3SGxGN3JSMmJsQXROX2wwWkxSMWtvTjdNajloOFBEcGFySTQyX2Q1bG5fdzNCLU55cnZaS3F2RnR1RmJ4TUZfRHYwUkZuVVY1aElNWW9XZTVFRVZOcmt6TFRHWms0dG5hc0x2QlVJa2NROA?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2026-09-25",
    "title": "Union Assurance expands Piripun Parapurak, Surakina Mehewarak well-being programme",
    "source": "dailynews.lk",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSU9ZTG9BajRBOWFVZFdkUXF3UVlQMmZ3RzR2LXNrenZyV1I5UjkyamsyT0Z0ZkhxYmh5M19aWnFuLU1jcWlWekgxVHlPS1h2WlB6b1BER1FJZGhFMWx5Yy1VYWl6WTZXZGVqaG41cVVIZTBQYVZDdXJlNVk5Z21nWU1odmxRWWQ4SVh6N1l1UER3a21QakZuSVViU0NqajUtNWNYZmdzaVZQdWJpQzVyRWZuNlBBSm44cXFYWjVvSDZXbTZIOWdEQnZxQQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-09-21",
+   "title": "Union Assurance secures national level accolades at NAFLIA",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmsxeG5WOVoxWU1UbGZQUkJUNm9ERnd0UjhxbGxMMVZnY1ZjV1JyTjRLeWNobXBkN2xEdnB0MzdLamZ3NWx2aEQ0RE12dEFJdTdGa1Z2TExZR0hjQmw3aGZ4ZUt3bnY3QWc4bjNNdGNZY2Rub0twZlJVR2Q1bTRZSHdENDBJV1R4Yl9hTE1GMkk4VURBRXpHYTdITGNKZGNCRGJTeE9vOTlMdFJX?oc=5",
    "tags": [
     "general"
    ],
@@ -4820,7 +4876,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-11",
@@ -4845,7 +4902,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-18",
@@ -4856,7 +4914,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-18",
@@ -4867,7 +4926,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-31",
@@ -4878,7 +4938,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-27",
@@ -4889,7 +4950,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-22",
@@ -4900,7 +4962,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-10",
@@ -4911,7 +4974,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-06-30",
@@ -4922,7 +4986,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-06-15",
@@ -4933,7 +4998,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-10",
@@ -4944,7 +5010,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-07",
@@ -4955,7 +5022,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-22",
@@ -4979,7 +5047,10 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "Daily FT",
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-02-25",
@@ -5002,7 +5073,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-01-22",
@@ -5013,7 +5085,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-12-06",
@@ -5024,7 +5097,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-11-24",
@@ -5035,7 +5109,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-11-04",
@@ -5046,7 +5121,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-10-23",
@@ -5057,7 +5133,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-09-26",
@@ -5068,7 +5145,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-08-13",
@@ -5090,7 +5168,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-06-13",
@@ -5101,55 +5180,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-04-08",
-   "title": "Union Assurance Records Rs. 5.2 Billion PBT, Fortifying its Financial Position by Delivering Best-in-class Value",
-   "source": "Newswire",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR2QtSmhpTXAzZUdCMExQRGF5aXJONXNvVFAwVFBWTEUtSXBud2tBX3FtdmEyS0ZncGstNFFlZkQ2TnMtOFpTdzNadkN0cUNUNWZLRzh5ajNHbXlPVEctb29kMGVoVU5PenRBenE1dkwtMjRqVEx2UWdzd3hGcDRRbXk0SjI0ZlV6ZkFZbmVDN05nR1RRTDMtODJZZHVQQkg3Tl9KTjBFMHRPMHpQcVkwX1N4Y19vbVJROFFNc3FRNnNBcmNnazNBTXV5MjJ5eFVtUFJ2MzI0c211bVhr?oc=5",
-   "tags": [
-    "results"
-   ],
-   "weight": 1.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-02-14",
-   "title": "Mauritius Union Assurance (MUA) Group",
-   "source": "MarcoPolis",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqUDJwRFB6V3NJZ1pYenFxSnMtdWhmcXhtUkZlVmhkT094MzdCTUtEM0FSNkJ6cjFnSmtlX25tcmJRVmJMbkFDNDVJRDdkbllfR3k4ZFN1UmlLZjV5OGdHSXI3OWw0MDlPdVNrVWZyVQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2025-01-31",
-   "title": "Sri Lanka\u2019s Union Assurance, Sampath Bank in bancassurance partnership",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSExkVGlSZG13WUV1aEhycjZsaWM2VEJ0X2VTemxWVHFsZFpmU21UNnlMWmFrRFRZWFRNQUFoN1QzM0pPTlcyLW9ZTGVQUS13WUMzVW5zZHR1QWFsOWE4TFNtNnRyRGdCaVpMd3I4S3FCaVRnYTRZM2o3RUF0T0xoWE44d3NGbGIwWk1VZmRTUVBzLWFFWXpRQ0tiM1ZYZGU5dGc?oc=5",
-   "tags": [
-    "product"
-   ],
-   "weight": 0.01,
-   "tone": 0.0,
-   "also_in": [
-    "Daily FT"
-   ]
-  },
-  {
-   "date": "2024-11-30",
-   "title": "Union Assurance unveils \u2018Suwamaga Mobile Screening Unit\u2019 to combat diabetes in Sri Lanka",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSU9JSE9ZWHpVSkxMTnN6elNPXzlmWFcxd1ZITmtfME1XdC1CYktmNnJDdHB4ektJeVZoRUJndno1SFUtTFFfdjB5by1RRkNHM1Q5M1RONGZnaFowcUpvcE1FX25oTnp4MC10bTZIbHdEQ2I1dVpra0MxT1VPWjI1bVl4MXJmeUc5djFidC1hQmRVX09jVEFHS2JKLU1OS09SN2JVcXA5Z3k?oc=5",
-   "tags": [
-    "product"
-   ],
-   "weight": 0.01,
-   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
@@ -5158,161 +5190,161 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 5532,
+  "events": 7722,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 95,
-    "excess_move": -0.166,
-    "se": 0.096,
-    "n_toned": 69,
-    "hit_rate": 0.551,
+    "n": 111,
+    "excess_move": -0.09,
+    "se": 0.091,
+    "n_toned": 76,
+    "hit_rate": 0.553,
     "prior": 1.5,
-    "t": -1.73,
+    "t": -0.99,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
-    "n": 30,
-    "excess_move": -0.174,
-    "se": 0.217,
-    "n_toned": 16,
-    "hit_rate": 0.312,
+    "n": 49,
+    "excess_move": -0.18,
+    "se": 0.141,
+    "n_toned": 23,
+    "hit_rate": 0.348,
     "prior": 1.5,
-    "t": -0.8,
+    "t": -1.28,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 156,
-    "excess_move": -0.009,
-    "se": 0.099,
-    "n_toned": 78,
-    "hit_rate": 0.641,
+    "n": 254,
+    "excess_move": 0.057,
+    "se": 0.088,
+    "n_toned": 141,
+    "hit_rate": 0.596,
     "prior": 1.5,
-    "t": -0.09,
+    "t": 0.65,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 6,
-    "excess_move": 0.214,
-    "se": 0.699,
-    "n_toned": 0,
-    "hit_rate": null,
+    "n": 8,
+    "excess_move": 0.43,
+    "se": 0.576,
+    "n_toned": 1,
+    "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 0.31,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 37,
-    "excess_move": -0.217,
-    "se": 0.13,
-    "n_toned": 10,
-    "hit_rate": 0.3,
+    "n": 54,
+    "excess_move": -0.001,
+    "se": 0.168,
+    "n_toned": 14,
+    "hit_rate": 0.429,
     "prior": 1.0,
-    "t": -1.67,
+    "t": -0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 202,
-    "excess_move": -0.053,
-    "se": 0.092,
-    "n_toned": 3,
-    "hit_rate": 0.333,
+    "n": 294,
+    "excess_move": 0.035,
+    "se": 0.082,
+    "n_toned": 4,
+    "hit_rate": 0.25,
     "prior": 1.0,
-    "t": -0.58,
+    "t": 0.43,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
-    "n": 13,
-    "excess_move": -0.624,
-    "se": 0.169,
+    "n": 18,
+    "excess_move": -0.37,
+    "se": 0.2,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -3.69,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
-    "n": 8,
-    "excess_move": -0.487,
-    "se": 0.236,
+    "n": 10,
+    "excess_move": -0.54,
+    "se": 0.209,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -2.06,
+    "t": -2.58,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 175,
-    "excess_move": -0.071,
-    "se": 0.091,
+    "n": 248,
+    "excess_move": -0.095,
+    "se": 0.074,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.78,
+    "t": -1.28,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 3950,
-    "excess_move": -0.04,
-    "se": 0.022,
-    "n_toned": 175,
-    "hit_rate": 0.503,
+    "n": 5520,
+    "excess_move": 0.006,
+    "se": 0.02,
+    "n_toned": 273,
+    "hit_rate": 0.495,
     "prior": 0.5,
-    "t": -1.82,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 102,
-    "excess_move": -0.178,
-    "se": 0.122,
+    "n": 158,
+    "excess_move": -0.095,
+    "se": 0.107,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.46,
+    "t": -0.89,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 281,
-    "excess_move": -0.165,
-    "se": 0.063,
-    "n_toned": 7,
-    "hit_rate": 0.714,
+    "n": 388,
+    "excess_move": -0.147,
+    "se": 0.061,
+    "n_toned": 12,
+    "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.62,
+    "t": -2.41,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 477,
-    "excess_move": -0.152,
-    "se": 0.052,
-    "n_toned": 21,
-    "hit_rate": 0.381,
+    "n": 610,
+    "excess_move": -0.128,
+    "se": 0.047,
+    "n_toned": 25,
+    "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.92,
+    "t": -2.72,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5331,7 +5363,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.98,
   "usd_lkr_date": "2026-12-10",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -5340,237 +5372,237 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 65.64355306546372,
-   "p25": 67.26244432543567,
-   "p50": 69.12273076085907,
-   "p75": 71.11325460084781,
-   "p90": 72.84270360129337,
-   "fair_value": 43.37224659739224
+   "p10": 65.92977334863465,
+   "p25": 67.56351340430044,
+   "p50": 69.44109232500978,
+   "p75": 71.45038403154618,
+   "p90": 73.1963557378719,
+   "fair_value": 45.40267686723116
   },
   {
    "week": 2,
-   "p10": 64.08121674562645,
-   "p25": 66.44588500389753,
-   "p50": 69.25902769662346,
-   "p75": 71.93668860447305,
-   "p90": 74.47357094193057,
-   "fair_value": 43.51360306655079
+   "p10": 64.37083548463258,
+   "p25": 66.75763928763902,
+   "p50": 69.59763829728439,
+   "p75": 72.30136978121863,
+   "p90": 74.86339186371818,
+   "fair_value": 45.55065080438673
   },
   {
    "week": 3,
-   "p10": 63.19146356655429,
-   "p25": 66.00208799084666,
-   "p50": 69.21823541459361,
-   "p75": 72.5437270150093,
-   "p90": 75.57126305406996,
-   "fair_value": 43.65542023703197
+   "p10": 63.49004667901021,
+   "p25": 66.32761112056167,
+   "p50": 69.57528603724387,
+   "p75": 72.9341280176124,
+   "p90": 75.99266119388923,
+   "fair_value": 45.699107010157014
   },
   {
    "week": 4,
-   "p10": 62.42018823030743,
-   "p25": 65.52282527490772,
-   "p50": 69.11097929302164,
-   "p75": 72.95710270208158,
-   "p90": 76.53668862696424,
-   "fair_value": 43.7976996103285
+   "p10": 62.728342776745286,
+   "p25": 65.86141645959722,
+   "p50": 69.48564390842114,
+   "p75": 73.37142252593327,
+   "p90": 76.98878816874488,
+   "fair_value": 45.848047056325676
   },
   {
    "week": 5,
-   "p10": 61.69888621958216,
-   "p25": 65.04485165904558,
-   "p50": 69.17242097362342,
-   "p75": 73.51824300067354,
-   "p90": 77.39241250694903,
-   "fair_value": 43.94044269282668
+   "p10": 62.01662157571086,
+   "p25": 65.39616180793469,
+   "p50": 69.5662786598758,
+   "p75": 73.95817041355333,
+   "p90": 77.87444853302952,
+   "fair_value": 45.99747251979907
   },
   {
    "week": 6,
-   "p10": 61.096650216430795,
-   "p25": 64.64831569133457,
-   "p50": 69.24608465275749,
-   "p75": 73.94019332624265,
-   "p90": 78.27997280119472,
-   "fair_value": 44.08365099582233
+   "p10": 61.424712563118945,
+   "p25": 65.01283325759412,
+   "p50": 69.65917424700712,
+   "p75": 74.40437972449271,
+   "p90": 78.79267044584579,
+   "fair_value": 46.14738498262286
   },
   {
    "week": 7,
-   "p10": 60.434772441995264,
-   "p25": 64.42393334787116,
-   "p50": 69.18292689648271,
-   "p75": 74.34823557969258,
-   "p90": 79.09008436633437,
-   "fair_value": 44.22732603553683
+   "p10": 60.772141708557854,
+   "p25": 64.80317361642003,
+   "p50": 69.6136590939373,
+   "p75": 74.8366267926533,
+   "p90": 79.63292384213894,
+   "fair_value": 46.297786031998896
   },
   {
    "week": 8,
-   "p10": 59.77491250643909,
-   "p25": 64.28625925215319,
-   "p50": 69.15870169439054,
-   "p75": 74.51993623457957,
-   "p90": 79.73530671157863,
-   "fair_value": 44.37146933313312
+   "p10": 60.121185584824595,
+   "p25": 64.68093649190085,
+   "p50": 69.60735720967011,
+   "p75": 75.02988076066336,
+   "p90": 80.30664741303701,
+   "fair_value": 46.448677260301906
   },
   {
    "week": 9,
-   "p10": 59.14420239012553,
-   "p25": 63.78252080264428,
-   "p50": 69.17475047150799,
-   "p75": 74.79683669360217,
-   "p90": 80.66080261941444,
-   "fair_value": 44.51608241473184
+   "p10": 59.49927410943162,
+   "p25": 64.18837153401799,
+   "p50": 69.64165702342308,
+   "p75": 75.3295443883812,
+   "p90": 81.2642985304922,
+   "fair_value": 46.60006026509641
   },
   {
    "week": 10,
-   "p10": 59.09213780416425,
-   "p25": 63.91427987580172,
-   "p50": 69.42124760492382,
-   "p75": 75.40278249872175,
-   "p90": 81.6120603541428,
-   "fair_value": 44.661166811427485
+   "p10": 59.461111320757375,
+   "p25": 64.33724534377082,
+   "p50": 69.90799760164589,
+   "p75": 75.96118112351259,
+   "p90": 82.24724036714889,
+   "fair_value": 46.75193664915362
   },
   {
    "week": 11,
-   "p10": 58.76589223859841,
-   "p25": 63.849272464843146,
-   "p50": 69.73345875835881,
-   "p75": 75.92949270412738,
-   "p90": 82.36795620441599,
-   "fair_value": 44.806724059304614
+   "p10": 59.14555737235495,
+   "p25": 64.28701749657998,
+   "p50": 70.24084583715027,
+   "p75": 76.51278273749843,
+   "p90": 83.03268610519042,
+   "fair_value": 46.90430802046843
   },
   {
    "week": 12,
-   "p10": 59.260150844009125,
-   "p25": 64.42964752851117,
-   "p50": 70.73351163096342,
-   "p75": 77.4963192713229,
-   "p90": 84.0908623797833,
-   "fair_value": 44.952755699454094
+   "p10": 59.607134297743144,
+   "p25": 64.83255840876745,
+   "p50": 71.20729601224525,
+   "p75": 78.04912508924167,
+   "p90": 84.72345067649914,
+   "fair_value": 47.0571759922764
   },
   {
    "week": 13,
-   "p10": 50.843398231336415,
-   "p25": 55.53164589085408,
-   "p50": 61.36277767528285,
-   "p75": 67.48263991217907,
-   "p90": 72.98568616944516,
-   "fair_value": 38.321064887750914
+   "p10": 51.11378372126344,
+   "p25": 55.85027374791967,
+   "p50": 61.744035615437326,
+   "p75": 67.93248065931294,
+   "p90": 73.49947566729145,
+   "fair_value": 40.115028913705444
   },
   {
    "week": 14,
-   "p10": 50.69430907686944,
-   "p25": 55.34136403552576,
-   "p50": 61.29921459932182,
-   "p75": 67.63395804730443,
-   "p90": 73.63392916514756,
-   "fair_value": 38.4459588199747
+   "p10": 50.976766781600276,
+   "p25": 55.672819711284276,
+   "p50": 61.696202694026205,
+   "p75": 68.10366297437476,
+   "p90": 74.17513581526597,
+   "fair_value": 40.24576963599433
   },
   {
    "week": 15,
-   "p10": 50.32160257445969,
-   "p25": 55.09593234540509,
-   "p50": 61.265498550723116,
-   "p75": 67.83216262570915,
-   "p90": 74.21929118798991,
-   "fair_value": 38.57125979971536
+   "p10": 50.61353714995794,
+   "p25": 55.439342946758984,
+   "p50": 61.67834059166731,
+   "p75": 68.3221714638558,
+   "p90": 74.78728513351642,
+   "fair_value": 40.376936461340534
   },
   {
    "week": 16,
-   "p10": 50.179040914792935,
-   "p25": 54.93422856222544,
-   "p50": 61.23956274708721,
-   "p75": 68.00323571768881,
-   "p90": 74.42554006113947,
-   "fair_value": 38.69696915360003
+   "p10": 50.482620463627946,
+   "p25": 55.29026430859693,
+   "p50": 61.668169784914596,
+   "p75": 68.51314321939198,
+   "p90": 75.01563748431784,
+   "fair_value": 40.508530778475986
   },
   {
    "week": 17,
-   "p10": 49.6145742974515,
-   "p25": 54.875781338398355,
-   "p50": 61.23166685797101,
-   "p75": 68.09981663318678,
-   "p90": 74.90184518310954,
-   "fair_value": 38.82308821257954
+   "p10": 49.924949131195255,
+   "p25": 55.24541568109998,
+   "p50": 61.676096063721516,
+   "p75": 68.62861829723553,
+   "p90": 75.51748529355882,
+   "fair_value": 40.640553980658694
   },
   {
    "week": 18,
-   "p10": 49.37667779351561,
-   "p25": 54.75675319243503,
-   "p50": 61.190306082481825,
-   "p75": 68.22609210377333,
-   "p90": 75.14493979192011,
-   "fair_value": 38.949618311942466
+   "p10": 49.69714662757221,
+   "p25": 55.13912376657474,
+   "p50": 61.65000796268568,
+   "p75": 68.77406947740783,
+   "p90": 75.78312508302434,
+   "fair_value": 40.7730074656875
   },
   {
    "week": 19,
-   "p10": 49.23421259828489,
-   "p25": 54.72613043800945,
-   "p50": 61.29022202156515,
-   "p75": 68.38935746527244,
-   "p90": 75.50464199293933,
-   "fair_value": 39.07656079132928
+   "p10": 49.56565366924818,
+   "p25": 55.12212546943402,
+   "p50": 61.7668213021811,
+   "p75": 68.95692003587558,
+   "p90": 76.16692632191352,
+   "fair_value": 40.90589263591687
   },
   {
    "week": 20,
-   "p10": 49.017768348968204,
-   "p25": 54.57912085290112,
-   "p50": 61.18088125230612,
-   "p75": 68.64467968556589,
-   "p90": 76.07794519507733,
-   "fair_value": 39.20391699474656
+   "p10": 49.35914670107338,
+   "p25": 54.987192188701265,
+   "p50": 61.67163159193875,
+   "p75": 69.23300741905902,
+   "p90": 76.76732769033917,
+   "fair_value": 41.03921089827176
   },
   {
    "week": 21,
-   "p10": 48.83987277551264,
-   "p25": 54.51787912448307,
-   "p50": 61.246896855916546,
-   "p75": 68.86427846155435,
-   "p90": 76.11200155259723,
-   "fair_value": 39.33168827058117
+   "p10": 49.191452376157216,
+   "p25": 54.93892272923033,
+   "p50": 61.75391603255733,
+   "p75": 69.47289036764579,
+   "p90": 76.82104281117078,
+   "fair_value": 41.172963664262475
   },
   {
    "week": 22,
-   "p10": 48.502501812306264,
-   "p25": 54.402071779009646,
-   "p50": 61.28104643105998,
-   "p75": 68.7816654967256,
-   "p90": 76.7607385185725,
-   "fair_value": 39.459875971614586
+   "p10": 48.86216310156337,
+   "p25": 54.83526292961781,
+   "p50": 61.80383250920946,
+   "p75": 69.4063589240428,
+   "p90": 77.49814733235739,
+   "fair_value": 41.30715234999967
   },
   {
    "week": 23,
-   "p10": 48.3127292033138,
-   "p25": 54.40748051403868,
-   "p50": 61.43723813449203,
-   "p75": 69.37334692671385,
-   "p90": 77.40519610794225,
-   "fair_value": 39.58848145503718
+   "p10": 48.6813569498527,
+   "p25": 54.853447003332676,
+   "p50": 61.97645965756347,
+   "p75": 70.02247243800883,
+   "p90": 78.16999599215912,
+   "fair_value": 41.441778376209285
   },
   {
    "week": 24,
-   "p10": 48.44784333443031,
-   "p25": 54.459218791925935,
-   "p50": 61.59789257304776,
-   "p75": 69.79371704907192,
-   "p90": 78.07710584406604,
-   "fair_value": 39.71750608246262
+   "p10": 48.82937088859923,
+   "p25": 54.9184795854715,
+   "p50": 62.15357840170722,
+   "p75": 70.46498689628655,
+   "p90": 78.86989854003639,
+   "fair_value": 41.57684316824761
   },
   {
    "week": 25,
-   "p10": 48.0997609945653,
-   "p25": 54.199401010237345,
-   "p50": 61.638612453950884,
-   "p75": 69.9775069318967,
-   "p90": 78.26993582173608,
-   "fair_value": 39.84695121994226
+   "p10": 48.489062625030435,
+   "p25": 54.668954294761484,
+   "p50": 62.210473553385924,
+   "p75": 70.66916018923854,
+   "p90": 79.0854582053025,
+   "fair_value": 41.71234815611641
   },
   {
    "week": 26,
-   "p10": 47.90177259525589,
-   "p25": 53.9714661610108,
-   "p50": 61.569071108368604,
-   "p75": 70.31973251339177,
-   "p90": 79.07496858304486,
-   "fair_value": 39.976818237979614
+   "p10": 48.30044776435526,
+   "p25": 54.45139539403147,
+   "p50": 62.15529254269819,
+   "p75": 71.03393647453804,
+   "p90": 79.92247034052573,
+   "fair_value": 41.84829477447801
   }
  ],
  "data_status": {
@@ -5578,7 +5610,7 @@
   "first": "2016-12-14",
   "last": "2026-12-10",
   "traded_today": true,
-  "backfilled_cse": 242,
+  "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-10",
    "rows": 1955,

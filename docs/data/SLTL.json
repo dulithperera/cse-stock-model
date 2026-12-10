@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10 12:05 (Colombo)",
+ "generated": "2026-12-10 13:05 (Colombo)",
  "symbol": "SLTL.N0000",
  "name": "Sri Lanka Telecom PLC",
  "sector": "Fixed & mobile telecom",
  "sector_group": "Telecom, energy & motors",
  "as_of": "2026-12-10",
  "price": {
-  "last": 89.4,
+  "last": 89.3,
   "date": "2026-12-10"
  },
  "history": [
@@ -2088,7 +2088,7 @@
   },
   {
    "date": "2026-12-10",
-   "close": 89.4
+   "close": 89.3
   }
  ],
  "history_weekly": [
@@ -4178,7 +4178,7 @@
   },
   {
    "date": "2026-12-11",
-   "close": 89.4
+   "close": 89.3
   }
  ],
  "regimes": [
@@ -4232,9 +4232,9 @@
    "to": "2026-12-10",
    "days": 468,
    "start": 69.8,
-   "end": 89.4,
-   "ann_return": 0.1364,
-   "ann_vol": 0.3275,
+   "end": 89.3,
+   "ann_return": 0.1357,
+   "ann_vol": 0.3274,
    "max_drawdown": -0.2762
   }
  ],
@@ -4245,19 +4245,19 @@
   "roe": 0.1335,
   "payout_cash": 0.1,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1212,
+  "cost_of_equity": 0.1209,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "dps_annual": 1.25,
   "roe_incremental": 0.134
  },
  "valuation": {
-  "pe": 11.66,
+  "pe": 11.64,
   "pe_basis": "reported TTM EPS",
   "pb": 1.47,
-  "fair_pb": 1.175,
-  "fair_value": 71.63,
-  "implied_coe": 0.107,
+  "fair_pb": 1.18,
+  "fair_value": 71.93,
+  "implied_coe": 0.1071,
   "mode": "justified_pb",
   "pb_override": null,
   "neutral_reason": null,
@@ -4266,7 +4266,7 @@
   "dividend_yield": 0.014
  },
  "model": {
-  "sigma": 0.308,
+  "sigma": 0.3072,
   "vol_method": "50% EWMA + 50% last 756 days",
   "half_life_months": 24,
   "runup_share": 0.0,
@@ -4420,7 +4420,7 @@
     },
     {
      "day": "2020-08-13",
-     "runup": 0.0548,
+     "runup": 0.0549,
      "post": 0.0022
     },
     {
@@ -4698,11 +4698,11 @@
  "sector_coe": {
   "members": {
    "DIAL.N0000": {
-    "implied": 0.1212,
+    "implied": 0.1209,
     "used": true
    },
    "SLTL.N0000": {
-    "implied": 0.107,
+    "implied": 0.1071,
     "used": true
    },
    "UML.N0000": {
@@ -4710,11 +4710,11 @@
     "used": true
    },
    "LIOC.N0000": {
-    "implied": 0.1201,
+    "implied": 0.1202,
     "used": false
    },
    "ASHO.N0000": {
-    "implied": 0.3832,
+    "implied": 0.3961,
     "used": false
    },
    "SMOT.N0000": {
@@ -4722,11 +4722,11 @@
     "used": false
    },
    "PKME.N0000": {
-    "implied": 0.0924,
+    "implied": 0.0922,
     "used": false
    }
   },
-  "median": 0.1212,
+  "median": 0.1209,
   "n": 3
  },
  "sector_pb_fit": null,
@@ -4761,7 +4761,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-05",
@@ -4772,7 +4773,8 @@
     "rating"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-08",
@@ -4783,7 +4785,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-18",
@@ -4794,7 +4797,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-06-16",
@@ -4805,7 +4809,8 @@
     "legal"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2025-11-07",
@@ -4827,7 +4832,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-01-02",
@@ -4838,7 +4844,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-11-04",
@@ -4850,9 +4857,7 @@
    ],
    "weight": 0.8,
    "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
+   "also_in": []
   },
   {
    "date": "2024-11-04",
@@ -4863,7 +4868,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-08-25",
@@ -4889,7 +4895,7 @@
   },
   {
    "date": "2024-03-05",
-   "title": "Sri Lanka Telecom records Rs.3.9bn loss in FY23 - Business News",
+   "title": "Sri Lanka Telecom records Rs.3.9bn loss in FY23",
    "source": "Daily Mirror - Sri Lanka",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1c2dndfeWZLZ09aeVF5ZjBRMENMNFlnZ3lpVWwtNEpUYnExQ0h6bFFjVHFmMDFVTTZrWUJUX3FwMTFxRTRUcVgxQVJlc21MQ2IyMlAxTkVNbDN4NnFjaTRCSHM4T3lHa05pcllDZGZ3R1V4N1oyZHFXa3ZraG82WkdvNF9FN0lGejZYOF9wSEE4TGNCOGpYa20xNEJaZk8x?oc=5",
    "tags": [
@@ -4907,7 +4913,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-01-16",
@@ -4929,7 +4936,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-01-15",
@@ -4940,7 +4948,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-12-21",
@@ -4951,7 +4960,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-11-29",
@@ -4962,7 +4972,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-11-10",
@@ -4973,7 +4984,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-07-22",
@@ -5007,7 +5019,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2022-03-31",
@@ -5018,7 +5031,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2022-01-05",
@@ -5033,6 +5047,17 @@
    "also_in": [
     "Island.lk"
    ]
+  },
+  {
+   "date": "2020-11-13",
+   "title": "Sri Lanka Telecom introduces Virtual Hearing Solution for Commercial High Courts",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMmtWdFNaZ0tWZlRVODlKbExvRHBZek51M0tTaEQwUnVoYkhrMm9kVmFqM1l4eWt5cHpMOW9tcVZDUGtfZHd3eFFnbFRKNU5EVlFNNXJCNTlucG5YcVpUMVdZRXAwZWJ1RVZLdW5qa1VMQ3RxY2FWWkwxbFdUcUhla1J1ZGZocEUzQUNTaUpHMHRGdnZ6Zjg3eTduWVlCTzVlbVZHaDQ5RXpVQ2JmX1VzeUN0N3YySGxO?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2020-09-16",
@@ -5054,7 +5079,41 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
+  },
+  {
+   "date": "2020-01-07",
+   "title": "Ex-President Sirisena\u2019s brother steps down as Chairman, Sri Lanka Telecom",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNzdlLUNZMHB5QnhvQzB6cEJ3cmdmRUlLeXcwblZZdDRRN1lHRFM2djI0NWZJc2ZmN2tjbWlrVUpZZmhreTNoQjAwZHhCakdpMm9pOExmRndmQXVnS1kxVU1UY1MxakNNX181bUEzYmc0WDNHZkREYUdmZ0txQjc3MGFLTm5xeXRHRVhidEU3QThvb2UtQWlOenJrelFCQ1VPRXg1bA?oc=5",
+   "tags": [
+    "management"
+   ],
+   "weight": 0.8,
+   "tone": 0.0
+  },
+  {
+   "date": "2019-12-27",
+   "title": "Sri Lanka Telecom recognised for continuous commitment to corporate responsibility, sustainability",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOWQ3WEhNdVJROVpiekZydmJmeERHcGc2QkU2LXg2bVk3Y2NyVEVDY3ZBU0pRY1lWTGlSbTJJMXVBMW9OcndDeGpyZmZpa3FGRzcyVk11RnV6X2dOdTRJc0tVTFFuZWZTNmxKWTlWUW5HdzN6SFZsNTlRZnppTHFZZlBpN3ZJODM5dng3OUViS1V0dm9nM0d0QUpyVFdsUGNfNG9mQ3dXVnRFOE9yNmZBZTcydjFYdy1MUlNlMTJqWi12SkFuTkZBaVd1b0FiZmdfVHpCdnVSMGk?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2019-10-18",
+   "title": "Sri Lanka Telecom partners with Kaspersky Lab to provide cyber security",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNGh0ZFFqUzJXdy1HVVB4aWdDRmN6N3pxX3U3bnRaMjFsemV3TFNtR2tSUTdFWENJOXlpZWx2MHJ0NkpsS1daYjJTX1JhMUNfaXBxVjFDTFBDNnZEZWQxci0wcDhsclJGNnZDVmJkM1drV0JjMmJQODZyNElMemNZY1pubU5TbmlCVlJMQVRvZnQ0WHNJOGdjOGhoMU5Rem9nOW9NT3hkVlVPOFRRTWpMQ3NtZW1sZw?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
   },
   {
    "date": "2019-10-10",
@@ -5065,6 +5124,18 @@
     "product"
    ],
    "weight": 0.01,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2018-01-18",
+   "title": "Sri Lanka Telecom opens national data center",
+   "source": "Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZk1kUXpjZGF0djlFUm9UWkZWcWNoS2RvdDFGQ2J4dzVIR1djcDhPaE4zQ003ckRxRzk0S09aYzZpb2VMWVA2QS05UmZvY1pPUkgyRkhfaE9vUl9EZWFkemNhNThmdjVuRmRsOGs0VF9XYnBhTHluMTROQWxiSUZyaUloLXRSQm5Gak5hd09wd2dqUQ?oc=5",
+   "tags": [
+    "expansion"
+   ],
+   "weight": 1.0,
    "tone": 0.0
   }
  ],
@@ -5074,161 +5145,161 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 5532,
+  "events": 7722,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 95,
-    "excess_move": -0.166,
-    "se": 0.096,
-    "n_toned": 69,
-    "hit_rate": 0.551,
+    "n": 111,
+    "excess_move": -0.09,
+    "se": 0.091,
+    "n_toned": 76,
+    "hit_rate": 0.553,
     "prior": 1.5,
-    "t": -1.73,
+    "t": -0.99,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
-    "n": 30,
-    "excess_move": -0.174,
-    "se": 0.217,
-    "n_toned": 16,
-    "hit_rate": 0.312,
+    "n": 49,
+    "excess_move": -0.18,
+    "se": 0.141,
+    "n_toned": 23,
+    "hit_rate": 0.348,
     "prior": 1.5,
-    "t": -0.8,
+    "t": -1.28,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 156,
-    "excess_move": -0.009,
-    "se": 0.099,
-    "n_toned": 78,
-    "hit_rate": 0.641,
+    "n": 254,
+    "excess_move": 0.057,
+    "se": 0.088,
+    "n_toned": 141,
+    "hit_rate": 0.596,
     "prior": 1.5,
-    "t": -0.09,
+    "t": 0.65,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 6,
-    "excess_move": 0.214,
-    "se": 0.699,
-    "n_toned": 0,
-    "hit_rate": null,
+    "n": 8,
+    "excess_move": 0.43,
+    "se": 0.576,
+    "n_toned": 1,
+    "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 0.31,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 37,
-    "excess_move": -0.217,
-    "se": 0.13,
-    "n_toned": 10,
-    "hit_rate": 0.3,
+    "n": 54,
+    "excess_move": -0.001,
+    "se": 0.168,
+    "n_toned": 14,
+    "hit_rate": 0.429,
     "prior": 1.0,
-    "t": -1.67,
+    "t": -0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 202,
-    "excess_move": -0.053,
-    "se": 0.092,
-    "n_toned": 3,
-    "hit_rate": 0.333,
+    "n": 294,
+    "excess_move": 0.035,
+    "se": 0.082,
+    "n_toned": 4,
+    "hit_rate": 0.25,
     "prior": 1.0,
-    "t": -0.58,
+    "t": 0.43,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
-    "n": 13,
-    "excess_move": -0.624,
-    "se": 0.169,
+    "n": 18,
+    "excess_move": -0.37,
+    "se": 0.2,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -3.69,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
-    "n": 8,
-    "excess_move": -0.487,
-    "se": 0.236,
+    "n": 10,
+    "excess_move": -0.54,
+    "se": 0.209,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -2.06,
+    "t": -2.58,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 175,
-    "excess_move": -0.071,
-    "se": 0.091,
+    "n": 248,
+    "excess_move": -0.095,
+    "se": 0.074,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.78,
+    "t": -1.28,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 3950,
-    "excess_move": -0.04,
-    "se": 0.022,
-    "n_toned": 175,
-    "hit_rate": 0.503,
+    "n": 5520,
+    "excess_move": 0.006,
+    "se": 0.02,
+    "n_toned": 273,
+    "hit_rate": 0.495,
     "prior": 0.5,
-    "t": -1.82,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 102,
-    "excess_move": -0.178,
-    "se": 0.122,
+    "n": 158,
+    "excess_move": -0.095,
+    "se": 0.107,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.46,
+    "t": -0.89,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 281,
-    "excess_move": -0.165,
-    "se": 0.063,
-    "n_toned": 7,
-    "hit_rate": 0.714,
+    "n": 388,
+    "excess_move": -0.147,
+    "se": 0.061,
+    "n_toned": 12,
+    "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.62,
+    "t": -2.41,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 477,
-    "excess_move": -0.152,
-    "se": 0.052,
-    "n_toned": 21,
-    "hit_rate": 0.381,
+    "n": 610,
+    "excess_move": -0.128,
+    "se": 0.047,
+    "n_toned": 25,
+    "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.92,
+    "t": -2.72,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5247,7 +5318,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.98,
   "usd_lkr_date": "2026-12-10",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -5256,237 +5327,237 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 84.70239696313719,
-   "p25": 86.87856758473751,
-   "p50": 89.38189606960162,
-   "p75": 92.06355843640026,
-   "p90": 94.39601513227078,
-   "fair_value": 71.81136421929855
+   "p10": 84.62275757776817,
+   "p25": 86.79116329025723,
+   "p50": 89.28538523446048,
+   "p75": 91.95709114235754,
+   "p90": 94.28072331824164,
+   "fair_value": 72.11522048538869
   },
   {
    "week": 2,
-   "p10": 82.68277159127335,
-   "p25": 85.86208676219141,
-   "p50": 89.65045026785191,
-   "p75": 93.26227053479863,
-   "p90": 96.68932211838954,
-   "fair_value": 71.99596294652818
+   "p10": 82.61335800069855,
+   "p25": 85.78159682636823,
+   "p50": 89.55636512722653,
+   "p75": 93.15483760077291,
+   "p90": 96.56888926302136,
+   "fair_value": 72.30060030737387
   },
   {
    "week": 3,
-   "p10": 81.56414006930056,
-   "p25": 85.3449847508662,
-   "p50": 89.67947852840891,
-   "p75": 94.1700805842749,
-   "p90": 98.2657384914676,
-   "fair_value": 72.18103620436261
+   "p10": 81.50163847449863,
+   "p25": 85.26954968270243,
+   "p50": 89.58868361122012,
+   "p75": 94.06280089384254,
+   "p90": 98.1429398311167,
+   "fair_value": 72.48645666785076
   },
   {
    "week": 4,
-   "p10": 80.60238642162969,
-   "p25": 84.77823158678086,
-   "p50": 89.61769468892848,
-   "p75": 94.81660101861712,
-   "p90": 99.66540495248131,
-   "fair_value": 72.36658521263308
+   "p10": 80.54613974874152,
+   "p25": 84.70795679473004,
+   "p50": 89.53049781904966,
+   "p75": 94.71047223007291,
+   "p90": 99.5409531811076,
+   "fair_value": 72.67279079181208
   },
   {
    "week": 5,
-   "p10": 79.70560643152879,
-   "p25": 84.21131161160571,
-   "p50": 89.78267151688746,
-   "p75": 95.66345771945802,
-   "p90": 100.91813534250724,
-   "fair_value": 72.55261119430656
+   "p10": 79.65528679495718,
+   "p25": 84.14612803836765,
+   "p50": 89.69824870959827,
+   "p75": 95.55775687733257,
+   "p90": 100.7926282602114,
+   "fair_value": 72.85960390739955
   },
   {
    "week": 6,
-   "p10": 78.96691182480785,
-   "p25": 83.75236730276252,
-   "p50": 89.96337516684193,
-   "p75": 96.32210224933216,
-   "p90": 102.21571156751412,
-   "fair_value": 72.73911537549374
+   "p10": 78.92190999734908,
+   "p25": 83.69184760598209,
+   "p50": 89.88166459730093,
+   "p75": 96.2175467232494,
+   "p90": 102.08900985841647,
+   "fair_value": 73.04689724591192
   },
   {
    "week": 7,
-   "p10": 78.1459499124745,
-   "p25": 83.5240934017979,
-   "p50": 89.95805138293139,
-   "p75": 96.96199627574866,
-   "p90": 103.40948635184569,
-   "fair_value": 72.9260989854572
+   "p10": 78.10643257880153,
+   "p25": 83.46742572915804,
+   "p50": 89.87969265139725,
+   "p75": 96.85867241587708,
+   "p90": 103.28202027223959,
+   "fair_value": 73.23467204181317
   },
   {
    "week": 8,
-   "p10": 77.32570341915724,
-   "p25": 83.41158349318512,
-   "p50": 90.00438371358959,
-   "p75": 97.28069649052617,
-   "p90": 104.3798197520148,
-   "fair_value": 73.11356325661943
+   "p10": 77.29156986078719,
+   "p25": 83.35835849604004,
+   "p50": 89.9291812080354,
+   "p75": 97.17978903314513,
+   "p90": 104.25247376265258,
+   "fair_value": 73.42292953274054
   },
   {
    "week": 9,
-   "p10": 76.54277419035266,
-   "p25": 82.80299993673525,
-   "p50": 90.10433361652136,
-   "p75": 97.74193959019607,
-   "p90": 105.73340384622068,
-   "fair_value": 73.30150942457104
+   "p10": 76.51381532152008,
+   "p25": 82.75477287392788,
+   "p50": 90.03209064068359,
+   "p75": 97.64293583929567,
+   "p90": 105.60474614419142,
+   "fair_value": 73.61167095951282
   },
   {
    "week": 10,
-   "p10": 75.84668386109327,
-   "p25": 82.30190862227188,
-   "p50": 89.69843327727197,
-   "p75": 97.7597922970895,
-   "p90": 106.1560313873673,
-   "fair_value": 73.48993872807881
+   "p10": 75.82139174239877,
+   "p25": 82.25701070138723,
+   "p50": 89.62946324876643,
+   "p75": 97.6627905470194,
+   "p90": 106.02800425237757,
+   "fair_value": 73.8008975661384
   },
   {
    "week": 11,
-   "p10": 74.79264191329644,
-   "p25": 81.54090788672765,
-   "p50": 89.37989423789013,
-   "p75": 97.66386171759694,
-   "p90": 106.30154376976482,
-   "fair_value": 73.67885240909395
+   "p10": 74.77198635093616,
+   "p25": 81.50009981168843,
+   "p50": 89.31386648116893,
+   "p75": 97.56924906455937,
+   "p90": 106.17518888385682,
+   "fair_value": 73.99061059982355
   },
   {
    "week": 12,
-   "p10": 74.64910306779224,
-   "p25": 81.44148908157298,
-   "p50": 89.75469653306067,
-   "p75": 98.70714912456624,
-   "p90": 107.4680016718936,
-   "fair_value": 73.8682517127602
+   "p10": 74.63222279498294,
+   "p25": 81.4046571842332,
+   "p50": 89.69145899366646,
+   "p75": 98.61324817343008,
+   "p90": 107.34205495702979,
+   "fair_value": 74.18081131098063
   },
   {
    "week": 13,
-   "p10": 74.25995553604449,
-   "p25": 81.40302714829001,
-   "p50": 90.32200044104115,
-   "p75": 99.72027049194926,
-   "p90": 108.20149477321426,
-   "fair_value": 74.05813788742206
+   "p10": 74.24730738666902,
+   "p25": 81.36974954511936,
+   "p50": 90.2606987140753,
+   "p75": 99.62697161268426,
+   "p90": 108.07734423794884,
+   "fair_value": 74.37150095323628
   },
   {
    "week": 14,
-   "p10": 74.30876652501624,
-   "p25": 81.41449198452682,
-   "p50": 90.56037532396951,
-   "p75": 100.32510844506618,
-   "p90": 109.608758702261,
-   "fair_value": 74.2485121846331
+   "p10": 74.29896910388457,
+   "p25": 81.38445051203362,
+   "p50": 90.50192925171334,
+   "p75": 100.23369747857758,
+   "p90": 109.48371866431786,
+   "fair_value": 74.56268078343973
   },
   {
    "week": 15,
-   "p10": 73.95591456014978,
-   "p25": 81.2758577621824,
-   "p50": 90.77352529757862,
-   "p75": 100.92591473481995,
-   "p90": 110.83979120696799,
-   "fair_value": 74.43937585916406
+   "p10": 73.94993820786898,
+   "p25": 81.2493697747886,
+   "p50": 90.71789665120473,
+   "p75": 100.83629287505784,
+   "p90": 110.71441753642921,
+   "fair_value": 74.75435206167111
   },
   {
    "week": 16,
-   "p10": 73.91205766072133,
-   "p25": 81.21901382824723,
-   "p50": 90.94797466737324,
-   "p75": 101.4301415104325,
-   "p90": 111.42327100260879,
-   "fair_value": 74.63073016901124
+   "p10": 73.90897462062276,
+   "p25": 81.19574148886225,
+   "p50": 90.89519971272611,
+   "p75": 101.34256638168762,
+   "p90": 111.29989979421427,
+   "fair_value": 74.94651605124967
   },
   {
    "week": 17,
-   "p10": 73.18978388231145,
-   "p25": 81.28814734176045,
-   "p50": 91.11410591651466,
-   "p75": 101.77935914233902,
-   "p90": 112.385837846484,
-   "fair_value": 74.82257637540478
+   "p10": 73.19128466105248,
+   "p25": 81.26765899604769,
+   "p50": 91.06414593969419,
+   "p75": 101.69430794258614,
+   "p90": 112.26301397912312,
+   "fair_value": 75.1391740187422
   },
   {
    "week": 18,
-   "p10": 72.9462560423892,
-   "p25": 81.24026675038829,
-   "p50": 91.20236406689389,
-   "p75": 102.14649909513373,
-   "p90": 112.95433140805835,
-   "fair_value": 75.0149157428169
+   "p10": 72.95101371253436,
+   "p25": 81.2228434168091,
+   "p50": 91.15541325380812,
+   "p75": 102.06386668231909,
+   "p90": 112.83347597009008,
+   "fair_value": 75.33232723397128
   },
   {
    "week": 19,
-   "p10": 72.83374006628567,
-   "p25": 81.3119926962309,
-   "p50": 91.49136775998929,
-   "p75": 102.55115529100323,
-   "p90": 113.68379656541482,
-   "fair_value": 75.20774953897029
+   "p10": 72.84137126822326,
+   "p25": 81.29725698134487,
+   "p50": 91.44676677698558,
+   "p75": 102.47078511553588,
+   "p90": 113.56429800067073,
+   "fair_value": 75.52597697002378
   },
   {
    "week": 20,
-   "p10": 72.59579252537439,
-   "p25": 81.19128893947305,
-   "p50": 91.4416152881837,
-   "p75": 103.0853341543461,
-   "p90": 114.73354188420294,
-   "fair_value": 75.40107903484648
+   "p10": 72.60656594879164,
+   "p25": 81.17973948996475,
+   "p50": 91.40037781649298,
+   "p75": 103.00677311689283,
+   "p90": 114.61422906814435,
+   "fair_value": 75.7201245032591
   },
   {
    "week": 21,
-   "p10": 72.40875201554148,
-   "p25": 81.19429044761581,
-   "p50": 91.65482149583656,
-   "p75": 103.55354251346625,
-   "p90": 114.92553510179916,
-   "fair_value": 75.59490550469415
+   "p10": 72.42250123337182,
+   "p25": 81.18555576231643,
+   "p50": 91.61611937518501,
+   "p75": 103.47700481208862,
+   "p90": 114.80951620489236,
+   "fair_value": 75.9147711133177
   },
   {
    "week": 22,
-   "p10": 71.9689573364668,
-   "p25": 81.10592479489974,
-   "p50": 91.8112871192144,
-   "p75": 103.5406383324314,
-   "p90": 116.07621924472527,
-   "fair_value": 75.78923022603763
+   "p10": 71.98624361028591,
+   "p25": 81.1002246540906,
+   "p50": 91.77527600677877,
+   "p75": 103.46771037224015,
+   "p90": 115.96003543239584,
+   "fair_value": 76.10991808312947
   },
   {
    "week": 23,
-   "p10": 71.10387637748062,
-   "p25": 80.46710822297334,
-   "p50": 91.32044946039822,
-   "p75": 103.6346729356519,
-   "p90": 116.15685318218404,
-   "fair_value": 75.98405447968521
+   "p10": 71.1245318527541,
+   "p25": 80.46462496669112,
+   "p50": 91.28762560277511,
+   "p75": 103.56339009625657,
+   "p90": 116.04257053249299,
+   "fair_value": 76.30556669892225
   },
   {
    "week": 24,
-   "p10": 70.7386866144663,
-   "p25": 79.90041301232775,
-   "p50": 90.83428473800424,
-   "p75": 103.45173675227794,
-   "p90": 116.26635450448002,
-   "fair_value": 76.17937954973765
+   "p10": 70.76150158152731,
+   "p25": 79.90090352900013,
+   "p50": 90.80458743330158,
+   "p75": 103.38298150420869,
+   "p90": 116.15384528005248,
+   "fair_value": 76.50171825023021
   },
   {
    "week": 25,
-   "p10": 70.65322137020011,
-   "p25": 80.00591691911482,
-   "p50": 91.47118405552595,
-   "p75": 104.39091244746606,
-   "p90": 117.30193431460437,
-   "fair_value": 76.37520672359663
+   "p10": 70.67925027322954,
+   "p25": 80.00955205233153,
+   "p50": 91.44352568552361,
+   "p75": 104.32354114535495,
+   "p90": 117.19073051135325,
+   "fair_value": 76.69837402990242
   },
   {
    "week": 26,
-   "p10": 70.68278371064912,
-   "p25": 80.03192092198555,
-   "p50": 91.79535829573334,
-   "p75": 105.4182290465761,
-   "p90": 119.11855257007129,
-   "fair_value": 76.57153729197324
+   "p10": 70.71156699047958,
+   "p25": 80.03868200522174,
+   "p50": 91.77041890547706,
+   "p75": 105.35171699483939,
+   "p90": 119.00562286570893,
+   "fair_value": 76.89553533411137
   }
  ],
  "data_status": {
@@ -5494,7 +5565,7 @@
   "first": "2016-12-14",
   "last": "2026-12-10",
   "traded_today": true,
-  "backfilled_cse": 243,
+  "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-10",
    "rows": 2170,

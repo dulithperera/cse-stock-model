@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10 12:05 (Colombo)",
+ "generated": "2026-12-10 13:05 (Colombo)",
  "symbol": "JXG.N0000",
  "name": "Janashakthi PLC",
  "sector": "Diversified holding company",
  "sector_group": "Diversified",
  "as_of": "2026-12-10",
  "price": {
-  "last": 9.9,
+  "last": 9.7,
   "date": "2026-12-10"
  },
  "history": [
@@ -628,7 +628,7 @@
   },
   {
    "date": "2026-12-10",
-   "close": 9.9
+   "close": 9.7
   }
  ],
  "history_weekly": [
@@ -762,7 +762,7 @@
   },
   {
    "date": "2026-12-11",
-   "close": 9.9
+   "close": 9.7
   }
  ],
  "regimes": [
@@ -772,9 +772,9 @@
    "to": "2026-12-10",
    "days": 155,
    "start": 13.7,
-   "end": 9.9,
-   "ann_return": -0.4098,
-   "ann_vol": 0.3062,
+   "end": 9.7,
+   "ann_return": -0.4291,
+   "ann_vol": 0.3037,
    "max_drawdown": -0.3862
   }
  ],
@@ -792,21 +792,21 @@
   "roe_incremental": 0.12
  },
  "valuation": {
-  "pe": -8.68,
+  "pe": -8.51,
   "pe_basis": "reported TTM EPS",
-  "pb": 1.65,
-  "fair_pb": 1.65,
-  "fair_value": 9.9,
+  "pb": 1.62,
+  "fair_pb": 1.617,
+  "fair_value": 9.7,
   "implied_coe": null,
   "mode": "neutral",
-  "pb_override": 1.65,
+  "pb_override": 1.6167,
   "neutral_reason": "ROE -19.0% is at or below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B",
   "reference_fair_value": null,
   "coe_basis": "sector-relative: Diversified median implied 13.9% + premium +1.0%",
   "dividend_yield": 0.0
  },
  "model": {
-  "sigma": 0.3618,
+  "sigma": 0.3529,
   "vol_method": "50% EWMA + 50% last 154 days",
   "half_life_months": 24,
   "runup_share": 0.4,
@@ -975,7 +975,7 @@
  "sector_coe": {
   "members": {
    "HAYL.N0000": {
-    "implied": 0.1299,
+    "implied": 0.1297,
     "used": true
    },
    "VONE.N0000": {
@@ -995,7 +995,7 @@
     "used": false
    },
    "MELS.N0000": {
-    "implied": 0.097,
+    "implied": 0.0965,
     "used": true
    },
    "CTHR.N0000": {
@@ -1003,11 +1003,11 @@
     "used": true
    },
    "CIC.N0000": {
-    "implied": 0.1588,
+    "implied": 0.1592,
     "used": true
    },
    "AEL.N0000": {
-    "implied": 0.1647,
+    "implied": 0.1651,
     "used": true
    },
    "SPEN.N0000": {
@@ -1043,6 +1043,29 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Janashakthi Life reports 21% GWP growth as of 3rd quarter 2026",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PRWFhd3EzaW5LQkNsU3NFU29RNEN4OU1Gd2hyNWYyelk1OXVKMFNEa3lhVHhhUDJYeUVEdHduaW12YVZvMjJURzFsTl93UENxMDlqeDBR?oc=5",
+   "tags": [
+    "results"
+   ],
+   "weight": 1.5,
+   "tone": 1.0
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Janashakthi Life recognised among Sri Lanka\u2019s Top 20 Great Workplaces for Young Talent 2026",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xR3FYbmRQbE80OW1PdnRnRjVhRnNZd2I2UndaSHZsZWRuWC03c3A0T0FTQWdGMElvLXViWUFpLTNOTFc3MHdVNXdVdDRqN2gtN28tWjh3?oc=5",
+   "tags": [
+    "csr"
+   ],
+   "weight": 0.2,
    "tone": 0.0
   },
   {
@@ -1054,7 +1077,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-23",
@@ -1079,7 +1103,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-17",
@@ -1090,7 +1115,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-11-17",
@@ -1106,13 +1132,29 @@
   {
    "date": "2026-11-13",
    "title": "Janashakthi Finance records 40.5% increase in PAT for first half of 2026/27",
-   "source": "Island.lk",
+   "source": "Daily FT",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTU03cEJ4WFVYUV9zV1ZPM3lITXVCM3JFdEUxdmt4TmxMM25vVG9UbnhrdC1UYk9zYlZMU3A5R3Zza01aQ29aZTFOYmxEWV9FWnprX2tnaE5CME85MTg3aGJlSGs0eU1HUm94SnM3UnlwNms3dkx5VVZsbHJZdnU4MFVpdUdBeERqUTdRTnVRakpDYWdxTXhmNQ?oc=5",
    "tags": [
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka",
+    "Island.lk",
+    "dailynews.lk"
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "title": "Janashakthi Group honoured at SLITAD People Development Awards",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ3lCdTljSFN0WW9SckRVdXVDc21Ja3dNcW9LM1RaU2dybjhBQzBJb0x5ZjBHTDFmOUw3WFhSWXUtaG01WGk4aFRCMVJkVlY1ZGlTcFdYY0taYTF4X2xtZVNtc3hHd2cwR01YLTNWUlplTFVIenA2R2gzZ19naHFHcmgtX2F0NlNCSFk1WjhRcWdwaUYyckhzX09MVW42RlNkbkJWa3F2alh5dnU3T0RDRUxR?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
   },
   {
    "date": "2026-11-06",
@@ -1123,7 +1165,41 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-11-04",
+   "title": "Janashakthi Finance wins Silver at SLITAD People Development Awards",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTk5YZkUzLXRXUEItYjBaUzJOZHBCTmh4RFh6NDhqRjlxNm9aUGh3VHFoQ3I4TGRtN2xDOVVqZl80SmpXUlB2b2NNUGR3NXYzNFkzWm5Hdk94a18wdDQ0WlNPLVZlU2VwYzNhYlVGLVV4MjNkSWJNb3J3d05PQjFqXzNIVDdaY3FLWmx3RUZqNFlPRFRwelhWS3F5Tkp2cDFJTXg2Q1lfMFlHY1J1aUItWi16WDctMzVD?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-11-04",
+   "title": "Janashakthi Life among Top 20 Great Workplaces for Young Talent",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGwwbXlGWGs1UEEydWd0UDNvM3hXZTlpNk9BTGdFX3NyUmF5SzB3SWVkelFQT1ZfdVI1SHp3b3dTcGlPWEY1NHRVNjlZZHY4Y2dBZ0xXd3dqTFhLUWJYOWx0Q3lpdHREQkRZN1prcG01Nm5QQTMwdlhGUDBQTUZUSy1NLXYzYS1qUFR2YVVkeVV3VXY2U3A4eV9jZUdzUzBPU0xvZXJkcEtud19hcXRn?oc=5",
+   "tags": [
+    "csr"
+   ],
+   "weight": 0.2,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-11-04",
+   "title": "Janashakthi Finance marks Customer Service Week during 45th anniversary year",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ1R0ejlWT2RsWWpEeEVFUC1ZZDJURVY1TVBYRGNKWjdYUGZQa2lNQ2oxNG1wSWRvNkI3OURIc1RuM1A3QndsS25DMU8xWUdOY0Y1clhqVlVISDRjcTdQY2NiOU1LcHd4UHE2dlRxdmRFR3lMTHQwYXJrcGRZZklnN0ZvNHV1UUpXeHZGUWhsc2FQQ18yS3ExUzlHdTBNMGJVS01DN0ljMFNURHdCNmx2RFJBS3ZTQ0VVNmdMUEhsVXNOQzAxdS1CaQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-10-30",
@@ -1134,13 +1210,83 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-10-30",
+   "title": "Janashakthi Life among Sri Lanka\u2019s Top 75 Most Respected Entities",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRERVVDJYbWpWQ2ZTbU9mTTJWZXc1MVpEdzR2bWlXam5qQlphNi1BSjNGTlFwQkc3Vi00SlcwSFNRQWpwMG1yUWx1dzhzN1FDbm50OF83TGVJRG52SGY1LTc1TXFuZklRZlI3T3ppYmo1VkdUUUlnMGhmd2ZUZVNtcTFBRUstTVQ5TWplRjF3ckZxU0tHbmtLWXl6OGlTa0VqVmROWWFzMkdyajk2S2d5Ug?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-10-28",
+   "title": "Janashakthi Life recognised among Lanka\u2019s Top 20 Great Workplaces for Young Talent",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQWVBRjZxM1hxWmtUcjNZbXJENElBd0RDelpXdVFqUGxkS0VFVFItUDNOWEpTTFlTVk05M3ZLWFZjSWIyYmZaMlplV29WTUI2YVpLaFh5QVp1aEJuMXNFUW1ZRjZJR3lIRGprTGFBejFGS1ZnRjNwU3dkSWNRT1N0S0RIc0dzRTZRSnQzUDJHNThEekk2WjBBYWlfcENWLUl2WjVfd09SN0hOVlBENkRtMy01TjRYdVM3VTdKdVFXZWxoaEl4aUlVeFc5VQ?oc=5",
+   "tags": [
+    "csr"
+   ],
+   "weight": 0.2,
    "tone": 0.0
   },
   {
    "date": "2026-10-23",
-   "title": "Janashakthi Life among Sri Lanka\u2019s Top 75 Most Respected Entities",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ2N5VkNvdUFBbkpoVm9iem51clVXOVRzbHNCZFpPMzgxM2FoZjA0OTZLeVdHVXhYSUNPV0JPS2g2M29kNnRsdEMwZkY5TkV5dDg4TlhaaE51aDJvV1V4SS12dGlaNnNMdEIwMl9TRjZ3cFBzaXM5SjlVSFRpY3VDUXZ0cW1Ya3ZvWkdV?oc=5",
+   "title": "Janashakthi Life ranked among Sri Lanka\u2019s \u2018Top 75 Most Respected Entities",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZHFYcmlSVk9aSmw1RTlFWmFvLTNGdnVCczFZczNfdjJiVUhnWEZtTmI1YXBDZ3IwRUw2aTB4R2ozVGVtRmlWOEFCUkxMY3l2M2s3YXJFOUF1bkZLdHNjVFdlRGJFXzNxbWlNaXZDWnh2TFgzQjg4WFdNZmFXR2JGMDVwQ051N3dhSUphYUp6VGdNME5NeUZiQkxkZXgyWXFJNmNJa0Y5cEJ1SU9TRGRUbG9fWUtsUG5XNm9pZW1B?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
+   "tone": 0.0,
+   "also_in": [
+    "Island.lk"
+   ]
+  },
+  {
+   "date": "2026-10-17",
+   "title": "Janashakthi Life deepens community engagement in Jaffna",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFBqYmkxNUpIaUFpRUlXZWpKR1ZZVkF0WjJuYmZLN1JMZHEyM1ZpSkppa2l5bERRUkZ0cGp3UXdLWXotMjRCLVJQeFdka29ucHF5ZEZwNE1ldklMczZodVhJVlZsX2hyd1BHMU1BSS1wOW9hOWpsblBtRG5FSXpCbnBWLWtCaVliOUFyajhlRmc1UkRfa1lzU0dwTklzdFRFeXM3WmFSdEZSb1U?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-10-05",
+   "title": "Janashakthi Life extends community engagement during Nallur Festival in Jaffna",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUkkwSUpPRGVZei1ock1jSXpQSm9JY014MEZDTTljMTVBX2NPRVhOQlVnMVZDd0xoa3hBTU9xcHE1SjJsQjQtb0RKb0RiNGcyb1p1eUVoTGlkTmxabHpVWFNpdE9nOXVOQ0RxMTAyQWZhNTJ5LWhRNU96d25hWlZmcVFRZS1icnI0aUxTUlNUVEFmdUpDQzJjVGNqWGxxUHRST0JheVFrenpnQWx0NzNBU1ktZnZ0ZVNqVjRyblNmV3VwS2tiTHpJ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-10-05",
+   "title": "Janashakthi Life among SL\u2019s Top 20 Women-Friendly Workplaces 2026",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTZ0ZHoyQ3hqazhzcFMwV0ljbkhkVUNDb19pWmZyYVN5ckVEVEN5MXR0Y252UGtqbXY0WUV4d3A5b3U4NzEzNHkxY3lzSmRCVVo0WjNTbHpfaGFySzc1WTNqNy15bGp0c1A1VUhhN3BlS1I5cHJrZDd2RmkwTEFaODZXTzE1VjJ4a2Y0SV9YclhoLTZEQVEyVzBlcFltMGl3RmhIRURjTWowaEo0enNzUkFvUTFDUHpnanJRLW0wcw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-09-28",
+   "title": "Janashakthi Life marks 32 years of protecting lives and building trust",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeGJHRGN2ckdRSnRQZkFHdjFQWS1CZGh4Q1pLMVRJWTJ1Wmx2Ul9BV1RScUZpQ3hwNWV0QWVPV192Vk5ia05tQ2JmeVZzNWxpcURLanRELTZvcTk2LVRCTDFfcjhQdkxkcXdqYi1Pb093ODVCczdCT3c0dzlGa2kxS1FXcmF6eUZ5UXJOdFM5bmpjcHpxMFY1RWhGdVlwaUp4TmxKWWRDQXc5TTNzNmdJcWlpU0xtVkNicmFuTVlZd2Nia2V2SUpF?oc=5",
    "tags": [
     "general"
    ],
@@ -1156,13 +1302,70 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-09-03",
+   "title": "Janashakthi Life relocates Tangalle Branch to enhance customer experience",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU2sxbFp6UTVReW04S1lFaHBqLWtHRDNPQS1BUWR3ajlPQmw3NHdFSUEtTlBRQ2tMWm9HZ1RmcWxVbDJqaEFZcTQ2cHdySTRNSXFsRmpFQzlrbnVyNFhsZmJESENQcEdsT2JTV2dnSklUVWEzMW5YOXVZa3Jrd1hOVjlWZWY1cjgzd0ZoaVFVRkdoODdZNUxtVXlaYVNoSGlVZTh2QlN5QkVpYnpfLVRhTHhiYjNuSHpVdjF6cGpGbTA?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-09-02",
+   "title": "Janashakthi Finance relocates Kandy branch",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWdPN0NaY0U5dTFsRXJ5aTNjc19CSGJ6b3FCM2g5ZEFYbHZhOXdjM0Q4QWVuT0Z5OFA4OVBLd0FLLTlsbml6VE1aZEhSVmlEeTJkR1dMMkxjR3d4QjhRMGFtQi05ZHpyR3FlV0FsWTIza1RoNmh6TFFCV3JnQ1VpMjIzaGc0TXIxUnRNcnBFMTNSc1R3TE9VZml3?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-09-02",
+   "title": "Janashakthi Finance records 51% increase in 1Q NPAT",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVVR4LWVrZ3FFMkNHNEM5V2Vsbkh4cVpyV2FEc0NDVXgzQUFnbk0xMGJMdE9vbWxHV255SWNHS0lOa0ZVQUNodDRoRjlVQ3d6a3hKa3B0WjVVYnBBYTNRVFpBWDBERHJGRk9pZU1GVWU1YmFJRF83MzZmbUdJVGc1czlwTTRYNTl1alU0M1VsTmVBckNLWmREM3oyTlB4VjBhaTRVWQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-08-27",
    "title": "Janashakthi Life relocates Tangalle Branch to enhance customer experience",
    "source": "Colombo Gazette",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSlpnQlpqMHdoOWNuenhNOE1Rd21fcFhoWlBZd29oNlhWWjIwbzFsTTZyYko0OE54M2I2akpxNTItRkVmX3dGN0tjeFB3b0tFVVcyQUFVRFBWbk5iZy1hdlFyUjYyWHM0OFZzMjkyRXFnR2RIT3hSMlIySFVpa1paY0dRX1QtLXkwYzB3TndQTVJPa0YxekNvOThGUG9nV0JqY3o2R004Tl9VbzR5eGRvSg?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-08-25",
+   "title": "Janashakthi Life concludes Shilpa Shakthi scholarship examination candidates",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaXllZG9tU2lVM1c2em5qa2M2SVZjRUVZMUdqLXJKN3FDZnRtUmdoa3lNcUZ0OUdxV25kNnN6XzhiNFVlcWFPa0VuZWxhZnJqNlhpUVFVMHJwelpLZ1FiZ2ZuRGw4Q0U1SUUxdFk5a3lYWk1LWExCUWt2SG9PN2hHc1pYS25VR3pBTWFRU19EalJheS1ZQjJIT0V6OFU0SGE2OUpoSXFzenVIdHMyQzFmWVlTeTdZcDMtUy1RVU5hU0VacWxa?oc=5",
+   "tags": [
+    "csr"
+   ],
+   "weight": 0.2,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-08-24",
+   "title": "Janashakthi Finance relocates Kandy branch",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNkx0R1BBcmQ3VkdLQ1FCV2tkdkFRcWo1T0RBOFRIUVdiNzVCMnF2cjlZaFVMMUo5R0tPQ2c0ejJVSWpnODFHOHo2RHBXZDNpV0hVRE5rcVZ5TjBucG14NEtUWGJrZGp3STltSHhNejduT1NfSDlYVEFld1dKQkU4SEhURklTRExTVTFBSDRFY1BUQXJMeS1Z?oc=5",
    "tags": [
     "general"
    ],
@@ -1178,6 +1381,18 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-08-21",
+   "title": "Janashakthi Finance appoints Ivon Brohier as CFO",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWxMbnlvR0RHR1QwSG9xazNYVzB6Y0RObUs2TTF1YVk0VHBDODVyRmN6a2plb0oyMUVjTHRCRDRpRU9ZOTM2azJxSlZ2Rkw2WWoxLTVpalNaMHpKa05heVE3bVd1b0FjS1o5Qm1tdWQ3akczVDVJYXVhMk04dllsUUVXS08zVjQ5UkU1S0xJVTdKeEMwTi04UHhqTQ?oc=5",
+   "tags": [
+    "management"
+   ],
+   "weight": 0.8,
    "tone": 0.0
   },
   {
@@ -1189,6 +1404,62 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-08-19",
+   "title": "Janashakthi Life introduces Grand Legacy plan",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQkRPNXVHSzlJT296YW16LXU0YXB5QWtOT01LdHFnMlhuU21RNk5tazhUdlM5LUxMQVFvdkhEN0N0OFRzTm8wXzc2ZE5Ra1QyT2ZaMUJLMUdxakFrc3c5VGFQSzNpaWNZNlJ6ZjFaRFVTZXBuRmFUWUQtNnQ1WGd5bzZKY1BKd1I3TW1KNHJLUUZXNWdsYWJUNGJjSGdpUW9adnBPMnNn?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-08-18",
+   "title": "Janashakthi Life launches \u2018Grand Legacy",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV0pOd1dLbWhpakw3cHlYMEI4cTAzR2x2aGVlemU0bHRYbHBoRGR1WGZKUmdfb2x2MFpaNE1sUGp0eWZLNERKaEdNVmktTDI5aGFka3A0dXlia3VMUm54YXhzakN1d01fbzdycGF2U08waC1HbWlMbWh3Wk1IcFUzSlQzRXFwQWxPUGx6ZnVZZXFCUQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-08-17",
+   "title": "Janashakthi Finance records 51% increase in Q1 2026-27 PAT",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaFlZNzFya0wxbzJxVnFycjFoUWNLbE1uREt3eWQ4TGlWQl9iTUZGeERMMXQyN0tKVTFXVjgzY1dZZ01UYV9weDFRenpwS2h3eHprZjl4eHhVZm9MX1JYeGRhbXp5bUo3QW8tTkF0aDBRaE9uMHVvR1NXVlJmcUdlX004R1VjZW1SYXBfOGtZM0RNelNoNTcycTlIS1BuSVVMa0V4cG5HVEpoRGc?oc=5",
+   "tags": [
+    "results"
+   ],
+   "weight": 1.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-08-11",
+   "title": "Janashakthi Life strengthens healthcare and safety support for Poson devotees",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQVF3N0xMRTA5bWVFV3RMelEyZzE5VlJtM0tJdm9SdDhqdVI5REJ4ZFEzSTJ5ak01cFJCMFFCYmlrWGFHVkZqUzlDU3ZURkxpYm1sNTN1VktxSV9jTkNMclhBVms5bWpyMEZ5NFBuS1VfWlFxUjBCYXRQUFQ4Q0Jlb2pGMGlmaDZNRFpOVDZaUGZXYkNtX0ZCTHNRME9qYkhXeFVGTzcxT3BZSEx4U1RZNEhUM2tIR2VNQ3YzTkVZUVdVdDFrbDNWZw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-08-07",
+   "title": "Janashakthi Life named among Lanka\u2019s 50 Best Workplaces by \u2018Great Place To Work",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGJoNmZGUUVwT0x2YVpKd3RCaTl2LVB6OENHNlA1SzlXa1ZaRXVMckh0UGp0UlpCT2JCSll0NG9qbHU3OEp1LVZjd2kydXdjWHRtT0hRX1FjaVFHZUNxUUlLcGtLY0RnVW9hNWdMaWZYLUdLT3lQOWxIVjh1Y3pQcjZVdFV4VGV3azg4X1puUURfMjM1RndYUC02NDlfQ1EzRmdKZkdEdjlJVHAzRWpzVDdLc3BNV0d4di1WOUlNOC1SamZ0TkE?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
    "tone": 0.0
   },
   {
@@ -1200,7 +1471,10 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2026-07-23",
@@ -1211,439 +1485,185 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-06-29",
-   "title": "Janashakthi Life breaks into top five most loved life insurance brands",
+   "title": "Janashakthi Life breaks into Top Five Most Loved Life Insurance Brands ranking",
    "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkJ4UmFYSHRNRUxKMjgweWVUR19hS1M3d21tVkxwNUJPN0VxcHF5R2QzMjFWOXB6alAwVHhEMHIwN0RCU3RvSFBtckxSeHA5NmZBX0p4UFlnQ2xlZjI1U2U2Wll1M0ZLclU0a1Nwa3g1NHhId1R4NUl3QWV3R25yMTZkdFQ4TmgwcGtvYmprQk8xWXM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORnpKOG00aFFxd3UtN1hCYXNTVlF3S3pWMTFvZTdmV3FLbk5LWTJUX1JnMWZqdWdUSVBmNWVqN0hFTFB0Tk85dzdaOXNuRFk1Vk9PS1hqNERIRUhPVGtWTHdxajM1aTFGT2ZMVnJ1Nk9ub3RheUVnUy04aWdMZ2poRjNVUTR2b3FLMzNFcVhKQ2tPRUJSbFhkZzliNjVYNnVoQlRrV2MwNXVkREM1VERubDA5ckRGdGFGTlhiM2wxaEhjcm4xSDItZDJ3?oc=5",
    "tags": [
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-06-03",
-   "title": "Janashakthi Finance delivers strong Q4 growth with improved profitability",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbEtjaUxUZzc1T19aV2JCRVpuMHYwMzdwUEYxY1VDRVNHYjNCQmZOdXRvbkxUSnI5S3BFd0pyZGdVRVNWaVdKTlJ5Yzk1dFdyeEFXV1BOdllfZFlBVGJHbkRmcVZrSzJMTklfRXloQ2JsMVgxR2w0dE93azhVMDNIWnBxam93dlZwRTltcGxJSXhqMmJqVl9B?oc=5",
-   "tags": [
-    "results"
-   ],
-   "weight": 1.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2026-05-15",
-   "title": "Janashakthi Life Delivers Strong Start to FY2026 with 42% GWP Growth and 70% Surge in Market Capitalisation",
-   "source": "Newswire",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYXJDZkhWQ0NvN0Q0V3lFVDBSb1gxVFB6MTBReHRPTVRENERMUTlLTVpGeHlKaWNUdWJEelkxbU54cGVFTGktaE40eFFBLTB0SVQ1aElmRUpWc3FWVElrQkNGeFZ1TDFodmlSTjlpSm9vNm5nTUJQTW40Q09BbzBfb0haU1JDTzdiZ204RzE1Y0hzVXBGQlpkVEQ5Qy1fZmRTYTQ1ZmhxR1FEX3h6ZnF3dlpyV0VESWRjemIwbWFGTmU0X1l0eVV3VzhSQjkyUXpLZmk0em5R?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2026-05-09",
-   "title": "Janashakthi Finance relocates Nugegoda branch to enhance customer convenience and accessibility",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORjlVSWlfYnFQTXQ4eGRLd0o1MzNNX0JsN0J0NFJxSUY2dXJZMEpJd0U4NUN1dHgzV1p4bHpaWlQ1YzNMaXhmRENVM2Z4QnZzMjdzVWFIVVBlM2V2SnZyN3BYQk5IbGRGWjFUaXpiNzBidkVNV3lURy1fcEFxZXN2TnV0ZHVVWkVWZ1RRQjc3RmtsckVVdFV1YURIZEhldl9aWFZKR2duUkc0Rm1xUkpaMUN3Y2U?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-05-07",
-   "title": "Compassion over capital: Janashakthi partners President\u2019s Fund to transform child healthcare access",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS3pmdnBSQkVYa1BHNkt1ZDYxY0k4cXg3LUF5S1VFNFNMUW5Dd01nQURfenVpRHZ5SHhyMWxIUUtmV1FiU1BJdFM4V3NVcmtKLW9CaEh3d084QXFwZVo3Yi1oWE9rVWRZRlJDcDgteGd4bFVCdXJnODV0TUxCNlZ5U2lQSnRvNTYyN1BaOEhwbk1fVzFmV01oZ1dZSWtnM0lNUl9jSS04ZE9qMGp5dFdRSFlIZnhnSnc?oc=5",
-   "tags": [
-    "product"
-   ],
-   "weight": 0.01,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-05-07",
-   "title": "Joint programme between President\u2019s Fund and Janashakthi Foundation to expand healthcare facilities for children",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ0ZleWdVQmtibkpieW1ZbkhGSFlSXzduQ3ZsNVpfNDZ0V0ZIOFppNDdneDBwaUFjTVRGZ3c1WlhRRFdWUmJ2MVA5QkppZFo1TnZYMlVrV3RKSUxiNl8wZ3VFY0JYQXNzZ2tJNkIxLVF4OF84S0pQOXZIOHpHQlV1SUVyM3EyUXoxYk9GREs1SFAyNjQ5a3ZubndOYVhVMl9IWWI5WEdualFSdzVhZ0NDVC1vcE00ekZ3SGNyYkp5eHNUNE1lOGdZRkVn?oc=5",
-   "tags": [
-    "expansion",
-    "csr"
-   ],
-   "weight": 1.0,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-05-06",
-   "title": "Janashakthi Foundation and President\u2019s Fund unite in national commitment to safeguard children\u2019s wellbeing",
-   "source": "Newswire",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaXk3aW4yMU5fRlRCV3RWWTlURElhaVJJX2NhSktvVHZZbjA3dVY5anBHaV9lODhrVUlRWXdWeHh6ZDE2N2dvVk9TVUJ4M00taHd1NU1vM05nYUVSSDAzVmFlVHpFVWU3Y20yT1BqNXhZTk5uTHk5VEhlRUk5YzRDbXlMVnM2NTVyMlZOUWZ1cjNBNE5semI4M3F6bFBNZHhidnJvb0lZa3Npd0ZhREkwYU5CYzUtZE5EUjlWdlotdEY0Z2Y4ZEpqV3A5d1Y4RkpIV2Y1aGNhMA?oc=5",
-   "tags": [
-    "csr"
-   ],
-   "weight": 0.2,
    "tone": 0.0,
    "also_in": [
-    "The Sunday Times, Sri Lanka"
+    "Daily Mirror - Sri Lanka"
    ]
-  },
-  {
-   "date": "2026-04-30",
-   "title": "Landmark IPO by Janashakthi Group; the largest in last 14 years",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdTBTZktUa2VTN1NxV0NPTHpWVTBrUTMwZ25jMUpXSUZZME5Mb1YzSzJLOTZ3ODVuV1RjSXJGdTdnTHQtX2tEV2N1WEkzdl9odVZwR0gxbWtHaTF4aVpJbWhVNzdxSFphUjNMdS12UUtMQTBvcWNmZFdWR2QwbXVILWlPUlNfY3Fl?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-04-28",
-   "title": "Historic Rs. 5 billion IPO: Janashakthi Limited clarifies non-retail share allotments",
-   "source": "The Morning",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CaXlLdlNSbjlTckRHMFBidC15ajdZaG92U3pRYTBoZFlfaWI0dEFqTGNKaFEzSW5qNGlfU2NtSTlnemIwU29ETE1GRnBwMFdHZGlaXzJxLThVY256NGFKRjVNY3Q4dw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-04-26",
-   "title": "Janashakthi Life strengthens school cricket legacy through Battle of the Hindus partnership",
-   "source": "The Sunday Times, Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQelBVQ1djT3B4M3pMbGNwLW1KdEtVRElFS3l6dV93XzFwczU4R0MtRHZSVFJZbV80dFNpdHZQOUl6dkQwZEstdU9XQ1M5Y1dYeFVMelYwM1dKV3Zsc1pmMXVFQ1hCd1F3RWVvbDg0dThXNlBBb2pueTlOejVPM0l0c0lVN2Z1cFZkYVF2VXo5WlNCTTRTSEhBM05IOE1ldEJETS01Mi1wZGszQmJFSG83akZQUDVDUXJ0c3FoVTNselZTcExfTTlxeU5IcS1TSWZERXYxbUJBMzRaZEVx?oc=5",
-   "tags": [
-    "product",
-    "csr"
-   ],
-   "weight": 0.2,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-04-22",
-   "title": "CAPITAL MARKETS: Janashakthi IPO oversubscribed 3x",
-   "source": "The Morning",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lNDFmb2NrYmFsbnRXdTRFLXpINFlpTzhyTE9TdTJTRXhXNm9vTERIZGZZMXl4VWNFN3NqUTNxNzdPWUFSMUtTS2JDZno5dTE0cWhpa2VlN2pHUk9ZNmc5N1JBcUdiZw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2026-04-10",
-   "title": "Capital markets: Janashakthi Limited IPO oversubscribed",
-   "source": "The Morning",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFbGpmbF9tUGluakl1Tkp1M0g5NDJFdEN6bWUyTlFIajBNaEFtRnc1R2ZRRnZhb0UzWlo5NHRJbkZqV19Cc1R2dERreld3Mkt3dHV2eS1uM2duZU11VTZoOVE4elZydw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2026-03-24",
-   "title": "Sri Lanka\u2019s Janashakthi Group to raise Rs5bn in IPO",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaFUzVmtMNW5BeFJuVWl6X0J0WkhxZEZDWHVENDQ2QjI3YVdkSmEteE9qSUJjUzhhcjJ6dFpfSklYb2VVaFV3QWdnaFpUUF9xbWhVMnlnNmdMX3JsUmVUNENMTWd3ejdkMG0zOVh5Yi1faDNFOWZrUHNHV2had3Y5bmQ1WEd3TzA2eWc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-03-16",
-   "title": "JXG (Janashakthi Group): Three Generations of Growth and Impact",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaHlQSE1xRXp2M0tMRkN0NFZvSGhhUi03OVViM0RaUDVhZVhVNDNoMUFESlBfWDg5WmpRMUhlMDJsUFNYTjRKM0dkcDVjWlZOQTFlSmc5MkhIeTljU09hcnJqTjBoOUw3ZmVjMUx3amdnR2VvN0ZMZml3bzZYLUpZRldhNlg0YjF4c3RXU05MeWRHYzJ4WXc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2026-03-03",
-   "title": "Janashakthi Life cruising ahead, recording Rs 3.42 Bn Net Profit, with 67% growth in New Business in 2025",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ1FXSlZ2Q1V0Vkk5eURUVExVMTBsYk5rQVZzaElnQTN2a0sxTkpTckpBSlBZSWVvVUV6d2pMWWtsYXdRRUNsMEZLa1pPeGF5Y25Ud0E2ZjFVYzhpbTd0Sk9MVkd2aWVqLWVPWFU3aWpMWU1BYzVndklXY05wT19uLU5qakxja3JTMzcweVRGVVE0RTRMTnBsbWZaSVVHekc3dzhfZWVIemxKQnlJRVowZHFyY3NUWGx1U3h1YXd3?oc=5",
-   "tags": [
-    "results"
-   ],
-   "weight": 1.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2026-01-21",
-   "title": "Sircilla police arrest fifth member of Janashakthi extortion gang",
-   "source": "Telangana Today",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVdzWFRjYVFNdFFISFczcDhjWTd3azJ4RG5LeERoZU9FRVc4UmdSZ3dSRXUzbEFpODZQekxid21EOHJ4QmJqcWxRUk1KelhRMC1adUlWMjEyVUVCTFN2bG9ZUFlQcDJQakVWRUVib1F5Q0l1ZXJGN1BwcHNSYXV6NUFRNGJBYXVFOWM5TzRjOXRZS2c0V1Vj?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-01-20",
-   "title": "Janashakthi Life strengthens executive team with key leadership appointments",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVlB3aUpPV1l0ZFdNMHJWem5veWRhQUZWa3R5Z2w4dWdTOXZFZ2NmeW9vZmg2dkxiOURCSkJ4cDFFYW5OcmlScGlhaU9MOUttMldrYlhncWstbnhuSk0yLU9VRW1pVmtwQUJZWnMwYlJFZ0Jlajg3QlhqWkhIYlB0MzJZaHdBQ2tSOUhXNEJZV3o3X19nQ1FRMGNuQQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-01-11",
-   "title": "Janashakthi Life\u2019s children\u2019s art competition attracts over 20,000 entries",
-   "source": "The Sunday Times, Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPazVQSkpfNHp6Y3BzUWNtUzJmRnVVNWpwWEpLdUM2aHp2VGlVSnhneWhJUHBLYUR0YldaaEZBUGg0YW5Ha0ZzVVhVR2VrUkxxZWs4d1JtZFBpbWNJUXdrZndYS2JRbUp3QTJhMG1HLURyMjJmUjBVOWNlQkVuUVcxRi1jajNrY2ZFbG0tTGNhOGplRzRjN0NqQTNwbXlKR3NkLW5oVnFfSWdxb1JpY3pvb1lLY2xfWUNpNkY4STdVbG1wN1V1SFZQOVJvdF8?oc=5",
-   "tags": [
-    "csr"
-   ],
-   "weight": 0.2,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-12-31",
-   "title": "Janashakthi Finance appoints Sithambaram Sri Ganendran as CEO",
-   "source": "The Sunday Times, Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVlYydVk1Xzc3Qmg4RHZfZGJyTGxmdFJNVFNuOVFlenVaYktfMkRydGZkNG12ZFIxSjA1Qk1EalN1Uk1iUHA0eV8xU0t5Yy1YRXdVWHhoSnpSQ1Y5MTh0cEZkZVNwU2dIOTlVRVpnOGhWZHdWUXAycWloamhNZUNNbGhqT3R5MHFhendXeGVmckZfR2k5MzdMYWlVckdmS3V1R09pYW9VY1ZObzYxcHF4eg?oc=5",
-   "tags": [
-    "management"
-   ],
-   "weight": 0.8,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-12-18",
-   "title": "Janashakthi Finance appoints Sithambaram Sri Ganendran as CEO",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd3V0eUZOMXlSQ1BkVFg1RFR4Zk1HWVNLVHJWSU91a3l6Wlo4ckRXNUh4LU4xdHRsU2Q4ckp6Sk1PaGQ2ZXg0NW1hamtBRW54d2lkOE96bk1nZGVPSGphVmcycTBoMkpkQkV0UzFYTzdjZVItYWxUajk1a015LVU4UEQ1Q0lEdHc?oc=5",
-   "tags": [
-    "management"
-   ],
-   "weight": 0.8,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-12-18",
-   "title": "Janashakthi Finance appoints new CEO",
-   "source": "The Morning",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BVkF4Z1V2dms0R0J6ZGx6RkVWWkdOd2M5ejl2US1UdEo3U2ZlWkJGRHhyb1NiX3dic2lFYTlQa2V4LW1WQzU5OEQyZmNIdWx0VkJlV2FlVWVWd2JOYUJSemxrRmRoUQ?oc=5",
-   "tags": [
-    "management"
-   ],
-   "weight": 0.8,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-10-22",
-   "title": "Janashakthi Finance expands footprint in Eastern region with new branch opening in Kalmunai",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzR5YXg2clVRcnMxeVVxVlRKNktWcTdPajVENVI5b0tQNU5Zb3p5eUsxQ1RLb0U1ZkpRLXN3a3J2bFIyWlhEV3p6UXdFNkZtM0Q2YU4xZkppRnk3YmVFQ3R1anJzb0hkeXNOUU1rUjBhUXlfOWdvQmlDbWFTeEtSdzNwUjA3NFJDN2RKVEVHYXhkZFJadUZ2eTBKRzlwaTltd0lFZWRTUGZKNGtsMlV3?oc=5",
-   "tags": [
-    "expansion"
-   ],
-   "weight": 1.0,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-08-14",
-   "title": "How Janashakthi Life Is Redefining Protection for the Underserved",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPanV4MFdsUHVzb3NSTjl1Y3VfR2V6TTRzcDhQZllOOHVqT3lNUDV4ZUk0ZmJPWFladGFNMVUxR1dpNXZySXkyVnZZMHFRdVFvMlh6LXN4ODM0dGg4dWVIUklYT3RGZWFvcjVEQ3ZtOEotcDI2YXNodG83dWkxVDR5c252YjJxd1Y5ZWpCOTdpWHdKZ2hidUtGUWxMZWVwYWpINVpOTg?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-05-30",
-   "title": "Janashakthi, the fastest growing insurer in Q1 2025",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2RUx5dVdQcjZ6by0zakRjNkY4VlE0WHlSWUptdlNMbzROZUs0MVRrRGZqcmdXX1QwLXRJNklBN3dxODJCeEk2SlAxUlRMdlA0cmpaUXhpekRWRFcyYW5fcFZXcDNmSXNyYWdXVnYySmU4elpVc2M4dQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   }
  ],
- "sentiment": 0.037,
+ "sentiment": 0.232,
  "news_calibration": {
   "generated": "2026-12-10",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 5532,
+  "events": 7722,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 95,
-    "excess_move": -0.166,
-    "se": 0.096,
-    "n_toned": 69,
-    "hit_rate": 0.551,
+    "n": 111,
+    "excess_move": -0.09,
+    "se": 0.091,
+    "n_toned": 76,
+    "hit_rate": 0.553,
     "prior": 1.5,
-    "t": -1.73,
+    "t": -0.99,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
-    "n": 30,
-    "excess_move": -0.174,
-    "se": 0.217,
-    "n_toned": 16,
-    "hit_rate": 0.312,
+    "n": 49,
+    "excess_move": -0.18,
+    "se": 0.141,
+    "n_toned": 23,
+    "hit_rate": 0.348,
     "prior": 1.5,
-    "t": -0.8,
+    "t": -1.28,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 156,
-    "excess_move": -0.009,
-    "se": 0.099,
-    "n_toned": 78,
-    "hit_rate": 0.641,
+    "n": 254,
+    "excess_move": 0.057,
+    "se": 0.088,
+    "n_toned": 141,
+    "hit_rate": 0.596,
     "prior": 1.5,
-    "t": -0.09,
+    "t": 0.65,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 6,
-    "excess_move": 0.214,
-    "se": 0.699,
-    "n_toned": 0,
-    "hit_rate": null,
+    "n": 8,
+    "excess_move": 0.43,
+    "se": 0.576,
+    "n_toned": 1,
+    "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 0.31,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 37,
-    "excess_move": -0.217,
-    "se": 0.13,
-    "n_toned": 10,
-    "hit_rate": 0.3,
+    "n": 54,
+    "excess_move": -0.001,
+    "se": 0.168,
+    "n_toned": 14,
+    "hit_rate": 0.429,
     "prior": 1.0,
-    "t": -1.67,
+    "t": -0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 202,
-    "excess_move": -0.053,
-    "se": 0.092,
-    "n_toned": 3,
-    "hit_rate": 0.333,
+    "n": 294,
+    "excess_move": 0.035,
+    "se": 0.082,
+    "n_toned": 4,
+    "hit_rate": 0.25,
     "prior": 1.0,
-    "t": -0.58,
+    "t": 0.43,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
-    "n": 13,
-    "excess_move": -0.624,
-    "se": 0.169,
+    "n": 18,
+    "excess_move": -0.37,
+    "se": 0.2,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -3.69,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
-    "n": 8,
-    "excess_move": -0.487,
-    "se": 0.236,
+    "n": 10,
+    "excess_move": -0.54,
+    "se": 0.209,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -2.06,
+    "t": -2.58,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 175,
-    "excess_move": -0.071,
-    "se": 0.091,
+    "n": 248,
+    "excess_move": -0.095,
+    "se": 0.074,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.78,
+    "t": -1.28,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 3950,
-    "excess_move": -0.04,
-    "se": 0.022,
-    "n_toned": 175,
-    "hit_rate": 0.503,
+    "n": 5520,
+    "excess_move": 0.006,
+    "se": 0.02,
+    "n_toned": 273,
+    "hit_rate": 0.495,
     "prior": 0.5,
-    "t": -1.82,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 102,
-    "excess_move": -0.178,
-    "se": 0.122,
+    "n": 158,
+    "excess_move": -0.095,
+    "se": 0.107,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.46,
+    "t": -0.89,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 281,
-    "excess_move": -0.165,
-    "se": 0.063,
-    "n_toned": 7,
-    "hit_rate": 0.714,
+    "n": 388,
+    "excess_move": -0.147,
+    "se": 0.061,
+    "n_toned": 12,
+    "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.62,
+    "t": -2.41,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 477,
-    "excess_move": -0.152,
-    "se": 0.052,
-    "n_toned": 21,
-    "hit_rate": 0.381,
+    "n": 610,
+    "excess_move": -0.128,
+    "se": 0.047,
+    "n_toned": 25,
+    "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.92,
+    "t": -2.72,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -1662,7 +1682,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.98,
   "usd_lkr_date": "2026-12-10",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -1671,237 +1691,237 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 8.958346547283593,
-   "p25": 9.36784875457927,
-   "p50": 9.84867186979767,
-   "p75": 10.37525389035251,
-   "p90": 10.842878641734172,
-   "fair_value": 9.863911897133823
+   "p10": 8.832728561314877,
+   "p25": 9.226338314565641,
+   "p50": 9.687962303563658,
+   "p75": 10.192883123067745,
+   "p90": 10.640742531294807,
+   "fair_value": 9.664840220664397
   },
   {
    "week": 2,
-   "p10": 8.740748466795079,
-   "p25": 9.242702246727298,
-   "p50": 9.837630292255703,
-   "p75": 10.442752986386013,
-   "p90": 11.026147702074569,
-   "fair_value": 9.827955344890727
+   "p10": 8.656474374750086,
+   "p25": 9.141023973429313,
+   "p50": 9.714488801783165,
+   "p75": 10.296905740033502,
+   "p90": 10.857623537706502,
+   "fair_value": 9.629609337021115
   },
   {
    "week": 3,
-   "p10": 8.586492528523348,
-   "p25": 9.131489756716963,
-   "p50": 9.7931279336618,
-   "p75": 10.501447571213571,
-   "p90": 11.143643395722707,
-   "fair_value": 9.7921298637341
+   "p10": 8.496068563023663,
+   "p25": 9.021659120283019,
+   "p50": 9.658704642335312,
+   "p75": 10.339524992439216,
+   "p90": 10.955810329007381,
+   "fair_value": 9.594506879211467
   },
   {
    "week": 4,
-   "p10": 8.446856953993578,
-   "p25": 9.04416996031238,
-   "p50": 9.743212363234267,
-   "p75": 10.5145535529237,
-   "p90": 11.257878308903946,
-   "fair_value": 9.756434975875376
+   "p10": 8.351764324894907,
+   "p25": 8.927335558392567,
+   "p50": 9.599750255955517,
+   "p75": 10.340335924781971,
+   "p90": 11.052756614632916,
+   "fair_value": 9.559532379089527
   },
   {
    "week": 5,
-   "p10": 8.305504529217668,
-   "p25": 8.924813990069321,
-   "p50": 9.705258157811194,
-   "p75": 10.540476001322453,
-   "p90": 11.324442939562442,
-   "fair_value": 9.720870205267644
+   "p10": 8.20743706676831,
+   "p25": 8.80384532614844,
+   "p50": 9.55398853787451,
+   "p75": 10.355137937942889,
+   "p90": 11.105703732688896,
+   "fair_value": 9.52468537021588
   },
   {
    "week": 6,
-   "p10": 8.176649478768837,
-   "p25": 8.83978745208255,
-   "p50": 9.677153509052754,
-   "p75": 10.588964545906787,
-   "p90": 11.4016474595981,
-   "fair_value": 9.685435077599317
+   "p10": 8.076497162098837,
+   "p25": 8.714779411284347,
+   "p50": 9.519087389510286,
+   "p75": 10.392958754151522,
+   "p90": 11.170261380709666,
+   "fair_value": 9.489965387851404
   },
   {
    "week": 7,
-   "p10": 8.048326272309062,
-   "p25": 8.765055104081823,
-   "p50": 9.603467637894427,
-   "p75": 10.596494958645007,
-   "p90": 11.485795300007464,
-   "fair_value": 9.650129120287794
+   "p10": 7.947170550273554,
+   "p25": 8.636747666323403,
+   "p50": 9.441646200747941,
+   "p75": 10.392754150658192,
+   "p90": 11.242646247459646,
+   "fair_value": 9.455371968951077
   },
   {
    "week": 8,
-   "p10": 7.9320695188077,
-   "p25": 8.699091455932903,
-   "p50": 9.580000667994018,
-   "p75": 10.579298932024262,
-   "p90": 11.550644311987337,
-   "fair_value": 9.614951862473166
+   "p10": 7.830370179628872,
+   "p25": 8.568080930549083,
+   "p50": 9.413360706948154,
+   "p75": 10.369935050780217,
+   "p90": 11.297618729670793,
+   "fair_value": 9.4209046521578
   },
   {
    "week": 9,
-   "p10": 7.801693978089879,
-   "p25": 8.60039950320093,
-   "p50": 9.544210258335777,
-   "p75": 10.602338526107285,
-   "p90": 11.654074842568917,
-   "fair_value": 9.579902835011929
+   "p10": 7.7007202835103135,
+   "p25": 8.468759207871193,
+   "p50": 9.37408196965351,
+   "p75": 10.386450931072353,
+   "p90": 11.390239827901672,
+   "fair_value": 9.386562977796235
   },
   {
    "week": 10,
-   "p10": 7.7107949423502635,
-   "p25": 8.54196812258525,
-   "p50": 9.530649053143687,
-   "p75": 10.612472315685261,
-   "p90": 11.713569475272921,
-   "fair_value": 9.54498157047073
+   "p10": 7.609688059940301,
+   "p25": 8.408760731828755,
+   "p50": 9.35678123755996,
+   "p75": 10.391348966624623,
+   "p90": 11.441684872637902,
+   "fair_value": 9.352346487866685
   },
   {
    "week": 11,
-   "p10": 7.630589457802376,
-   "p25": 8.478731620318973,
-   "p50": 9.516726165092138,
-   "p75": 10.606636177817306,
-   "p90": 11.801247620039204,
-   "fair_value": 9.510187603120134
+   "p10": 7.529448493141606,
+   "p25": 8.344685852536902,
+   "p50": 9.33969858199141,
+   "p75": 10.381606886236455,
+   "p90": 11.520588122507798,
+   "fair_value": 9.318254726038983
   },
   {
    "week": 12,
-   "p10": 7.538182337176368,
-   "p25": 8.39866301545336,
-   "p50": 9.44247201608836,
-   "p75": 10.631707971332519,
-   "p90": 11.801008955732156,
-   "fair_value": 9.475520468928414
+   "p10": 7.437878694943759,
+   "p25": 8.264904408515978,
+   "p50": 9.265351204498621,
+   "p75": 10.401882215702534,
+   "p90": 11.516308545426636,
+   "fair_value": 9.284287237646405
   },
   {
    "week": 13,
-   "p10": 7.458123752035481,
-   "p25": 8.341718923278506,
-   "p50": 9.453749906263113,
-   "p75": 10.685730713688873,
-   "p90": 11.851178429068582,
-   "fair_value": 9.440979705555359
+   "p10": 7.358536114732798,
+   "p25": 8.207695410488993,
+   "p50": 9.273268954321154,
+   "p75": 10.450192502240782,
+   "p90": 11.560475213011362,
+   "fair_value": 9.250443569679605
   },
   {
    "week": 14,
-   "p10": 7.39836948953772,
-   "p25": 8.286968944383329,
-   "p50": 9.403362844272973,
-   "p75": 10.680327400371265,
-   "p90": 11.928751202301669,
-   "fair_value": 9.406564852346111
+   "p10": 7.299016496285529,
+   "p25": 8.152903258904647,
+   "p50": 9.222519508159001,
+   "p75": 10.442165765047443,
+   "p90": 11.631078283394514,
+   "fair_value": 9.216723270780582
   },
   {
    "week": 15,
-   "p10": 7.333378831847617,
-   "p25": 8.20184492112034,
-   "p50": 9.391077580513041,
-   "p75": 10.65527365145714,
-   "p90": 11.93871985922246,
-   "fair_value": 9.37227545032502
+   "p10": 7.234692288743495,
+   "p25": 8.069224394570885,
+   "p50": 9.208505201958072,
+   "p75": 10.415714568013115,
+   "p90": 11.637700878843795,
+   "fair_value": 9.183125891236642
   },
   {
    "week": 16,
-   "p10": 7.265447006396657,
-   "p25": 8.140410487575883,
-   "p50": 9.323160285810461,
-   "p75": 10.676641026583301,
-   "p90": 11.975772089932205,
-   "fair_value": 9.338111042189519
+   "p10": 7.16773320646283,
+   "p25": 8.008496503796662,
+   "p50": 9.141522386829248,
+   "p75": 10.433783580566962,
+   "p90": 11.67035238671947,
+   "fair_value": 9.149650982974421
   },
   {
    "week": 17,
-   "p10": 7.1560652046288125,
-   "p25": 8.117931023282477,
-   "p50": 9.30552290347261,
-   "p75": 10.67482716201784,
-   "p90": 12.027174706201729,
-   "fair_value": 9.304071172304035
+   "p10": 7.061045678829394,
+   "p25": 7.985328060034609,
+   "p50": 9.12282967944044,
+   "p75": 10.429969270608982,
+   "p90": 11.716866682757884,
+   "fair_value": 9.116298099553898
   },
   {
    "week": 18,
-   "p10": 7.0738560647499495,
-   "p25": 8.057770097485,
-   "p50": 9.251967309765792,
-   "p75": 10.654046407559573,
-   "p90": 12.023764691115343,
-   "fair_value": 9.2701553866939
+   "p10": 6.980639078300558,
+   "p25": 7.926154588001844,
+   "p50": 9.069959118037357,
+   "p75": 10.408265726833172,
+   "p90": 11.711490205318842,
+   "fair_value": 9.083066796162443
   },
   {
    "week": 19,
-   "p10": 7.042738260715498,
-   "p25": 8.008970651949413,
-   "p50": 9.246987912274815,
-   "p75": 10.647127152815134,
-   "p90": 12.038145276951912,
-   "fair_value": 9.236363233039311
+   "p10": 6.9495199973355275,
+   "p25": 7.878008793157794,
+   "p50": 9.063678182510074,
+   "p75": 10.39992875489171,
+   "p90": 11.723187125075455,
+   "fair_value": 9.049956629608882
   },
   {
    "week": 20,
-   "p10": 6.970534916441325,
-   "p25": 7.9529481708988525,
-   "p50": 9.187014653246623,
-   "p75": 10.598419439487273,
-   "p90": 12.081377906583137,
-   "fair_value": 9.202694260669283
+   "p10": 6.87894820900244,
+   "p25": 7.823038777150747,
+   "p50": 9.00493724100133,
+   "p75": 10.35191248260506,
+   "p90": 11.762425019467805,
+   "fair_value": 9.016967158317595
   },
   {
    "week": 21,
-   "p10": 6.894281631540836,
-   "p25": 7.914940017179877,
-   "p50": 9.165718084157241,
-   "p75": 10.64432777762286,
-   "p90": 12.034273208053552,
-   "fair_value": 9.169148020555648
+   "p10": 6.804552560138426,
+   "p25": 7.7854414909998635,
+   "p50": 8.983274648146745,
+   "p75": 10.394142329226316,
+   "p90": 11.715993117957554,
+   "fair_value": 8.984097942322617
   },
   {
    "week": 22,
-   "p10": 6.810831793500979,
-   "p25": 7.86081400609716,
-   "p50": 9.149137918845186,
-   "p75": 10.571361885469894,
-   "p90": 12.106150789814944,
-   "fair_value": 9.135724065307063
+   "p10": 6.723288130685367,
+   "p25": 7.732454274125059,
+   "p50": 8.966203965297534,
+   "p75": 10.323233708916296,
+   "p90": 11.782640184842457,
+   "fair_value": 8.951348543261775
   },
   {
    "week": 23,
-   "p10": 6.722705946147895,
-   "p25": 7.810587576645029,
-   "p50": 9.098826139686828,
-   "p75": 10.58607919614542,
-   "p90": 12.106074980044943,
-   "fair_value": 9.102421949163041
+   "p10": 6.6375672478201775,
+   "p25": 7.683270818849357,
+   "p50": 8.916960282351749,
+   "p75": 10.335921702758702,
+   "p90": 11.781052147112748,
+   "fair_value": 8.918718524370842
   },
   {
    "week": 24,
-   "p10": 6.7129512486779985,
-   "p25": 7.754051537727975,
-   "p50": 9.061336992131704,
-   "p75": 10.604864685091657,
-   "p90": 12.172083378153054,
-   "fair_value": 9.069241227988018
+   "p10": 6.627361066009273,
+   "p25": 7.628085230072644,
+   "p50": 8.880034716395677,
+   "p75": 10.352543635543404,
+   "p90": 11.842253470693086,
+   "fair_value": 8.886207450477716
   },
   {
    "week": 25,
-   "p10": 6.594286212196967,
-   "p25": 7.684950650477683,
-   "p50": 9.030314643676377,
-   "p75": 10.651219581160676,
-   "p90": 12.282960181993092,
-   "fair_value": 9.036181459265414
+   "p10": 6.5123021319637475,
+   "p25": 7.560885122869946,
+   "p50": 8.849341871967873,
+   "p75": 10.395460943870654,
+   "p90": 11.946059512921805,
+   "fair_value": 8.853814887996604
   },
   {
    "week": 26,
-   "p10": 6.539048094456524,
-   "p25": 7.628545741044238,
-   "p50": 9.009929605221473,
-   "p75": 10.686707168918584,
-   "p90": 12.350297477539534,
-   "fair_value": 9.003242202091737
+   "p10": 6.458358093101549,
+   "p25": 7.505903670785742,
+   "p50": 8.82885951780247,
+   "p75": 10.428065766408483,
+   "p90": 12.008578875718701,
+   "fair_value": 8.821540404922251
   }
  ],
  "data_status": {
