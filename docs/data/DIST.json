@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 07:14 (Colombo)",
+ "generated": "2026-12-10 12:05 (Colombo)",
  "symbol": "DIST.N0000",
  "name": "Distilleries Company of Sri Lanka PLC",
  "sector": "Spirits",
@@ -7,13 +7,9 @@
  "as_of": "2026-12-08",
  "price": {
   "last": 55.0,
-  "date": "2026-12-09"
+  "date": "2026-12-10"
  },
  "history": [
-  {
-   "date": "2024-10-14",
-   "close": 27.799999237060547
-  },
   {
    "date": "2024-10-15",
    "close": 27.700000762939453
@@ -2089,6 +2085,10 @@
   {
    "date": "2026-12-09",
    "close": 55.0
+  },
+  {
+   "date": "2026-12-10",
+   "close": 55.0
   }
  ],
  "history_weekly": [
@@ -3957,12 +3957,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-09",
-   "days": 467,
+   "to": "2026-12-10",
+   "days": 468,
    "start": 40.0,
    "end": 55.0,
-   "ann_return": 0.1791,
-   "ann_vol": 0.2805,
+   "ann_return": 0.1788,
+   "ann_vol": 0.2802,
    "max_drawdown": -0.2508
   }
  ],
@@ -3973,7 +3973,7 @@
   "roe": 0.795,
   "payout_cash": 0.84,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1189,
+  "cost_of_equity": 0.1222,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "roe_incremental": 0.35,
@@ -3983,18 +3983,18 @@
   "pe": 15.45,
   "pe_basis": "reported TTM EPS",
   "pb": 11.63,
-  "fair_pb": 9.89,
-  "fair_value": 46.78,
+  "fair_pb": 9.438,
+  "fair_value": 44.64,
   "implied_coe": 0.1086,
   "mode": "justified_pb",
   "pb_override": null,
   "neutral_reason": null,
   "reference_fair_value": null,
-  "coe_basis": "sector-relative: Consumer median implied 11.9% + premium +0.0%",
+  "coe_basis": "sector-relative: Consumer median implied 12.2% + premium +0.0%",
   "dividend_yield": 0.0545
  },
  "model": {
-  "sigma": 0.2401,
+  "sigma": 0.2367,
   "vol_method": "50% EWMA + 50% last 756 days",
   "half_life_months": 24,
   "runup_share": 0.777,
@@ -4029,7 +4029,7 @@
     {
      "xd": "2020-12-01",
      "yield": 0.0195,
-     "runup": 0.1776,
+     "runup": 0.1777,
      "xd_return": -0.014
     },
     {
@@ -4047,7 +4047,7 @@
     {
      "xd": "2022-03-28",
      "yield": 0.0452,
-     "runup": -0.0677,
+     "runup": -0.0676,
      "xd_return": -0.0387
     },
     {
@@ -4089,7 +4089,7 @@
     {
      "xd": "2024-06-26",
      "yield": 0.0262,
-     "runup": -0.0588,
+     "runup": -0.0587,
      "xd_return": -0.015
     },
     {
@@ -4196,7 +4196,7 @@
     {
      "day": "2020-08-18",
      "runup": -0.0114,
-     "post": 0.0878
+     "post": 0.0879
     },
     {
      "day": "2020-11-20",
@@ -4316,7 +4316,7 @@
     {
      "day": "2026-08-13",
      "runup": -0.0045,
-     "post": -0.0515
+     "post": -0.0514
     },
     {
      "day": "2026-11-05",
@@ -4378,13 +4378,13 @@
    "label": "XD - dividend (est. = 2026-03 Rs 1)",
    "dps_cash": 1.0,
    "dps_scrip": 0,
-   "week": 13
+   "week": 12
   },
   {
    "date": "2027-05-27",
    "type": "results",
    "label": "Full-year results (est.)",
-   "week": 25
+   "week": 24
   }
  ],
  "events": [
@@ -4490,7 +4490,7 @@
     "used": true
    },
    "LION.N0000": {
-    "implied": 0.1157,
+    "implied": 0.1173,
     "used": true
    },
    "CCS.N0000": {
@@ -4498,48 +4498,76 @@
     "used": true
    },
    "CARG.N0000": {
-    "implied": 0.1111,
+    "implied": 0.1114,
     "used": true
    },
    "KFP.N0000": {
-    "implied": 0.094,
-    "used": false
-   },
-   "BFL.N0000": {
-    "implied": 0.1566,
-    "used": true
-   },
-   "HARI.N0000": {
     "implied": 0.0927,
     "used": false
    },
+   "BFL.N0000": {
+    "implied": 0.1577,
+    "used": true
+   },
+   "HARI.N0000": {
+    "implied": 0.0924,
+    "used": false
+   },
    "LLUB.N0000": {
-    "implied": 0.1238,
+    "implied": 0.1234,
     "used": true
    },
    "RICH.N0000": {
-    "implied": 0.0814,
+    "implied": 0.0815,
     "used": false
    },
    "SUN.N0000": {
-    "implied": 0.1171,
+    "implied": 0.1169,
     "used": true
    },
    "HHL.N0000": {
-    "implied": 0.1226,
+    "implied": 0.1222,
     "used": true
    },
    "SINS.N0000": {
-    "implied": 0.1422,
+    "implied": 0.1428,
     "used": true
    },
    "RAL.N0000": {
     "implied": 0.0895,
     "used": false
+   },
+   "LMF.N0000": {
+    "implied": 0.1037,
+    "used": false
+   },
+   "LAMB.N0000": {
+    "implied": 0.0753,
+    "used": false
+   },
+   "CTEA.N0000": {
+    "implied": 0.1051,
+    "used": true
+   },
+   "GRAN.N0000": {
+    "implied": 0.1694,
+    "used": true
+   },
+   "TAFL.N0000": {
+    "implied": 0.1731,
+    "used": true
+   },
+   "SOY.N0000": {
+    "implied": 0.1684,
+    "used": true
+   },
+   "BREW.N0000": {
+    "implied": 0.1589,
+    "used": true
    }
   },
-  "median": 0.1189,
-  "n": 10
+  "median": 0.1222,
+  "n": 15
  },
  "sector_pb_fit": null,
  "peer_metrics": {
@@ -4577,7 +4605,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-09",
@@ -4600,7 +4629,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-07",
@@ -4670,7 +4700,7 @@
    "tags": [
     "award"
    ],
-   "weight": 0.2,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   },
@@ -4778,7 +4808,7 @@
    "tags": [
     "legal"
    ],
-   "weight": 0.26,
+   "weight": 1.5,
    "tone": 0.0,
    "also_in": []
   },
@@ -4793,6 +4823,28 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-10-19",
+   "title": "Supreme Court Will Hear Necessary and Proper Clause Case on Federal Law Banning Home Distilleries",
+   "source": "Reason Magazine",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQmNHN0ZhRnBCdFlCVklFUFRwcjVsYkV4WG5zTkZNUVFIX1JIZFJHWnZ0YmhGVU5BZ3YteVA4U2VpZDBnZ1YyMkhUbWtYYlJJOVdhcmhaNTlEUUNCMUdsTDRRWWktdXdLaTNhOHVHQmNRQmx0RWxNV2R0bERIaHlmd0llcHhxdlBSNU5oZ2RCOWtvdkpKRUJhVnh6aDhVM2NuZ0ozajBNX1dqUTFnVnpybWMwTklYR2ZRU2tJNzFUVENNTy1Od3phdEw5eGRvT28x?oc=5",
+   "tags": [
+    "legal"
+   ],
+   "weight": 1.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-10-11",
+   "title": "10 Must-Visit Canadian Whisky Distilleries",
+   "source": "Tasting Table",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa0FjbnhENDFZNlZXRHdxMTZXcHU0OEM5Y0VrSXpveGJDU2pld2VLVDVHZ1ROSVdmaWxReG5kN0ZFZUFrSlkzTmJkU1VVTVR4Ymoydm9rRF9nTnNTMXRxcXB3ck1ldW50d3hTWVIzajlxUnNSUVlfS3lLM1pIc095QQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-10-07",
@@ -4856,9 +4908,9 @@
   },
   {
    "date": "2026-09-15",
-   "title": "Bakir's Distilleries: Ends and Means Walkthrough - The Blood of Dawnwalker Guide",
+   "title": "Bakir's Distilleries: Coercion and Duress Walkthrough - The Blood of Dawnwalker Guide",
    "source": "IGN",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEY5dHJuaGM3ZHl4WEFhY3lRSVFiTlZXVmJ0MTZUMGo2Z0xJNGxWczRweGF6MEQtRnNGRjZjX1RmZTJYbjNSZ1I0TGplMjZvY1pZUW5rb2NkOFV5N2p4M2JtcTBtVDl4eWlyRHBFcFlEeVhiLVhfaHFCQmZPN2FWRjJZTFZHNVRqbWcyei1qbWlqZC1ZS0t3TUlLak1ZYk1QZEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQVpTLXVXX3gtcVhwZi1Pc3ZDbDFkQjg5WHRaZEFiMUhZdDVOdWd0SURVZkRVamdBMWJXeTFXb0t1bEw4ZUMwUFhGRE9GN0d3bWhMWE5mNGpuaWcyRGxrcEVfVG9pRm5zYmpvWXBhaEM2djVkQ0xiQl9KM2tNOWtuUERqWVg4dC1JQjgzeTNENXdBM3EtZGZHQTF5WUdKWXNJM3B5elVtUnY?oc=5",
    "tags": [
     "general"
    ],
@@ -4871,6 +4923,18 @@
    "title": "U.S. Ban on Canadian Alcohol Will Hit Distilleries Hardest",
    "source": "Vinetur",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGNIYzIySEZkTXRFS1NfS3d6RHduRTd5RjU3d01iTDlkUndfYmF0SFhKRDV1bXZoSU50MzRlZ05yR0txUmxfa1VIdTNHVVNVRGNlMXhRSDFQdmw3SWJ2bFlKYkdDZ0ZFYW1pX3Vrb1pIaVVvbTlFN2R5VXZHWTExeE1BN0dsRi1mNlN6UkVOOTZPaF91ckhpYjJOUjdhMTlhSE5BajBn0gGrAUFVX3lxTE9TUHM1WU9WS3FHU2JWR0ZoTFdVc3hEOTRUbVdRNlVqY0Q5MjdUMWR6SmN5NG5FM285QnBPZDc4amJGaFRpdkMtei1xa0pDZFZGMFhUOGp1TUNydHVDaW8xbmtrZk5rMERqVXZsMXZlWVp5NUZtSVhBVjN4RzAxdHVlRjJHSUJPckxBT3NkMHpQa3VJTzh6UnpLOVl6NTlYbHlMUDdyS1d1UjZkcw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-09-03",
+   "title": "Tilaknagar Industries invests \u00a31.72m in Black Tiger Distilleries",
+   "source": "Drinks International",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDE5enJtalRFbVVBQmJwN0wxMlYzTW5LenhsQUxUa21BbktkNGthTGNqakRZaGU1bnNYRHpaZHdjcmlNUm5fMVF6Mjg1YVJtTWFqSVVxSm1xZUprUWQ4Zmt2SFFaVEMzbGRnXzczZ2RLN3ZYZ1A5aFVBTmdwMnhaaEZWWHpEbWxXRTRCVTN5aw?oc=5",
    "tags": [
     "general"
    ],
@@ -4937,6 +5001,17 @@
    "also_in": []
   },
   {
+   "date": "2026-08-19",
+   "title": "Altamura Distilleries Names Kevin Schmudde as Head of USA",
+   "source": "The Whiskey Wash",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOUR0RW5ZbEhOWGpIRFhLQzVhdmMzWldvdUFvbmpQOFoydi15Vl9MVFRGbkdNYVZEc1dUWl9VRmVRVW53a2djV3lHcnBqcGJCSXE5TS1yQzRqR0Y4c25YeXpzSDRnTkgybVNxTjhXazRkZ09BZy1ZOFY5OUU2WE1RdWxQN3pEV0tKaXpyYWUyZmxXa2dVemhHbHNrUTJKc2M?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-08-13",
    "title": "Alexandria Breweries & Distilleries Worth the Visit",
    "source": "Alexandria Living Magazine",
@@ -4947,6 +5022,28 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-08-13",
+   "title": "The last Hellam Township Distilleries - YorksPast",
+   "source": "Yorkblog",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfeHVLVGtSVXBkUVQyM3A0ZTk2bWxxZ3JQVkdBN0hBWnQzdlZyRnppY294eVFiVWFhUzB2WTEzRk5XWEZSZnk1NGRrOE94VVE4TEEwdE1wcmw0ZE05TFcxNg?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-08-07",
+   "title": "Nashville\u2019s West End Rezoning Would Allow Distilleries and Cap Short-Term Rentals",
+   "source": "Realtor.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDlZSHRoMmNVNlk5Wl92bVNtNlpqUExNUVJSTllCMzQ5b0N6ZHkzSTFpTjRITTMyaUVWb3YxMEh6bWEtYjBfczJQRWFNZFUyOFBjY19RMF9HTHZ3azF0OVBVd0MtTXVPbWFBMzZsQlJlMXBKSTVrSHlBb3h6d2JVOWlHU1pvUFpiZEdsOW1uTGpZQ2xkMnlFOEZn?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-08-05",
@@ -4971,75 +5068,6 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2026-08-04",
-   "title": "South Seas Distilleries: the story of mahua spirit and Indian single malt",
-   "source": "The Spirits Business",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQTdldXVvZTVyaldfR3B3cVZOTTNicWhYTkRQbGFmaklPWlJmZ1pWVXRaWGFGX0VhUjlwX080RjFtRi1KVjVZcnYtVnpCekNKWGJXU1VhQW1PWFhDenFlRkszMFQ4Q0hBRlRoMGhfRWtzZ2ZWQ0JaWXhYUXpiYnhPSUJPejZUMWRLb0g0cFdyaVljbEQ0SnJQRExZa3Bhci02UzM4TDhIdENUQzFUX1QyUFZkd1pEQ2M?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-07-31",
-   "title": "One of America\u2019s Biggest Distilleries Just Reported a Huge Drop in Whiskey Sales",
-   "source": "Robb Report",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQjI4SFh0ME1IY2F1U01RX0syWkx1alJoTFVXT1JfczdUUDN5dDR2Z0JwZHRRc3FTUFVVa3JjYzFUMWgzQ1NPTUxReVFmN3lzNjdTQ25VTWk4bk1xdGE4QmduYVdBZDh0NHIxcG83cFFuZDgyby0xRkJvQTk2bHNpVF8xV0toTnRKOVA1bExnVzV1S2Jo?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-07-27",
-   "title": "How Loch Lomond Became One Of Scotland's Most Innovative Distilleries",
-   "source": "Forbes",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHV4V1FtLVBwNERPX3lXZjJoeF9vMWVXOHhNOC03NUlWc3dWb3FUczEwaXpqQUEwR0tobzEwY0xXbXBUVGt2UnJvU0VVZmpyRVVDekJrU2JrSS15SkV2SmRfSk9XWXdmMlRaQUhtNVBRMWRUbmpPSVlSVklIeVl6eUhHYm1wdm05Rm9vYUJtR0JWWGUwQXY3azV1ZnR5WHVycVo2RV9PSC13R2NndHp3TWtRaVlZNDlwOVpv?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-07-02",
-   "title": "Southern Grace Distilleries earns Double Gold for two bourbons at prestigious San Francisco spirits competition",
-   "source": "The Cabarrus Compass",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3TUJzYmhiRTRKVHhubzJpQTJKdXpfR1lydEtrWXh5Yy1JU2FLTlZUYmI0ZVNLcW0ydFl1Zkx6bG82aXZRanJwOGZ0TTJoM1laNFExcjE2cmFsLUY1OGV5RkVXa2RRMkVTRVVzZWlIalk?oc=5",
-   "tags": [
-    "csr"
-   ],
-   "weight": 0.2,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-06-24",
-   "title": "4 Distilleries to Visit in Dripping Springs and Driftwood, Texas",
-   "source": "My Curly Adventures",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85UEFBdTdyWnJYNW5LblNMLWphSjFQUklpbFp1WWQtemljQ29NSmY3WktnZkRCZW5KZFVLMUVaejNnbS1halhZRzR3Sk12VHplV051OHZnVWxad0pZa0RZUlZvc1YwVHgzbVpmWlBSeW1qRmxwVWNRTkZBWEc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-06-19",
-   "title": "Distilleries pausing operations as fewer people are drinking",
-   "source": "WSAW",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUjgtRWg0R0o3MF9tV0RMRDZGalBDUHdqOWxVbjFFYzU1TzhmbzAwRkNBUjhkYllhYWN6b09sODhDdU13am5sMmlFYWZVQVJfSWhONmIxMHVlcWNHbWppSWhGVkRfX2I5WjZHNVQxY2pyenFMaXk4VGtDWEFfMWltTEpuRDJfZWVqZVAzZWFuamlsWm5RQ2JzR0JjQ1U?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
@@ -5047,162 +5075,162 @@
   "generated": "2026-12-10",
   "window_days": 6,
   "shrink_k": 15,
-  "baseline_ratio": 1.348,
-  "events": 4312,
+  "baseline_ratio": 1.369,
+  "events": 5532,
   "first_event": "2017-06-23",
   "types": {
-   "rating": {
-    "n": 23,
-    "excess_move": 0.008,
-    "se": 0.254,
-    "n_toned": 11,
-    "hit_rate": 0.545,
+   "legal": {
+    "n": 95,
+    "excess_move": -0.166,
+    "se": 0.096,
+    "n_toned": 69,
+    "hit_rate": 0.551,
     "prior": 1.5,
-    "t": 0.03,
+    "t": -1.73,
+    "significant": false,
+    "measured": null,
+    "weight": 1.5
+   },
+   "rating": {
+    "n": 30,
+    "excess_move": -0.174,
+    "se": 0.217,
+    "n_toned": 16,
+    "hit_rate": 0.312,
+    "prior": 1.5,
+    "t": -0.8,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 130,
-    "excess_move": 0.111,
-    "se": 0.122,
-    "n_toned": 69,
-    "hit_rate": 0.638,
+    "n": 156,
+    "excess_move": -0.009,
+    "se": 0.099,
+    "n_toned": 78,
+    "hit_rate": 0.641,
     "prior": 1.5,
-    "t": 0.91,
+    "t": -0.09,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 5,
-    "excess_move": -0.462,
-    "se": 0.486,
+    "n": 6,
+    "excess_move": 0.214,
+    "se": 0.699,
     "n_toned": 0,
     "hit_rate": null,
     "prior": 1.2,
-    "t": -0.95,
+    "t": 0.31,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 25,
-    "excess_move": -0.188,
-    "se": 0.17,
-    "n_toned": 5,
-    "hit_rate": 0.4,
+    "n": 37,
+    "excess_move": -0.217,
+    "se": 0.13,
+    "n_toned": 10,
+    "hit_rate": 0.3,
     "prior": 1.0,
-    "t": -1.11,
+    "t": -1.67,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 165,
-    "excess_move": 0.015,
-    "se": 0.107,
+    "n": 202,
+    "excess_move": -0.053,
+    "se": 0.092,
     "n_toned": 3,
-    "hit_rate": 0.667,
+    "hit_rate": 0.333,
     "prior": 1.0,
-    "t": 0.14,
+    "t": -0.58,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
-    "n": 6,
-    "excess_move": -0.724,
-    "se": 0.228,
+    "n": 13,
+    "excess_move": -0.624,
+    "se": 0.169,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -3.18,
+    "t": -3.69,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
-    "n": 6,
-    "excess_move": -0.463,
-    "se": 0.271,
+    "n": 8,
+    "excess_move": -0.487,
+    "se": 0.236,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.71,
+    "t": -2.06,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 133,
-    "excess_move": -0.039,
-    "se": 0.106,
+    "n": 175,
+    "excess_move": -0.071,
+    "se": 0.091,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.37,
+    "t": -0.78,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 3017,
-    "excess_move": -0.045,
-    "se": 0.023,
-    "n_toned": 130,
-    "hit_rate": 0.515,
+    "n": 3950,
+    "excess_move": -0.04,
+    "se": 0.022,
+    "n_toned": 175,
+    "hit_rate": 0.503,
     "prior": 0.5,
-    "t": -1.96,
+    "t": -1.82,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
-   "legal": {
-    "n": 73,
-    "excess_move": -0.222,
-    "se": 0.1,
-    "n_toned": 57,
-    "hit_rate": 0.561,
-    "prior": 1.5,
-    "t": -2.22,
-    "significant": true,
-    "measured": 0.0,
-    "weight": 0.26
+   "csr": {
+    "n": 102,
+    "excess_move": -0.178,
+    "se": 0.122,
+    "n_toned": 3,
+    "hit_rate": 0.667,
+    "prior": 0.2,
+    "t": -1.46,
+    "significant": false,
+    "measured": null,
+    "weight": 0.2
    },
    "award": {
-    "n": 234,
-    "excess_move": -0.104,
-    "se": 0.073,
-    "n_toned": 2,
-    "hit_rate": 1.0,
+    "n": 281,
+    "excess_move": -0.165,
+    "se": 0.063,
+    "n_toned": 7,
+    "hit_rate": 0.714,
     "prior": 0.2,
-    "t": -1.42,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
-   },
-   "csr": {
-    "n": 84,
-    "excess_move": -0.101,
-    "se": 0.129,
-    "n_toned": 3,
-    "hit_rate": 0.333,
-    "prior": 0.2,
-    "t": -0.78,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
+    "t": -2.62,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.01
    },
    "product": {
-    "n": 411,
-    "excess_move": -0.149,
-    "se": 0.053,
-    "n_toned": 20,
-    "hit_rate": 0.35,
+    "n": 477,
+    "excess_move": -0.152,
+    "se": 0.052,
+    "n_toned": 21,
+    "hit_rate": 0.381,
     "prior": 0.4,
-    "t": -2.81,
+    "t": -2.92,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5221,252 +5249,252 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 323.12,
-  "usd_lkr_date": "2026-12-09",
-  "usd_lkr_ytd_pct": 5.2,
-  "usd_lkr_1m_pct": -0.1,
+  "usd_lkr": 332.97,
+  "usd_lkr_date": "2026-12-10",
+  "usd_lkr_ytd_pct": 8.4,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 53.442987416535765,
-   "p25": 54.51034631572506,
-   "p50": 55.730908701543356,
-   "p75": 57.03009304582906,
-   "p90": 58.15332433603436,
-   "fair_value": 47.500912474699696
+   "p10": 53.45887106077028,
+   "p25": 54.51128022860831,
+   "p50": 55.71438978866919,
+   "p75": 56.99458736263957,
+   "p90": 58.10107013631662,
+   "fair_value": 45.32981813721342
   },
   {
    "week": 2,
-   "p10": 53.152335978263025,
-   "p25": 54.73893074191637,
-   "p50": 56.61266437434439,
-   "p75": 58.38288270598541,
-   "p90": 60.048613627860334,
-   "fair_value": 48.23270810889039
+   "p10": 53.16653222036608,
+   "p25": 54.730749964350004,
+   "p50": 56.57723149188667,
+   "p75": 58.320907806485174,
+   "p90": 59.96097929697326,
+   "fair_value": 46.02816604851175
   },
   {
    "week": 3,
-   "p10": 53.29817424567215,
-   "p25": 55.21445722169232,
-   "p50": 57.38848785709747,
-   "p75": 59.61652161045543,
-   "p90": 61.62824345376268,
-   "fair_value": 48.97577773388087
+   "p10": 53.30473372589512,
+   "p25": 55.193637932902895,
+   "p50": 57.335485008394386,
+   "p75": 59.52934400827965,
+   "p90": 61.509210393122885,
+   "fair_value": 46.73727265740155
   },
   {
    "week": 4,
-   "p10": 53.51776757387009,
-   "p25": 55.667081304836486,
-   "p50": 58.12899787956863,
-   "p75": 60.74134206603193,
-   "p90": 63.149421772124384,
-   "fair_value": 49.73029503596086
+   "p10": 53.515722763500335,
+   "p25": 55.63392513761754,
+   "p50": 58.05878506273614,
+   "p75": 60.630219424369386,
+   "p90": 62.99919939948958,
+   "fair_value": 47.457303711602535
   },
   {
    "week": 5,
-   "p10": 53.76644555838667,
-   "p25": 56.12134738953483,
-   "p50": 58.99519959011192,
-   "p75": 61.98632938357437,
-   "p90": 64.62483025842631,
-   "fair_value": 50.49643637721856
+   "p10": 53.755436252930444,
+   "p25": 56.07580613894358,
+   "p50": 58.90565428191041,
+   "p75": 61.84891232853145,
+   "p90": 64.44351238550011,
+   "fair_value": 48.18842751233184
   },
   {
    "week": 6,
-   "p10": 54.09536244051103,
-   "p25": 56.634221024207875,
-   "p50": 59.88228385478577,
-   "p75": 63.156759506485145,
-   "p90": 66.14935965231048,
-   "fair_value": 51.274380836763825
+   "p10": 54.074271255815745,
+   "p25": 56.57538328763114,
+   "p50": 59.7728499694528,
+   "p75": 62.993832132200836,
+   "p90": 65.93547220732157,
+   "fair_value": 48.930814953643036
   },
   {
    "week": 7,
-   "p10": 54.377932883918994,
-   "p25": 57.27375875296138,
-   "p50": 60.68468287317198,
-   "p75": 64.33721581201823,
-   "p90": 67.6483867100312,
-   "fair_value": 52.06431025258632
+   "p10": 54.34746448481178,
+   "p25": 57.19962669911418,
+   "p50": 60.55650872515423,
+   "p75": 64.14821257491637,
+   "p90": 67.40173939656174,
+   "fair_value": 49.68463956237115
   },
   {
    "week": 8,
-   "p10": 54.37960100035808,
-   "p25": 57.68793598593756,
-   "p50": 61.21235313017534,
-   "p75": 65.0367566449931,
-   "p90": 68.70764611735275,
-   "fair_value": 52.866409264058696
+   "p10": 54.340039992795894,
+   "p25": 57.59777783819319,
+   "p50": 61.065385809964184,
+   "p75": 64.82495094736277,
+   "p90": 68.43065728939766,
+   "fair_value": 50.45007753869314
   },
   {
    "week": 9,
-   "p10": 54.39714903040605,
-   "p25": 57.83507202426168,
-   "p50": 61.77322753312781,
-   "p75": 65.81816122236069,
-   "p90": 69.97656403874996,
-   "fair_value": 53.68086535509449
+   "p10": 54.34836979594286,
+   "p25": 57.73308606741354,
+   "p50": 61.60680120370072,
+   "p75": 65.58190791401259,
+   "p90": 69.6649199421747,
+   "fair_value": 51.22730779731316
   },
   {
    "week": 10,
-   "p10": 55.416857466026755,
-   "p25": 59.0602054434064,
-   "p50": 63.158299170006536,
-   "p75": 67.54080916456044,
-   "p90": 72.02144458595595,
-   "fair_value": 54.50786889797085
+   "p10": 55.50427008324446,
+   "p25": 59.10005243174414,
+   "p50": 63.140898595736644,
+   "p75": 67.4580846193319,
+   "p90": 71.8678333204118,
+   "fair_value": 52.01651200928244
   },
   {
    "week": 11,
-   "p10": 56.18493528104575,
-   "p25": 60.09880454568616,
-   "p50": 64.55678030907436,
-   "p75": 69.17508937529868,
-   "p90": 73.89948786269561,
-   "fair_value": 55.34761319782657
+   "p10": 56.41140008133647,
+   "p25": 60.283530944782726,
+   "p50": 64.68962754141123,
+   "p75": 69.24965001577411,
+   "p90": 73.90996321302238,
+   "fair_value": 52.8178746444633
   },
   {
    "week": 12,
-   "p10": 57.04107891123896,
-   "p25": 61.04793909964903,
-   "p50": 65.85318316680534,
-   "p75": 70.91944295840396,
-   "p90": 75.77995944397064,
-   "fair_value": 56.200294537845416
+   "p10": 46.495991098684264,
+   "p25": 49.7142943710175,
+   "p50": 53.56992937860235,
+   "p75": 57.63068779437751,
+   "p90": 61.52267076213847,
+   "fair_value": 44.19351415829609
   },
   {
    "week": 13,
-   "p10": 47.10085801475666,
-   "p25": 50.596638911802685,
-   "p50": 54.868170301286206,
-   "p75": 59.269745057051004,
-   "p90": 63.16373441439242,
-   "fair_value": 47.17600233502589
+   "p10": 46.879379773829285,
+   "p25": 50.3076937113606,
+   "p50": 54.492254457363856,
+   "p75": 58.79938630576041,
+   "p90": 62.60603559758506,
+   "fair_value": 44.874356252388736
   },
   {
    "week": 14,
-   "p10": 47.72849677323501,
-   "p25": 51.25023097966353,
-   "p50": 55.685135107109154,
-   "p75": 60.312422720498205,
-   "p90": 64.62031758388466,
-   "fair_value": 47.902792427021076
+   "p10": 47.49165030545646,
+   "p25": 50.94452396622369,
+   "p50": 55.287958790447014,
+   "p75": 59.81459058371214,
+   "p90": 64.02434718768684,
+   "fair_value": 45.565687350714626
   },
   {
    "week": 15,
-   "p10": 48.16915714384078,
-   "p25": 51.84675295759584,
-   "p50": 56.51163925213329,
-   "p75": 61.380567613722334,
-   "p90": 66.03177126073099,
-   "fair_value": 48.64077939479372
+   "p10": 47.92028929565322,
+   "p25": 51.5251749039186,
+   "p50": 56.09265195081446,
+   "p75": 60.85421938016369,
+   "p90": 65.39785953986446,
+   "fair_value": 46.26766904611704
   },
   {
    "week": 16,
-   "p10": 48.77809333376753,
-   "p25": 52.497823328500004,
-   "p50": 57.33826038104804,
-   "p75": 62.42732095431748,
-   "p90": 67.17181278355869,
-   "fair_value": 49.39013573660509
+   "p10": 48.513795893847096,
+   "p25": 52.159061870100075,
+   "p50": 56.89715933307169,
+   "p75": 61.87252070922834,
+   "p90": 66.50582623543734,
+   "fair_value": 46.98046542092695
   },
   {
    "week": 17,
-   "p10": 49.04501347184574,
-   "p25": 53.226022699484396,
-   "p50": 58.17776517487206,
-   "p75": 63.4209839809099,
-   "p90": 68.51629483848842,
-   "fair_value": 50.15103660821222
+   "p10": 48.77184978213509,
+   "p25": 52.86829006223932,
+   "p50": 57.7140046947938,
+   "p75": 62.83859467345237,
+   "p90": 67.81286757448328,
+   "fair_value": 47.70424308531589
   },
   {
    "week": 18,
-   "p10": 49.566476435464644,
-   "p25": 53.90711525529386,
-   "p50": 58.99379938172538,
-   "p75": 64.44267507962435,
-   "p90": 69.69853343947744,
-   "fair_value": 50.92365986380916
+   "p10": 49.27938092198192,
+   "p25": 53.5312043769433,
+   "p50": 58.50766283926491,
+   "p75": 63.83173283122896,
+   "p90": 68.96115695115574,
+   "fair_value": 48.439171216239686
   },
   {
    "week": 19,
-   "p10": 50.165596130019644,
-   "p25": 54.66198437103436,
-   "p50": 59.92637565394559,
-   "p75": 65.50170817649506,
-   "p90": 70.98123155419108,
-   "fair_value": 51.708186097598805
+   "p10": 49.86291494638422,
+   "p25": 54.26617043611792,
+   "p50": 59.41502945546793,
+   "p75": 64.86102902184669,
+   "p90": 70.20703900751091,
+   "fair_value": 49.185421596982174
   },
   {
    "week": 20,
-   "p10": 50.70514573496347,
-   "p25": 55.32690506917812,
-   "p50": 60.69987275037912,
-   "p75": 66.64467515320034,
-   "p90": 72.4451416325835,
-   "fair_value": 52.504798686005344
+   "p10": 50.387975670341994,
+   "p25": 54.912950784748304,
+   "p50": 60.166700325624426,
+   "p75": 65.97194045056864,
+   "p90": 71.6291551143414,
+   "fair_value": 49.94316865730805
   },
   {
    "week": 21,
-   "p10": 51.27929007681628,
-   "p25": 56.06763685012228,
-   "p50": 61.62253960798576,
-   "p75": 67.77398467460105,
-   "p90": 73.5086892102465,
-   "fair_value": 53.313683830536945
+   "p10": 50.94684355171897,
+   "p25": 55.633772905845944,
+   "p50": 61.06394746017925,
+   "p75": 67.06920087535048,
+   "p90": 72.66064686532148,
+   "fair_value": 50.712589514234416
   },
   {
    "week": 22,
-   "p10": 51.71891964494391,
-   "p25": 56.76930770169826,
-   "p50": 62.52980156960513,
-   "p75": 68.6737606840004,
-   "p90": 75.07261695144908,
-   "fair_value": 54.13503060130878
+   "p10": 51.11256527997428,
+   "p25": 56.0297685551809,
+   "p50": 61.6308141321245,
+   "p75": 67.59666786215381,
+   "p90": 73.80199850288734,
+   "fair_value": 51.49386401343037
   },
   {
    "week": 23,
-   "p10": 51.89345059820141,
-   "p25": 57.147037279785096,
-   "p50": 63.070963442781185,
-   "p75": 69.6073959667051,
-   "p90": 76.08059120033134,
-   "fair_value": 54.96903098123659
+   "p10": 51.275487401178395,
+   "p25": 56.38945511110765,
+   "p50": 62.14798557643129,
+   "p75": 68.49305386730234,
+   "p90": 74.76841162092921,
+   "fair_value": 52.28717477125442
   },
   {
    "week": 24,
-   "p10": 52.351575863031286,
-   "p25": 57.56539674088868,
-   "p50": 63.61840675331581,
-   "p75": 70.40730834961255,
-   "p90": 77.11757743810107,
-   "fair_value": 55.81587991091111
+   "p10": 52.13457102894627,
+   "p25": 57.249760527535955,
+   "p50": 63.180066984156674,
+   "p75": 69.82186846371863,
+   "p90": 76.37781818838724,
+   "fair_value": 53.09270721743954
   },
   {
    "week": 25,
-   "p10": 53.01857808998593,
-   "p25": 58.413851679185605,
-   "p50": 64.84192769133908,
-   "p75": 71.87617914447505,
-   "p90": 78.7160146502791,
-   "fair_value": 56.67577533416372
+   "p10": 52.74207877928293,
+   "p25": 58.02952497573955,
+   "p50": 64.32014862135009,
+   "p75": 71.19388722423088,
+   "p90": 77.86849507189875,
+   "fair_value": 53.9106496384358
   },
   {
    "week": 26,
-   "p10": 53.75781099031188,
-   "p25": 59.22400024913636,
-   "p50": 65.90608306868236,
-   "p75": 73.41288331302468,
-   "p90": 80.74912793843141,
-   "fair_value": 57.548918244334224
+   "p10": 53.432226275182146,
+   "p25": 58.78464289976915,
+   "p50": 65.31819798928885,
+   "p75": 72.64698394263772,
+   "p90": 79.79898729625343,
+   "fair_value": 54.74119322142076
   }
  ],
  "data_status": {
-  "rows": 2065,
+  "rows": 2066,
   "first": "2018-04-05",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {

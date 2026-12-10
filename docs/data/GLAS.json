@@ -1,19 +1,15 @@
 {
- "generated": "2026-12-10 07:14 (Colombo)",
+ "generated": "2026-12-10 12:05 (Colombo)",
  "symbol": "GLAS.N0000",
  "name": "PGP Glass Ceylon PLC",
  "sector": "Glass containers",
  "sector_group": "Manufacturing",
  "as_of": "2026-12-08",
  "price": {
-  "last": 60.1,
-  "date": "2026-12-09"
+  "last": 60.2,
+  "date": "2026-12-10"
  },
  "history": [
-  {
-   "date": "2024-10-14",
-   "close": 28.799999237060547
-  },
   {
    "date": "2024-10-15",
    "close": 28.799999237060547
@@ -2089,6 +2085,10 @@
   {
    "date": "2026-12-09",
    "close": 60.1
+  },
+  {
+   "date": "2026-12-10",
+   "close": 60.2
   }
  ],
  "history_weekly": [
@@ -4182,7 +4182,7 @@
   },
   {
    "date": "2026-12-11",
-   "close": 60.1
+   "close": 60.2
   }
  ],
  "regimes": [
@@ -4233,12 +4233,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-09",
-   "days": 467,
+   "to": "2026-12-10",
+   "days": 468,
    "start": 34.8,
-   "end": 60.1,
-   "ann_return": 0.3267,
-   "ann_vol": 0.249,
+   "end": 60.2,
+   "ann_return": 0.3273,
+   "ann_vol": 0.2488,
    "max_drawdown": -0.154
   }
  ],
@@ -4249,28 +4249,28 @@
   "roe": 0.3314,
   "payout_cash": 0.62,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.128,
+  "cost_of_equity": 0.1229,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "roe_incremental": 0.3,
   "dps_annual": 2.98
  },
  "valuation": {
-  "pe": 12.71,
+  "pe": 12.73,
   "pe_basis": "reported TTM EPS",
-  "pb": 3.97,
-  "fair_pb": 3.541,
-  "fair_value": 53.6,
-  "implied_coe": 0.1196,
+  "pb": 3.98,
+  "fair_pb": 3.788,
+  "fair_value": 57.35,
+  "implied_coe": 0.1195,
   "mode": "justified_pb",
   "pb_override": null,
   "neutral_reason": null,
   "reference_fair_value": null,
-  "coe_basis": "sector-relative: Manufacturing median implied 12.8% + premium +0.0%",
-  "dividend_yield": 0.0496
+  "coe_basis": "sector-relative: Manufacturing median implied 12.3% + premium +0.0%",
+  "dividend_yield": 0.0495
  },
  "model": {
-  "sigma": 0.2864,
+  "sigma": 0.2814,
   "vol_method": "50% EWMA + 50% last 756 days",
   "half_life_months": 24,
   "runup_share": 0.254,
@@ -4376,12 +4376,12 @@
     },
     {
      "day": "2017-08-09",
-     "runup": -0.01,
+     "runup": -0.0101,
      "post": -0.0111
     },
     {
      "day": "2017-11-09",
-     "runup": -0.01,
+     "runup": -0.0101,
      "post": -0.0111
     },
     {
@@ -4421,7 +4421,7 @@
     },
     {
      "day": "2019-11-18",
-     "runup": -0.01,
+     "runup": -0.0101,
      "post": 0.0119
     },
     {
@@ -4617,7 +4617,7 @@
    "date": "2027-05-27",
    "type": "results",
    "label": "Full-year results (est.)",
-   "week": 25
+   "week": 24
   }
  ],
  "events": [
@@ -4708,39 +4708,39 @@
  "sector_coe": {
   "members": {
    "RCL.N0000": {
-    "implied": 0.1408,
+    "implied": 0.1414,
     "used": true
    },
    "TILE.N0000": {
-    "implied": 0.1172,
+    "implied": 0.1201,
     "used": false
    },
    "LWL.N0000": {
-    "implied": 0.1355,
+    "implied": 0.1366,
     "used": false
    },
    "CERA.N0000": {
-    "implied": 0.1019,
+    "implied": 0.1001,
     "used": false
    },
    "DIPD.N0000": {
-    "implied": 0.1198,
+    "implied": 0.1202,
     "used": true
    },
    "HAYC.N0000": {
-    "implied": 0.1064,
+    "implied": 0.1062,
     "used": true
    },
    "ACL.N0000": {
-    "implied": 0.1232,
+    "implied": 0.1229,
     "used": true
    },
    "KCAB.N0000": {
-    "implied": 0.128,
+    "implied": 0.1288,
     "used": true
    },
    "TKYO.N0000": {
-    "implied": 0.0896,
+    "implied": 0.0891,
     "used": false
    },
    "ALUM.N0000": {
@@ -4748,24 +4748,52 @@
     "used": true
    },
    "CIND.N0000": {
-    "implied": 0.1406,
+    "implied": 0.1411,
     "used": true
    },
    "GLAS.N0000": {
-    "implied": 0.1196,
+    "implied": 0.1195,
     "used": true
    },
    "LALU.N0000": {
-    "implied": 0.1143,
+    "implied": 0.1147,
     "used": false
    },
    "PARQ.N0000": {
     "implied": 0.131,
     "used": true
+   },
+   "APLA.N0000": {
+    "implied": 0.165,
+    "used": true
+   },
+   "BOGA.N0000": {
+    "implied": 0.0821,
+    "used": true
+   },
+   "CSLK.N0000": {
+    "implied": 0.0969,
+    "used": true
+   },
+   "SIRA.N0000": {
+    "implied": 0.1926,
+    "used": true
+   },
+   "JAT.N0000": {
+    "implied": 0.1066,
+    "used": true
+   },
+   "HEXP.N0000": {
+    "implied": 0.1168,
+    "used": true
+   },
+   "PACK.N0000": {
+    "implied": 0.0888,
+    "used": false
    }
   },
-  "median": 0.128,
-  "n": 9
+  "median": 0.1229,
+  "n": 15
  },
  "sector_pb_fit": null,
  "peer_metrics": {
@@ -4827,18 +4855,6 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Brookfield to Acquire PGP Glass from Blackstone for USD 1.7 bn",
-   "source": "Construction World",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORVRVQ2U4eDI2ZlppcG5pWDVPTUh3Zms1aGZTVUE4NzlXVllOdmdwTXBpVGsxS2MxYk5rVjd0QVBDUzVYQzIzS295emJNM2M4c21GRlZyOWdobnktNmQ2X1ppZ2g5Wnl0ZXFwNXVpeTlPQUF4aEJHMXotUW5HakRncjNFblNCUFBSVTdtZHFBYmV2a2F4V0RGUS1vNkJFNDVDVmhkN2p1czRNX09PbnBrTXhYY09lbUtUdzEyZE1CR2tYVzBqQnZ3cmwyT1pVS0wt?oc=5",
-   "tags": [
-    "expansion"
-   ],
-   "weight": 1.0,
    "tone": 0.0
   },
   {
@@ -4854,19 +4870,41 @@
    "also_in": []
   },
   {
+   "date": "2026-11-25",
+   "title": "Simpson Thacher, Kirkland, Khaitan Advise Blackstone on $1.7 Billion Sale of India\u2019s PGP Glass to Brookfield",
+   "source": "Law.com",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQlZOSkwzdlNpSi1Rak84RllnODN3RmNpdWUxT2M1R3llQV9hbURIUUtpSy12UjJHdmEzVTdUVEMxYzI4aVRCczU3QlowTkdMYWdHU2JpWmp0aVVQUDl5RzE1OHFEeUttZ0sySFd5WFotNUtDQnQ2dmZmSDl5cUd2c1F4Vk5oV3Jmek16YkZIaExfZlF6bGRBeXdqSllXSUEwSXhXSUZuWVRmNVRZZkxrTEV4VVItVVM1OXVaTWpuYlRxbFI1Nk9CUnZ0V20wbEktNE1zVDZfTjdrTW5sMC03QS1hdEFXMlZ4dFZQVXhR?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-11-23",
    "title": "Brookfield to acquire PGP Glass from Blackstone Private Equity for $1.7bn",
    "source": "BNN Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUEV2cjZFbThWTktOam5qaWd2VnZqR0RmajNHUFN2elc3SnFPS0hBZFZKUHp6bkp2YXVOalVEWU0wNXhaVjIzMGxaWEp4NVd3dEFyd1VMb2xUMW9tQVNINHFCTGZCSHZTZFZkVzNDN3dRVTJQSFpFNmNheGFtTkRQWURoaHZVV3VxUm9XMk9IZw?oc=5",
    "tags": [
-    "general"
+    "expansion"
    ],
-   "weight": 0.5,
+   "weight": 1.0,
    "tone": 0.0,
    "also_in": [
     "DealStreetAsia",
     "FoodBev Media"
    ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Brookfield buying PGP Glass from Blackstone for US$1.7B",
+   "source": "BNN Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcFpBR3dZTHFEUUl4WGYyaUFGeGx1VU1uM1YwdFM1VlBETHVhaHpYV2R1ZEFQaXNHeG5NVXNKMUFyN0htQ1otX3dTc0MxRld2dkh6ODE4azhPTkZIYVYzZUk3VW9vR3MxbDUxTXNOLUFuNmI1NXlVakdhY1lmV29NbGJuWk4xYk5yOGd5SVRNWVhRUnNIdmtXQ1Q4ZklIdGJ1ODRZbHJYV0RCd2t3cU5CbUF6WGV1Zw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-11-23",
@@ -4880,11 +4918,11 @@
    "tone": 0.0,
    "also_in": [
     "BeautyMatter",
+    "CNBC TV18",
+    "Construction World India",
     "Global Cosmetics News",
     "PropNewsTime",
     "Reuters",
-    "Siliconindia",
-    "The Economic Times",
     "The Globe and Mail",
     "Traders Union",
     "finchannel"
@@ -4899,6 +4937,18 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Brookfield strikes $1.7 billion deal to acquire India's PGP Glass",
+   "source": "ET Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdUNGMTVUSDBoX0twVm9pZmROVEZmclBtQ0paaUxreVNINThmU2ZzbzM3TmR1UElIbzJaU0ZwN1RtT2NKUzRzNGdwN0tnUWZmVzgzdWo4MHEtaU8zZmRpcWIxNi1mNWgzWVkyQXFvREwxU2RoUmx4cFVFLXZUUTNRa0tJdy1UZ1pITEQ2andTcGx3SGhXYlFMVEN0T0VPYTZFX3FjSHZyVG96d29TNERrSGtVWnpnMHFGOXN6ZUVjSFNLa2JqOXcxbjVfcjVIUHo3RVhSVdIB2gFBVV95cUxNcUJwQUpsQ1VMYWNHUDJKdHl3T3YxT3l1dzIxeUpoVWFrUzJXeFBXajYxb21UV29EUVV4akJwLVI3MXAtUVZNMUdSMXRCYVlvV0dYOTExdnNmU3JLdjJfbDBtSXB2bVZlOHZYSWRCOEgzcnZEWDdTZGp2dEFGUDZySjBfaU5vNlEwTi1KRzczQXJzV1lqODFtZzZIWGtkUy0xbm5DUWtIM04xVEJMbGJhMXViWllXNjVfaExpU0JkdHBfUnVVQ1FlTzlBOVNFNVZSbllIdDFWNnpuZw?oc=5",
+   "tags": [
+    "expansion"
+   ],
+   "weight": 1.0,
    "tone": 0.0
   },
   {
@@ -4910,8 +4960,21 @@
     "expansion"
    ],
    "weight": 1.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Why Is Brookfield (NYSE:BN) Acquiring PGP Glass From Blackstone Funds in a USD 1.7 Billion Transaction?",
+   "source": "Kalkine",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ3VaNlFTV1h0elZ3YjdOTnBsb05pcWg4VXZDQzNHYWFpRzcyY0hPaEh1NmFhWTNGT3M3UmNoSlFsUmR5cG9GVVNDTjFzdW5waVJOZ1gyMThLLTc5NlloalNpZFlNcmxoRVlYYzNqRl9XbnVtZlRFVDFTT3RwUWxvRlhDOUxvS2RRZlJBQU1yaHNfdGtXN29wZmRyQkFmd2xqZE85eFB1eHlGRnRHdzRQdDF5dkJHQVFoMG54ZnUtV1dlbERTYjNqNl9abVF2ZzlKdkJNYkZzNA?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "Construction World"
+   ]
   },
   {
    "date": "2026-11-23",
@@ -4957,7 +5020,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-23",
@@ -4973,6 +5037,17 @@
   },
   {
    "date": "2026-11-23",
+   "title": "Brookfield enters $1.7bn deal to buy PGP Glass",
+   "source": "Packaging Gateway",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aRHJZLTFvMjJvVEVOb190LWE1WXNNQXE1U1dVOGVIMnRQb2paRTU0bl8xSVU3a2JsOXZrTmVKN2lSSmp4c3lqMTctc1Q1NnJJRmVmLTJ0X2tRZnBCMWc4QU4tU1BUWTdibFJpTGVkZENCQQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-11-23",
    "title": "Brookfield to Acquire PGP Glass, a Leading Global Manufacturer of Specialty Glass Packaging from Blackstone for $1.7 billion",
    "source": "The Globe and Mail",
    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQUjNoTWxlenk3Z29JdVptakNKd0R0bGZWYnVVcGw1OG01eS1BRngwNFBnYkxTM2Zfc3I0V0RRYUVlM2RxcWxHd3I4cURReHhXcEkwOWY0YUdkem9qdFVXV2ZYV0liejBpR0hwVThzV1lpemdhRl9sRjh1UDJmcktuS01vNlZ0bGZ1elhCa1VWVGtQdFN6dUV3cmFqZXdZWWp6OW4ybVNnSmUwS3hhcGRTcWlyX3ZCanhUZ1Y5a29wWFlCMGhSOXNyY01kdldjM05iVGdLRFJiamxIWU1mVTcxbk9BdHpMbm9KM21WQWZIVndYUndvMHpZTk96OUowN1hpb3RPTzdqd3U4X0lOSGNic3I1N3RPNDdQbXdDV2JxeDhLQzBDa19EYzVQUUdnNWdrYVE?oc=5",
@@ -4981,9 +5056,7 @@
    ],
    "weight": 1.0,
    "tone": 0.0,
-   "also_in": [
-    "The Manila Times"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-11-23",
@@ -5006,7 +5079,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-22",
@@ -5038,7 +5112,7 @@
     "Investing.com",
     "Livemint",
     "Rediff MoneyWiz",
-    "The Economic Times",
+    "The Financial Express",
     "The Times of India"
    ]
   },
@@ -5051,7 +5125,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-15",
@@ -5100,8 +5175,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-07-10",
@@ -5128,6 +5202,17 @@
    "weight": 0.01,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-06-19",
+   "title": "AGS Health, PGP Glass get SEBI nod to float IPOs worth \u20b98,600 cr",
+   "source": "CNBC TV18",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc3ZRaHVUbElqWGp3YVl3cWR0QlQ5MmV4U3JnWWZUNmJXNFA1Q0FETUd0bm1fYVBiSkg0UHVLeHViMVJtXzIxVkNKY09MR3pCVlN0RkxoZFJ4QlNaTGc1Y3V3clVpdzU3Zzk4dTd1YzZRcWk4TmNZM0ZJV3FjdHl2OFBUZXV4VzBqWFlya0FrZGdBQTlLZDBrckhhanR0dEs0NU9XamZoS0pKNlQzLWZxNmpaZjRGUXlicDFNekJB0gHDAUFVX3lxTE5sbXZwRThpSzdfbHRqanJXRkNOSDFOTGRtTHNjVkotYWlvU29TY3Y2cF93MXpvNmNRWTZuQjJicDRMVE1nZ3Q4WHA2M2IxS1dRSVA1NEVRVER0NjMtV3JlMVpNWHpLd0VFZzY4c19TV3F4WUF2R3ZQaVMwZFlKM01Td2xtNFFia2FoelRGVXFZaWc5UmxQNGJIenRNWnJ4aEFWTXVIRWNTNS1nX2xyZzRZeTgyWlROdXA1dlhqRlMyaDR4Zw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-06-19",
@@ -5163,9 +5248,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "Bloomberg.com"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-01-13",
@@ -5199,7 +5282,7 @@
    "tags": [
     "award"
    ],
-   "weight": 0.2,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   },
@@ -5225,68 +5308,6 @@
    ],
    "weight": 1.0,
    "tone": 0.0
-  },
-  {
-   "date": "2025-06-29",
-   "title": "Samit Datta Appointed as Executive Director & COO at PGP Glass Ceylon",
-   "source": "hrtoday.in",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR2I4bWFLQkRiRGVIYVl4N0F3V05rQTlNTF9oVmZTSnhpRnhKb08tZklxaVYzZy1Xa21ZZlg4YmhsUktrRGRUUndxZ2RJODdOUzQtekZURW1Sbkp4WEo3WGFNckV6REZqWXdRdURJVTFPRERFVXVRdXNadU9IRlQwYXVMS3ppSVE4RmZhZzRyUVg?oc=5",
-   "tags": [
-    "management"
-   ],
-   "weight": 0.8,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2025-06-22",
-   "title": "Armis Helps PGP Glass Secure the Manufacturing of Glass Packaging",
-   "source": "Armis, The Cyber Exposure Management & Security Company",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjNySmtBVFcxaWpPUGQ3R0VFMllZd3hNQTk5Nkl4UkUxWFNTLVVOWnNMOE5sSlVzYmR6YXRaSWF5M1p4VHlXZ0VsSzVQUUV2VkVnQkZER0tZeUc3UHRHSVR4TXdQeENfOFVnSTlpV2FOMWZkSHZGZU1yclFEQXFqZXBaMWp5VWR5OUI0bi0tc25fVXpldVRSZG9JeE1IWFJwSWF0SFV3?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2025-04-29",
-   "title": "PGP Glass Ceylon reports higher March profits from lower costs, better sales - Business News",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWllCVnFZQUlhUGNxdVAzUlk3ZzN6NEJwRm1EbVE0NzR6SG5IUVhfeGtaTEtZX1lHY2ticFZwUXZjVFphSy1WQ3BYTUQ0VkdoeHBwUXQxWDZvZlFrckFDSExTRjNXWjVzUTBYVVR3OElINHdhdlhLbEhZby1TVzlWdHozNGpnMldrNV9xWUFsMm1LX2ExSnprcTJ0alJoR1N5ODJkUE1nZ1JZTTZoOW0wcFZWS3NVV25qUE81R3ZlSUY2M21sQWc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.333,
-   "also_in": []
-  },
-  {
-   "date": "2025-03-14",
-   "title": "HORN commissions furnace for PGP Glass in India",
-   "source": "glassonweb.com",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QbnNKSzZEX3QwWkdHWXJPWTNaNEtNa1g5RlFzU0liNDZ2UVRqYTBmMWNzUllNZGRuZjZBZ2plSFVPQjEtbTl5R3BXU0VlaXpkVDlvT1VYSGZXVkE2M0dFODJubmJJSVRFajNJU3BZZ1NNbHdtRXZnZFJDWQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "Glass International"
-   ]
-  },
-  {
-   "date": "2025-01-29",
-   "title": "PGP Glass installs furnace at Kosamba facility",
-   "source": "Glass International",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdTd1ZU9Mb1JuY0R0blc4ZFYwNEdvNE90RGJKQ01xem15c3NjNkpqdEZXNzEyQ0xZeG1LVGNORDlydUtuVkxERGNzVkVabzl4MXlLeUJxRTdKRDM3ZkJSNkdBa1BydXlGTm5LN242aHhtZndKTnhUQ2dBVm9WTE1YdEFLOUNjams?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5294,162 +5315,162 @@
   "generated": "2026-12-10",
   "window_days": 6,
   "shrink_k": 15,
-  "baseline_ratio": 1.348,
-  "events": 4312,
+  "baseline_ratio": 1.369,
+  "events": 5532,
   "first_event": "2017-06-23",
   "types": {
-   "rating": {
-    "n": 23,
-    "excess_move": 0.008,
-    "se": 0.254,
-    "n_toned": 11,
-    "hit_rate": 0.545,
+   "legal": {
+    "n": 95,
+    "excess_move": -0.166,
+    "se": 0.096,
+    "n_toned": 69,
+    "hit_rate": 0.551,
     "prior": 1.5,
-    "t": 0.03,
+    "t": -1.73,
+    "significant": false,
+    "measured": null,
+    "weight": 1.5
+   },
+   "rating": {
+    "n": 30,
+    "excess_move": -0.174,
+    "se": 0.217,
+    "n_toned": 16,
+    "hit_rate": 0.312,
+    "prior": 1.5,
+    "t": -0.8,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 130,
-    "excess_move": 0.111,
-    "se": 0.122,
-    "n_toned": 69,
-    "hit_rate": 0.638,
+    "n": 156,
+    "excess_move": -0.009,
+    "se": 0.099,
+    "n_toned": 78,
+    "hit_rate": 0.641,
     "prior": 1.5,
-    "t": 0.91,
+    "t": -0.09,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 5,
-    "excess_move": -0.462,
-    "se": 0.486,
+    "n": 6,
+    "excess_move": 0.214,
+    "se": 0.699,
     "n_toned": 0,
     "hit_rate": null,
     "prior": 1.2,
-    "t": -0.95,
+    "t": 0.31,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 25,
-    "excess_move": -0.188,
-    "se": 0.17,
-    "n_toned": 5,
-    "hit_rate": 0.4,
+    "n": 37,
+    "excess_move": -0.217,
+    "se": 0.13,
+    "n_toned": 10,
+    "hit_rate": 0.3,
     "prior": 1.0,
-    "t": -1.11,
+    "t": -1.67,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 165,
-    "excess_move": 0.015,
-    "se": 0.107,
+    "n": 202,
+    "excess_move": -0.053,
+    "se": 0.092,
     "n_toned": 3,
-    "hit_rate": 0.667,
+    "hit_rate": 0.333,
     "prior": 1.0,
-    "t": 0.14,
+    "t": -0.58,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
-    "n": 6,
-    "excess_move": -0.724,
-    "se": 0.228,
+    "n": 13,
+    "excess_move": -0.624,
+    "se": 0.169,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -3.18,
+    "t": -3.69,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
-    "n": 6,
-    "excess_move": -0.463,
-    "se": 0.271,
+    "n": 8,
+    "excess_move": -0.487,
+    "se": 0.236,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.71,
+    "t": -2.06,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 133,
-    "excess_move": -0.039,
-    "se": 0.106,
+    "n": 175,
+    "excess_move": -0.071,
+    "se": 0.091,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.37,
+    "t": -0.78,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 3017,
-    "excess_move": -0.045,
-    "se": 0.023,
-    "n_toned": 130,
-    "hit_rate": 0.515,
+    "n": 3950,
+    "excess_move": -0.04,
+    "se": 0.022,
+    "n_toned": 175,
+    "hit_rate": 0.503,
     "prior": 0.5,
-    "t": -1.96,
+    "t": -1.82,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
-   "legal": {
-    "n": 73,
-    "excess_move": -0.222,
-    "se": 0.1,
-    "n_toned": 57,
-    "hit_rate": 0.561,
-    "prior": 1.5,
-    "t": -2.22,
-    "significant": true,
-    "measured": 0.0,
-    "weight": 0.26
+   "csr": {
+    "n": 102,
+    "excess_move": -0.178,
+    "se": 0.122,
+    "n_toned": 3,
+    "hit_rate": 0.667,
+    "prior": 0.2,
+    "t": -1.46,
+    "significant": false,
+    "measured": null,
+    "weight": 0.2
    },
    "award": {
-    "n": 234,
-    "excess_move": -0.104,
-    "se": 0.073,
-    "n_toned": 2,
-    "hit_rate": 1.0,
+    "n": 281,
+    "excess_move": -0.165,
+    "se": 0.063,
+    "n_toned": 7,
+    "hit_rate": 0.714,
     "prior": 0.2,
-    "t": -1.42,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
-   },
-   "csr": {
-    "n": 84,
-    "excess_move": -0.101,
-    "se": 0.129,
-    "n_toned": 3,
-    "hit_rate": 0.333,
-    "prior": 0.2,
-    "t": -0.78,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
+    "t": -2.62,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.01
    },
    "product": {
-    "n": 411,
-    "excess_move": -0.149,
-    "se": 0.053,
-    "n_toned": 20,
-    "hit_rate": 0.35,
+    "n": 477,
+    "excess_move": -0.152,
+    "se": 0.052,
+    "n_toned": 21,
+    "hit_rate": 0.381,
     "prior": 0.4,
-    "t": -2.81,
+    "t": -2.92,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5468,252 +5489,252 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 323.12,
-  "usd_lkr_date": "2026-12-09",
-  "usd_lkr_ytd_pct": 5.2,
-  "usd_lkr_1m_pct": -0.1,
+  "usd_lkr": 332.97,
+  "usd_lkr_date": "2026-12-10",
+  "usd_lkr_ytd_pct": 8.4,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 57.42120028835136,
-   "p25": 58.79177880836624,
-   "p50": 60.36543377882376,
-   "p75": 62.047770196405686,
-   "p90": 63.50823724589089,
-   "fair_value": 53.94737565190093
+   "p10": 57.59341562667319,
+   "p25": 58.94382610107904,
+   "p50": 60.493647830077315,
+   "p75": 62.14972547286965,
+   "p90": 63.586760460023534,
+   "fair_value": 57.72147189092281
   },
   {
    "week": 2,
-   "p10": 56.405374058088064,
-   "p25": 58.41948440713067,
-   "p50": 60.81262467039829,
-   "p75": 63.08764034400179,
-   "p90": 65.24056331523636,
-   "fair_value": 54.29228432407498
+   "p10": 56.62236426344655,
+   "p25": 58.60831320366068,
+   "p50": 60.96644202489355,
+   "p75": 63.20667144925259,
+   "p90": 65.32537546663512,
+   "fair_value": 58.090509976376524
   },
   {
    "week": 3,
-   "p10": 55.951499256726315,
-   "p25": 58.35934432074842,
-   "p50": 61.110610722995894,
-   "p75": 63.95114803083267,
-   "p90": 66.53357836554169,
-   "fair_value": 54.63939814507607
+   "p10": 56.20447529885074,
+   "p25": 58.58010061820866,
+   "p50": 61.292461481127745,
+   "p75": 64.09059532241659,
+   "p90": 66.6325897751975,
+   "fair_value": 58.46190748032832
   },
   {
    "week": 4,
-   "p10": 55.59196607078173,
-   "p25": 58.26531328975603,
-   "p50": 61.3519979981979,
-   "p75": 64.6549531960327,
-   "p90": 67.72403689082773,
-   "fair_value": 54.988731213364886
+   "p10": 55.879082759575425,
+   "p25": 58.51823380457506,
+   "p50": 61.562811851222875,
+   "p75": 64.81775187073205,
+   "p90": 67.83961516067465,
+   "fair_value": 58.83567948755092
   },
   {
    "week": 5,
-   "p10": 55.26910684501609,
-   "p25": 58.168678423183565,
-   "p50": 61.739076553624685,
-   "p75": 65.49095943030791,
-   "p90": 68.82969736521174,
-   "fair_value": 55.34029771753958
+   "p10": 55.589379955339545,
+   "p25": 58.453550116006,
+   "p50": 61.97694541603457,
+   "p75": 65.67560670387174,
+   "p90": 68.96386635641964,
+   "fair_value": 59.21184117926047
   },
   {
    "week": 6,
-   "p10": 55.04391094532778,
-   "p25": 58.13922879505786,
-   "p50": 62.138258209693205,
-   "p75": 66.21238330916499,
-   "p90": 69.97165650929252,
-   "fair_value": 55.6941119369121
+   "p10": 55.39574614069511,
+   "p25": 58.45499064017543,
+   "p50": 62.40322619225721,
+   "p75": 66.42104301311043,
+   "p90": 70.12452452406143,
+   "fair_value": 59.590407833733124
   },
   {
    "week": 7,
-   "p10": 54.76135285822095,
-   "p25": 58.25756650216452,
-   "p50": 62.41952284231671,
-   "p75": 66.92654703428514,
-   "p90": 71.05530406778222,
-   "fair_value": 56.05018824208816
+   "p10": 55.14497320790101,
+   "p25": 58.60232668631987,
+   "p50": 62.71331785897523,
+   "p75": 67.15976322083594,
+   "p90": 71.2284284805005,
+   "fair_value": 59.97139482692561
   },
   {
    "week": 8,
-   "p10": 54.14904008027869,
-   "p25": 58.10129356515294,
-   "p50": 62.360012971343274,
-   "p75": 67.0349685918556,
-   "p90": 71.57247207646203,
-   "fair_value": 56.408541095550895
+   "p10": 54.56155218643778,
+   "p25": 58.47195639448782,
+   "p50": 62.680391513622624,
+   "p75": 67.29438261296113,
+   "p90": 71.76733703542308,
+   "fair_value": 60.35481763309973
   },
   {
    "week": 9,
-   "p10": 53.5620471180544,
-   "p25": 57.62416894153334,
-   "p50": 62.33479619925245,
-   "p75": 67.23381573784701,
-   "p90": 72.33115487296743,
-   "fair_value": 56.76918505224828
+   "p10": 54.00245825422288,
+   "p25": 58.02388270261356,
+   "p50": 62.68113942689834,
+   "p75": 67.51814060091533,
+   "p90": 72.54442361089971,
+   "fair_value": 60.740691825450845
   },
   {
    "week": 10,
-   "p10": 53.83405716881999,
-   "p25": 58.08214983174084,
-   "p50": 62.9211328191771,
-   "p75": 68.1633321852694,
-   "p90": 73.59116209207018,
-   "fair_value": 57.132134760184336
+   "p10": 54.30299881010948,
+   "p25": 58.51046097907666,
+   "p50": 63.296636630045526,
+   "p75": 68.47438966154314,
+   "p90": 73.82816978560406,
+   "fair_value": 61.12903307674045
   },
   {
    "week": 11,
-   "p10": 53.80791734042211,
-   "p25": 58.30849234262191,
-   "p50": 63.503904470195,
-   "p75": 68.95962661864682,
-   "p90": 74.61384193852005,
-   "fair_value": 57.49740496101402
+   "p10": 54.30706780532992,
+   "p25": 58.7669223597818,
+   "p50": 63.90788067080722,
+   "p75": 69.2985240925462,
+   "p90": 74.87744070049241,
+   "fair_value": 61.5198571599327
   },
   {
    "week": 12,
-   "p10": 53.878418306812925,
-   "p25": 58.42296043497542,
-   "p50": 63.94914637829443,
-   "p75": 69.8602949997493,
-   "p90": 75.60857340069472,
-   "fair_value": 57.86501049064201
+   "p10": 54.406176141245105,
+   "p25": 58.911888699314346,
+   "p50": 64.38265570124997,
+   "p75": 70.22540215994516,
+   "p90": 75.89887545625369,
+   "fair_value": 61.91317994883507
   },
   {
    "week": 13,
-   "p10": 53.80618095121388,
-   "p25": 58.603134754744495,
-   "p50": 64.55163792109167,
-   "p75": 70.77539314329718,
-   "p90": 76.35649980843723,
-   "fair_value": 58.234966279825265
+   "p10": 54.36304632800202,
+   "p25": 59.12143504571246,
+   "p50": 65.01272694495327,
+   "p75": 71.16648546150331,
+   "p90": 76.67676054112236,
+   "fair_value": 62.30901741874309
   },
   {
    "week": 14,
-   "p10": 54.044928590964325,
-   "p25": 58.834916970594186,
-   "p50": 64.95746707910132,
-   "p75": 71.44662703949332,
-   "p90": 77.57501480666804,
-   "fair_value": 58.6072873547795
+   "p10": 54.628237043276116,
+   "p25": 59.38182278907375,
+   "p50": 65.44807376133818,
+   "p75": 71.86667949226288,
+   "p90": 77.91907006380858,
+   "fair_value": 62.70738564708918
   },
   {
    "week": 15,
-   "p10": 54.023313334293974,
-   "p25": 58.97871926962445,
-   "p50": 65.3622373629039,
-   "p75": 72.13422627259376,
-   "p90": 78.70106102010496,
-   "fair_value": 58.98198883778942
+   "p10": 54.634578996726944,
+   "p25": 59.554738443500995,
+   "p50": 65.88229378801832,
+   "p75": 72.58313464266115,
+   "p90": 79.07047158344092,
+   "fair_value": 63.108300814095685
   },
   {
    "week": 16,
-   "p10": 54.21931203232072,
-   "p25": 59.186837503077996,
-   "p50": 65.75285303870882,
-   "p75": 72.77232801409406,
-   "p90": 79.41695289847682,
-   "fair_value": 59.35908594782299
+   "p10": 54.85693592070743,
+   "p25": 59.791304518960146,
+   "p50": 66.30249083504077,
+   "p75": 73.25081352475617,
+   "p90": 79.8172796783146,
+   "fair_value": 63.51177920343201
   },
   {
    "week": 17,
-   "p10": 53.956693557890354,
-   "p25": 59.48751083535065,
-   "p50": 66.14677358686063,
-   "p75": 73.3181215803523,
-   "p90": 80.3977662959708,
-   "fair_value": 59.73859400114954
+   "p10": 54.6230841182305,
+   "p25": 60.119699828743535,
+   "p50": 66.72600949184621,
+   "p75": 73.82736929740153,
+   "p90": 80.82601226028848,
+   "fair_value": 63.917837202876065
   },
   {
    "week": 18,
-   "p10": 54.02410870458526,
-   "p25": 59.71398964075016,
-   "p50": 66.49483102443844,
-   "p75": 73.88455605369249,
-   "p90": 81.12782634028453,
-   "fair_value": 60.1205284119619
+   "p10": 54.71718833516782,
+   "p25": 60.37442738701138,
+   "p50": 67.10414137918706,
+   "p75": 74.42453357743852,
+   "p90": 81.5874223358743,
+   "fair_value": 64.32649130497983
   },
   {
    "week": 19,
-   "p10": 54.184372751992925,
-   "p25": 60.026399233086735,
-   "p50": 66.9846619071728,
-   "p75": 74.48351092539687,
-   "p90": 81.97459463435712,
-   "fair_value": 60.5049046930024
+   "p10": 54.90361145071716,
+   "p25": 60.71455600405318,
+   "p50": 67.62298194266765,
+   "p75": 75.05411965636455,
+   "p90": 82.4645098877558,
+   "fair_value": 64.73775810773921
   },
   {
    "week": 20,
-   "p10": 54.25967497205835,
-   "p25": 60.20977495374079,
-   "p50": 67.24814974882511,
-   "p75": 75.17663183314416,
-   "p90": 83.04544130102808,
-   "fair_value": 60.891738456192996
+   "p10": 55.005389768114426,
+   "p25": 60.92648655278773,
+   "p50": 67.91743074786868,
+   "p75": 75.7772353842791,
+   "p90": 83.56355835215484,
+   "fair_value": 65.15165431526823
   },
   {
    "week": 21,
-   "p10": 54.37134015053529,
-   "p25": 60.48067049849887,
-   "p50": 67.69482960692036,
-   "p75": 75.83113991833747,
-   "p90": 83.5460018718646,
-   "fair_value": 61.281045413269325
+   "p10": 55.14332019307499,
+   "p25": 61.225465244517366,
+   "p50": 68.39378139575837,
+   "p75": 76.46244037015624,
+   "p90": 84.09915616784143,
+   "fair_value": 65.56819673847748
   },
   {
    "week": 22,
-   "p10": 54.306404765749825,
-   "p25": 60.69014355699188,
-   "p50": 68.1060390207744,
-   "p75": 76.16204041408126,
-   "p90": 84.70133816900642,
-   "fair_value": 61.6728413764189
+   "p10": 54.77550333110429,
+   "p25": 61.09572705062739,
+   "p50": 68.42333100020684,
+   "p75": 76.36766608728567,
+   "p90": 84.7725990182814,
+   "fair_value": 65.98740229575687
   },
   {
    "week": 23,
-   "p10": 53.912551350522975,
-   "p25": 60.48494160914555,
-   "p50": 68.03670923442496,
-   "p75": 76.52927754664407,
-   "p90": 85.09286641992185,
-   "fair_value": 62.06714225892332
+   "p10": 54.4055087095645,
+   "p25": 60.91553956813433,
+   "p50": 68.38047126379155,
+   "p75": 76.75816226745768,
+   "p90": 85.18946511919555,
+   "fair_value": 66.40928801366282
   },
   {
    "week": 24,
-   "p10": 53.868570786325975,
-   "p25": 60.32789527899159,
-   "p50": 67.96927881748714,
-   "p75": 76.70773380738792,
-   "p90": 85.50641460354171,
-   "fair_value": 62.46396407580458
+   "p10": 54.90199861640811,
+   "p25": 61.36379894146242,
+   "p50": 68.99259699998225,
+   "p75": 77.69838122414492,
+   "p90": 86.44665604488011,
+   "fair_value": 66.83387102760985
   },
   {
    "week": 25,
-   "p10": 54.06640448585461,
-   "p25": 60.691980092416834,
-   "p50": 68.74080181598758,
-   "p75": 77.7264883621084,
-   "p90": 86.62833685247263,
-   "fair_value": 62.8633229444756
+   "p10": 55.072866081322125,
+   "p25": 61.69714001756386,
+   "p50": 69.72750542290811,
+   "p75": 78.67325412678616,
+   "p90": 87.51770601246392,
+   "fair_value": 67.2611685825665
   },
   {
    "week": 26,
-   "p10": 54.34241466507973,
-   "p25": 60.996518822184726,
-   "p50": 69.29242681783631,
-   "p75": 78.80727531113651,
-   "p90": 88.28941802030405,
-   "fair_value": 63.2652350853948
+   "p10": 55.33728520736037,
+   "p25": 61.988076715946214,
+   "p50": 70.26224816403554,
+   "p75": 79.73096384802281,
+   "p90": 89.14724622324604,
+   "fair_value": 67.69119803375575
   }
  ],
  "data_status": {
-  "rows": 2381,
+  "rows": 2382,
   "first": "2016-12-08",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
