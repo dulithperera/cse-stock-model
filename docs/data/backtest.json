@@ -1,0 +1,674 @@
+{
+ "generated": "2026-12-10",
+ "bands": {
+  "n": 52053,
+  "start": "2017-01-31",
+  "end": "2026-06-03",
+  "by_horizon": [
+   {
+    "weeks": 4,
+    "n": 17351,
+    "in80": 0.867,
+    "in50": 0.658,
+    "below10": 0.048,
+    "above90": 0.085
+   },
+   {
+    "weeks": 13,
+    "n": 17351,
+    "in80": 0.815,
+    "in50": 0.573,
+    "below10": 0.063,
+    "above90": 0.121
+   },
+   {
+    "weeks": 26,
+    "n": 17351,
+    "in80": 0.791,
+    "in50": 0.563,
+    "below10": 0.096,
+    "above90": 0.113
+   }
+  ],
+  "by_year": [
+   {
+    "year": 2017,
+    "n": 12,
+    "in80": 0.417,
+    "in50": 0.167,
+    "below10": 0.583,
+    "above90": 0.0
+   },
+   {
+    "year": 2018,
+    "n": 1524,
+    "in80": 0.726,
+    "in50": 0.486,
+    "below10": 0.264,
+    "above90": 0.009
+   },
+   {
+    "year": 2019,
+    "n": 1997,
+    "in80": 0.759,
+    "in50": 0.526,
+    "below10": 0.182,
+    "above90": 0.06
+   },
+   {
+    "year": 2020,
+    "n": 2042,
+    "in80": 0.747,
+    "in50": 0.522,
+    "below10": 0.025,
+    "above90": 0.228
+   },
+   {
+    "year": 2021,
+    "n": 2113,
+    "in80": 0.724,
+    "in50": 0.495,
+    "below10": 0.165,
+    "above90": 0.111
+   },
+   {
+    "year": 2022,
+    "n": 2138,
+    "in80": 0.848,
+    "in50": 0.647,
+    "below10": 0.089,
+    "above90": 0.063
+   },
+   {
+    "year": 2023,
+    "n": 2178,
+    "in80": 0.929,
+    "in50": 0.745,
+    "below10": 0.01,
+    "above90": 0.062
+   },
+   {
+    "year": 2024,
+    "n": 2199,
+    "in80": 0.823,
+    "in50": 0.613,
+    "below10": 0.007,
+    "above90": 0.17
+   },
+   {
+    "year": 2025,
+    "n": 2224,
+    "in80": 0.74,
+    "in50": 0.474,
+    "below10": 0.047,
+    "above90": 0.213
+   },
+   {
+    "year": 2026,
+    "n": 924,
+    "in80": 0.813,
+    "in50": 0.497,
+    "below10": 0.18,
+    "above90": 0.008
+   }
+  ],
+  "by_group": [
+   {
+    "group": "Banks",
+    "n": 1231,
+    "in80": 0.694,
+    "in50": 0.455,
+    "below10": 0.199,
+    "above90": 0.107
+   },
+   {
+    "group": "Consumer",
+    "n": 1898,
+    "in80": 0.744,
+    "in50": 0.523,
+    "below10": 0.11,
+    "above90": 0.146
+   },
+   {
+    "group": "Diversified",
+    "n": 1685,
+    "in80": 0.716,
+    "in50": 0.481,
+    "below10": 0.125,
+    "above90": 0.158
+   },
+   {
+    "group": "Finance companies",
+    "n": 1829,
+    "in80": 0.785,
+    "in50": 0.555,
+    "below10": 0.101,
+    "above90": 0.114
+   },
+   {
+    "group": "Healthcare",
+    "n": 578,
+    "in80": 0.844,
+    "in50": 0.633,
+    "below10": 0.061,
+    "above90": 0.095
+   },
+   {
+    "group": "Hotels",
+    "n": 2977,
+    "in80": 0.889,
+    "in50": 0.65,
+    "below10": 0.058,
+    "above90": 0.052
+   },
+   {
+    "group": "Insurance",
+    "n": 687,
+    "in80": 0.876,
+    "in50": 0.636,
+    "below10": 0.055,
+    "above90": 0.068
+   },
+   {
+    "group": "Manufacturing",
+    "n": 2321,
+    "in80": 0.723,
+    "in50": 0.504,
+    "below10": 0.118,
+    "above90": 0.159
+   },
+   {
+    "group": "Plantations",
+    "n": 1747,
+    "in80": 0.839,
+    "in50": 0.616,
+    "below10": 0.055,
+    "above90": 0.106
+   },
+   {
+    "group": "Power",
+    "n": 723,
+    "in80": 0.819,
+    "in50": 0.625,
+    "below10": 0.073,
+    "above90": 0.108
+   },
+   {
+    "group": "Real estate",
+    "n": 1007,
+    "in80": 0.855,
+    "in50": 0.652,
+    "below10": 0.062,
+    "above90": 0.083
+   },
+   {
+    "group": "Telecom, energy & motors",
+    "n": 668,
+    "in80": 0.72,
+    "in50": 0.449,
+    "below10": 0.138,
+    "above90": 0.142
+   }
+  ]
+ },
+ "value": {
+  "start": "2022-06-30",
+  "end": "2026-06-08",
+  "n": 5290,
+  "overall": {
+   "1m": {
+    "months": 48,
+    "cheap": 0.0326,
+    "dear": 0.0195,
+    "all": 0.0288,
+    "spread": 0.0131,
+    "spread_positive_share": 0.729,
+    "ic": 0.045,
+    "t_stat_nonoverlap": 2.64
+   },
+   "3m": {
+    "months": 48,
+    "cheap": 0.095,
+    "dear": 0.0528,
+    "all": 0.0796,
+    "spread": 0.0422,
+    "spread_positive_share": 0.833,
+    "ic": 0.102,
+    "t_stat_nonoverlap": 2.75
+   },
+   "6m": {
+    "months": 48,
+    "cheap": 0.1657,
+    "dear": 0.1018,
+    "all": 0.1405,
+    "spread": 0.0638,
+    "spread_positive_share": 0.896,
+    "ic": 0.13,
+    "t_stat_nonoverlap": 3.85
+   }
+  },
+  "by_group": [
+   {
+    "group": "Banks",
+    "stocks_per_month": 8.4,
+    "months": 48,
+    "cheap": 0.309,
+    "dear": 0.1483,
+    "all": 0.236,
+    "spread": 0.1606,
+    "spread_positive_share": 0.938,
+    "ic": 0.45,
+    "t_stat_nonoverlap": 2.16
+   },
+   {
+    "group": "Consumer",
+    "stocks_per_month": 15.7,
+    "months": 48,
+    "cheap": 0.1655,
+    "dear": 0.1702,
+    "all": 0.1724,
+    "spread": -0.0047,
+    "spread_positive_share": 0.542,
+    "ic": 0.053,
+    "t_stat_nonoverlap": 0.54
+   },
+   {
+    "group": "Diversified",
+    "stocks_per_month": 11.5,
+    "months": 48,
+    "cheap": 0.1451,
+    "dear": 0.1448,
+    "all": 0.17,
+    "spread": 0.0003,
+    "spread_positive_share": 0.438,
+    "ic": -0.041,
+    "t_stat_nonoverlap": 0.11
+   },
+   {
+    "group": "Finance companies",
+    "stocks_per_month": 12.0,
+    "months": 48,
+    "cheap": 0.2457,
+    "dear": 0.1204,
+    "all": 0.1893,
+    "spread": 0.1253,
+    "spread_positive_share": 0.771,
+    "ic": 0.198,
+    "t_stat_nonoverlap": 0.88
+   },
+   {
+    "group": "Hotels",
+    "stocks_per_month": 15.2,
+    "months": 34,
+    "cheap": 0.1987,
+    "dear": 0.0679,
+    "all": 0.1298,
+    "spread": 0.1308,
+    "spread_positive_share": 0.794,
+    "ic": 0.215,
+    "t_stat_nonoverlap": 1.35
+   },
+   {
+    "group": "Insurance",
+    "stocks_per_month": 6.5,
+    "months": 24,
+    "cheap": 0.2297,
+    "dear": 0.1099,
+    "all": 0.1469,
+    "spread": 0.1198,
+    "spread_positive_share": 0.917,
+    "ic": 0.287,
+    "t_stat_nonoverlap": 1.68
+   },
+   {
+    "group": "Manufacturing",
+    "stocks_per_month": 18.5,
+    "months": 48,
+    "cheap": 0.1755,
+    "dear": 0.1023,
+    "all": 0.1261,
+    "spread": 0.0732,
+    "spread_positive_share": 0.729,
+    "ic": 0.136,
+    "t_stat_nonoverlap": 2.31
+   },
+   {
+    "group": "Plantations",
+    "stocks_per_month": 15.6,
+    "months": 48,
+    "cheap": 0.0551,
+    "dear": 0.0471,
+    "all": 0.0763,
+    "spread": 0.008,
+    "spread_positive_share": 0.562,
+    "ic": -0.011,
+    "t_stat_nonoverlap": -0.86
+   },
+   {
+    "group": "Power",
+    "stocks_per_month": 6.0,
+    "months": 12,
+    "cheap": 0.058,
+    "dear": -0.1185,
+    "all": -0.0387,
+    "spread": 0.1765,
+    "spread_positive_share": 1.0,
+    "ic": 0.438,
+    "t_stat_nonoverlap": null
+   }
+  ],
+  "by_year": [
+   {
+    "year": 2022,
+    "months": 7,
+    "cheap": 0.099,
+    "dear": 0.058,
+    "all": 0.1102,
+    "spread": 0.041,
+    "spread_positive_share": 0.714,
+    "ic": 0.153,
+    "t_stat_nonoverlap": null
+   },
+   {
+    "year": 2023,
+    "months": 12,
+    "cheap": 0.1108,
+    "dear": 0.068,
+    "all": 0.098,
+    "spread": 0.0428,
+    "spread_positive_share": 0.917,
+    "ic": 0.081,
+    "t_stat_nonoverlap": null
+   },
+   {
+    "year": 2024,
+    "months": 12,
+    "cheap": 0.2713,
+    "dear": 0.1727,
+    "all": 0.2417,
+    "spread": 0.0986,
+    "spread_positive_share": 1.0,
+    "ic": 0.192,
+    "t_stat_nonoverlap": null
+   },
+   {
+    "year": 2025,
+    "months": 12,
+    "cheap": 0.2583,
+    "dear": 0.1938,
+    "all": 0.2023,
+    "spread": 0.0646,
+    "spread_positive_share": 0.833,
+    "ic": 0.103,
+    "t_stat_nonoverlap": null
+   },
+   {
+    "year": 2026,
+    "months": 5,
+    "cheap": -0.0854,
+    "dear": -0.1463,
+    "all": -0.1062,
+    "spread": 0.0609,
+    "spread_positive_share": 1.0,
+    "ic": 0.13,
+    "t_stat_nonoverlap": null
+   }
+  ],
+  "monthly": [
+   {
+    "t": "2022-06-30",
+    "spread_6m": 0.0141
+   },
+   {
+    "t": "2022-07-29",
+    "spread_6m": 0.0988
+   },
+   {
+    "t": "2022-08-31",
+    "spread_6m": 0.0261
+   },
+   {
+    "t": "2022-09-30",
+    "spread_6m": -0.0014
+   },
+   {
+    "t": "2022-10-31",
+    "spread_6m": -0.0131
+   },
+   {
+    "t": "2022-11-30",
+    "spread_6m": 0.0072
+   },
+   {
+    "t": "2022-12-30",
+    "spread_6m": 0.1551
+   },
+   {
+    "t": "2023-01-31",
+    "spread_6m": 0.1315
+   },
+   {
+    "t": "2023-02-28",
+    "spread_6m": 0.1625
+   },
+   {
+    "t": "2023-03-31",
+    "spread_6m": 0.0579
+   },
+   {
+    "t": "2023-04-28",
+    "spread_6m": 0.0238
+   },
+   {
+    "t": "2023-05-31",
+    "spread_6m": 0.0696
+   },
+   {
+    "t": "2023-06-30",
+    "spread_6m": 0.0378
+   },
+   {
+    "t": "2023-07-31",
+    "spread_6m": -0.0107
+   },
+   {
+    "t": "2023-08-31",
+    "spread_6m": 0.0057
+   },
+   {
+    "t": "2023-09-29",
+    "spread_6m": 0.0031
+   },
+   {
+    "t": "2023-10-31",
+    "spread_6m": 0.0084
+   },
+   {
+    "t": "2023-11-30",
+    "spread_6m": 0.0179
+   },
+   {
+    "t": "2023-12-29",
+    "spread_6m": 0.0062
+   },
+   {
+    "t": "2024-01-31",
+    "spread_6m": 0.0485
+   },
+   {
+    "t": "2024-02-29",
+    "spread_6m": 0.0445
+   },
+   {
+    "t": "2024-03-29",
+    "spread_6m": 0.0668
+   },
+   {
+    "t": "2024-04-30",
+    "spread_6m": 0.0714
+   },
+   {
+    "t": "2024-05-31",
+    "spread_6m": 0.0523
+   },
+   {
+    "t": "2024-06-28",
+    "spread_6m": 0.1093
+   },
+   {
+    "t": "2024-07-31",
+    "spread_6m": 0.1874
+   },
+   {
+    "t": "2024-08-30",
+    "spread_6m": 0.148
+   },
+   {
+    "t": "2024-09-30",
+    "spread_6m": 0.154
+   },
+   {
+    "t": "2024-10-31",
+    "spread_6m": 0.0972
+   },
+   {
+    "t": "2024-11-29",
+    "spread_6m": 0.1094
+   },
+   {
+    "t": "2024-12-31",
+    "spread_6m": 0.0949
+   },
+   {
+    "t": "2025-01-31",
+    "spread_6m": 0.1063
+   },
+   {
+    "t": "2025-02-28",
+    "spread_6m": 0.1186
+   },
+   {
+    "t": "2025-03-31",
+    "spread_6m": 0.1803
+   },
+   {
+    "t": "2025-04-30",
+    "spread_6m": -0.0877
+   },
+   {
+    "t": "2025-05-30",
+    "spread_6m": -0.0205
+   },
+   {
+    "t": "2025-06-30",
+    "spread_6m": 0.0492
+   },
+   {
+    "t": "2025-07-31",
+    "spread_6m": 0.0726
+   },
+   {
+    "t": "2025-08-29",
+    "spread_6m": 0.0595
+   },
+   {
+    "t": "2025-09-30",
+    "spread_6m": 0.0243
+   },
+   {
+    "t": "2025-10-31",
+    "spread_6m": 0.0581
+   },
+   {
+    "t": "2025-11-28",
+    "spread_6m": 0.1147
+   },
+   {
+    "t": "2025-12-31",
+    "spread_6m": 0.0997
+   },
+   {
+    "t": "2026-01-30",
+    "spread_6m": 0.0677
+   },
+   {
+    "t": "2026-02-27",
+    "spread_6m": 0.0646
+   },
+   {
+    "t": "2026-03-31",
+    "spread_6m": 0.0632
+   },
+   {
+    "t": "2026-04-30",
+    "spread_6m": 0.0697
+   },
+   {
+    "t": "2026-05-29",
+    "spread_6m": 0.0394
+   }
+  ]
+ },
+ "band_scales": {
+  "Banks": {
+   "scale": 1.252,
+   "in80_before": 0.694,
+   "n": 1231
+  },
+  "Consumer": {
+   "scale": 1.128,
+   "in80_before": 0.744,
+   "n": 1898
+  },
+  "Diversified": {
+   "scale": 1.196,
+   "in80_before": 0.716,
+   "n": 1685
+  },
+  "Finance companies": {
+   "scale": 1.034,
+   "in80_before": 0.785,
+   "n": 1829
+  },
+  "Healthcare": {
+   "scale": 0.903,
+   "in80_before": 0.844,
+   "n": 578
+  },
+  "Hotels": {
+   "scale": 0.804,
+   "in80_before": 0.889,
+   "n": 2977
+  },
+  "Insurance": {
+   "scale": 0.833,
+   "in80_before": 0.876,
+   "n": 687
+  },
+  "Manufacturing": {
+   "scale": 1.179,
+   "in80_before": 0.723,
+   "n": 2321
+  },
+  "Plantations": {
+   "scale": 0.914,
+   "in80_before": 0.839,
+   "n": 1747
+  },
+  "Power": {
+   "scale": 0.958,
+   "in80_before": 0.819,
+   "n": 723
+  },
+  "Real estate": {
+   "scale": 0.879,
+   "in80_before": 0.855,
+   "n": 1007
+  },
+  "Telecom, energy & motors": {
+   "scale": 1.186,
+   "in80_before": 0.72,
+   "n": 668
+  }
+ }
+}

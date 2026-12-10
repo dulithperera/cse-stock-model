@@ -73,6 +73,7 @@
   <section class="card full" id="peercard">
     <h2><span id="peertitle">Peer comparison</span> <span class="meta">click a row to open it · click a heading to sort</span></h2>
     <div id="sectortabs" class="tabs" style="margin-bottom:8px"></div>
+    <p class="note" id="peerbt" style="margin:0 0 8px"></p>
     <div style="overflow-x:auto"><table id="peers"></table></div>
     <p class="note">Valuation from CSE closing prices and StockAnalysis (S&P Global) TTM to Sep 2026. Bank ratios from each bank's 9M 2026 results release, bank-level; definitions differ (net Stage 3 vs gross impaired) — hover the Stage 3 cell. Fair value is n/m where ROE is below long-run growth.</p>
   </section>
@@ -126,7 +127,9 @@
   </section>
 
   <section class="card full">
-    <h2>Track record <span class="meta">live forecasts, scored when their horizon passes</span></h2>
+    <h2>Track record <span class="meta">backtest since 2017/2022 · live forecasts scored as they mature</span></h2>
+    <div id="backtest"></div>
+    <h3 style="margin:16px 0 6px;font-size:14px">Live forecasts</h3>
     <div id="track"></div>
   </section>
 
@@ -444,6 +447,7 @@ function renderPeers() {
   $('#sectortabs').innerHTML = groups.length > 1 ? groups.map(g => `<button class="${g === peerGroup ? 'on' : ''}" data-g="${esc(g)}">${esc(g)}</button>`).join('') : '';
   $('#sectortabs').querySelectorAll('button').forEach(b => b.onclick = () => { peerGroup = b.dataset.g; renderPeers(); });
   $('#peertitle').textContent = `${peerGroup}: peer comparison`;
+  $('#peerbt').innerHTML = btLine(peerGroup);
   const all = peerGroup === 'All stocks';
   const rows = IDX.stocks.filter(s => all || (s.sector_group || 'Banks') === peerGroup)
     .map(s => ({...s, upside: s.mode === 'neutral' ? null : s.fair_value / s.last - 1, med: s.median_6m / s.last - 1}));
@@ -466,7 +470,34 @@ function renderPeers() {
   $('#peers').querySelectorAll('tr[data-n]').forEach(tr => tr.onclick = () => { $('#pick').value = tr.dataset.n; load(tr.dataset.n); window.scrollTo({top: $('#peercard').offsetTop + $('#peercard').offsetHeight - 40, behavior: 'smooth'}); });
 }
 
+let BT = null;
+function btLine(group) {
+  if (!BT || !BT.value) return '';
+  const g = (BT.value.by_group || []).find(x => x.group === group);
+  const pc = x => (x >= 0 ? '+' : '') + (x * 100).toFixed(1) + '%';
+  if (!g) return group === 'All stocks' && BT.value.overall['6m'] ? `Backtest (${BT.value.start.slice(0, 7)} to ${BT.value.end.slice(0, 7)}): within each sector, the cheapest third beat the dearest third by ${pc(BT.value.overall['6m'].spread)} over 6 months on average, in ${(BT.value.overall['6m'].spread_positive_share * 100).toFixed(0)}% of months.` : '';
+  const works = g.spread > 0.03 && g.spread_positive_share >= 0.7;
+  return `Backtest for ${esc(group)} (${g.months} monthly formations, ~${g.stocks_per_month} stocks): cheapest third ${pc(g.cheap)} vs dearest third ${pc(g.dear)} over the next 6 months (spread ${pc(g.spread)}, positive in ${(g.spread_positive_share * 100).toFixed(0)}% of months). `
+    + (works ? '<b class="pos">The value signal has worked here.</b>' : '<b class="warn">The value signal has not worked here — treat fair values in this sector as a reference, not a call.</b>');
+}
+function renderBacktest() {
+  if (!BT) { $('#backtest').innerHTML = '<p class="meta">Backtest not run yet.</p>'; return; }
+  const pc = x => x == null ? '–' : (x * 100).toFixed(0) + '%', ps = x => x == null ? '–' : (x >= 0 ? '+' : '') + (x * 100).toFixed(1) + '%';
+  const b = BT.bands, v = BT.value, sc = BT.band_scales || {};
+  $('#backtest').innerHTML = `
+    <p><b>1. Are the forecast ranges honest?</b> ${b.n.toLocaleString()} past forecasts (every stock, every month-end since ${b.start.slice(0, 4)}), each rebuilt using only prices known at the time.</p>
+    <table><tr><th>Horizon</th><th class="n">Forecasts</th><th class="n">Inside 80% band (target 80%)</th><th class="n">Inside 50% band (target 50%)</th><th class="n">Fell below the band</th><th class="n">Rose above the band</th></tr>
+    ${b.by_horizon.map(r => `<tr><td>${r.weeks} weeks</td><td class="n">${r.n.toLocaleString()}</td><td class="n">${pc(r.in80)}</td><td class="n">${pc(r.in50)}</td><td class="n">${pc(r.below10)}</td><td class="n">${pc(r.above90)}</td></tr>`).join('')}</table>
+    <p class="note">Misses cluster in market-wide moves (2018-19 falls, the 2020 and 2024-25 rallies). Each sector's bands are now scaled so that its past 26-week 80% band would have held 80%: ${Object.entries(sc).map(([k, x]) => `${esc(k)} ×${x.scale.toFixed(2)}`).join(', ')}.</p>
+    <p style="margin-top:14px"><b>2. Did "cheap" beat "dear"?</b> Each month-end since ${v.start.slice(0, 7)}, fair values were rebuilt from the last annual report public by then (90-day lag) and stocks ranked within their sector.</p>
+    <table><tr><th>Sector</th><th class="n">Stocks / month</th><th class="n">Cheapest third, next 6m</th><th class="n">Dearest third, next 6m</th><th class="n">Spread</th><th class="n">Positive months</th><th class="n">Rank correlation</th></tr>
+    ${[['All sectors', v.overall['6m']], ...v.by_group.map(g => [g.group, g])].map(([n, r]) => `<tr><td>${esc(n)}</td><td class="n">${r.stocks_per_month || '–'}</td><td class="n">${ps(r.cheap)}</td><td class="n">${ps(r.dear)}</td><td class="n"><span class="${r.spread > 0 ? 'pos' : 'neg'}">${ps(r.spread)}</span></td><td class="n">${pc(r.spread_positive_share)}</td><td class="n">${r.ic.toFixed(2)}</td></tr>`).join('')}</table>
+    <p class="note">Price returns only (dividends excluded, which slightly understates the cheap side). Limits: today's listed companies only (firms that delisted since 2022 are missing, which flatters results), ~4 years of fundamentals, overlapping 6-month windows (non-overlapping t-stat ${v.overall['6m'].t_stat_nonoverlap}). Research overrides made today are not used — only mechanical rules.</p>`;
+}
+
 async function renderTrack() {
+  try { BT = await (await fetch('data/backtest.json?ts=' + Date.now())).json(); } catch (e) { BT = null; }
+  renderBacktest(); if (IDX) $('#peerbt').innerHTML = btLine(peerGroup);
   let t;
   try { t = await (await fetch('data/track_record.json?ts=' + Date.now())).json(); } catch (e) { $('#track').innerHTML = '<p class="meta">No track record yet.</p>'; return; }
   const pc = x => x == null ? '–' : (x * 100).toFixed(0) + '%';

@@ -11,6 +11,10 @@ on:
         description: "Score news with FinBERT (slower, ~3 min extra)"
         type: boolean
         default: false
+      backtest:
+        description: "Re-run the backtest (about 2 min)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -42,6 +46,13 @@ jobs:
         env:
           USE_FINBERT: ${{ inputs.finbert && '1' || '0' }}
         run: python -m src.build
+
+      - name: Backtest (Mondays, or when asked)
+        if: ${{ always() }}
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ ! -f docs/data/backtest.json ] || [ "${{ inputs.backtest }}" = "true" ]; then
+            python -m src.backtest
+          fi
 
       - name: Run tests
         run: |

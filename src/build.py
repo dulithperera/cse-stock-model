@@ -149,6 +149,8 @@ def run(offline: bool = False) -> None:
     calib = calibrate.run(stocks)           # news-type weights from past price reactions
     news.CALIBRATED = calibrate.load_weights()
 
+    bcf = ROOT / "data" / "band_calibration.json"
+    band_cal = json.loads(bcf.read_text()) if bcf.exists() else {}
     ehf = ROOT / "data" / "earnings_history.json"
     eh = json.loads(ehf.read_text()).get("data", {}) if ehf.exists() else {}
     sector_coe = sector_required_returns(stocks)
@@ -211,6 +213,11 @@ def run(offline: bool = False) -> None:
             cfg = {**cfg, "fundamentals": f}
         roe_inc = f.get("roe_incremental")
         vol = model.estimate_vol(px, mcfg["vol_prior_annual"])
+        bs = band_cal.get(group, {}).get("scale", 1.0)
+        if bs != 1.0:
+            # backtest calibration: widen/narrow so past 26-week 80% bands for this sector held ~80% of outcomes
+            vol = {**vol, "sigma": round(vol["sigma"] * bs, 4), "band_scale": bs,
+                   "method": vol["method"] + f" x {bs:.2f} sector band calibration (backtest)"}
         divs = history.adjust_dividends(
             model.merge_dividends(cfg.get("dividend_history", []), history.load_dividends(sym)), cfg.get("splits"))
         study = model.event_study(px, divs, mcfg["dividend_runup_share"])
