@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 04:07 (Colombo)",
+ "generated": "2026-12-10 07:14 (Colombo)",
  "symbol": "TKYO.N0000",
  "name": "Tokyo Cement Company (Lanka) PLC",
  "sector": "Cement",
@@ -7,13 +7,9 @@
  "as_of": "2026-12-08",
  "price": {
   "last": 82.1,
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "history": [
-  {
-   "date": "2024-10-11",
-   "close": 52.0
-  },
   {
    "date": "2024-10-14",
    "close": 52.5
@@ -2088,6 +2084,10 @@
   },
   {
    "date": "2026-12-08",
+   "close": 82.1
+  },
+  {
+   "date": "2026-12-09",
    "close": 82.1
   }
  ],
@@ -4233,12 +4233,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-08",
-   "days": 466,
+   "to": "2026-12-09",
+   "days": 467,
    "start": 70.1,
    "end": 82.1,
-   "ann_return": 0.0853,
-   "ann_vol": 0.282,
+   "ann_return": 0.0852,
+   "ann_vol": 0.2817,
    "max_drawdown": -0.365
   }
  ],
@@ -4249,7 +4249,7 @@
   "roe": 0.0768,
   "payout_cash": 0.45,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1288,
+  "cost_of_equity": 0.128,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "roe_incremental": 0.12,
@@ -4265,12 +4265,12 @@
   "mode": "neutral",
   "pb_override": 1.1323,
   "neutral_reason": "ROE 7.7% is only just above long-run growth (5%), so an earnings-based fair value would treat a cyclical low as permanent; anchored to today's P/B until earnings recover.",
-  "reference_fair_value": 41.22,
-  "coe_basis": "sector-relative: Manufacturing median implied 12.9% + premium +0.0%",
+  "reference_fair_value": 41.65,
+  "coe_basis": "sector-relative: Manufacturing median implied 12.8% + premium +0.0%",
   "dividend_yield": 0.0305
  },
  "model": {
-  "sigma": 0.2879,
+  "sigma": 0.2838,
   "vol_method": "50% EWMA + 50% last 756 days",
   "half_life_months": 24,
   "runup_share": 0.0,
@@ -4450,7 +4450,7 @@
     {
      "day": "2021-11-15",
      "runup": -0.0319,
-     "post": 0.0209
+     "post": 0.021
     },
     {
      "day": "2022-02-10",
@@ -4545,7 +4545,7 @@
     {
      "day": "2026-08-13",
      "runup": -0.0256,
-     "post": -0.0328
+     "post": -0.0327
     },
     {
      "day": "2026-11-05",
@@ -4718,11 +4718,11 @@
  "sector_coe": {
   "members": {
    "RCL.N0000": {
-    "implied": 0.1404,
+    "implied": 0.1408,
     "used": true
    },
    "TILE.N0000": {
-    "implied": 0.1174,
+    "implied": 0.1172,
     "used": false
    },
    "LWL.N0000": {
@@ -4734,19 +4734,19 @@
     "used": false
    },
    "DIPD.N0000": {
-    "implied": 0.1202,
+    "implied": 0.1198,
     "used": true
    },
    "HAYC.N0000": {
-    "implied": 0.1065,
+    "implied": 0.1064,
     "used": true
    },
    "ACL.N0000": {
-    "implied": 0.1227,
+    "implied": 0.1232,
     "used": true
    },
    "KCAB.N0000": {
-    "implied": 0.1288,
+    "implied": 0.128,
     "used": true
    },
    "TKYO.N0000": {
@@ -4766,15 +4766,15 @@
     "used": true
    },
    "LALU.N0000": {
-    "implied": 0.1142,
+    "implied": 0.1143,
     "used": false
    },
    "PARQ.N0000": {
-    "implied": 0.1304,
+    "implied": 0.131,
     "used": true
    }
   },
-  "median": 0.1288,
+  "median": 0.128,
   "n": 9
  },
  "sector_pb_fit": null,
@@ -4823,9 +4823,20 @@
    "also_in": []
   },
   {
-   "date": "2026-11-14",
+   "date": "2026-11-16",
    "title": "Tokyo Cement Group Invests Rs. 100 million in Housing Project for 15 Flood-Affected Families in Trincomalee",
-   "source": "Daily Mirror - Sri Lanka",
+   "source": "Newswire",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWGNYNGNBUzJZa2E2Y1prem5tcFB4a0d5MzVBX2Z5UVpSUldqTWtDVTNLUURhUm4xUHd4cEI0SU41UUV3VGEyUGFMXzQ1WFVoY2l2MlB4S1RXM0lEN1NRYk1aU1hWbGlfdDBlTVMwNzdKekZ1YURMX3M1QzFYazFjWHV4Z214ZFpnZ2ktNU5NMGxFQmU2T0x3S3l4RWFxSE9ReHpBM0V6dGFoaThpQW41Q0I5MmNxTkppbk9Bb2tqdjZXMF91SEhmdjhQZHV3QXRxNEtFVDNKbw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-11-10",
+   "title": "Tokyo Cement Group Invests Rs. 100 million in Housing Project for 15 Flood-Affected Families in Trincomalee",
+   "source": "Hiru News",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWGNYNGNBUzJZa2E2Y1prem5tcFB4a0d5MzVBX2Z5UVpSUldqTWtDVTNLUURhUm4xUHd4cEI0SU41UUV3VGEyUGFMXzQ1WFVoY2l2MlB4S1RXM0lEN1NRYk1aU1hWbGlfdDBlTVMwNzdKekZ1YURMX3M1QzFYazFjWHV4Z214ZFpnZ2ktNU5NMGxFQmU2T0x3S3l4RWFxSE9ReHpBM0V6dGFoaThpQW41Q0I5MmNxTkppbk9Bb2tqdjZXMF91SEhmdjhQZHV3QXRxNEtFVDNKbw?oc=5",
    "tags": [
     "general"
@@ -4833,19 +4844,8 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": [
-    "Newswire"
+    "Daily Mirror - Sri Lanka"
    ]
-  },
-  {
-   "date": "2026-11-10",
-   "title": "Tokyo Cement Group invests Rs. 100 Mn in housing for 15 flood-affected families in Trincomalee",
-   "source": "Hiru News",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS2Zlc2RBeUNNc2lVd3JCNHg1QXgyRDk1NC1hNi0tSmpFeWg4dGtobFpwZUMtZ2JNYWlEdHFNRVBoTnlpNlo1RVY5eXZ0OS0zRUZzNWMyU2JUZ3NldnZxM0JiU2lBUk91eDRNNmdlNWlwTWluVVNKTnI1ekJfd1R6UHZTektFQ2FKOU5Ndlg5VWZUT1hyWEF4OF9yVGw0OXlXOWVRLVpockpLRUZMakhiVGZSbkt3ZnlqQkcwOUFaT3U0dWRQSmFpMFgzUy1ETzE2WE0w?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   },
   {
    "date": "2026-11-07",
@@ -4932,6 +4932,28 @@
    "also_in": []
   },
   {
+   "date": "2026-08-10",
+   "title": "Tokyo Cement posts steady FY26/27 Q1 Performance",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLWpBRFZNYXBFWHZxb1QtejZqU05GVTNHWlNwc2plUWpvcUs1RG5EZ1lTQ0pWOFNQX0xPZG1NdWJSaWVxWlJBOXk3ZkFtQVZRS0FKVThhOUtkd0N2REhjdm85RXdMTWdrWDV3ZFZuNGdFSTJRY0R0ZUhJdG9SdlppWmNwRkRxQ0t6M2FOaElFNmJJNHdRTmhhTVJZUGFiQWs?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-07-03",
+   "title": "Tokyo Cement inspires future-ready construction at BUILD BEYOND 2026 Technology Summit",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOUdBMWdPTXVKcWxVUjI1Y2JXYWs5YUpqWHN4aF9LaFNsV0d6U25JY1YyT01VREszRXN3cUlDSWVhVndWamp5eXlTRndwUUd2TVh1RTdoMmRvdEVZc2hhSEtDd0ViNUNsUEt1eXE5TDdzc1NBYzVjWUtsZlFTbWJmQ2FBS2FLR3poVWRHb2I1NHpzM3diN05vcXJCSkRmV1Jpck5NM0pFQ3k?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-06-26",
    "title": "Build Beyond 2026 Technology Summit Tokyo Cement inspires future-ready construction",
    "source": "Daily Mirror - Sri Lanka",
@@ -4945,15 +4967,17 @@
   },
   {
    "date": "2026-05-27",
-   "title": "Tokyo Cement posts strong FY26 4Q performance amidst intense cost pressures",
+   "title": "Tokyo Cement posts strong FY 2025/26 4Q performance amidst intense cost pressures - Business News",
    "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlVBaklOMXdWMlA4YWhCSXp6VDBnaDhDcHB3NVotQTBMUEpUSmVnVG1LcF9DaEh5TkJrb2ZTNWl1Smk4RkJRV3RFMmJTbjBXdmlLMV8zV1JIcHlpWHBDSUtLVDFrUk1SZXVNT3VtRW85dnJ1Z0E5aWRweTR4N2libExqSjFoTDYtS3o0VFZnRGgtak1td1lLbWdxSTdxakJFbHBBY2ZoTEdBRS11NVFhb2Zn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdWd6ZWtTZ1lpakpJLU92OUpzTUtmaVhORnJqMlBrYkJLVXZRenRQUl91UVptN2FpLS1NdkcwUWI2cndUQy1uUDRsSVNkdm1YMGFobnBWZlNqTkJkd3RKME9MU2d0dW5URlN5UzYwNXNtMm1oTkRPS1oxMmE1RUhnV05xeHZkNVg3SDdmaGVoOHVISUFIdTNrRjF0R0tjQVpwRG5wSHlGNkFpaXRMQ0Utb3FYYkxDNXJLaWhVQUd1Ni1NcXNkMG5IM1lzaDI?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
    "tone": 1.0,
-   "also_in": []
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2026-05-10",
@@ -4990,7 +5014,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-01-19",
@@ -5031,6 +5056,17 @@
    "also_in": []
   },
   {
+   "date": "2025-09-25",
+   "title": "Ambassador for Japan visits Tokyo Cement Factory in Trincomalee",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdFA0Q0ZxcFRSRHc3MU96V2dGVXJjU3RvbS1GUUs4NnhRMnI3RE9CR0M1MDMxSjI0bnpnWXh1aVRoSTZCclppUTlkM3QwQ0p1MzZSeE1UMWVoVW9MdFN0b2JIYTFibUhTNHFUTkU2amxuak8zM0ZZZGcxNmFXUVRmU0ExYUZPcmw5QlE?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2025-09-19",
    "title": "Japanese Ambassador visits Tokyo Cement factory in Trincomalee",
    "source": "Daily FT",
@@ -5051,8 +5087,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2025-07-17",
@@ -5124,7 +5159,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-10-02",
@@ -5230,8 +5266,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2022-01-14",
@@ -5242,58 +5277,16 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2021-12-20",
-   "title": "Tokyo Cement invests Rs. 2.5 b in Colombo Port Bulk Terminal capacity expansion",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzdtSzNoblFXeFR3Vk94TUFoMGlPWjQxNlB2a2dJUFFPX09QM2FsdmxJVTc5VGlsSlJraTdCaUN0ZXIyOG5CSUM2RGdVaWtZbElaLW83MzBNbGlSb0dlUTU5bVpGdUo1dEcwQkNkQlNvOUxSc3lzUHBDQ3hJTkFYd0FEVXd2R21GZTlpT1ZxUUxSVS1qWlNXMkxuaGpJNkFReXdDWGxvdXo4MnJFRnBXdERXa1hzMDhWREFr?oc=5",
-   "tags": [
-    "expansion"
-   ],
-   "weight": 1.0,
-   "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka",
-    "Island.lk"
-   ]
-  },
-  {
-   "date": "2021-12-12",
-   "title": "Tokyo Cement tackles cement shortage with low price product",
-   "source": "The Sunday Times, Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQckt2U2FDSjJhdDJhNmNqdWJmMGs0RUtVMHFRUlgxeHNFZ3BtMGtzU0FDUGNhNkNsS0FVMzZBbkxtYWFMWF9ISjllREtwWnNEeXdiN1ZQOU1rQk4xdmNTdVhXZHBYQTZVY2g0MXpaX1ZET2hIeHBiaS1MTmVPWTNKd01MRDlJWmt0UGtEZUNyY01fUUN6cG5hSUxPX2lkRzVJR0l2TVE2MGVFa09zRHJFVkp1OThETW00ZlJmaA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2021-12-09",
-   "title": "Tokyo Cement swiftly fulfils cement market shortage at lowest price",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUhLMjJOXzctbV90OFhMQlF5ZVVtZ2pTdGI4UzJleFFhamJSZThiWDNoYXRHWWJQcVR3dHhxV1pOX0QtYWRRX05FNlN1bThIWHVHNlh4RlBCbUZrOHl4ajk5VzAwa3l3WVYzM3RPU1FGSkVlVTZMdDRRSkUwQWF5ZTE4cmRCS2ZTV2poeldSWWNfT0ZfbmpzZmF0aXA1VG1ERkE?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
+   "tone": 0.0
   }
  ],
- "sentiment": -0.155,
+ "sentiment": -0.138,
  "news_calibration": {
-  "generated": "2026-12-08",
+  "generated": "2026-12-10",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.348,
-  "events": 4256,
+  "events": 4312,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -5333,25 +5326,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 23,
-    "excess_move": -0.115,
-    "se": 0.177,
+    "n": 25,
+    "excess_move": -0.188,
+    "se": 0.17,
     "n_toned": 5,
     "hit_rate": 0.4,
     "prior": 1.0,
-    "t": -0.65,
+    "t": -1.11,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 161,
-    "excess_move": 0.028,
-    "se": 0.109,
+    "n": 165,
+    "excess_move": 0.015,
+    "se": 0.107,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 1.0,
-    "t": 0.26,
+    "t": 0.14,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5381,25 +5374,25 @@
     "weight": 0.8
    },
    "management": {
-    "n": 128,
-    "excess_move": -0.029,
-    "se": 0.109,
+    "n": 133,
+    "excess_move": -0.039,
+    "se": 0.106,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -0.27,
+    "t": -0.37,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 2983,
+    "n": 3017,
     "excess_move": -0.045,
-    "se": 0.024,
-    "n_toned": 129,
-    "hit_rate": 0.512,
+    "se": 0.023,
+    "n_toned": 130,
+    "hit_rate": 0.515,
     "prior": 0.5,
-    "t": -1.88,
+    "t": -1.96,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -5417,37 +5410,37 @@
     "weight": 0.26
    },
    "award": {
-    "n": 230,
-    "excess_move": -0.1,
-    "se": 0.074,
+    "n": 234,
+    "excess_move": -0.104,
+    "se": 0.073,
     "n_toned": 2,
     "hit_rate": 1.0,
     "prior": 0.2,
-    "t": -1.35,
+    "t": -1.42,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
-    "n": 83,
-    "excess_move": -0.108,
-    "se": 0.131,
+    "n": 84,
+    "excess_move": -0.101,
+    "se": 0.129,
     "n_toned": 3,
     "hit_rate": 0.333,
     "prior": 0.2,
-    "t": -0.82,
+    "t": -0.78,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 405,
-    "excess_move": -0.151,
+    "n": 411,
+    "excess_move": -0.149,
     "se": 0.053,
     "n_toned": 20,
-    "hit_rate": 0.4,
+    "hit_rate": 0.35,
     "prior": 0.4,
-    "t": -2.85,
+    "t": -2.81,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5466,252 +5459,252 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.01,
-  "usd_lkr_date": "2026-12-08",
-  "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 323.12,
+  "usd_lkr_date": "2026-12-09",
+  "usd_lkr_ytd_pct": 5.2,
+  "usd_lkr_1m_pct": -0.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 77.85416477810917,
-   "p25": 79.72230335513106,
-   "p50": 81.86752208607827,
-   "p75": 84.1612200167881,
-   "p90": 86.15268566688908,
+   "p10": 77.93775477971224,
+   "p25": 79.78095384144865,
+   "p50": 81.8967762852798,
+   "p75": 84.1581704672065,
+   "p90": 86.12087627543498,
    "fair_value": 82.22442251308982
   },
   {
    "week": 2,
-   "p10": 75.9157478811876,
-   "p25": 78.64097962744674,
-   "p50": 81.87970382637482,
-   "p75": 84.95918522910519,
-   "p90": 87.87393700428484,
+   "p10": 76.04864455506666,
+   "p25": 78.73908923434053,
+   "p50": 81.93474894555504,
+   "p75": 84.971612695448,
+   "p90": 87.84458161341281,
    "fair_value": 82.34595138249102
   },
   {
    "week": 3,
-   "p10": 75.0619218282609,
-   "p25": 78.30945351467523,
-   "p50": 82.02102542443183,
-   "p75": 85.85394567793267,
-   "p90": 89.33936071089273,
+   "p10": 75.1999389308348,
+   "p25": 78.40613468865928,
+   "p50": 82.06815002037037,
+   "p75": 85.84741771737338,
+   "p90": 89.28195576409918,
    "fair_value": 82.46765987329479
   },
   {
    "week": 4,
-   "p10": 74.32756800731046,
-   "p25": 77.92105225828368,
-   "p50": 82.0712124351679,
-   "p75": 86.5133666501142,
-   "p90": 90.64205353045813,
+   "p10": 74.47033244954793,
+   "p25": 78.0182432739982,
+   "p50": 82.11287735671357,
+   "p75": 86.49233521564854,
+   "p90": 90.55987494887307,
    "fair_value": 82.58954825098414
   },
   {
    "week": 5,
-   "p10": 73.63634294534832,
-   "p25": 77.52026853302465,
-   "p50": 82.30414319117858,
-   "p75": 87.33274501544196,
-   "p90": 91.80888603909574,
+   "p10": 73.78423740287977,
+   "p25": 77.61912557673276,
+   "p50": 82.3388536929846,
+   "p75": 87.29581925182626,
+   "p90": 91.70476721415615,
    "fair_value": 82.71161678143444
   },
   {
    "week": 6,
-   "p10": 73.07091461941744,
-   "p25": 77.20207402130723,
-   "p50": 82.54106818358802,
-   "p75": 87.98217199562048,
-   "p90": 93.00434168161075,
+   "p10": 73.22315275926317,
+   "p25": 77.30235222850236,
+   "p50": 82.56961321403068,
+   "p75": 87.93262071257459,
+   "p90": 92.87850787817524,
    "fair_value": 82.83386573091404
   },
   {
    "week": 7,
-   "p10": 71.97037869188694,
-   "p25": 76.5901167132213,
-   "p50": 82.09142452795905,
-   "p75": 88.05101066270386,
-   "p90": 93.5122683202439,
+   "p10": 72.12756270008938,
+   "p25": 76.68941451014439,
+   "p50": 82.11669659307671,
+   "p75": 87.99025467732996,
+   "p90": 93.36769599688084,
    "fair_value": 82.95629536608486
   },
   {
    "week": 8,
-   "p10": 70.87353367131297,
-   "p25": 76.07454535807499,
-   "p50": 81.68092677588677,
-   "p75": 87.83756751495864,
-   "p90": 93.81534598391693,
+   "p10": 71.03616720327915,
+   "p25": 76.1722548949736,
+   "p50": 81.7030597463109,
+   "p75": 87.77048980602765,
+   "p90": 93.65584860721977,
    "fair_value": 83.0789059540029
   },
   {
    "week": 9,
-   "p10": 70.51362138076469,
-   "p25": 75.89039312765956,
-   "p50": 82.12802957427422,
-   "p75": 88.61774739314689,
-   "p90": 95.37280805874587,
+   "p10": 70.68340247430719,
+   "p25": 75.99355197376308,
+   "p50": 82.14720871548516,
+   "p75": 88.5424922254261,
+   "p90": 95.19217735986923,
    "fair_value": 83.20169776211894
   },
   {
    "week": 10,
-   "p10": 70.53137530158209,
-   "p25": 76.1273449325236,
-   "p50": 82.50429438255212,
-   "p75": 89.41550987627915,
-   "p90": 96.57439145562189,
+   "p10": 70.70308157370845,
+   "p25": 76.22974452890384,
+   "p50": 82.5206825795463,
+   "p75": 89.33087436053546,
+   "p90": 96.37721153433597,
    "fair_value": 83.32467105827898
   },
   {
    "week": 11,
-   "p10": 70.17191470897703,
-   "p25": 76.07319687360157,
-   "p50": 82.88852808651723,
-   "p75": 90.04847696074313,
-   "p90": 97.47205483919332,
+   "p10": 70.34953735055922,
+   "p25": 76.17810691646869,
+   "p50": 82.90147834386353,
+   "p75": 89.95634439444189,
+   "p90": 97.26253903813236,
    "fair_value": 83.44782611072496
   },
   {
    "week": 12,
-   "p10": 69.95067951142707,
-   "p25": 75.88306314071993,
-   "p50": 83.10011421072284,
-   "p75": 90.82353028207393,
-   "p90": 98.33743226291263,
+   "p10": 70.13228630365475,
+   "p25": 75.99192571635149,
+   "p50": 83.1117278603104,
+   "p75": 90.72133047321243,
+   "p90": 98.11565054630869,
    "fair_value": 83.57116318809524
   },
   {
    "week": 13,
-   "p10": 69.55134885014385,
-   "p25": 75.78591284061929,
-   "p50": 83.52083082754962,
-   "p75": 91.6176602024396,
-   "p90": 98.88161774994761,
+   "p10": 69.7388271929568,
+   "p25": 75.89735137403274,
+   "p50": 83.52796054452688,
+   "p75": 91.50482607170579,
+   "p90": 98.6525850441732,
    "fair_value": 83.69468255942529
   },
   {
    "week": 14,
-   "p10": 69.56090118832326,
-   "p25": 75.7597538309549,
-   "p50": 83.68693640020564,
-   "p75": 92.0930592438339,
-   "p90": 100.03551744205936,
+   "p10": 69.74940804457778,
+   "p25": 75.87276609731427,
+   "p50": 83.69307916497957,
+   "p75": 91.97436267285713,
+   "p90": 99.7889532196255,
    "fair_value": 83.81838449414816
   },
   {
    "week": 15,
-   "p10": 69.23641448930582,
-   "p25": 75.62202630466307,
-   "p50": 83.85204082914397,
-   "p75": 92.58749686686134,
-   "p90": 101.06242914535724,
+   "p10": 69.42976449780329,
+   "p25": 75.73799518839748,
+   "p50": 83.85717010149429,
+   "p75": 92.46257661076791,
+   "p90": 100.80026845943794,
    "fair_value": 83.94226926209514
   },
   {
    "week": 16,
-   "p10": 69.19422394149521,
-   "p25": 75.56842490525435,
-   "p50": 83.99803608302568,
-   "p75": 93.01468429037304,
-   "p90": 101.55404168699786,
+   "p10": 69.38915383125963,
+   "p25": 75.6862706057623,
+   "p50": 84.0024192980526,
+   "p75": 92.88456473450441,
+   "p90": 101.28520496723178,
    "fair_value": 84.06633713349636
   },
   {
    "week": 17,
-   "p10": 68.56617155883897,
-   "p25": 75.6331753857458,
-   "p50": 84.14659729598662,
-   "p75": 93.31970343144485,
-   "p90": 102.3801287254082,
+   "p10": 68.76936149842724,
+   "p25": 75.75141011439536,
+   "p50": 84.15021701578236,
+   "p75": 93.18630341513678,
+   "p90": 102.09895859106356,
    "fair_value": 84.19058837898133
   },
   {
    "week": 18,
-   "p10": 68.36238064202715,
-   "p25": 75.60202422624735,
-   "p50": 84.23447469580931,
-   "p75": 93.64731894388545,
-   "p90": 102.87841025810394,
+   "p10": 68.56899505306522,
+   "p25": 75.72189340711091,
+   "p50": 84.23822429116856,
+   "p75": 93.51031359551338,
+   "p90": 102.59045669566333,
    "fair_value": 84.31502326957957
   },
   {
    "week": 19,
-   "p10": 68.2767465964618,
-   "p25": 75.67875174534193,
-   "p50": 84.49996174884373,
-   "p75": 94.01186065617279,
-   "p90": 103.51892741384458,
+   "p10": 68.4854748450315,
+   "p25": 75.79892060892708,
+   "p50": 84.50135546131939,
+   "p75": 93.87070469233807,
+   "p90": 103.22179064936086,
    "fair_value": 84.43964207672117
   },
   {
    "week": 20,
-   "p10": 68.08329339831711,
-   "p25": 75.59047078944793,
-   "p50": 84.47571036541362,
-   "p75": 94.49044222430946,
-   "p90": 104.43528212965067,
+   "p10": 68.29536779989031,
+   "p25": 75.71306397334581,
+   "p50": 84.47890621791487,
+   "p75": 94.34337274038757,
+   "p90": 104.12424218142374,
    "fair_value": 84.5644450722374
   },
   {
    "week": 21,
-   "p10": 67.935639705185,
-   "p25": 75.61125418015622,
-   "p50": 84.68015771008012,
-   "p75": 94.91435637999349,
-   "p90": 104.62377235285932,
+   "p10": 68.15056728383472,
+   "p25": 75.73492482487133,
+   "p50": 84.68194474701053,
+   "p75": 94.76226316233438,
+   "p90": 104.3113382805277,
    "fair_value": 84.68943252836132
   },
   {
    "week": 22,
-   "p10": 67.56677774588674,
-   "p25": 75.55324398512577,
-   "p50": 84.83651093871885,
-   "p75": 94.9270619273799,
-   "p90": 105.62907016902432,
+   "p10": 67.78702199282121,
+   "p25": 75.67901805339632,
+   "p50": 84.83760964940137,
+   "p75": 94.77648483494364,
+   "p90": 105.30120072532722,
    "fair_value": 84.81460471772833
   },
   {
    "week": 23,
-   "p10": 66.7718596802204,
-   "p25": 74.95705260279402,
-   "p50": 84.36768785774956,
-   "p75": 94.95722435258526,
-   "p90": 105.64156260699893,
+   "p10": 66.99603279641376,
+   "p25": 75.08495826479106,
+   "p50": 84.36943037871109,
+   "p75": 94.79941920094242,
+   "p90": 105.30597748707568,
    "fair_value": 84.93996191337679
   },
   {
    "week": 24,
-   "p10": 66.41595727092438,
-   "p25": 74.4239555193517,
-   "p50": 83.90319645157038,
-   "p75": 94.75019246070858,
-   "p90": 105.67849979431058,
+   "p10": 66.63928493341392,
+   "p25": 74.55324611443585,
+   "p50": 83.90558010697191,
+   "p75": 94.58896825756196,
+   "p90": 105.33480795006221,
    "fair_value": 85.06550438874865
   },
   {
    "week": 25,
-   "p10": 66.38810414120591,
-   "p25": 74.56877748236494,
-   "p50": 84.51300955333524,
-   "p75": 95.62192030337286,
-   "p90": 106.63383441106573,
+   "p10": 66.61651341797898,
+   "p25": 74.70160886649866,
+   "p50": 84.5127556636291,
+   "p75": 95.45360895863166,
+   "p90": 106.28103651609366,
    "fair_value": 85.19123241768995
   },
   {
    "week": 26,
-   "p10": 66.45199134478354,
-   "p25": 74.63402420988488,
-   "p50": 84.84136238154935,
-   "p75": 96.55635100657898,
-   "p90": 108.23846224030463,
+   "p10": 66.68348085245226,
+   "p25": 74.77027204567742,
+   "p50": 84.84122389603434,
+   "p75": 96.37850161619016,
+   "p90": 107.86351568018112,
    "fair_value": 85.31714627445153
   }
  ],
  "data_status": {
-  "rows": 2379,
+  "rows": 2380,
   "first": "2016-12-08",
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
