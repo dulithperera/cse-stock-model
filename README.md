@@ -1,8 +1,48 @@
 # CSE Price Path Model
 
-An interactive dashboard that forecasts a **6-month price path** (weekly, with 50% and 80% probability bands) for Colombo Stock Exchange stocks. It combines company fundamentals, corporate events, macro conditions and daily news, and refreshes every trading day through GitHub Actions.
+**Live dashboard: https://dulithperera.github.io/cse-stock-model/** · [How it works](https://dulithperera.github.io/cse-stock-model/methods.html)
+
+A daily-updated model of **198 Colombo Stock Exchange stocks in 12 sectors**. For each stock it estimates a fair
+value using a method suited to its sector, then forecasts a **6-month weekly price path with 50% and 80% probability
+bands**. The path takes in dividends, results dates, macro conditions (policy rate, inflation, LKR) and the tone of
+the company's news. Everything rebuilds every trading day on GitHub Actions; the dashboard is a static GitHub Pages
+site with a Monte Carlo engine that re-runs in the browser when you move the scenario sliders.
 
 > Research and learning project. Forecasts are probability ranges, not investment advice.
+
+## Does it work? (backtest)
+
+Both tests are point-in-time: only information available on each past date is used
+([`src/backtest.py`](src/backtest.py), re-run every Monday).
+
+**1. Are the forecast ranges honest?** 17,351 past forecasts per horizon (every stock, every month-end, 2018-2026):
+
+| Horizon | Inside the 80% band (target 80%) | Inside the 50% band (target 50%) |
+|---|---|---|
+| 4 weeks | 87% | 66% |
+| 13 weeks | 82% | 57% |
+| 26 weeks | 79% | 56% |
+
+Each sector's volatility is then scaled so its past 26-week band would have held 80% (Banks ×1.25 … Hotels ×0.80).
+
+**2. Did "cheap" beat "dear"?** Each month-end from June 2022, fair values were rebuilt from the last annual report
+public at the time (90-day lag) and stocks ranked within their sector:
+
+| Next 6 months | Cheapest third | Dearest third | Spread | Months with a positive spread |
+|---|---|---|---|---|
+| All sectors (48 monthly formations) | +16.6% | +10.2% | **+6.4%** | 90% (t = 3.9, non-overlapping) |
+| Banks | +30.9% | +14.8% | +16.1% | 94% |
+| Hotels | +19.9% | +6.8% | +13.1% | 79% |
+| Finance companies | +24.6% | +12.0% | +12.5% | 77% |
+| Manufacturing | +17.5% | +10.2% | +7.3% | 73% |
+| Consumer / Diversified / Plantations | | | ≈ 0 | ~50% |
+
+The signal works in asset- and balance-sheet-driven sectors and does not in consumer, diversified holding companies
+or plantations; the dashboard says so under each sector's peer table. Limits: today's listed companies only
+(survivorship), ~4 years of fundamentals, price returns only.
+
+**3. Live track record.** Since 10 Dec 2026 every forecast is logged and scored when its horizon passes
+([`src/track.py`](src/track.py)), so the out-of-sample record builds up on the dashboard.
 
 ## How the forecast works
 
@@ -12,59 +52,65 @@ Price is modelled as **fair value × a gap that closes over time**:
 S_t = FV_t × exp(x_t + bump_t)
 ```
 
-| Piece | What it is | Where it comes from |
+| Piece | What it is | Source |
 |---|---|---|
-| `FV_t` fair value | Fair P/B × NAV per share. Fair P/B = (ROE − g) ÷ (required return − g) when ROE ≥ required return, else ROE ÷ required return. Banks with ROE below long-run growth use today's P/B ("neutral": no valuation call) | Latest results (`config/stocks/*.yaml`) |
-| NAV path | Grows with ROE; falls by the dividend (cash + scrip) on the XD date → the XD price drop | Event calendar |
-| `x_t` gap | Log gap between price and fair value; closes with a half-life (Ornstein–Uhlenbeck) and carries random shocks | Volatility from stored daily prices (EWMA + sample) |
-| Dividend run-up | Temporary premium from the dividend announcement to XD, gone after XD | Event study on the stock's own past XD dates (prior until ≥2 events) |
-| Results reaction | Run-up into results that fades after, plus wider bands that week | Past results days found as volume spikes in each reporting window (median of past events) |
-| Volatility regime | Replay the bands with a past period's volatility (pre-COVID, COVID, 2022 crisis, recovery) | 10-year history |
-| News sentiment | Recency-weighted tone of the last 30 days of headlines; pushes price for ~1 month, then fades | Google News RSS, word-list or FinBERT scoring |
-| Macro sliders | OPR, CCPI and LKR moves shift the required return and ROE using per-stock sensitivities | `sensitivities` in the stock config |
+| `FV_t` fair value | Fair P/B × book value per share, by sector (below) | Latest results, `config/stocks/*.yaml` |
+| Book value path | Grows with retained profit; drops by the dividend on the XD date | Event calendar |
+| `x_t` gap | Log gap to fair value; closes with a half-life (Ornstein-Uhlenbeck) plus random shocks | Volatility: 50% EWMA + 50% last 3 years, × sector band calibration |
+| Dividend run-up / results reaction | Temporary bumps around XD and results dates, wider bands in results weeks | Event study on each stock's own past events |
+| News sentiment | Recency-weighted tone of the last 30 days of headlines, weighted by news type | Google News; type weights calibrated on past price reactions |
+| Macro sliders | Policy rate, inflation, LKR and a sector driver shift the required return and ROE | Per-stock sensitivities |
 
-**Sector rules.** Each stock is judged on the metrics that matter for its industry. Banks, for example, are assessed on capital ratios, impaired loans, NIM and CASA. Operating cash flow and debt/equity are ignored for banks, because lending is an outflow and deposits are not leverage.
+### Fair value by sector
 
-**Company dossier.** Each stock config records expansion plans, capital raises and the purpose of its debt, so high borrowing taken on for growth isn't read as distress.
+| Sector | Method |
+|---|---|
+| Banks | Justified P/B = (ROE − g) / (COE − g) |
+| Finance companies | Same formula; COE = peers' median market-implied return + a size premium |
+| Power, Consumer, Manufacturing, Insurance, Healthcare, Diversified, Telecom | Value-driver P/B = ROE × (1 − g / ROE on new investment) / (COE − g), COE peer-relative |
+| Hotels, Plantations | Peer fit of log(P/B) on ROE (asset-heavy, revalued books) |
+| Real estate | Value-driver with a fixed 14% COE (too few profitable peers) |
+
+**No call when it would mislead.** A stock gets no fair value (the forecast is anchored to today's P/B) when ROE is at
+or barely above long-run growth, the free float is too thin, profits come from bond trading or property revaluation,
+or the research flags a special situation. A separate check flags last-12-month profit that has jumped well above
+the 3-year history (e.g. Dialog in the Airtel-deal year) and shows the fair value on average profit instead.
 
 ## Daily run
 
-`.github/workflows/daily.yml` runs at **5:15 PM Colombo time, Monday–Friday**. It:
-1. on first run, pulls ~10 years of prices and dividends from Yahoo Finance (`COMB-N0000.CM`) and ~1 year from CSE's chart endpoints (CSE wins on shared dates), then appends each day's close from the CSE trade summary;
-2. fetches company news, removes syndicated duplicates and quote/chart pages, tags each item (results, rating, legal, capital raise, expansion, award, CSR...) and weights the sentiment by importance;
-3. recalibrates volatility and the dividend event study;
-4. writes `docs/data/*.json`, runs the tests, commits, and deploys the dashboard to GitHub Pages.
+`.github/workflows/daily.yml` runs at 5:15 PM Colombo time, Monday-Friday:
+1. prices: CSE trade summary each day; history from Yahoo Finance and CSE charts; split adjustments and bad-print
+   filtering;
+2. news: fetch, de-duplicate, tag by type, score tone;
+3. macro: USD/LKR and CCPI;
+4. per stock: sector valuation, volatility, event studies, Monte Carlo bands → `docs/data/*.json`;
+5. track record: log today's forecasts, score matured ones; backtest on Mondays;
+6. tests (Python + a JS/Python parity test of the simulator), commit, deploy to Pages.
 
-**Manual run:** Actions → *Daily model run* → **Run workflow**. This also works from the GitHub mobile app, and the dashboard's **Run now** button opens that page. Tick *FinBERT* for model-based news scoring.
+**Manual run:** Actions → *Daily model run* → **Run workflow** (or the dashboard's **Run now** button).
 
-## Coverage
+## Repository
 
-All 13 CSE-listed banks: COMB, HNB, SAMP, NTB, SEYB, DFCC, NDB, PABC, ABL, UBC, CBNK, SDB, HDFC. The dashboard's peer table compares valuation, forecast and bank ratios side by side.
-
-## Adding a stock
-
-1. Copy `config/stocks/COMB.yaml` to `config/stocks/<NAME>.yaml` and fill in its fundamentals, sector metrics, events, dividend history, dossier and news queries.
-2. Add `<NAME>` to `stocks:` in `config/site.yaml`.
-
-## Setup (once)
-
-1. Create a **public** repo named `cse-stock-model` and push this folder to it.
-2. Go to Settings → Pages → Source: **GitHub Actions**.
-3. Go to Settings → Actions → General → Workflow permissions: **Read and write**.
-4. Run the workflow once by hand. The dashboard will then be at `https://<user>.github.io/cse-stock-model/`.
+```
+config/site.yaml            stock list         config/stocks/*.yaml  research inputs per stock
+config/macro.yaml           macro baseline     data/                 prices, news, forecasts log, fundamentals history
+src/build.py                daily build        src/model.py          valuation + Monte Carlo (mirrored in docs/model.js)
+src/news.py, calibrate.py   news scoring       src/backtest.py       point-in-time backtest
+src/track.py                live track record  docs/                 dashboard (index.html, methods.html)
+```
 
 ## Local use
 
 ```bash
 pip install -r requirements.txt
-python -m src.build            # fetch + build
-python -m src.build --offline  # rebuild from stored data
+python -m src.build --offline   # rebuild from stored data
+python -m src.backtest          # ~2 minutes
 python -m pytest -q tests && node tests/parity.js
-python -m http.server -d docs  # open http://localhost:8000
+python -m http.server -d docs   # http://localhost:8000
 ```
 
-## Known limits / roadmap
+## Known limits
 
-- CSE's API is unofficial and undocumented; it serves about one year of chart history. Older years come from Yahoo Finance (split-adjusted closes) and should be spot-checked against CSE records.
-- Sensitivities and the gap-closing half-life are starting estimates. A walk-forward backtest needs historical fundamentals as well as prices, which is planned next.
-- Macro inputs (`config/macro.yaml`) are updated by hand for now. Automating CBSL/DCS fetches is planned.
+- CSE's API is unofficial; older history comes from Yahoo Finance and needed split corrections for 19 stocks.
+- Fundamentals are refreshed by hand from public sources (StockAnalysis / S&P Global, company releases).
+- Holding companies are valued on group earnings; a sum-of-the-parts valuation is the next planned step.

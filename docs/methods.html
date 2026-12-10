@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the CSE Price Path Model works</title>
+<style>
+  :root { --bg: #f6f7f9; --card: #fff; --ink: #1b1f24; --muted: #5f6b7a; --line: #e3e7ec; --accent: #1f5fbf;
+    --pos: #1a7f4b; --neg: #b3261e; --warn: #9a6700; --code: #eef2f7; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0f1216; --card: #171b21; --ink: #e8ebef; --muted: #9aa5b1;
+    --line: #2a3038; --accent: #6aa3ff; --pos: #4cc38a; --neg: #ff7b72; --warn: #e3b341; --code: #222831; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
+  header { display: flex; align-items: center; gap: 12px; padding: 14px 20px; border-bottom: 1px solid var(--line); background: var(--card); position: sticky; top: 0; }
+  header h1 { font-size: 16px; margin: 0; font-weight: 650; } header .sp { flex: 1; }
+  a { color: var(--accent); }
+  .btn { padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); text-decoration: none; color: var(--ink); background: var(--card); }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 20px 60px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; } h3 { font-size: 16px; margin: 22px 0 6px; }
+  .lead { font-size: 17px; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin: 10px 0; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; } td.n, th.n { text-align: right; white-space: nowrap; }
+  code, pre { background: var(--code); border-radius: 6px; font-size: 13px; } code { padding: 1px 5px; } pre { padding: 12px; overflow-x: auto; }
+  .pos { color: var(--pos); } .neg { color: var(--neg); } .warn { color: var(--warn); }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 14px 0; }
+  .meta { color: var(--muted); font-size: 13px; }
+  ol li, ul li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<header><h1>How the model works</h1><span class="sp"></span><a class="btn" href="./">← Dashboard</a></header>
+<main>
+<p class="lead">For every stock the model asks two questions: <b>what is it worth</b>, given its sector's economics,
+and <b>how far could the price plausibly move</b> in the next six months? It then checks itself against history.</p>
+<p class="meta" id="cov"></p>
+
+<h2>1. Fair value</h2>
+<p>Every method turns a company's return on equity (ROE) into a fair price-to-book ratio. A company earning more on
+its equity than investors require deserves to trade above book value; one earning less deserves to trade below it.</p>
+<table>
+  <tr><th>Sector</th><th>Fair P/B</th><th>Why this method</th></tr>
+  <tr><td>Banks, finance companies</td><td><code>(ROE − g) / (COE − g)</code></td><td>Book value is mostly loans at amortised cost, so P/B maps cleanly to returns.</td></tr>
+  <tr><td>Consumer, manufacturing, power, insurance, healthcare, diversified, telecom</td><td><code>ROE × (1 − g / ROE<sub>new</sub>) / (COE − g)</code></td><td>The "value-driver" form: profit minus the reinvestment needed to grow at <i>g</i>. It is effectively a fair P/E, so it works even for Ceylon Tobacco at 32× book.</td></tr>
+  <tr><td>Hotels, plantations</td><td>Peer fit: <code>log(P/B) = a + b × ROE</code></td><td>Books carry revalued land, so a formula on book misleads; instead each company is compared with what peers of the same profitability trade at.</td></tr>
+  <tr><td>Real estate</td><td>Value-driver, fixed 14% COE</td><td>Too few consistently profitable peers for a market-implied rate.</td></tr>
+</table>
+<h3>The required return (COE)</h3>
+<p>Instead of guessing a discount rate, most sectors use the market's own: for every peer, solve the formula
+backwards for the return its current price implies, take the sector median, then add a premium for small size or
+heavy debt. A stock looks cheap only <i>relative to its peers</i>, which removes market-wide mood from the call.</p>
+<h3>When the model makes no call</h3>
+<ul>
+  <li>ROE at or within 4 points of long-run growth: the formula would treat a weak year as permanent.</li>
+  <li>Free float worth under Rs 300 mn: the price is too thin to judge.</li>
+  <li>Profits from bond trading, property revaluation, or a one-off boom (e.g. vehicle-import distributors in 2025-26).</li>
+</ul>
+<p>The forecast is then anchored to today's P/B: it still shows volatility and events, but no pull towards a value.</p>
+<h3>One-off profit check</h3>
+<p>Last-12-month profit is compared with the last three fiscal years. If it jumped to 1.6× the average and is well above
+the latest full year, the dashboard warns and shows the fair value on average profit instead (Dialog: Rs 50.7 on
+current profit vs Rs 26.1 on average profit, in the Airtel-deal year).</p>
+
+<h2>2. The price path</h2>
+<pre>Price_t = FairValue_t × exp(gap_t + bumps_t)</pre>
+<ol>
+  <li><b>Fair value moves</b>: book value grows with retained profit and drops by each dividend on its XD date.</li>
+  <li><b>The gap closes</b>: the log gap between price and fair value shrinks with a 2-year half-life (an
+      Ornstein-Uhlenbeck process) while daily shocks hit it. Volatility is 50% recent (EWMA) and 50% last three years,
+      then scaled by the sector's backtest calibration.</li>
+  <li><b>Bumps</b>: the run-up into a dividend and its reversal after XD, the reaction around results dates (with wider
+      bands that week), and a news-sentiment push that fades over about a month. Each is estimated from the stock's own past events.</li>
+  <li><b>Monte Carlo</b>: 5,000 paths give the weekly median and the 50% and 80% bands. The same engine runs in your
+      browser when you move a slider; a parity test keeps the Python and JavaScript versions in step.</li>
+</ol>
+<h3>Scenario sliders</h3>
+<p>Policy rate, inflation and the rupee move each stock's required return and ROE through its own sensitivities
+(an exporter gains from a weaker rupee, a leveraged company loses from higher rates). Each sector also has its own
+driver: rainfall for hydro, tourist arrivals for hotels, tea prices for plantations, credit costs for finance companies.</p>
+<h3>News</h3>
+<p>Headlines are de-duplicated, tagged by type (results, rating, legal, dividend, expansion, award...) and scored for
+tone. Type weights were calibrated on how prices actually reacted to 1,492 past events; market recaps get zero
+weight because they only repeat the price move.</p>
+
+<h2>3. Does it work?</h2>
+<div id="bt"><p class="meta">Loading backtest…</p></div>
+<h3>What the backtest cannot tell you</h3>
+<ul>
+  <li><b>Survivorship</b>: only companies listed today are tested. Firms that delisted since 2022 are missing, which flatters results.</li>
+  <li><b>Short history</b>: free annual statements go back about five years, so the value test covers mid-2022 onwards.</li>
+  <li><b>Price only</b>: dividends are excluded; cheap stocks tend to pay more, so this slightly understates them.</li>
+  <li><b>Hindsight in design</b>: the sector methods were chosen today. Research judgements are not used in the backtest, only mechanical rules.</li>
+  <li><b>In-sample band calibration</b>: the sector band scales are fitted on the same history; the live track record is the true out-of-sample test.</li>
+</ul>
+
+<h2>4. Data</h2>
+<table>
+  <tr><th>What</th><th>Source</th><th>Refresh</th></tr>
+  <tr><td>Daily prices</td><td>CSE trade summary and charts; Yahoo Finance for older history (split-adjusted, bad prints removed)</td><td>Every trading day</td></tr>
+  <tr><td>Fundamentals, dividends</td><td>StockAnalysis.com (S&amp;P Global), company releases, Fitch, CBSL, IRCSL</td><td>By hand, each results season</td></tr>
+  <tr><td>Macro</td><td>CBSL policy rates, CCPI from news headlines, USD/LKR from Yahoo</td><td>Daily (CCPI monthly)</td></tr>
+  <tr><td>News</td><td>Google News RSS for each company's names and aliases</td><td>Every run, plus a 10-year backfill</td></tr>
+</table>
+<p class="meta">Research and learning project, not investment advice. Code: <a href="https://github.com/dulithperera/cse-stock-model">github.com/dulithperera/cse-stock-model</a>.</p>
+</main>
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const pc = x => x == null ? '–' : (x * 100).toFixed(0) + '%', ps = x => x == null ? '–' : (x >= 0 ? '+' : '') + (x * 100).toFixed(1) + '%';
+(async () => {
+  try {
+    const idx = await (await fetch('data/index.json')).json();
+    const g = {}; idx.stocks.forEach(s => g[s.sector_group || 'Banks'] = (g[s.sector_group || 'Banks'] || 0) + 1);
+    document.getElementById('cov').textContent = `Covers ${idx.stocks.length} stocks in ${Object.keys(g).length} sectors: ` +
+      Object.entries(g).map(([k, n]) => `${k} ${n}`).join(' · ') + `. Updated ${idx.generated}.`;
+  } catch (e) {}
+  try {
+    const bt = await (await fetch('data/backtest.json')).json(), b = bt.bands, v = bt.value, o = v.overall['6m'];
+    const works = v.by_group.filter(r => r.spread > 0.03 && r.spread_positive_share >= 0.7).map(r => r.group);
+    const fails = v.by_group.filter(r => !works.includes(r.group)).map(r => r.group);
+    document.getElementById('bt').innerHTML = `
+      <div class="box"><b>In one line:</b> since ${v.start.slice(0, 7)}, the stocks the model rated cheapest within their sector
+      beat the dearest by <b class="pos">${ps(o.spread)}</b> over the following 6 months on average, in ${pc(o.spread_positive_share)} of months
+      (t = ${o.t_stat_nonoverlap} on non-overlapping periods); and its 6-month 80% range held the actual price ${pc(b.by_horizon.find(r => r.weeks === 26).in80)} of the time.</div>
+      <h3>Are the forecast ranges honest?</h3>
+      <p>Every stock, every month-end since ${b.start.slice(0, 4)}, volatility estimated from prices known at the time, bands simulated as the live model does, outcome checked later.</p>
+      <table><tr><th>Horizon</th><th class="n">Forecasts</th><th class="n">Inside 80% band</th><th class="n">Inside 50% band</th></tr>
+      ${b.by_horizon.map(r => `<tr><td>${r.weeks} weeks</td><td class="n">${r.n.toLocaleString()}</td><td class="n">${pc(r.in80)}</td><td class="n">${pc(r.in50)}</td></tr>`).join('')}</table>
+      <p>Year by year, misses cluster in market-wide moves:</p>
+      <table><tr><th>Year</th><th class="n">Inside 80% band (26 weeks)</th><th class="n">Fell below</th><th class="n">Rose above</th></tr>
+      ${b.by_year.filter(r => r.n > 100).map(r => `<tr><td>${r.year}</td><td class="n">${pc(r.in80)}</td><td class="n">${pc(r.below10)}</td><td class="n">${pc(r.above90)}</td></tr>`).join('')}</table>
+      <h3>Did "cheap" beat "dear"?</h3>
+      <p>Each month-end, fair values were rebuilt from the last annual report public by then (90-day lag); within each sector the cheapest third was compared with the dearest third.</p>
+      <table><tr><th>Sector</th><th class="n">Months</th><th class="n">Cheapest third, 6m</th><th class="n">Dearest third, 6m</th><th class="n">Spread</th><th class="n">Positive months</th></tr>
+      ${[['All sectors', o], ...v.by_group.map(r => [r.group, r])].map(([n, r]) => `<tr><td>${esc(n)}</td><td class="n">${r.months}</td><td class="n">${ps(r.cheap)}</td><td class="n">${ps(r.dear)}</td><td class="n ${r.spread > 0 ? 'pos' : 'neg'}">${ps(r.spread)}</td><td class="n">${pc(r.spread_positive_share)}</td></tr>`).join('')}</table>
+      <p>By year (6-month spread): ${v.by_year.map(r => `${r.year} ${ps(r.spread)}`).join(' · ')}.</p>
+      <p><b>Reading it:</b> the signal works in ${works.map(esc).join(', ')}; it does not in ${fails.map(esc).join(', ')}. The dashboard says this under each sector's peer table.</p>`;
+  } catch (e) { document.getElementById('bt').innerHTML = '<p class="meta">Backtest results not available.</p>'; }
+})();
+</script>
+</body>
+</html>
