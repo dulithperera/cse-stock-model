@@ -126,6 +126,11 @@
   </section>
 
   <section class="card full">
+    <h2>Track record <span class="meta">live forecasts, scored when their horizon passes</span></h2>
+    <div id="track"></div>
+  </section>
+
+  <section class="card full">
     <h2>Model & data</h2>
     <div id="modelinfo"></div>
   </section>
@@ -260,6 +265,12 @@ function kpis(sim, sc) {
       ? ['Valuation basis', 'Peer P/B vs ROE', `${esc(D.valuation.coe_basis || '')} · ROE ${pctf(sc.roe)}`]
       : ['Required return used', pctf(sc.coe), `ROE ${pctf(sc.roe)} · growth ${pctf(D.fundamentals.long_run_growth)}${D.valuation.coe_basis && D.valuation.coe_basis !== 'prior' ? ' · ' + esc(D.valuation.coe_basis) : ''}`],
   ];
+  const ec = D.valuation.earnings_check;
+  if (ec && ec.flag) {
+    const alt = ec.fair_value_avg_profit ? ` On the 3-year average profit, fair value would be Rs ${fmt(ec.fair_value_avg_profit)}.` : '';
+    items.splice(2, 0, [{spike: '⚠ Profit jump', elevated: 'Profit well above history', slump: 'Profit below history', turnaround: 'Recent turnaround'}[ec.flag] || 'Profit check',
+      ec.ratio ? `${ec.ratio.toFixed(1)}× 3-yr avg` : 'after losses', `<span class="${ec.flag === 'spike' ? 'warn' : ''}">${esc(ec.text)}${alt}</span>`]);
+  }
   $('#kpis').innerHTML = items.map(([l, v, s]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
   const xd = D.schedule.find(e => e.type === 'xd');
   $('#pathnote').textContent = xd
@@ -428,20 +439,23 @@ const FIN_COLS = [
 PEER_COLS['Finance companies'] = FIN_COLS;
 PEER_COLS.Insurance = FIN_COLS;
 function renderPeers() {
-  const groups = [...new Set(IDX.stocks.map(s => s.sector_group || 'Banks'))];
-  if (!peerGroup || !groups.includes(peerGroup)) peerGroup = (D && D.sector_group) || groups[0];
+  const groups = ['All stocks', ...new Set(IDX.stocks.map(s => s.sector_group || 'Banks'))];
+  if (!peerGroup || !groups.includes(peerGroup)) peerGroup = (D && D.sector_group) || groups[1];
   $('#sectortabs').innerHTML = groups.length > 1 ? groups.map(g => `<button class="${g === peerGroup ? 'on' : ''}" data-g="${esc(g)}">${esc(g)}</button>`).join('') : '';
   $('#sectortabs').querySelectorAll('button').forEach(b => b.onclick = () => { peerGroup = b.dataset.g; renderPeers(); });
   $('#peertitle').textContent = `${peerGroup}: peer comparison`;
-  const rows = IDX.stocks.filter(s => (s.sector_group || 'Banks') === peerGroup)
+  const all = peerGroup === 'All stocks';
+  const rows = IDX.stocks.filter(s => all || (s.sector_group || 'Banks') === peerGroup)
     .map(s => ({...s, upside: s.mode === 'neutral' ? null : s.fair_value / s.last - 1, med: s.median_6m / s.last - 1}));
   const cols = [
     ['label', peerGroup === 'Banks' ? 'Bank' : 'Company', r => `<b>${esc(r.symbol.split('.')[0])}</b> <span class="meta">${esc(r.label.replace(' PLC', ''))}</span>`],
     ['last', 'Price', r => fmt(r.last)], ['pe', 'P/E', r => r.pe != null && r.pe > 0 ? r.pe + '×' : '<span class="meta">loss</span>'], ['pb', 'P/B', r => r.pb + '×'],
     ['roe', 'ROE', r => pctf(r.roe)], ['dividend_yield', 'Div. yield', r => pctf(r.dividend_yield)],
-    ['upside', 'Fair value', r => r.upside == null ? `<span class="meta" title="${esc(r.neutral_reason || '')}">n/m</span>` : `${fmt(r.fair_value, r.fair_value < 50 ? 1 : 0)} <span class="${r.upside >= 0 ? 'pos' : 'neg'}">${r.upside >= 0 ? '+' : ''}${pctf(r.upside, 0)}</span>`],
+    ['upside', 'Fair value', r => (r.upside == null ? `<span class="meta" title="${esc(r.neutral_reason || '')}">n/m</span>` : `${fmt(r.fair_value, r.fair_value < 50 ? 1 : 0)} <span class="${r.upside >= 0 ? 'pos' : 'neg'}">${r.upside >= 0 ? '+' : ''}${pctf(r.upside, 0)}</span>`)
+      + (r.eflag === 'spike' ? ` <span class="warn" title="${esc(r.etext || '')}">⚠</span>` : r.eflag ? ` <span class="meta" title="${esc(r.etext || '')}">ⓘ</span>` : '')],
     ['med', '6m median', r => `<span class="${r.med >= 0 ? 'pos' : 'neg'}">${r.med >= 0 ? '+' : ''}${pctf(r.med)}</span>`],
-    ...(PEER_COLS[peerGroup] || []),
+    ...(all ? [['sector_group', 'Sector', r => `<span class="meta">${esc(r.sector_group || 'Banks')}</span>`],
+               ['sigma', 'Volatility', r => pctf(r.sigma, 0)]] : (PEER_COLS[peerGroup] || [])),
   ];
   const val = (r, k) => (k in r ? r[k] : r.peer[k]);
   rows.sort((a, b) => { const x = val(a, peerSort.key), y = val(b, peerSort.key);
@@ -452,8 +466,25 @@ function renderPeers() {
   $('#peers').querySelectorAll('tr[data-n]').forEach(tr => tr.onclick = () => { $('#pick').value = tr.dataset.n; load(tr.dataset.n); window.scrollTo({top: $('#peercard').offsetTop + $('#peercard').offsetHeight - 40, behavior: 'smooth'}); });
 }
 
+async function renderTrack() {
+  let t;
+  try { t = await (await fetch('data/track_record.json?ts=' + Date.now())).json(); } catch (e) { $('#track').innerHTML = '<p class="meta">No track record yet.</p>'; return; }
+  const pc = x => x == null ? '–' : (x * 100).toFixed(0) + '%';
+  if (!t.matured) {
+    $('#track').innerHTML = `<p class="meta">${t.logged || 0} forecasts logged so far; none has reached its horizon yet${t.first_due ? ` (first 4-week results due ${t.first_due})` : ''}. A well-calibrated model should land about 80% of outcomes inside the 80% band and 50% inside the 50% band.</p>`;
+    return;
+  }
+  const row = r => `<tr><td>${r.horizon_w ? r.horizon_w + ' weeks' : esc(r.group)}</td><td class="n">${r.n}</td><td class="n">${pc(r.in80)}</td><td class="n">${pc(r.in50)}</td><td class="n">${pc(r.median_abs_err)}</td><td class="n">${r.calls}</td><td class="n">${pc(r.call_hit_rate)}</td><td class="n">${r.cheap_minus_dear == null ? '–' : (r.cheap_minus_dear >= 0 ? '+' : '') + pc(r.cheap_minus_dear)}</td></tr>`;
+  const head = l => `<tr><th>${l}</th><th class="n">Forecasts</th><th class="n">Inside 80% band (target 80%)</th><th class="n">Inside 50% band (target 50%)</th><th class="n">Typical miss vs median</th><th class="n">Value calls</th><th class="n">Direction right</th><th class="n">Cheap minus dear return</th></tr>`;
+  $('#track').innerHTML = `<table>${head('Horizon')}${t.by_horizon.map(row).join('')}</table>
+    <table style="margin-top:10px">${head('Sector (longest horizon)')}${t.by_group.map(row).join('')}</table>
+    <p class="note">${t.matured} of ${t.logged} logged forecasts scored as of ${t.as_of}. "Value calls" are stocks whose fair value was at least 10% away from the price.</p>`;
+}
+
 async function load(name) {
   D = await (await fetch(`data/${name}.json?ts=${Date.now()}`)).json();
+  $('#pick').value = name;
+  try { history.replaceState(null, '', `?s=${encodeURIComponent(D.symbol.split('.')[0])}`); } catch (e) {}
   $('#gen').textContent = `${D.name} · updated ${D.generated}`;
   buildRegimes(); renderTab(); renderNews(); renderModel(); renderHistory(); buildSliders(); resetSliders(); peerGroup = D.sector_group || 'Banks'; renderPeers();
 }
@@ -467,7 +498,10 @@ async function load(name) {
   $('#pick').onchange = e => load(e.target.value);
   $('#runnow').href = `https://github.com/${idx.repo}/actions/workflows/${idx.workflow}`;
   $('#reset').onclick = resetSliders;
-  if (idx.stocks.length) load(idx.stocks[0].name);
+  const want = (new URLSearchParams(location.search).get('s') || '').toUpperCase().split('.')[0];
+  const hit = idx.stocks.find(s => s.symbol.split('.')[0] === want || s.name.toUpperCase() === want);
+  if (idx.stocks.length) load((hit || idx.stocks[0]).name);
+  renderTrack();
 })();
 </script>
 </body>

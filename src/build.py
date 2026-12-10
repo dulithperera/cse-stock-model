@@ -14,7 +14,7 @@ import yaml
 
 import pandas as pd
 
-from . import calibrate, history, macro as macro_mod, model, news, prices
+from . import calibrate, history, macro as macro_mod, model, news, prices, track
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "data"
@@ -96,6 +96,38 @@ def sector_pb_fits(stocks: dict) -> dict:
     return out
 
 
+def earnings_check(sym: str, eh: dict) -> dict | None:
+    """Compare trailing-12-month profit with the average of the last three fiscal years. A big gap usually means a
+    one-off gain or loss, or a cyclical peak or trough, which an ROE-based fair value would treat as permanent."""
+    e = eh.get(sym)
+    if not e or e.get("ttm") is None or len([x for x in e["fy"] if x is not None]) < 2:
+        return None
+    fy = [x for x in e["fy"] if x is not None]
+    avg, ttm = sum(fy) / len(fy), e["ttm"]
+    yrs = ", ".join(f"{x:,.0f}" for x in fy)
+    out = {"ttm": ttm, "fy": fy, "latest_fy": e.get("latest_fy"), "avg3": round(avg, 2), "ratio": None, "flag": None, "text": None}
+    if ttm <= 0:
+        return out
+    if avg <= 0:
+        out.update(flag="turnaround", text=f"Profitable over the last 12 months (Rs {ttm:,.0f} mn) after losses on average in the "
+                                           f"last three years (Rs mn: {yrs}); today's ROE may not last.")
+        return out
+    r = ttm / avg
+    out["ratio"] = round(r, 2)
+    if r >= 1.6 and ttm >= 1.3 * fy[0]:
+        out.update(flag="spike", text=f"Last-12-month profit (Rs {ttm:,.0f} mn) jumped to {r:.1f}x the average of the last three "
+                                      f"years (Rs mn: {yrs}) and is well above the latest full year. Check for one-off gains or a "
+                                      f"cyclical peak before trusting the fair value.")
+    elif r >= 2.0:
+        out.update(flag="elevated", text=f"Profit has held at a much higher level for a full year (last 12 months Rs {ttm:,.0f} mn, "
+                                         f"{r:.1f}x the three-year average; Rs mn: {yrs}). Likely a recovery from the 2022-23 "
+                                         f"crisis, but the fair value assumes it lasts.")
+    elif r <= 0.6:
+        out.update(flag="slump", text=f"Last-12-month profit (Rs {ttm:,.0f} mn) is only {r:.0%} of the three-year average "
+                                      f"(Rs mn: {yrs}); if profits recover, the fair value would be higher.")
+    return out
+
+
 def weekly(px: pd.DataFrame) -> list[dict]:
     """Friday-ending weekly closes for the full stored history (for the long-history chart)."""
     s = px.assign(date=pd.to_datetime(px["date"])).set_index("date")["close"].astype(float)
@@ -117,10 +149,12 @@ def run(offline: bool = False) -> None:
     calib = calibrate.run(stocks)           # news-type weights from past price reactions
     news.CALIBRATED = calibrate.load_weights()
 
+    ehf = ROOT / "data" / "earnings_history.json"
+    eh = json.loads(ehf.read_text()).get("data", {}) if ehf.exists() else {}
     sector_coe = sector_required_returns(stocks)
     pb_fits = sector_pb_fits(stocks)
 
-    index = []
+    index, track_rows = [], []
     for name, cfg in stocks.items():
         sym = cfg["symbol"]
         px = history.drop_bad_prints(history.apply_splits(prices.load(sym), cfg.get("splits")))
@@ -210,6 +244,17 @@ def run(offline: bool = False) -> None:
                               vol_mult=rstudy["vol_multiplier"], results_runup=rstudy["runup"],
                               xd_drop_ratio=study.get("xd_drop_ratio", 1.0), pb_override=pb_override, roe_inc=roe_inc)
 
+        echeck = earnings_check(sym.split(".")[0], eh)
+        if echeck and echeck.get("ratio") and not neutral and f["roe"] > 0:
+            # what the fair value would be on the 3-year average profit instead of the last 12 months
+            nroe = roe / echeck["ratio"]
+            if pb_fit is not None:
+                fit = pb_fits[group]
+                import math
+                npb = math.exp(fit["a"] + fit["b"] * nroe)
+            else:
+                npb = model.fair_pb(nroe, coe, f["long_run_growth"], roe_inc)
+            echeck["fair_value_avg_profit"] = round(npb * f["nav_per_share"], 2)
         payload = {
             "generated": now.strftime("%Y-%m-%d %H:%M") + " (Colombo)",
             "symbol": sym, "name": cfg["name"], "sector": cfg["sector"], "sector_group": group, "as_of": cfg["as_of"],
@@ -228,7 +273,7 @@ def run(offline: bool = False) -> None:
                 "pb_override": pb_override, "neutral_reason": neutral_reason,
                 "reference_fair_value": (reference_fv if low_conf and (roe_inc or roe > f["long_run_growth"]) and roe > 0
                                          and cfg["fundamentals"].get("coe_fallback") is None or (low_conf and coe_basis.startswith("sector-relative")) else None),
-                "coe_basis": coe_basis,
+                "coe_basis": coe_basis, "earnings_check": echeck,
                 "dividend_yield": round(latest_dps(cfg) / s0, 4),
             },
             "model": {"sigma": vol["sigma"], "vol_method": vol["method"],
@@ -259,9 +304,18 @@ def run(offline: bool = False) -> None:
             "fair_value": round(pb * f["nav_per_share"], 2), "mode": payload["valuation"]["mode"],
             "median_6m": round(base[-1]["p50"], 2), "p10_6m": round(base[-1]["p10"], 2), "p90_6m": round(base[-1]["p90"], 2),
             "sigma": vol["sigma"], "sentiment": news_out["sentiment"], "peer": cfg.get("peer_metrics") or {},
+            "eflag": echeck.get("flag") if echeck else None, "etext": echeck.get("text") if echeck else None,
+            "fv_avg_profit": echeck.get("fair_value_avg_profit") if echeck else None,
         })
+        track_rows.append({"symbol": sym, "group": group, "price_date": last["date"], "s0": s0, "base": base,
+                           "fair_value": round(pb * f["nav_per_share"], 2), "mode": payload["valuation"]["mode"]})
         print(f"{sym}: wrote forecast; median in 26w = {base[-1]['p50']:.2f}")
 
+    if not offline:
+        print(f"track record: logged {track.log(track_rows)} forecasts")
+    tr = track.score(lambda s: history.drop_bad_prints(history.apply_splits(prices.load(s), stocks.get(s.split('.')[0], {}).get("splits"))),
+                     max((r["price_date"] for r in track_rows), default=now.strftime("%Y-%m-%d")))
+    track.write(tr, OUT)
     (OUT / "index.json").write_text(json.dumps({
         "generated": now.strftime("%Y-%m-%d %H:%M"), "stocks": index, "news_calibration": calib,
         "repo": site.get("github_repo"), "workflow": site.get("workflow_file")}, indent=1))
