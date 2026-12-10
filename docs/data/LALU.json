@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 13:05 (Colombo)",
+ "generated": "2026-12-10 13:51 (Colombo)",
  "symbol": "LALU.N0000",
  "name": "Lanka Aluminium Industries PLC",
  "sector": "Aluminium extrusions",
@@ -4243,6 +4243,19 @@
   "neutral_reason": "ROE 8.6% is only just above long-run growth (5%), so an earnings-based fair value would treat a cyclical low as permanent; anchored to today's P/B until earnings recover.",
   "reference_fair_value": 24.67,
   "coe_basis": "sector-relative: Manufacturing median implied 12.3% + premium +2.0%",
+  "earnings_check": {
+   "ttm": 251.5,
+   "fy": [
+    266.67,
+    292.02,
+    213.96
+   ],
+   "latest_fy": "2026",
+   "avg3": 257.55,
+   "ratio": 0.98,
+   "flag": null,
+   "text": null
+  },
   "dividend_yield": 0.0352
  },
  "model": {
@@ -4652,11 +4665,11 @@
     "used": true
    },
    "TILE.N0000": {
-    "implied": 0.1183,
+    "implied": 0.1174,
     "used": false
    },
    "LWL.N0000": {
-    "implied": 0.1369,
+    "implied": 0.1366,
     "used": false
    },
    "CERA.N0000": {
@@ -4664,11 +4677,11 @@
     "used": false
    },
    "DIPD.N0000": {
-    "implied": 0.1202,
+    "implied": 0.1201,
     "used": true
    },
    "HAYC.N0000": {
-    "implied": 0.1061,
+    "implied": 0.1059,
     "used": true
    },
    "ACL.N0000": {
@@ -4676,23 +4689,23 @@
     "used": true
    },
    "KCAB.N0000": {
-    "implied": 0.1286,
+    "implied": 0.1292,
     "used": true
    },
    "TKYO.N0000": {
-    "implied": 0.0891,
+    "implied": 0.0892,
     "used": false
    },
    "ALUM.N0000": {
-    "implied": 0.1378,
+    "implied": 0.1372,
     "used": true
    },
    "CIND.N0000": {
-    "implied": 0.1411,
+    "implied": 0.1415,
     "used": true
    },
    "GLAS.N0000": {
-    "implied": 0.1195,
+    "implied": 0.1197,
     "used": true
    },
    "LALU.N0000": {
@@ -4700,11 +4713,11 @@
     "used": false
    },
    "PARQ.N0000": {
-    "implied": 0.1314,
+    "implied": 0.1311,
     "used": true
    },
    "APLA.N0000": {
-    "implied": 0.1677,
+    "implied": 0.1666,
     "used": true
    },
    "BOGA.N0000": {
@@ -4716,19 +4729,19 @@
     "used": true
    },
    "SIRA.N0000": {
-    "implied": 0.1914,
+    "implied": 0.1897,
     "used": true
    },
    "JAT.N0000": {
-    "implied": 0.1066,
+    "implied": 0.1057,
     "used": true
    },
    "HEXP.N0000": {
-    "implied": 0.1168,
+    "implied": 0.1165,
     "used": true
    },
    "PACK.N0000": {
-    "implied": 0.0888,
+    "implied": 0.0881,
     "used": false
    }
   },
@@ -4842,7 +4855,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 7722,
+  "events": 7835,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4858,25 +4871,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 49,
-    "excess_move": -0.18,
-    "se": 0.141,
-    "n_toned": 23,
-    "hit_rate": 0.348,
+    "n": 50,
+    "excess_move": -0.171,
+    "se": 0.139,
+    "n_toned": 24,
+    "hit_rate": 0.292,
     "prior": 1.5,
-    "t": -1.28,
+    "t": -1.23,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 254,
-    "excess_move": 0.057,
-    "se": 0.088,
-    "n_toned": 141,
-    "hit_rate": 0.596,
+    "n": 259,
+    "excess_move": 0.044,
+    "se": 0.087,
+    "n_toned": 145,
+    "hit_rate": 0.593,
     "prior": 1.5,
-    "t": 0.65,
+    "t": 0.51,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4894,25 +4907,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 54,
-    "excess_move": -0.001,
-    "se": 0.168,
+    "n": 57,
+    "excess_move": 0.032,
+    "se": 0.171,
     "n_toned": 14,
     "hit_rate": 0.429,
     "prior": 1.0,
-    "t": -0.01,
+    "t": 0.19,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 294,
-    "excess_move": 0.035,
-    "se": 0.082,
+    "n": 299,
+    "excess_move": 0.024,
+    "se": 0.081,
     "n_toned": 4,
     "hit_rate": 0.25,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4942,61 +4955,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 248,
-    "excess_move": -0.095,
-    "se": 0.074,
+    "n": 251,
+    "excess_move": -0.108,
+    "se": 0.073,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.28,
+    "t": -1.48,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5520,
-    "excess_move": 0.006,
+    "n": 5586,
+    "excess_move": 0.002,
     "se": 0.02,
-    "n_toned": 273,
-    "hit_rate": 0.495,
+    "n_toned": 279,
+    "hit_rate": 0.491,
     "prior": 0.5,
-    "t": 0.3,
+    "t": 0.1,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 158,
-    "excess_move": -0.095,
-    "se": 0.107,
+    "n": 162,
+    "excess_move": -0.084,
+    "se": 0.106,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.89,
+    "t": -0.79,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 388,
-    "excess_move": -0.147,
-    "se": 0.061,
+    "n": 396,
+    "excess_move": -0.142,
+    "se": 0.06,
     "n_toned": 12,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 610,
-    "excess_move": -0.128,
-    "se": 0.047,
+    "n": 628,
+    "excess_move": -0.127,
+    "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.72,
+    "t": -2.76,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5015,7 +5028,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.98,
+  "usd_lkr": 332.96,
   "usd_lkr_date": "2026-12-10",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,

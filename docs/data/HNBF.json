@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 13:05 (Colombo)",
+ "generated": "2026-12-10 13:51 (Colombo)",
  "symbol": "HNBF.N0000",
  "name": "HNB Finance PLC",
  "sector": "Licensed finance company",
@@ -3519,6 +3519,20 @@
   "neutral_reason": null,
   "reference_fair_value": null,
   "coe_basis": "sector-relative: Finance companies median implied 18.8% + premium +0.0%",
+  "earnings_check": {
+   "ttm": 1990,
+   "fy": [
+    1681,
+    764.51,
+    620.99
+   ],
+   "latest_fy": "2026",
+   "avg3": 1022.17,
+   "ratio": 1.95,
+   "flag": null,
+   "text": null,
+   "fair_value_avg_profit": 2.59
+  },
   "dividend_yield": 0.0
  },
  "model": {
@@ -3819,7 +3833,7 @@
     "used": true
    },
    "SFCL.N0000": {
-    "implied": 0.1075,
+    "implied": 0.11,
     "used": true
    },
    "MERC.N0000": {
@@ -3831,15 +3845,15 @@
     "used": false
    },
    "COCR.N0000": {
-    "implied": 0.3212,
+    "implied": 0.3226,
     "used": true
    },
    "CFIN.N0000": {
-    "implied": 0.1941,
+    "implied": 0.1931,
     "used": true
    },
    "VFIN.N0000": {
-    "implied": 0.2197,
+    "implied": 0.2189,
     "used": true
    },
    "ALLI.N0000": {
@@ -3863,11 +3877,11 @@
     "used": true
    },
    "SFIN.N0000": {
-    "implied": 0.2,
+    "implied": 0.2003,
     "used": true
    },
    "PLC.N0000": {
-    "implied": 0.1273,
+    "implied": 0.1277,
     "used": true
    },
    "AFSL.N0000": {
@@ -3875,15 +3889,15 @@
     "used": false
    },
    "AAF.N0000": {
-    "implied": 0.208,
+    "implied": 0.2084,
     "used": false
    },
    "CDB.N0000": {
-    "implied": 0.1815,
+    "implied": 0.1835,
     "used": true
    },
    "PMB.N0000": {
-    "implied": 0.1113,
+    "implied": 0.1143,
     "used": false
    }
   },
@@ -3940,7 +3954,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-22",
@@ -3951,7 +3966,8 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-13",
@@ -3962,7 +3978,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-10",
@@ -3973,7 +3990,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-26",
@@ -3984,7 +4002,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-25",
@@ -4009,7 +4028,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-08-18",
@@ -4021,9 +4041,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "dailynews.lk"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-08-16",
@@ -4034,7 +4052,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-13",
@@ -4045,7 +4064,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-27",
@@ -4056,7 +4076,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-09",
@@ -4067,7 +4088,8 @@
     "capital_raise"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-06-03",
@@ -4090,7 +4112,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-26",
@@ -4101,7 +4124,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-04-06",
@@ -4112,7 +4136,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-03-27",
@@ -4159,7 +4184,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-12-05",
@@ -4170,7 +4196,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-11-18",
@@ -4181,7 +4208,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-11-17",
@@ -4192,7 +4220,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-09-23",
@@ -4203,7 +4232,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-09-17",
@@ -4226,7 +4256,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2025-06-16",
@@ -4237,7 +4268,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-06-09",
@@ -4286,7 +4318,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-01-23",
@@ -4309,7 +4342,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-12-31",
@@ -4334,6 +4368,17 @@
    "tone": 0.0
   },
   {
+   "date": "2024-09-11",
+   "title": "HNB Finance wins Silver at BestWeb.lk Awards 2024",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0tLb0JOVHdFOFhtQWFuc1lsbnZHTVlRTXJtZlVRZkI5UGlXRHhwZkR2bENzU0lydXB3bHlzc3lzd2VDQXNXazRLQnpsQVJfOFMwVHN6X25XUUd2LWNVSzhjSVFZRjFtWUloWmhYM2ZUeW84blEwUjA2d0NmbHBXRF9POW9uLWRHcXViaFFHVkNPWWp1dlM5dFk5Qnk?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
+  {
    "date": "2024-08-28",
    "title": "HNB Finance unveils 3 new Gold Loan Units",
    "source": "Daily Mirror - Sri Lanka",
@@ -4342,7 +4387,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-07-17",
@@ -4353,7 +4399,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-06-24",
@@ -4378,20 +4425,6 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2024-04-10",
-   "title": "HNB Finance appoints Ravi Tissera as Independent, Non-Executive Director",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUEhEX3VhLVhubUpIRGhlSlVBMWpNSlh0X0ZFTHZFRllxSVV6ZjhHVy11SE0wSVUyS3hmSURTWkIzQ1lWam5OVmhtQzBHa1VOSlR2WlVFTTZfWEY3aDc5ZnVQUXRUdFdLbmNMbFpWQlBrZ2VDZnNkX3JPQjNwel94cTg1RTVXLVFUN3pKN2VvZ0p4NmRKRUFEVVNzandtZWNLd2dPdm12M0VYNmtzQlBSVmlTMlY2c19FR0E?oc=5",
-   "tags": [
-    "management"
-   ],
-   "weight": 0.8,
-   "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
   }
  ],
  "sentiment": 0.0,
@@ -4400,7 +4433,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 7722,
+  "events": 7835,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4416,25 +4449,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 49,
-    "excess_move": -0.18,
-    "se": 0.141,
-    "n_toned": 23,
-    "hit_rate": 0.348,
+    "n": 50,
+    "excess_move": -0.171,
+    "se": 0.139,
+    "n_toned": 24,
+    "hit_rate": 0.292,
     "prior": 1.5,
-    "t": -1.28,
+    "t": -1.23,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 254,
-    "excess_move": 0.057,
-    "se": 0.088,
-    "n_toned": 141,
-    "hit_rate": 0.596,
+    "n": 259,
+    "excess_move": 0.044,
+    "se": 0.087,
+    "n_toned": 145,
+    "hit_rate": 0.593,
     "prior": 1.5,
-    "t": 0.65,
+    "t": 0.51,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4452,25 +4485,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 54,
-    "excess_move": -0.001,
-    "se": 0.168,
+    "n": 57,
+    "excess_move": 0.032,
+    "se": 0.171,
     "n_toned": 14,
     "hit_rate": 0.429,
     "prior": 1.0,
-    "t": -0.01,
+    "t": 0.19,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 294,
-    "excess_move": 0.035,
-    "se": 0.082,
+    "n": 299,
+    "excess_move": 0.024,
+    "se": 0.081,
     "n_toned": 4,
     "hit_rate": 0.25,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4500,61 +4533,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 248,
-    "excess_move": -0.095,
-    "se": 0.074,
+    "n": 251,
+    "excess_move": -0.108,
+    "se": 0.073,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.28,
+    "t": -1.48,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5520,
-    "excess_move": 0.006,
+    "n": 5586,
+    "excess_move": 0.002,
     "se": 0.02,
-    "n_toned": 273,
-    "hit_rate": 0.495,
+    "n_toned": 279,
+    "hit_rate": 0.491,
     "prior": 0.5,
-    "t": 0.3,
+    "t": 0.1,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 158,
-    "excess_move": -0.095,
-    "se": 0.107,
+    "n": 162,
+    "excess_move": -0.084,
+    "se": 0.106,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.89,
+    "t": -0.79,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 388,
-    "excess_move": -0.147,
-    "se": 0.061,
+    "n": 396,
+    "excess_move": -0.142,
+    "se": 0.06,
     "n_toned": 12,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 610,
-    "excess_move": -0.128,
-    "se": 0.047,
+    "n": 628,
+    "excess_move": -0.127,
+    "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.72,
+    "t": -2.76,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -4573,7 +4606,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.98,
+  "usd_lkr": 332.96,
   "usd_lkr_date": "2026-12-10",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,

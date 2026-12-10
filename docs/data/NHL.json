@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10 13:05 (Colombo)",
+ "generated": "2026-12-10 13:51 (Colombo)",
  "symbol": "NHL.N0000",
  "name": "Nawaloka Hospitals PLC",
  "sector": "Private hospitals",
  "sector_group": "Healthcare",
  "as_of": "2026-12-10",
  "price": {
-  "last": 11.2,
+  "last": 11.0,
   "date": "2026-12-10"
  },
  "history": [
@@ -2088,7 +2088,7 @@
   },
   {
    "date": "2026-12-10",
-   "close": 11.2
+   "close": 11.0
   }
  ],
  "history_weekly": [
@@ -4042,7 +4042,7 @@
   },
   {
    "date": "2026-12-11",
-   "close": 11.2
+   "close": 11.0
   }
  ],
  "regimes": [
@@ -4096,9 +4096,9 @@
    "to": "2026-12-10",
    "days": 468,
    "start": 5.5,
-   "end": 11.2,
-   "ann_return": 0.444,
-   "ann_vol": 0.5443,
+   "end": 11.0,
+   "ann_return": 0.4306,
+   "ann_vol": 0.5442,
    "max_drawdown": -0.4311
   }
  ],
@@ -4109,28 +4109,41 @@
   "roe": 0.0575,
   "payout_cash": 0.3,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.1313,
+  "cost_of_equity": 0.1317,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "dps_annual": 0.0,
   "roe_incremental": 0.12
  },
  "valuation": {
-  "pe": 43.08,
+  "pe": 42.31,
   "pe_basis": "reported TTM EPS",
-  "pb": 2.31,
-  "fair_pb": 2.314,
-  "fair_value": 11.2,
+  "pb": 2.27,
+  "fair_pb": 2.273,
+  "fair_value": 11.0,
   "implied_coe": null,
   "mode": "neutral",
-  "pb_override": 2.314,
+  "pb_override": 2.2727,
   "neutral_reason": "ROE 5.8% is at or below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B",
   "reference_fair_value": null,
-  "coe_basis": "sector-relative: Healthcare median implied 13.1% + premium +0.0%",
+  "coe_basis": "sector-relative: Healthcare median implied 13.2% + premium +0.0%",
+  "earnings_check": {
+   "ttm": 366.74,
+   "fy": [
+    1054,
+    56.38,
+    -304.75
+   ],
+   "latest_fy": "2026",
+   "avg3": 268.54,
+   "ratio": 1.37,
+   "flag": null,
+   "text": null
+  },
   "dividend_yield": 0.0
  },
  "model": {
-  "sigma": 0.4671,
+  "sigma": 0.4641,
   "vol_method": "50% EWMA + 50% last 756 days",
   "half_life_months": 24,
   "runup_share": 0.0,
@@ -4141,13 +4154,13 @@
     {
      "xd": "2017-07-11",
      "yield": 0.0217,
-     "runup": -0.0105,
+     "runup": -0.0103,
      "xd_return": 0.0
     },
     {
      "xd": "2018-07-10",
      "yield": 0.0111,
-     "runup": -0.0105,
+     "runup": -0.0103,
      "xd_return": -0.0222
     }
    ],
@@ -4156,113 +4169,113 @@
   },
   "xd_drop_ratio": 1.0,
   "results_week_vol_multiplier": 1.0,
-  "results_runup": -0.0042,
+  "results_runup": -0.0041,
   "results_study": {
-   "runup": -0.0042,
-   "post": -0.0046,
+   "runup": -0.0041,
+   "post": -0.0045,
    "vol_multiplier": 1.0,
    "events_used": 38,
    "method": "median of 38 past results",
    "detail": [
     {
      "day": "2017-02-15",
-     "runup": -0.0042,
+     "runup": -0.0041,
      "post": 0.0174
     },
     {
      "day": "2017-05-04",
-     "runup": -0.0042,
-     "post": -0.0046
+     "runup": -0.0041,
+     "post": -0.0045
     },
     {
      "day": "2017-08-08",
-     "runup": 0.0173,
-     "post": -0.0046
+     "runup": 0.0174,
+     "post": -0.0045
     },
     {
      "day": "2017-11-15",
-     "runup": -0.0253,
-     "post": -0.0261
+     "runup": -0.0252,
+     "post": -0.026
     },
     {
      "day": "2018-02-23",
-     "runup": 0.0173,
-     "post": -0.0261
+     "runup": 0.0174,
+     "post": -0.026
     },
     {
      "day": "2018-05-15",
-     "runup": -0.0262,
-     "post": -0.0046
+     "runup": -0.0261,
+     "post": -0.0045
     },
     {
      "day": "2018-08-15",
-     "runup": -0.0042,
-     "post": -0.0271
+     "runup": -0.0041,
+     "post": -0.027
     },
     {
      "day": "2018-11-01",
-     "runup": -0.0267,
-     "post": 0.0178
+     "runup": -0.0266,
+     "post": 0.0179
     },
     {
      "day": "2019-02-12",
-     "runup": 0.0188,
-     "post": -0.0276
+     "runup": 0.0189,
+     "post": -0.0275
     },
     {
      "day": "2019-05-02",
-     "runup": -0.053,
-     "post": -0.0046
+     "runup": -0.0529,
+     "post": -0.0045
     },
     {
      "day": "2019-08-06",
-     "runup": -0.0042,
-     "post": -0.0559
+     "runup": -0.0041,
+     "post": -0.0558
     },
     {
      "day": "2019-11-18",
-     "runup": -0.0042,
-     "post": 0.0677
+     "runup": -0.0041,
+     "post": 0.0678
     },
     {
      "day": "2020-02-24",
-     "runup": -0.0302,
-     "post": -0.0587
+     "runup": -0.0301,
+     "post": -0.0586
     },
     {
      "day": "2020-05-20",
-     "runup": 0.212,
-     "post": -0.0618
+     "runup": 0.2121,
+     "post": -0.0617
     },
     {
      "day": "2020-08-19",
-     "runup": -0.0042,
-     "post": -0.0046
+     "runup": -0.0041,
+     "post": -0.0045
     },
     {
      "day": "2020-11-06",
      "runup": 0.0686,
-     "post": -0.0587
+     "post": -0.0586
     },
     {
      "day": "2021-02-16",
-     "runup": -0.1328,
-     "post": -0.0244
+     "runup": -0.1327,
+     "post": -0.0243
     },
     {
      "day": "2021-05-17",
-     "runup": -0.0042,
-     "post": 0.0907
+     "runup": -0.0041,
+     "post": 0.0908
     },
     {
      "day": "2021-08-13",
      "runup": 0.0734,
-     "post": 0.0392
+     "post": 0.0393
     },
     {
      "day": "2021-11-12",
-     "runup": -0.015,
-     "post": -0.0266
+     "runup": -0.0149,
+     "post": -0.0265
     },
     {
      "day": "2022-02-21",
@@ -4271,88 +4284,88 @@
     },
     {
      "day": "2022-05-18",
-     "runup": -0.0042,
-     "post": -0.0046
+     "runup": -0.0041,
+     "post": -0.0045
     },
     {
      "day": "2022-08-19",
-     "runup": 0.0135,
-     "post": 0.0128
+     "runup": 0.0136,
+     "post": 0.0129
     },
     {
      "day": "2022-11-04",
-     "runup": -0.0709,
-     "post": -0.0577
+     "runup": -0.0708,
+     "post": -0.0576
     },
     {
      "day": "2023-02-20",
-     "runup": -0.0856,
-     "post": 0.0122
+     "runup": -0.0855,
+     "post": 0.0123
     },
     {
      "day": "2023-05-16",
-     "runup": -0.0593,
-     "post": -0.0831
+     "runup": -0.0592,
+     "post": -0.083
     },
     {
      "day": "2024-02-15",
-     "runup": -0.2472,
-     "post": -0.0046
+     "runup": -0.2471,
+     "post": -0.0045
     },
     {
      "day": "2024-05-07",
-     "runup": -0.0042,
-     "post": 0.0201
+     "runup": -0.0041,
+     "post": 0.0202
     },
     {
      "day": "2024-08-05",
-     "runup": -0.0295,
-     "post": -0.0046
+     "runup": -0.0294,
+     "post": -0.0045
     },
     {
      "day": "2024-11-18",
-     "runup": -0.0042,
-     "post": 0.0201
+     "runup": -0.0041,
+     "post": 0.0202
     },
     {
      "day": "2025-02-24",
-     "runup": -0.0381,
-     "post": -0.0948
+     "runup": -0.038,
+     "post": -0.0947
     },
     {
      "day": "2025-05-08",
-     "runup": -0.0042,
-     "post": 0.1335
+     "runup": -0.0041,
+     "post": 0.1336
     },
     {
      "day": "2025-08-18",
-     "runup": 0.0981,
-     "post": 0.1007
+     "runup": 0.0982,
+     "post": 0.1008
     },
     {
      "day": "2025-11-03",
-     "runup": 0.2348,
-     "post": -0.1575
+     "runup": 0.2349,
+     "post": -0.1574
     },
     {
      "day": "2026-02-11",
-     "runup": 0.1407,
-     "post": -0.0287
+     "runup": 0.1408,
+     "post": -0.0286
     },
     {
      "day": "2026-05-13",
-     "runup": 0.0699,
-     "post": -0.0928
+     "runup": 0.07,
+     "post": -0.0927
     },
     {
      "day": "2026-08-05",
-     "runup": -0.0042,
-     "post": -0.0046
+     "runup": -0.0041,
+     "post": -0.0045
     },
     {
      "day": "2026-11-20",
-     "runup": -0.03,
-     "post": -0.0222
+     "runup": -0.0299,
+     "post": -0.0221
     }
    ]
   }
@@ -4508,7 +4521,7 @@
     "used": true
    },
    "LHCL.N0000": {
-    "implied": 0.1313,
+    "implied": 0.1299,
     "used": true
    },
    "SINH.N0000": {
@@ -4516,7 +4529,7 @@
     "used": false
    },
    "ASIR.N0000": {
-    "implied": 0.131,
+    "implied": 0.1317,
     "used": true
    },
    "CHL.N0000": {
@@ -4524,7 +4537,7 @@
     "used": false
    }
   },
-  "median": 0.1313,
+  "median": 0.1317,
   "n": 3
  },
  "sector_pb_fit": null,
@@ -4543,6 +4556,17 @@
  "dossier": [],
  "debt_verdict": "Debt/equity 1.16x.",
  "news": [
+  {
+   "date": "2026-12-03",
+   "title": "Nawaloka Hospitals to expand healthcare services to Ratmalana under new growth plan",
+   "source": "Hiru News",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc01sbzYzTlNodmFYQWtVOGJfRzBaX0t0VzRud2ZXVUFIWEQzb1JUNThMaVNDcVlLZV9TeG0tdzcxSmotbjJqNTZfc21yYzI3SDl1QU05VlFfLVdBd0ZaYUQtTVVJVUVURU9pck1KbWt1VHotZnlJQ0RzVktUYXprRDdwVnVBdFpxLU5YUXpKdEJOc1p4UGVzcGNZejd0SHYyRzZmWmwydGVpQWR6bXM1aXdpWmRJbjNSOG42N1NR?oc=5",
+   "tags": [
+    "expansion"
+   ],
+   "weight": 1.0,
+   "tone": 1.0
+  },
   {
    "date": "2026-11-27",
    "title": "Nawaloka Hospitals PLC, Colombo successfully performs open heart surgery on a child",
@@ -4568,9 +4592,21 @@
    "also_in": []
   },
   {
+   "date": "2026-11-20",
+   "title": "Nawaloka Hospitals wins dual honours for financial leadership",
+   "source": "Hiru News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUZIN1NWV2l1OHNCTTd2bVZVLWRHMml1aWEtbFE1TEtVWXF5TzJLVFRueHJqaXRoNnQyRmFxZEtRMktGSHhxajU4blRvSnVhWGV4U1U3aG9LbFl5ZmJSNVZjSnN2VzZma1lBQ2xlbUZnNzhzWlBiWTZBRlljQ1ZkX1FLNUs5NWlHcVRRajNfX04tRk1Eam9Ga2NvYjNTWnl0?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
    "date": "2026-10-28",
    "title": "Nawaloka Hospitals PLC, Colombo strengthens digital healthcare position with increased stake in Doc990",
-   "source": "dailynews.lk",
+   "source": "Daily Mirror - Sri Lanka",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdXZFaUpMd0U5RXY4NnNyQUxRODEtVGJJakl0UDhsbVZ6cmRIWldublBMaEhDYkFNR3kxUDFKSHlEUE1DX2dHR2k1aFFqel9hRjh6cDhPM1FWVHR2NUFfVG1LeVFlTDlrRnc4Z0d1d0ZkWlgtMENmeDBCcFdQN2NlOXFZSlZCcVppVHdTQnNDVnJmZHU4Zm1FNkJYWlNJMFFvd0FrTUhYRWphQWhnQVY0Z0ZuZmY3QlBKaTVfNndMTGVLQ0tTTFRhV0xzSTd1NG81X05UY0RPbmlBUQ?oc=5",
    "tags": [
     "product"
@@ -4578,7 +4614,8 @@
    "weight": 0.01,
    "tone": 0.0,
    "also_in": [
-    "Daily FT"
+    "Daily FT",
+    "dailynews.lk"
    ]
   },
   {
@@ -4630,7 +4667,9 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "Daily FT"
+   ]
   },
   {
    "date": "2026-09-18",
@@ -4657,28 +4696,55 @@
    "also_in": []
   },
   {
-   "date": "2026-07-11",
-   "title": "Nawaloka Hospitals Colombo launches Mobile Dengue Testing",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0pSSWpPRlhWRFBOYjd2S3JHU29NZTBXeE82RnBxVWNGYlBveGxfUmgxMmJDQTc5cUJOR1M5UWNCZHY2S2RMS3BBV3NudXZuRXl2ekJDcFRDRHNLbG81NGhzWGZXbkFzTGJhVkVYQ0xnZUtIV1BrYlZ2M2VjODlMTXRLeHgtZXZITTFod3Q2blZER3NNU0s0d1BNb01CX0dUYW91QzRuOFNRUlFXMTEtaVdMUmNKQQ?oc=5",
+   "date": "2026-07-08",
+   "title": "Nawaloka Hospitals Colombo launches Mobile Dengue Testing amid rising cases",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGR0MjBzX3lwY2pZZy1lU09RQ1VVOEFXY0RmUnpZUERWaUVzMmtzZUphM28zdERIYkNKRHBnYkJISmFoVF9neGNLd2xDNlA0RHBiQ0dSakRueF9CeFRqN28tekFkbWhuRW9LYWRxOU5Td2hiMWd5V2JRblAyNTNGV2ZCbTJTNWtDckNpZmZGTzhzNVZlS2ZPQlVwX19pMEJqQjFCYlNNY0xQSGhTb2FuVGVOUW8?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
+  },
+  {
+   "date": "2026-02-07",
+   "title": "Nawaloka Hospitals to serve as Platinum Sponsor of \u2018Medicare 2026",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSkptekQybzFxUWw3RF92eEw0d1RJZ3BZcGpqTUxabUJ2OVBOSl9XLVlNbk5aLUdxRGFOaHF5Wk1iamdiN0Q2OHJzcDM5ZGdaMEVGVGdGREVZVWY1MnFvYllPZ1NJcW5POWhtQnRLelVwdXJVNHprLV8wT0VGSzMzaXNONlU3WDY4bDJxemI5bTVXS0x2YkpQMkt4WWo2MlEtSVpfSGJKaDZVdFhEc3RLcQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-01-31",
+   "title": "Nawaloka Hospitals pioneers in AI-driven healthcare, announced as Platinum Sponsor of Medicare 2026",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNHN0eWlYYnJaOVBGUU12NVduYTNlRElwOWkwcjVMM01Ra3lLd2ZQaGl5MmFaaktrVjVkYUFKVkZxb2hjbWo0dFd1S2NXSW1CNmJvTW81aTRNWFpJUG16Q3k2SDJDSFRBLUVfNW01Q2x4SmR2LTZVMVY1U2otTGN5MEpZOHVBb0JQTGhCTXRZWDh4QjNkWDRaZzF6NDZvRVhMRjIzSU1JbV96OEt3ZnFnYzVXTGR0ZTYxZF9QNl80Yi1PYks1dC1NbXBCU0ppTVky?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-01-20",
    "title": "Nawaloka Hospitals PLC, pioneers in AI-Driven Healthcare, announced as Platinum Sponsor of Medicare 2026",
-   "source": "The Sunday Times, Sri Lanka",
+   "source": "Daily Mirror - Sri Lanka",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNm5IbFFFZ0hqamNwRWpsTHIxRFBqMzB6WUxDSi03OGRYbVlZSzBTREpqd2d5eVNFVTJQaVh5R2VKdWZJWEhZaldjWG4tQkNPNXNsWGxBRXRhbUJRVlhzWG9HWGFJRGk5bkNoMVVhWGdmR3Z0emdJckJRVTM2MU1LeFBsY1ZwbWkwbl91M2dudnJHSXNpeTF4N0RIYVhfeXM3TE1DOTIzZUJyX0VVLTNsYzYxTXNsNWp6LXRmZU1mVFoyM3RiRnZRX0gyMDlRcy1ZQ24xQTFPMTBFYmFFUWprbGZueEVqWHc?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "The Sunday Times, Sri Lanka",
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2025-12-26",
@@ -4689,6 +4755,19 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2025-11-27",
+   "title": "Nawaloka Hospitals named Sri Lanka\u2019s \u2018Leading Hospital in AI and Innovation\u2019 at Asia Pacific Global Health Awards 2025",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONzJtUlhpcV9EclN0TWNXOFREcXhuQmVOSHVheXFXREgtQVFNRFFhb3RuX1hkSGZJbHByaXNFb0NXYjFDeFdJX1dRbFp6ZEFCUVZNRGFZaWxkS3k3VXpXd3YtNXM3R0NLYW9kWlVZRHJFR3oxUTJoNXBPc0x5Wm81QTJaNU9yeTFZck1GSzJCbEtXMEZYU0VmMmtQVFVYeUlSc0lDczdaQ2Z3Vkc3enZhS3NjOGlOYjVFRjlIUy1uNlh3NTZfc0RicU1Nd2FwcUxCTE0wbEVqSXFLWDgwTDEwVzVFYXpNc09K?oc=5",
+   "tags": [
+    "award",
+    "csr"
+   ],
+   "weight": 0.2,
    "tone": 0.0
   },
   {
@@ -4701,8 +4780,7 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2025-11-03",
@@ -4749,8 +4827,7 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 1.0,
-   "also_in": []
+   "tone": 1.0
   },
   {
    "date": "2025-09-21",
@@ -4835,8 +4912,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2025-04-06",
@@ -4973,77 +5049,15 @@
    "weight": 0.01,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2024-10-01",
-   "title": "Nawaloka Hospitals emerged champions of \u201cNDB Trophy\u201d \u2013 MCA \u201cC\u201d Division 50 Over League Tournament 2024",
-   "source": "ThePapare",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXAxSFBmRktJY0QwR3FUWThrUVBuUVRSYjZ3Nl9Relktd2pMUHNXa3h3bG9KVkJCb1JfSzFqal9tbU0yLWpVWVBmTS02cVkzMDEwbnc0Qy1LajV1VkdLY0hXdnlrVXdxb29qVjlCX1JDX2JBcVRhNkx1SlJJSVJfUlhqc1R4NWlvUEdpZ3dfaFUxRTI3dlZxUGh4MVppYlFmVk90RA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2024-10-01",
-   "title": "Photos \u2013 LOLC vs Nawaloka Hospitals \u2013 Final \u2013 MCA C Division Cricket Tournament 2024",
-   "source": "ThePapare",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOWZLdkJlRWo3X3Fpc19Dbmp6ZEgtR25sRzFfTkROSWJsTU9hdmYxM0RoRzVGX2hpck1pV0JfZlNrUGpjb1N5dkxjcjllVDl1cDRrdHR3MnVicUZIb09YcGVNRXFSaXlvSzlfZHdRdjluTWw3WV84d25fZHR5bkVnTG5KallUYnY5RzZQb2tLSEhnM0JCSjFHNERvZFZUYWVzeFhtRVZBeWY?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2024-09-25",
-   "title": "Nawaloka Hospitals signs MoU with NITF",
-   "source": "dailynews.lk",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdjNXSVpBakNhdkFCWW1WWGpJQnZFN3doQk85MjdWRFljTGJxZTdQaW1uT2RfS1dqdGt3SkR6MzQtLUVLZ2l5TDZNQ1J0dEtYaXROcTEtMktWNTM1c1IzNUppQmVxX3UyV1pVdkQ3WVV2ZjJrUk5PYUI5TW1LWWh6ajhWOVptVnpEMEotYzI4Yl8?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2024-07-04",
-   "title": "Nawaloka Hospitals felicitates Sri Lanka\u2019s Nephrology trailblazers",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPak1TNndjRTZXaFRTVnRhOGhqQWpqV0pFMUFWYnF4Q2lPU3R6cy02NXNLc3BZd1YxSm1ESzN2Z0txMGpZczBOZ29LY29wQ25MckNFWWxpMUkxLUdlOG9PNl80ZWNJTW9qSkxLUlFZMGF3bFliVmd0V3p0RjU1b2RCMk1NS1FfeWpOVXpFM3p0TEczajNTZDFVMWt5bS1jd1Jyb0VMYXJSTDJWSHBOTzg0SmVCLVh0TFNmX1RzODJwMW8?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "Island.lk"
-   ]
-  },
-  {
-   "date": "2024-07-04",
-   "title": "Nawaloka Hospitals felicitate\u00ads Sri Lanka\u2019s Nephrology trailblaze\u00adrs",
-   "source": "PressReader",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOekZ3aUtXcnVmZHBYSUNMZ25uRHhSMDM5bzZOdXFjbHB4c0dNeTAzNTBKR2tENV82TnNYVm1OSG00SUhpQWdzUDVrZ1lZb3BaQWNTaV9RTy1WdERMbzhzdTF6Z2l2S3EwUEhKSkNMODFmSDRQSTdsSXhmYzlxazlOT2paOVJyRVBUeFgzM0l3?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
- "sentiment": 0.04,
+ "sentiment": 0.25,
  "news_calibration": {
   "generated": "2026-12-10",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 7722,
+  "events": 7835,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5059,25 +5073,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 49,
-    "excess_move": -0.18,
-    "se": 0.141,
-    "n_toned": 23,
-    "hit_rate": 0.348,
+    "n": 50,
+    "excess_move": -0.171,
+    "se": 0.139,
+    "n_toned": 24,
+    "hit_rate": 0.292,
     "prior": 1.5,
-    "t": -1.28,
+    "t": -1.23,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 254,
-    "excess_move": 0.057,
-    "se": 0.088,
-    "n_toned": 141,
-    "hit_rate": 0.596,
+    "n": 259,
+    "excess_move": 0.044,
+    "se": 0.087,
+    "n_toned": 145,
+    "hit_rate": 0.593,
     "prior": 1.5,
-    "t": 0.65,
+    "t": 0.51,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5095,25 +5109,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 54,
-    "excess_move": -0.001,
-    "se": 0.168,
+    "n": 57,
+    "excess_move": 0.032,
+    "se": 0.171,
     "n_toned": 14,
     "hit_rate": 0.429,
     "prior": 1.0,
-    "t": -0.01,
+    "t": 0.19,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 294,
-    "excess_move": 0.035,
-    "se": 0.082,
+    "n": 299,
+    "excess_move": 0.024,
+    "se": 0.081,
     "n_toned": 4,
     "hit_rate": 0.25,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5143,61 +5157,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 248,
-    "excess_move": -0.095,
-    "se": 0.074,
+    "n": 251,
+    "excess_move": -0.108,
+    "se": 0.073,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.28,
+    "t": -1.48,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5520,
-    "excess_move": 0.006,
+    "n": 5586,
+    "excess_move": 0.002,
     "se": 0.02,
-    "n_toned": 273,
-    "hit_rate": 0.495,
+    "n_toned": 279,
+    "hit_rate": 0.491,
     "prior": 0.5,
-    "t": 0.3,
+    "t": 0.1,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 158,
-    "excess_move": -0.095,
-    "se": 0.107,
+    "n": 162,
+    "excess_move": -0.084,
+    "se": 0.106,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.89,
+    "t": -0.79,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 388,
-    "excess_move": -0.147,
-    "se": 0.061,
+    "n": 396,
+    "excess_move": -0.142,
+    "se": 0.06,
     "n_toned": 12,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 610,
-    "excess_move": -0.128,
-    "se": 0.047,
+    "n": 628,
+    "excess_move": -0.127,
+    "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.72,
+    "t": -2.76,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5216,7 +5230,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.98,
+  "usd_lkr": 332.96,
   "usd_lkr_date": "2026-12-10",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -5225,237 +5239,237 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 10.322230376412923,
-   "p25": 10.727077007468463,
-   "p50": 11.19930430290329,
-   "p75": 11.712805105701145,
-   "p90": 12.165772625445415,
-   "fair_value": 11.212151199641063
+   "p10": 10.186036673628747,
+   "p25": 10.582926458929997,
+   "p50": 11.045751293955364,
+   "p75": 11.548885742790912,
+   "p90": 11.992591106645689,
+   "fair_value": 11.012038042966397
   },
   {
    "week": 2,
-   "p10": 9.953572032828555,
-   "p25": 10.53974047861184,
-   "p50": 11.252964757218212,
-   "p75": 11.947616064946708,
-   "p90": 12.6197155980073,
-   "fair_value": 11.224556108667732
+   "p10": 9.866008225475808,
+   "p25": 10.443181328164538,
+   "p50": 11.145183422695805,
+   "p75": 11.8286298053693,
+   "p90": 12.489645019491022,
+   "fair_value": 11.024221550634898
   },
   {
    "week": 3,
-   "p10": 9.741883736737652,
-   "p25": 10.434866724938432,
-   "p50": 11.249047906082756,
-   "p75": 12.114261272749083,
-   "p90": 12.922211899286271,
-   "fair_value": 11.23697474224781
+   "p10": 9.644670442379836,
+   "p25": 10.326179751770514,
+   "p50": 11.126510396329248,
+   "p75": 11.976597675760022,
+   "p90": 12.770070464084514,
+   "fair_value": 11.036418537902591
   },
   {
    "week": 4,
-   "p10": 9.56042978868277,
-   "p25": 10.32155970905348,
-   "p50": 11.22816189035342,
-   "p75": 12.230666218641273,
-   "p90": 13.191641931760344,
-   "fair_value": 11.249407115565878
+   "p10": 9.455592546378158,
+   "p25": 10.203354968036937,
+   "p50": 11.093574398452937,
+   "p75": 12.077426517012588,
+   "p90": 13.020035531587721,
+   "fair_value": 11.048629019683046
   },
   {
    "week": 5,
-   "p10": 9.392121588876622,
-   "p25": 10.208959697423333,
-   "p50": 11.250590516467906,
-   "p75": 12.386878781923919,
-   "p90": 13.433251378563728,
-   "fair_value": 11.26185324382332
+   "p10": 9.281470099012266,
+   "p25": 10.083282628336312,
+   "p50": 11.105158840113603,
+   "p75": 12.219205409112645,
+   "p90": 13.244513803648747,
+   "fair_value": 11.060853010906333
   },
   {
    "week": 6,
-   "p10": 9.253214569740214,
-   "p25": 10.11681105193154,
-   "p50": 11.27615562359555,
-   "p75": 12.50669350730443,
-   "p90": 13.68538854174171,
-   "fair_value": 11.274313142238336
+   "p10": 9.137866840638415,
+   "p25": 9.98497423401622,
+   "p50": 11.12145871225105,
+   "p75": 12.326912173310806,
+   "p90": 13.480863423201994,
+   "fair_value": 11.073090526519042
   },
   {
    "week": 7,
-   "p10": 9.100707322016863,
-   "p25": 10.067270074461497,
-   "p50": 11.266467600879214,
-   "p75": 12.623192448047785,
-   "p90": 13.917794079271893,
-   "fair_value": 11.286786826045963
+   "p10": 8.982272765008009,
+   "p25": 9.929817482112364,
+   "p50": 11.104612461518794,
+   "p75": 12.432763728286254,
+   "p90": 13.699242622964896,
+   "fair_value": 11.085341581484297
   },
   {
    "week": 8,
-   "p10": 8.93062081709343,
-   "p25": 10.017980766328197,
-   "p50": 11.243025209304045,
-   "p75": 12.64989033334076,
-   "p90": 14.075962072232938,
-   "fair_value": 11.2992743104981
+   "p10": 8.810894407445584,
+   "p25": 9.876386136518507,
+   "p50": 11.075905973310727,
+   "p75": 12.452426178043641,
+   "p90": 13.846734019749546,
+   "fair_value": 11.097606190781777
   },
   {
    "week": 9,
-   "p10": 8.768725396434242,
-   "p25": 9.879037060696184,
-   "p50": 11.229792066375165,
-   "p75": 12.704562739596444,
-   "p90": 14.312706784068169,
-   "fair_value": 11.31177561086351
+   "p10": 8.64847134558547,
+   "p25": 9.736098186068372,
+   "p50": 11.058203591659439,
+   "p75": 12.500529638458705,
+   "p90": 14.072071034967692,
+   "fair_value": 11.109884369407736
   },
   {
    "week": 10,
-   "p10": 8.729898917455145,
-   "p25": 9.881128651939868,
-   "p50": 11.258689741570318,
-   "p75": 12.82832187535828,
-   "p90": 14.535801767425474,
-   "fair_value": 11.324290742427857
+   "p10": 8.606875545005636,
+   "p25": 9.73413450183671,
+   "p50": 11.081909484974945,
+   "p75": 12.616315742118834,
+   "p90": 14.284108593298598,
+   "fair_value": 11.122176132375017
   },
   {
    "week": 11,
-   "p10": 8.624312940766883,
-   "p25": 9.831521360998844,
-   "p50": 11.299969166943415,
-   "p75": 12.925749778191527,
-   "p90": 14.698523378694569,
-   "fair_value": 11.336819720493713
+   "p10": 8.500530205676952,
+   "p25": 9.68226161432415,
+   "p50": 11.11847069741195,
+   "p75": 12.70716296617957,
+   "p90": 14.438034188705785,
+   "fair_value": 11.134481494713077
   },
   {
    "week": 12,
-   "p10": 8.552976088326133,
-   "p25": 9.76057008124348,
-   "p50": 11.310748768126034,
-   "p75": 13.06508430956669,
-   "p90": 14.863448443810231,
-   "fair_value": 11.349362560380582
+   "p10": 8.428265942594482,
+   "p25": 9.610096960219552,
+   "p50": 11.125839503406278,
+   "p75": 12.839599052268628,
+   "p90": 14.594832432285173,
+   "fair_value": 11.146800471467998
   },
   {
    "week": 13,
-   "p10": 8.451211867973841,
-   "p25": 9.714226853217053,
-   "p50": 11.373271142991213,
-   "p75": 13.215454050780238,
-   "p90": 14.956976270006844,
-   "fair_value": 11.361919277424919
+   "p10": 8.326652550859075,
+   "p25": 9.56249445169509,
+   "p50": 11.184293261566854,
+   "p75": 12.9833423630736,
+   "p90": 14.682598886634581,
+   "fair_value": 11.159133077702512
   },
   {
    "week": 14,
-   "p10": 8.433526763423458,
-   "p25": 9.686312130194239,
-   "p50": 11.383578550253752,
-   "p75": 13.29604028414746,
-   "p90": 15.205902096348101,
-   "fair_value": 11.374489886980141
+   "p10": 8.307702292740341,
+   "p25": 9.533312785585416,
+   "p50": 11.192158089561822,
+   "p75": 13.059428931384925,
+   "p90": 14.922434491374732,
+   "fair_value": 11.17147932849601
   },
   {
    "week": 15,
-   "p10": 8.352619546883519,
-   "p25": 9.637943638595756,
-   "p50": 11.39660796501686,
-   "p75": 13.384534021363322,
-   "p90": 15.428246735921881,
-   "fair_value": 11.38707440441666
+   "p10": 8.227163183776355,
+   "p25": 9.484458782431581,
+   "p50": 11.203049912546078,
+   "p75": 13.143633545340869,
+   "p90": 15.136741750254032,
+   "fair_value": 11.183839238944573
   },
   {
    "week": 16,
-   "p10": 8.328845548524669,
-   "p25": 9.60895987132755,
-   "p50": 11.407565328403567,
-   "p75": 13.459793761752474,
-   "p90": 15.521276806926592,
-   "fair_value": 11.399672845121884
+   "p10": 8.20277943381455,
+   "p25": 9.454831974824843,
+   "p50": 11.212225128750458,
+   "p75": 13.215263138148167,
+   "p90": 15.225352800615,
+   "fair_value": 11.196212824160979
   },
   {
    "week": 17,
-   "p10": 8.192432876062057,
-   "p25": 9.605781710856604,
-   "p50": 11.420652340972774,
-   "p75": 13.508218743793549,
-   "p90": 15.699606648718134,
-   "fair_value": 11.412285224500254
+   "p10": 8.068375493129587,
+   "p25": 9.450656832159815,
+   "p50": 11.223736961019888,
+   "p75": 13.261003794277872,
+   "p90": 15.397412666958095,
+   "fair_value": 11.208600099274731
   },
   {
    "week": 18,
-   "p10": 8.139795398152721,
-   "p25": 9.583858391730395,
-   "p50": 11.421531190221003,
-   "p75": 13.563300357141076,
-   "p90": 15.798205048504592,
-   "fair_value": 11.424911557973251
+   "p10": 8.016116357419278,
+   "p25": 9.428343064775943,
+   "p50": 11.223544143814117,
+   "p75": 13.313482692631215,
+   "p90": 15.492039527297816,
+   "fair_value": 11.22100107943207
   },
   {
    "week": 19,
-   "p10": 8.11076165609301,
-   "p25": 9.584875779560601,
-   "p50": 11.462331751639752,
-   "p75": 13.628067417033463,
-   "p90": 15.933545079488718,
-   "fair_value": 11.437551860979417
+   "p10": 7.987088696498806,
+   "p25": 9.42860752125412,
+   "p50": 11.26250750727657,
+   "p75": 13.375611969904364,
+   "p90": 15.622691134570983,
+   "fair_value": 11.233415779795989
   },
   {
    "week": 20,
-   "p10": 8.06155161915175,
-   "p25": 9.55257178029224,
-   "p50": 11.440024989500749,
-   "p75": 13.72045079065861,
-   "p90": 16.139070433000438,
-   "fair_value": 11.450206148974374
+   "p10": 7.9384325199394,
+   "p25": 9.396434081114823,
+   "p50": 11.240012697272569,
+   "p75": 13.464840074297134,
+   "p90": 15.821894233468075,
+   "fair_value": 11.245844215546265
   },
   {
    "week": 21,
-   "p10": 8.021651212556344,
-   "p25": 9.543088295459155,
-   "p50": 11.46846114515522,
-   "p75": 13.800581027969324,
-   "p90": 16.16307654972982,
-   "fair_value": 11.462874437430846
+   "p10": 7.898978885586247,
+   "p25": 9.386673115986316,
+   "p50": 11.267181010868192,
+   "p75": 13.542260620516863,
+   "p90": 15.844446188017324,
+   "fair_value": 11.258286401879465
   },
   {
    "week": 22,
-   "p10": 7.939929029965598,
-   "p25": 9.517813323170593,
-   "p50": 11.486665856880215,
-   "p75": 13.78417340029767,
-   "p90": 16.39272625109639,
-   "fair_value": 11.475556741838677
+   "p10": 7.818685192306378,
+   "p25": 9.361570191864384,
+   "p50": 11.28446707134946,
+   "p75": 13.52568310841279,
+   "p90": 16.06742325822448,
+   "fair_value": 11.27074235400897
   },
   {
    "week": 23,
-   "p10": 7.841597582783387,
-   "p25": 9.459797286477771,
-   "p50": 11.460833068783273,
-   "p75": 13.884537362380488,
-   "p90": 16.506741584865125,
-   "fair_value": 11.488253077704844
+   "p10": 7.722485815388246,
+   "p25": 9.304886958220596,
+   "p50": 11.259270014248763,
+   "p75": 13.62355219523049,
+   "p90": 16.178481950545613,
+   "fair_value": 11.283212087164994
   },
   {
    "week": 24,
-   "p10": 7.826613326110702,
-   "p25": 9.414293562294139,
-   "p50": 11.4356596960256,
-   "p75": 13.929276180770781,
-   "p90": 16.62810428913201,
-   "fair_value": 11.500963460553484
+   "p10": 7.707888116376418,
+   "p25": 9.260492374986892,
+   "p50": 11.23479170205786,
+   "p75": 13.667281628209683,
+   "p90": 16.29680031464197,
+   "fair_value": 11.2956956165946
   },
   {
    "week": 25,
-   "p10": 7.773678376542803,
-   "p25": 9.386545062593136,
-   "p50": 11.50037854566165,
-   "p75": 14.051730871827555,
-   "p90": 16.769962934248113,
-   "fair_value": 11.51368790592591
+   "p10": 7.655753603879085,
+   "p25": 9.232966727255274,
+   "p50": 11.297468054941332,
+   "p75": 13.786052530343504,
+   "p90": 16.43421398625857,
+   "fair_value": 11.308192957561717
   },
   {
    "week": 26,
-   "p10": 7.749303283636687,
-   "p25": 9.35578802494683,
-   "p50": 11.51868157213486,
-   "p75": 14.20824195310157,
-   "p90": 17.100725434947517,
-   "fair_value": 11.526426429380628
+   "p10": 7.631650994814233,
+   "p25": 9.202603984838591,
+   "p50": 11.314960113262684,
+   "p75": 13.9381539797986,
+   "p90": 16.75570068892341,
+   "fair_value": 11.32070412534717
   }
  ],
  "data_status": {

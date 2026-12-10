@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 13:05 (Colombo)",
+ "generated": "2026-12-10 13:51 (Colombo)",
  "symbol": "CHL.N0000",
  "name": "Ceylon Hospitals PLC (Durdans)",
  "sector": "Private hospitals",
@@ -4181,7 +4181,7 @@
   "roe": 0.092,
   "payout_cash": 0.14,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.1413,
+  "cost_of_equity": 0.1417,
   "coe_fallback": 0.14,
   "coe_premium": 0.01,
   "dps_annual": 1.1,
@@ -4197,8 +4197,21 @@
   "mode": "neutral",
   "pb_override": 0.8699,
   "neutral_reason": "ROE 9.2% is only just above long-run growth (6%), so an earnings-based fair value would treat a weak year as permanent; anchored to today's P/B until earnings recover.",
-  "reference_fair_value": 41.63,
-  "coe_basis": "sector-relative: Healthcare median implied 13.1% + premium +1.0%",
+  "reference_fair_value": 41.42,
+  "coe_basis": "sector-relative: Healthcare median implied 13.2% + premium +1.0%",
+  "earnings_check": {
+   "ttm": 1074,
+   "fy": [
+    951.15,
+    652.6,
+    417.19
+   ],
+   "latest_fy": "2026",
+   "avg3": 673.65,
+   "ratio": 1.59,
+   "flag": null,
+   "text": null
+  },
   "dividend_yield": 0.0172
  },
  "model": {
@@ -4618,7 +4631,7 @@
     "used": true
    },
    "LHCL.N0000": {
-    "implied": 0.1313,
+    "implied": 0.1299,
     "used": true
    },
    "SINH.N0000": {
@@ -4626,7 +4639,7 @@
     "used": false
    },
    "ASIR.N0000": {
-    "implied": 0.131,
+    "implied": 0.1317,
     "used": true
    },
    "CHL.N0000": {
@@ -4634,7 +4647,7 @@
     "used": false
    }
   },
-  "median": 0.1313,
+  "median": 0.1317,
   "n": 3
  },
  "sector_pb_fit": null,
@@ -4662,7 +4675,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-07-25",
@@ -4674,7 +4688,8 @@
     "csr"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-06-27",
@@ -4685,7 +4700,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-04-11",
@@ -4697,7 +4713,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-03-03",
@@ -4708,7 +4725,10 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2025-01-03",
@@ -4732,13 +4752,28 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2024-10-09",
    "title": "Standard Chartered Priority and Durdans Hospital partner to deliver an exclusive healthcare experience",
    "source": "Island.lk",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYWNnSWVRUUJVM1NRWkIyOTcwLTI4cG1iLS01bGtlMkRCMkpQTGFQWFNVSW1ieGFRSkhRNkNYellRa3hIZkNHc1FFWnRJOUU5dWNyLTFlaU54X2lBZzAtV1FaN0x1R1BEZGktOGtGaWhZWUtpd2lMbTlFd3BYQzhNZTdoZG9odkVMRWJVeFlzTlVVTXJtQXJTME5TZU5lSHVMTVZJWDV1MU5KZEo4TlA3WVZLMkUweHA1bkQyNkNn?oc=5",
+   "tags": [
+    "csr"
+   ],
+   "weight": 0.2,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2024-09-02",
+   "title": "Durdans Hospital introduces special offer for government employees",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbVlfeThNUU9zanp4SE5pSV9YRF9GLUh4cC1SZ3llWEpoUUhOeDVaUVVtNXI4aFhuR1pfdnRCcllzU21sZURsV052UXRsSVJvSTBWRFBLYjFwSkFoZkZ0cEVUVXZzNDZkRmIwT09jV1llUU5pUWplZWZBNlVrazlhdnV2Zkpzb2J4aXp0dTdlT0VsZXY4eU1XeGUtbDNiMHF4eWVqV3B2V180dmRsSmFLRmg5VzNhalR0Qnc?oc=5",
    "tags": [
     "csr"
    ],
@@ -4765,7 +4800,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-08-05",
@@ -4787,7 +4823,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-08-03",
@@ -4798,7 +4835,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-06-12",
@@ -4809,7 +4847,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-06-05",
@@ -4820,7 +4859,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-05-31",
@@ -4831,7 +4871,10 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "The Sunday Times, Sri Lanka"
+   ]
   },
   {
    "date": "2023-10-26",
@@ -4842,7 +4885,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-08-13",
@@ -4853,7 +4897,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2023-06-15",
@@ -4864,7 +4909,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2022-10-28",
@@ -4887,7 +4933,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2022-02-18",
@@ -4898,7 +4945,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2021-05-02",
@@ -4920,7 +4968,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2020-06-18",
@@ -4931,7 +4980,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2019-11-22",
@@ -4942,7 +4992,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2019-09-25",
@@ -4953,7 +5004,10 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "PressReader"
+   ]
   },
   {
    "date": "2019-08-03",
@@ -4964,7 +5018,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2019-07-09",
@@ -4975,7 +5030,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2019-06-03",
@@ -4986,7 +5044,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily FT"
+   ]
   },
   {
    "date": "2019-01-14",
@@ -4997,7 +5058,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2018-09-28",
@@ -5008,7 +5070,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2018-09-25",
@@ -5019,7 +5082,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2018-08-11",
@@ -5030,7 +5094,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2018-06-13",
@@ -5041,7 +5106,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2018-04-26",
@@ -5066,7 +5132,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2017-10-29",
@@ -5077,7 +5144,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2017-09-13",
@@ -5089,18 +5157,8 @@
     "csr"
    ],
    "weight": 1.0,
-   "tone": 0.0
-  },
-  {
-   "date": "2017-08-10",
-   "title": "Durdans set to transform landscape of healthcare in SL",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVN1VGZjWFJzZklTdGlyeHk0aVMyUmZCV3cwZXFMckRpQnVad0hicTVZTmptb2ZwQVljREtvQTZZcDYwaTIxcWtrZHhCa2o4d29Pd3VaQloxZC1FLXhIT1E5RVVDeFdWamNGTlFPa1ZMbHE0b2RiU2VackluRURESmpPeEtkNktiLWt2M1hLLW53U2lOZWdCUw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5109,7 +5167,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 7722,
+  "events": 7835,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5125,25 +5183,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 49,
-    "excess_move": -0.18,
-    "se": 0.141,
-    "n_toned": 23,
-    "hit_rate": 0.348,
+    "n": 50,
+    "excess_move": -0.171,
+    "se": 0.139,
+    "n_toned": 24,
+    "hit_rate": 0.292,
     "prior": 1.5,
-    "t": -1.28,
+    "t": -1.23,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 254,
-    "excess_move": 0.057,
-    "se": 0.088,
-    "n_toned": 141,
-    "hit_rate": 0.596,
+    "n": 259,
+    "excess_move": 0.044,
+    "se": 0.087,
+    "n_toned": 145,
+    "hit_rate": 0.593,
     "prior": 1.5,
-    "t": 0.65,
+    "t": 0.51,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5161,25 +5219,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 54,
-    "excess_move": -0.001,
-    "se": 0.168,
+    "n": 57,
+    "excess_move": 0.032,
+    "se": 0.171,
     "n_toned": 14,
     "hit_rate": 0.429,
     "prior": 1.0,
-    "t": -0.01,
+    "t": 0.19,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 294,
-    "excess_move": 0.035,
-    "se": 0.082,
+    "n": 299,
+    "excess_move": 0.024,
+    "se": 0.081,
     "n_toned": 4,
     "hit_rate": 0.25,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5209,61 +5267,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 248,
-    "excess_move": -0.095,
-    "se": 0.074,
+    "n": 251,
+    "excess_move": -0.108,
+    "se": 0.073,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.28,
+    "t": -1.48,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5520,
-    "excess_move": 0.006,
+    "n": 5586,
+    "excess_move": 0.002,
     "se": 0.02,
-    "n_toned": 273,
-    "hit_rate": 0.495,
+    "n_toned": 279,
+    "hit_rate": 0.491,
     "prior": 0.5,
-    "t": 0.3,
+    "t": 0.1,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 158,
-    "excess_move": -0.095,
-    "se": 0.107,
+    "n": 162,
+    "excess_move": -0.084,
+    "se": 0.106,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.89,
+    "t": -0.79,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 388,
-    "excess_move": -0.147,
-    "se": 0.061,
+    "n": 396,
+    "excess_move": -0.142,
+    "se": 0.06,
     "n_toned": 12,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 610,
-    "excess_move": -0.128,
-    "se": 0.047,
+    "n": 628,
+    "excess_move": -0.127,
+    "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.72,
+    "t": -2.76,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5282,7 +5340,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.98,
+  "usd_lkr": 332.96,
   "usd_lkr_date": "2026-12-10",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,

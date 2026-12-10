@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 13:05 (Colombo)",
+ "generated": "2026-12-10 13:51 (Colombo)",
  "symbol": "LGIL.N0000",
  "name": "LOLC General Insurance PLC",
  "sector": "Insurance",
@@ -1221,7 +1221,7 @@
   "roe": -0.0099,
   "payout_cash": 0.3,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.1469,
+  "cost_of_equity": 0.1508,
   "coe_fallback": 0.14,
   "coe_premium": 0.01,
   "dps_annual": 0.0,
@@ -1238,7 +1238,20 @@
   "pb_override": 1.1246,
   "neutral_reason": "ROE -1.0% is at or below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B",
   "reference_fair_value": null,
-  "coe_basis": "sector-relative: Insurance median implied 13.7% + premium +1.0%",
+  "coe_basis": "sector-relative: Insurance median implied 14.1% + premium +1.0%",
+  "earnings_check": {
+   "ttm": -70.7,
+   "fy": [
+    -86.07,
+    350.29,
+    717.2
+   ],
+   "latest_fy": "2025",
+   "avg3": 327.14,
+   "ratio": null,
+   "flag": null,
+   "text": null
+  },
   "dividend_yield": 0.0
  },
  "model": {
@@ -1387,7 +1400,7 @@
     "used": true
    },
    "PINS.N0000": {
-    "implied": 0.109,
+    "implied": 0.1103,
     "used": false
    },
    "UAL.N0000": {
@@ -1395,15 +1408,15 @@
     "used": true
    },
    "AAIC.N0000": {
-    "implied": 0.2011,
+    "implied": 0.2013,
     "used": true
    },
    "HASU.N0000": {
-    "implied": 0.1324,
+    "implied": 0.1402,
     "used": true
    }
   },
-  "median": 0.13695,
+  "median": 0.14084999999999998,
   "n": 4
  },
  "sector_pb_fit": null,
@@ -1704,7 +1717,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 7722,
+  "events": 7835,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -1720,25 +1733,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 49,
-    "excess_move": -0.18,
-    "se": 0.141,
-    "n_toned": 23,
-    "hit_rate": 0.348,
+    "n": 50,
+    "excess_move": -0.171,
+    "se": 0.139,
+    "n_toned": 24,
+    "hit_rate": 0.292,
     "prior": 1.5,
-    "t": -1.28,
+    "t": -1.23,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 254,
-    "excess_move": 0.057,
-    "se": 0.088,
-    "n_toned": 141,
-    "hit_rate": 0.596,
+    "n": 259,
+    "excess_move": 0.044,
+    "se": 0.087,
+    "n_toned": 145,
+    "hit_rate": 0.593,
     "prior": 1.5,
-    "t": 0.65,
+    "t": 0.51,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -1756,25 +1769,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 54,
-    "excess_move": -0.001,
-    "se": 0.168,
+    "n": 57,
+    "excess_move": 0.032,
+    "se": 0.171,
     "n_toned": 14,
     "hit_rate": 0.429,
     "prior": 1.0,
-    "t": -0.01,
+    "t": 0.19,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 294,
-    "excess_move": 0.035,
-    "se": 0.082,
+    "n": 299,
+    "excess_move": 0.024,
+    "se": 0.081,
     "n_toned": 4,
     "hit_rate": 0.25,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -1804,61 +1817,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 248,
-    "excess_move": -0.095,
-    "se": 0.074,
+    "n": 251,
+    "excess_move": -0.108,
+    "se": 0.073,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.28,
+    "t": -1.48,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5520,
-    "excess_move": 0.006,
+    "n": 5586,
+    "excess_move": 0.002,
     "se": 0.02,
-    "n_toned": 273,
-    "hit_rate": 0.495,
+    "n_toned": 279,
+    "hit_rate": 0.491,
     "prior": 0.5,
-    "t": 0.3,
+    "t": 0.1,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 158,
-    "excess_move": -0.095,
-    "se": 0.107,
+    "n": 162,
+    "excess_move": -0.084,
+    "se": 0.106,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.89,
+    "t": -0.79,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 388,
-    "excess_move": -0.147,
-    "se": 0.061,
+    "n": 396,
+    "excess_move": -0.142,
+    "se": 0.06,
     "n_toned": 12,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 610,
-    "excess_move": -0.128,
-    "se": 0.047,
+    "n": 628,
+    "excess_move": -0.127,
+    "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.72,
+    "t": -2.76,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -1877,7 +1890,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.98,
+  "usd_lkr": 332.96,
   "usd_lkr_date": "2026-12-10",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,

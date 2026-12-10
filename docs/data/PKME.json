@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10 13:05 (Colombo)",
+ "generated": "2026-12-10 13:51 (Colombo)",
  "symbol": "PKME.N0000",
  "name": "Digital Mobility Solutions Lanka PLC (PickMe)",
  "sector": "Ride-hailing & delivery app",
  "sector_group": "Telecom, energy & motors",
  "as_of": "2026-12-10",
  "price": {
-  "last": 186.0,
+  "last": 185.5,
   "date": "2026-12-10"
  },
  "history": [
@@ -984,7 +984,7 @@
   },
   {
    "date": "2026-12-10",
-   "close": 186.0
+   "close": 185.5
   }
  ],
  "history_weekly": [
@@ -1198,7 +1198,7 @@
   },
   {
    "date": "2026-12-11",
-   "close": 186.0
+   "close": 185.5
   }
  ],
  "regimes": [
@@ -1208,8 +1208,8 @@
    "to": "2026-12-10",
    "days": 244,
    "start": 148.25,
-   "end": 186.0,
-   "ann_return": 0.2556,
+   "end": 185.5,
+   "ann_return": 0.2522,
    "ann_vol": 0.2462,
    "max_drawdown": -0.2356
   }
@@ -1221,28 +1221,41 @@
   "roe": 0.7062,
   "payout_cash": 0.46,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1209,
+  "cost_of_equity": 0.1143,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "dps_annual": 5.35,
   "roe_incremental": 0.3
  },
  "valuation": {
-  "pe": 23.25,
+  "pe": 23.19,
   "pe_basis": "reported TTM EPS",
-  "pb": 13.94,
-  "fair_pb": 13.943,
-  "fair_value": 186.0,
-  "implied_coe": 0.0922,
+  "pb": 13.91,
+  "fair_pb": 13.905,
+  "fair_value": 185.5,
+  "implied_coe": 0.0923,
   "mode": "neutral",
-  "pb_override": 13.943,
+  "pb_override": 13.9055,
   "neutral_reason": "Recently listed growth company at 14x book; an ROE-based fair value says little about a platform still scaling.",
-  "reference_fair_value": 110.73,
-  "coe_basis": "sector-relative: Telecom, energy & motors median implied 12.1% + premium +0.0%",
+  "reference_fair_value": 122.09,
+  "coe_basis": "sector-relative: Telecom, energy & motors median implied 11.4% + premium +0.0%",
+  "earnings_check": {
+   "ttm": 2668,
+   "fy": [
+    2204,
+    1170,
+    679.46
+   ],
+   "latest_fy": "2026",
+   "avg3": 1351.15,
+   "ratio": 1.97,
+   "flag": null,
+   "text": null
+  },
   "dividend_yield": 0.0288
  },
  "model": {
-  "sigma": 0.2213,
+  "sigma": 0.2211,
   "vol_method": "50% EWMA + 50% last 243 days",
   "half_life_months": 24,
   "runup_share": 1.5,
@@ -1253,13 +1266,13 @@
     {
      "xd": "2026-07-01",
      "yield": 0.015,
-     "runup": 0.0717,
+     "runup": 0.072,
      "xd_return": -0.0158
     },
     {
      "xd": "2026-11-05",
      "yield": 0.017,
-     "runup": 0.0226,
+     "runup": 0.0229,
      "xd_return": 0.0232
     }
    ],
@@ -1425,19 +1438,19 @@
  "sector_coe": {
   "members": {
    "DIAL.N0000": {
-    "implied": 0.1209,
+    "implied": 0.1212,
     "used": true
    },
    "SLTL.N0000": {
-    "implied": 0.1071,
+    "implied": 0.1074,
     "used": true
    },
    "UML.N0000": {
     "implied": 0.1736,
-    "used": true
+    "used": false
    },
    "LIOC.N0000": {
-    "implied": 0.1202,
+    "implied": 0.1201,
     "used": false
    },
    "ASHO.N0000": {
@@ -1445,16 +1458,16 @@
     "used": false
    },
    "SMOT.N0000": {
-    "implied": 0.3305,
+    "implied": 0.3256,
     "used": false
    },
    "PKME.N0000": {
-    "implied": 0.0922,
+    "implied": 0.0923,
     "used": false
    }
   },
-  "median": 0.1209,
-  "n": 3
+  "median": 0.1143,
+  "n": 2
  },
  "sector_pb_fit": null,
  "peer_metrics": {
@@ -1481,6 +1494,18 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-11-11",
+   "title": "PickMe introduces chauffeur-driven premium mobility",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbDI2Mm13VWpOaVdzQ1dXT3ZpWjVQMlJWY011SHBWQnIxZEc1aGpWSVJHeWxONmRqdXNDNENkR3F5X3FTS0hzT3BzdlZja01aRmg4ZENzdzJSYzJ2VUVObGE1cHEzOGMwSTVkQXozLUZZcjZzUEhHa3RyalRJSU1BT1AtMTE1MWtRV2xTVDNn?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
    "tone": 0.0
   },
   {
@@ -1492,7 +1517,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-31",
@@ -1503,7 +1529,20 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-10-29",
+   "title": "PickMe records Rs. 2.9 Bn revenue in 2Q FY 26/27",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0VvOFRsWFRVVUdkd1hUeGhSZ2c0S3dqaFV5bDYwcXRFSmlEdUR0NEtLcDZnU0VaVXpmTVVpVy16YlM2TTZaRmlGSjByNDJVVXJLX1htMjNpcHRFVEZRVG5NZDV2ZjRvWUdUUXhZQ3p2VHVvLVRjMmJXMHU3RVVwSjc0dkxQZ29GZGk5VExxNXNWdUlkY0pDNF9Lczh2UQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-28",
@@ -1514,7 +1553,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-28",
@@ -1525,7 +1565,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-10-16",
@@ -1547,13 +1588,28 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-25",
    "title": "PickMe connects Book Fair visits with QR tickets, rides and easier pickups",
    "source": "Ceylon Daily News",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2ZfQXlwLVM5Q29nN1BjTVlhZnFWSUZnaUtPbjBMMnpQb1Z1SG1mOG9MQU5mbHVnNEJHS3B0eDRpbGgwM1p0ZGtrQ1NkUjZQVXdtVGZLT055ZnNIQjM1QjVTcTJoSVpaNllGeTJPcDBMMlFwbjl3Tkd3X2lDZkxMYTdPenBuRnFfNWh4QUJWeGJIZTczR2U0QmdENXJJeGtjZ21kZVdiWHhFSm55LXFj?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": [
+    "Daily FT"
+   ]
+  },
+  {
+   "date": "2026-09-24",
+   "title": "PickMe connects Book Fair visits at Gate 3",
+   "source": "Hiru News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSGJBN3NaME4zOGtsaGRrTUwzYWhsYlNONkNTUXY3N29IS3JaR2FrTUx5RFFJSGZZOXRwSlFJSTdnR0QyZEtYeGIxVmhwWGdkX3VEUlF6MjIyNnc1RDRfSy1tbEM4eHNoN0RtOGczWDhCcFpLZGRJMUowN3M1RTJMZFRlRl9qWnJiMGFRMVVyaw?oc=5",
    "tags": [
     "general"
    ],
@@ -1569,7 +1625,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-15",
@@ -1580,7 +1637,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-21",
@@ -1591,6 +1649,18 @@
     "product"
    ],
    "weight": 0.01,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-08-11",
+   "title": "Travelling to Sri Lanka? Indian tourists can get 20% off PickMe rides with UPI: Here's how it works",
+   "source": "Business Today",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONXBjS3dObm84QW9PTVk5Q3RZNGZmVGhvZ1BXOS1aREphTjZvMGZvUGdFWjJiTGhhYlR3VlNsYllvWGtKYjVmREg4VHpQQUc5NGw3b1FjT2Y0cC0yUVlQRFR3OVlOSElLZHd5OXlTRkZfYzRDcDdnV3NXQzF4dkt2NTRsaGZHeDk0empLX2cyMS1USHhsam5qMzZVSmpONlZ4aVVya3JDSWZ3R05PWGxJRTg3UEVCRXZ3V0xNNzVtVXVXbTFFeDZ3czB6ZDdFYUFwbUVadll3dXpDREHSAeABQVVfeXFMUGl5ZHZralFJekxQT3EtcEpDVllYTUQtakJXbU5nTllxR0FEUzR5VDduaFg5YjVqT0tpMkFyTGE1eXBIc25GbHZpY0FCeE5tVG1ONzZ4MHNtRk42RGlyUFZ5azZpTFVKa3MzVUQ5ZGJfbkZ2a1dtb2duT1lvWlBsSEFLNk1SbFl0Qk5xTVRaRm9MUUtvd3N5TjQ0MzFCV1FTWXFsWXVFLXpoTlF1UEdEZ2h3SjZSYVhtcnRSeWQ0ZnBTM0gzSE1mUkVpVEtId1Jibm9oMC15MzlWdTFheEF5Tms?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
    "tone": 0.0
   },
   {
@@ -1602,7 +1672,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Moneycontrol.com"
+   ]
   },
   {
    "date": "2026-08-11",
@@ -1613,18 +1686,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-08-10",
-   "title": "PickMe launches Colombo Connect first city-wide destination, unveils Explore Platform",
-   "source": "dailynews.lk",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORFVYRjJTT1lKZk1jc0VXX0w4VXNSbExaR1BXeU9LZ1VLdzZ2aXZsSkJMRkdKSTlEQ29zV3FYX2NESGpVSmtJdUpMMnoyUVFzeEZpQmdXdFppMW5Pb19MeXNSVXltRUhzOHA0RjlyWlU5NVE4OG5NX2JLVkdpa1hhWVNGTkZoUUlOLXRUMV8yVHBqTFNQRFFOeGxSR3VuS0o2cVZiRVZFb1VFVGdoa3ZDMG1yUWVhTFdZNmVXcUZBYjhVaElHdXZ1enZPaG8wdHc?oc=5",
-   "tags": [
-    "product"
-   ],
-   "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-09",
@@ -1635,7 +1698,22 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-08-07",
+   "title": "PickMe launches Colombo Connect first city-wide destination, unveils Explore Platform",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORFVYRjJTT1lKZk1jc0VXX0w4VXNSbExaR1BXeU9LZ1VLdzZ2aXZsSkJMRkdKSTlEQ29zV3FYX2NESGpVSmtJdUpMMnoyUVFzeEZpQmdXdFppMW5Pb19MeXNSVXltRUhzOHA0RjlyWlU5NVE4OG5NX2JLVkdpa1hhWVNGTkZoUUlOLXRUMV8yVHBqTFNQRFFOeGxSR3VuS0o2cVZiRVZFb1VFVGdoa3ZDMG1yUWVhTFdZNmVXcUZBYjhVaElHdXZ1enZPaG8wdHc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": [
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-08-07",
@@ -1646,7 +1724,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-07",
@@ -1657,7 +1736,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2026-07-30",
@@ -1668,7 +1750,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-30",
@@ -1679,7 +1762,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-30",
@@ -1701,7 +1785,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2026-07-29",
@@ -1712,7 +1799,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "The Morning"
+   ]
   },
   {
    "date": "2026-05-31",
@@ -1734,7 +1824,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-28",
@@ -1745,7 +1836,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-27",
@@ -1756,7 +1848,11 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka",
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-05-27",
@@ -1767,7 +1863,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-05-26",
@@ -1789,6 +1886,18 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-03-26",
+   "title": "Sri Lanka\u2019s PickMe Faces Backlash as Drivers Storm Headquarters",
+   "source": "Sri Lanka Guardian",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWI2WXZwRWdITGcyZmZ1aThXd0ZYOUVlWjA0c0lmODhFT1V1b21pRGk1aG1Obm9TUHUtSHR6TUdZcDUyaWRERXVlc1RNQUtjOG44UmFVd0pXdGp4MDFpX1djdzF4SEI4cGdUeW1UTGlEMjh1cmhQZmhfQ0kxZlVJeUxKWUJBZzh3OEVxVUhvYw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
    "tone": 0.0
   },
   {
@@ -1800,7 +1909,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Island.lk"
+   ]
   },
   {
    "date": "2026-03-23",
@@ -1811,7 +1923,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-03-23",
@@ -1822,7 +1935,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-01-29",
@@ -1833,7 +1947,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-01-23",
@@ -1844,7 +1959,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Island.lk"
+   ]
   },
   {
    "date": "2026-01-23",
@@ -1855,62 +1973,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-12-30",
-   "title": "PickMe calls for urgent Police action to protect independent drivers and public safety in Tourist Zones",
-   "source": "Ceylon Daily News",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMEk0WHNKMnZzSG14Y2dYZWVOUk1CZ1ZOU0xLd3k5cEdfMmNrSGJJSndhQ3g3UTZQNmVaejkzLWVHTWZxeVAzYzhyeEp0VXgtcHRrd2JQcjZHRUR2d0gzb3hENElaVzBxN0VOVVFZaU9oSGJIRjJiWW93ZkthNkt4UnJLTTJYZDJJbFlNdmc4UHRkV0gwT1hfVTd4emFSNlB1QmZNNlRCeXRUSEt5dzY3RnFkRlZ1YldHN1NOWFZGbEF5LTBfckVCNnoyQjVTSjdaLTl4bm56bUlVYnFGazBUczZ5TQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-12-30",
-   "title": "Gig work: PickMe calls for Police action for worker protection",
-   "source": "The Morning",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92WnZuUmJOR1dDR2pudUxFYmhmNWRLWm1IRnlrU05rQzVjeHRGY0g2T2ZXRU81d3FpemNidDl0WXUtUTVJUEs5SGlEbDFFdl9HTC1rNUhrYXZuRlBEVTJidmg3VEhOZw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-12-29",
-   "title": "Ride-Hailing Drivers Face Harassment, PickMe Appeals to Police",
-   "source": "Colombo Gazette",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTkdWSGptNExnZ3RsbWVsWk92OXlfNV9RYXhtdldoYlZyaFRqWEppVjZkbllOdGNsb29rSm1sdEhlZm5MaGQycE1SOGRSWXR4bS14YnA3eEh1V1Y0NlJRLXBwd0k3NmxEdUVZanhYczVLenJRSUZiRDc1VW1SSElpQzhfV002N2c1ZDJaZS0zVmk3WERJcEw3UVBTOWpGSXlI?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-12-29",
-   "title": "PickMe calls for urgent rule of law",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9selNVRkZycFhRQzR0cUU1VVRQTDU0Y3FNTEdjQy1mdmJDRW5XNzB4bDJIeWhmVS1oZ2J5dnp0cUFqTGRFYmdMNkI0elo4OUhaRk4tSFl3NTc3NlRRcDZBLVBNRC1Ta25iTHBtSEpLLVZKQjNMTzA1YjVEUWhEa2M?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2025-12-29",
-   "title": "No one can declare exclusive zones\" PickMe writes to IGP",
-   "source": "Newswire",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbTI1VUNIeFlyMTJjZFBqUlZwTUJUeUJYUUVEN2hmTGZGWFlSWTlQeWNHeHBvdnZoc1pWWFVBWjE2OFI2V3ljVzRkS1RtNzFpbWl5QVdYM3l2MGN3RHY3bEtTREtmeXdfZ1BKc1d3RkRseTBWU1g0dUtaVE16ZzNBeThnSnphMGl1MFU1aW5qQ3ExTDBNNEE?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -1919,7 +1983,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.369,
-  "events": 7722,
+  "events": 7835,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -1935,25 +1999,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 49,
-    "excess_move": -0.18,
-    "se": 0.141,
-    "n_toned": 23,
-    "hit_rate": 0.348,
+    "n": 50,
+    "excess_move": -0.171,
+    "se": 0.139,
+    "n_toned": 24,
+    "hit_rate": 0.292,
     "prior": 1.5,
-    "t": -1.28,
+    "t": -1.23,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 254,
-    "excess_move": 0.057,
-    "se": 0.088,
-    "n_toned": 141,
-    "hit_rate": 0.596,
+    "n": 259,
+    "excess_move": 0.044,
+    "se": 0.087,
+    "n_toned": 145,
+    "hit_rate": 0.593,
     "prior": 1.5,
-    "t": 0.65,
+    "t": 0.51,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -1971,25 +2035,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 54,
-    "excess_move": -0.001,
-    "se": 0.168,
+    "n": 57,
+    "excess_move": 0.032,
+    "se": 0.171,
     "n_toned": 14,
     "hit_rate": 0.429,
     "prior": 1.0,
-    "t": -0.01,
+    "t": 0.19,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 294,
-    "excess_move": 0.035,
-    "se": 0.082,
+    "n": 299,
+    "excess_move": 0.024,
+    "se": 0.081,
     "n_toned": 4,
     "hit_rate": 0.25,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -2019,61 +2083,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 248,
-    "excess_move": -0.095,
-    "se": 0.074,
+    "n": 251,
+    "excess_move": -0.108,
+    "se": 0.073,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.28,
+    "t": -1.48,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5520,
-    "excess_move": 0.006,
+    "n": 5586,
+    "excess_move": 0.002,
     "se": 0.02,
-    "n_toned": 273,
-    "hit_rate": 0.495,
+    "n_toned": 279,
+    "hit_rate": 0.491,
     "prior": 0.5,
-    "t": 0.3,
+    "t": 0.1,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 158,
-    "excess_move": -0.095,
-    "se": 0.107,
+    "n": 162,
+    "excess_move": -0.084,
+    "se": 0.106,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.89,
+    "t": -0.79,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 388,
-    "excess_move": -0.147,
-    "se": 0.061,
+    "n": 396,
+    "excess_move": -0.142,
+    "se": 0.06,
     "n_toned": 12,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 610,
-    "excess_move": -0.128,
-    "se": 0.047,
+    "n": 628,
+    "excess_move": -0.127,
+    "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.72,
+    "t": -2.76,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -2092,7 +2156,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.98,
+  "usd_lkr": 332.96,
   "usd_lkr_date": "2026-12-10",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
@@ -2101,237 +2165,237 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 181.22838114963642,
-   "p25": 184.5618616337256,
-   "p50": 188.3675603681648,
-   "p75": 192.41124018064147,
-   "p90": 195.90145492053972,
-   "fair_value": 188.54286846242817
+   "p10": 180.74767003839392,
+   "p25": 184.06927632904885,
+   "p50": 187.8613525499096,
+   "p75": 191.89048215224147,
+   "p90": 195.36807659956892,
+   "fair_value": 188.0357783406939
   },
   {
    "week": 2,
-   "p10": 180.40521691236881,
-   "p25": 185.3629089463434,
-   "p50": 191.20338539575653,
-   "p75": 196.70730362249304,
-   "p90": 201.87442399872444,
-   "fair_value": 191.12089179558802
+   "p10": 179.92963629990481,
+   "p25": 184.869729468383,
+   "p50": 190.68932036192442,
+   "p75": 196.1734094246409,
+   "p90": 201.32178773674318,
+   "fair_value": 190.60686802435268
   },
   {
    "week": 3,
-   "p10": 180.94594679140167,
-   "p25": 186.93394194282098,
-   "p50": 193.70769844441355,
-   "p75": 200.62890084305383,
-   "p90": 206.86074762682316,
-   "fair_value": 193.7341654904323
+   "p10": 180.47066600521785,
+   "p25": 186.43744712082,
+   "p50": 193.18699785306956,
+   "p75": 200.08324728069684,
+   "p90": 206.29244223195852,
+   "fair_value": 193.2131132630859
   },
   {
    "week": 4,
-   "p10": 181.7167008422661,
-   "p25": 188.43272440042858,
-   "p50": 196.10067940885588,
-   "p75": 204.20941632314327,
-   "p90": 211.6599317201007,
-   "fair_value": 196.38317153949492
+   "p10": 181.24092221361246,
+   "p25": 187.93319745165738,
+   "p50": 195.57377486717925,
+   "p75": 203.65326683657835,
+   "p90": 211.07665530152815,
+   "fair_value": 195.85499475309808
   },
   {
    "week": 5,
-   "p10": 182.5777615343206,
-   "p25": 189.93584579752047,
-   "p50": 198.88282900903522,
-   "p75": 208.15876080275171,
-   "p90": 216.31202997994086,
-   "fair_value": 199.06839852578977
+   "p10": 182.10118389030794,
+   "p25": 189.43329726841162,
+   "p50": 198.34835648512956,
+   "p75": 207.59080795041197,
+   "p90": 215.71434090155816,
+   "fair_value": 198.5329997633486
   },
   {
    "week": 6,
-   "p10": 183.68925372680576,
-   "p25": 191.62094716626342,
-   "p50": 201.72791910647993,
-   "p75": 211.8737060828405,
-   "p90": 221.11009449068132,
-   "fair_value": 201.79034171292506
+   "p10": 183.21101691034386,
+   "p25": 191.11475845110994,
+   "p50": 201.18568569286117,
+   "p75": 211.29483075164535,
+   "p90": 220.49748047094081,
+   "fair_value": 201.24762222542347
   },
   {
    "week": 7,
-   "p10": 182.9259801493503,
-   "p25": 192.67389683444276,
-   "p50": 204.08232890960014,
-   "p75": 216.258264900439,
-   "p90": 228.16179647567492,
-   "fair_value": 204.54950313644974
+   "p10": 182.45265487052112,
+   "p25": 192.1663318430184,
+   "p50": 203.53412889577882,
+   "p75": 215.66606303201306,
+   "p90": 227.52597987760683,
+   "fair_value": 203.99936282463617
   },
   {
    "week": 8,
-   "p10": 183.83387392876256,
-   "p25": 194.86848034713205,
-   "p50": 206.95780280409815,
-   "p75": 219.63017542985654,
-   "p90": 232.4586719085371,
-   "fair_value": 207.34639169644907
+   "p10": 183.35962794008566,
+   "p25": 194.35552853598955,
+   "p50": 206.40180039877725,
+   "p75": 219.0283637225828,
+   "p90": 231.8098156949602,
+   "fair_value": 206.78872909237413
   },
   {
    "week": 9,
-   "p10": 185.4174401388508,
-   "p25": 196.79354444152858,
-   "p50": 209.85545655061094,
-   "p75": 223.11822365078706,
-   "p90": 237.42513299511415,
-   "fair_value": 210.18152325140613
+   "p10": 184.9399436495051,
+   "p25": 196.27618888703472,
+   "p50": 209.291606516875,
+   "p75": 222.50641484186238,
+   "p90": 236.76079454810613,
+   "fair_value": 209.61623549970795
   },
   {
    "week": 10,
-   "p10": 186.9128224289279,
-   "p25": 199.00663191836531,
-   "p50": 212.71593126574246,
-   "p75": 227.30472502403094,
-   "p90": 241.6829961543472,
-   "fair_value": 213.0554207133469
+   "p10": 186.43240817435756,
+   "p25": 198.48388675610732,
+   "p50": 212.144401848251,
+   "p75": 226.68040840497497,
+   "p90": 241.0058282979922,
+   "fair_value": 212.48240355228037
   },
   {
    "week": 11,
-   "p10": 188.57198871627315,
-   "p25": 201.34197862067487,
-   "p50": 215.82218170091232,
-   "p75": 230.7807262584813,
-   "p90": 246.16208802935736,
-   "fair_value": 215.96861414428622
+   "p10": 188.0881146703399,
+   "p25": 200.81344471807557,
+   "p50": 215.24212626296685,
+   "p75": 230.14652858871028,
+   "p90": 245.4713072301266,
+   "fair_value": 215.387761886493
   },
   {
    "week": 12,
-   "p10": 189.96384575522038,
-   "p25": 203.2717021626229,
-   "p50": 218.37770453485604,
-   "p75": 235.15503825510217,
-   "p90": 250.5065300605326,
-   "fair_value": 218.9216408539924
+   "p10": 189.4774649142893,
+   "p25": 202.73884154596576,
+   "p50": 217.79113506491115,
+   "p75": 234.50771650662202,
+   "p90": 249.80267216052698,
+   "fair_value": 218.3328463670079
   },
   {
    "week": 13,
-   "p10": 191.7676602917469,
-   "p25": 205.7106588307023,
-   "p50": 222.01923839655092,
-   "p75": 239.17175248213147,
-   "p90": 254.82061363951934,
-   "fair_value": 221.9150454990888
+   "p10": 191.27737333879784,
+   "p25": 205.17170960910227,
+   "p50": 221.42229405969687,
+   "p75": 238.51264833080515,
+   "p90": 254.1038297795429,
+   "fair_value": 221.31820018558267
   },
   {
    "week": 14,
-   "p10": 193.82370049922272,
-   "p25": 207.69606386324332,
-   "p50": 224.92183372176302,
-   "p75": 242.87366731654805,
-   "p90": 259.8705358715262,
-   "fair_value": 224.94938018351039
+   "p10": 193.3286648724671,
+   "p25": 207.1526555803307,
+   "p50": 224.3172032978116,
+   "p75": 242.20397016251783,
+   "p90": 259.1381297206092,
+   "fair_value": 224.3443739612568
   },
   {
    "week": 15,
-   "p10": 195.80292570126377,
-   "p25": 209.9724710103858,
-   "p50": 228.1842600897601,
-   "p75": 246.48155233876088,
-   "p90": 264.428784184007,
-   "fair_value": 228.02520456033378
+   "p10": 195.30343727006854,
+   "p25": 209.42361236061163,
+   "p50": 227.57068921313942,
+   "p75": 245.80164603840004,
+   "p90": 263.68262175845496,
+   "fair_value": 227.41192584190784
   },
   {
    "week": 16,
-   "p10": 198.06066002086283,
-   "p25": 212.46692570799772,
-   "p50": 231.28725267741459,
-   "p75": 250.47467308614,
-   "p90": 269.05344085784367,
-   "fair_value": 231.14308593499968
+   "p10": 197.55578836570862,
+   "p25": 211.91188408764455,
+   "p50": 230.6653515798249,
+   "p75": 249.78318786696326,
+   "p90": 268.293315406892,
+   "fair_value": 230.5214216071963
   },
   {
    "week": 17,
-   "p10": 199.132534140802,
-   "p25": 215.4389604868564,
-   "p50": 234.31467742548142,
-   "p75": 254.48759201488403,
-   "p90": 274.09420475624546,
-   "fair_value": 234.30359936994694
+   "p10": 198.6263975966118,
+   "p25": 214.8760927800493,
+   "p50": 233.684755786251,
+   "p75": 253.7844956601727,
+   "p90": 273.31860562356025,
+   "fair_value": 233.6734347729181
   },
   {
    "week": 18,
-   "p10": 200.69656278542965,
-   "p25": 217.7977648916181,
-   "p50": 237.4670842998043,
-   "p75": 258.2842534777905,
-   "p90": 278.5101693352971,
-   "fair_value": 237.50732779067704
+   "p10": 200.1874909249999,
+   "p25": 217.22926108333965,
+   "p50": 236.82873234892645,
+   "p75": 257.5703798392627,
+   "p90": 277.721469333241,
+   "fair_value": 236.86854669678402
   },
   {
    "week": 19,
-   "p10": 203.2229822045439,
-   "p25": 220.86628415788994,
-   "p50": 240.8573819447762,
-   "p75": 262.2206193989822,
-   "p90": 282.63231691419503,
-   "fair_value": 240.75486209326897
+   "p10": 202.70769661983397,
+   "p25": 220.28968745171463,
+   "p50": 240.20978516896048,
+   "p75": 261.49549886837076,
+   "p90": 281.8316582445763,
+   "fair_value": 240.10734668564524
   },
   {
    "week": 20,
-   "p10": 205.06514389130177,
-   "p25": 223.08842273173724,
-   "p50": 243.6745050859119,
-   "p75": 266.3916513495671,
-   "p90": 288.58228197059043,
-   "fair_value": 244.0468012533641
+   "p10": 204.54602813519355,
+   "p25": 222.50674101017424,
+   "p50": 243.01976074848957,
+   "p75": 265.6544661908565,
+   "p90": 287.76287940605056,
+   "fair_value": 243.39043210418524
   },
   {
    "week": 21,
-   "p10": 207.35465642222368,
-   "p25": 226.34299347125867,
-   "p50": 247.21893374259233,
-   "p75": 270.6317995259876,
-   "p90": 293.14452719058926,
-   "fair_value": 247.38375243664143
+   "p10": 206.8302063725941,
+   "p25": 225.7526398512048,
+   "p50": 246.5544720329499,
+   "p75": 269.8823392442865,
+   "p90": 292.3116122297099,
+   "fair_value": 246.7184084850977
   },
   {
    "week": 22,
-   "p10": 209.44920964820676,
-   "p25": 228.92036522178324,
-   "p50": 250.58756436989057,
-   "p75": 274.77100465085266,
-   "p90": 297.9050653819831,
-   "fair_value": 250.76633111080324
+   "p10": 208.92012686260105,
+   "p25": 228.32375339996287,
+   "p50": 249.91405722879628,
+   "p75": 274.00968379466,
+   "p90": 297.0579431488017,
+   "fair_value": 250.0918896407713
   },
   {
    "week": 23,
-   "p10": 211.53974409326736,
-   "p25": 231.30612154422104,
-   "p50": 253.6352496932265,
-   "p75": 278.8358218364849,
-   "p90": 303.0475623642452,
-   "fair_value": 254.1951611590921
+   "p10": 211.00607471559928,
+   "p25": 230.70396006589198,
+   "p50": 252.95389036254142,
+   "p75": 278.0629587172298,
+   "p90": 302.1848494161999,
+   "fair_value": 253.51149777650113
   },
   {
    "week": 24,
-   "p10": 214.19882463766118,
-   "p25": 234.30541827675643,
-   "p50": 257.3221975848621,
-   "p75": 283.32792485424676,
-   "p90": 308.8579707197926,
-   "fair_value": 257.67087499535984
+   "p10": 213.65865559992315,
+   "p25": 233.6955941739528,
+   "p50": 256.6307343740125,
+   "p75": 282.54199546666445,
+   "p90": 307.97720830657806,
+   "fair_value": 256.9778636052483
   },
   {
    "week": 25,
-   "p10": 214.93085021573526,
-   "p25": 236.22267667734675,
-   "p50": 261.1835403590017,
-   "p75": 289.0169757499632,
-   "p90": 315.71986333084885,
-   "fair_value": 261.19411368071025
+   "p10": 214.39080381325857,
+   "p25": 235.6090172413165,
+   "p50": 260.48138990451105,
+   "p75": 288.21362226717696,
+   "p90": 314.81714266149544,
+   "fair_value": 260.49162646396877
   },
   {
    "week": 26,
-   "p10": 217.34755401612696,
-   "p25": 239.1273561072952,
-   "p50": 264.8585994033807,
-   "p75": 293.8247702578855,
-   "p90": 321.9192935777097,
-   "fair_value": 264.7655270417362
+   "p10": 216.8019037559025,
+   "p25": 238.50644209325034,
+   "p50": 264.1464735571195,
+   "p75": 293.0072782278251,
+   "p90": 320.99714337947677,
+   "fair_value": 264.0534344315329
   }
  ],
  "data_status": {
