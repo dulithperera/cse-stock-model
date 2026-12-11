@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-10 14:12 (Colombo)",
+ "generated": "2026-12-11 10:16 (Colombo)",
  "symbol": "JXG.N0000",
  "name": "Janashakthi PLC",
  "sector": "Diversified holding company",
  "sector_group": "Diversified",
  "as_of": "2026-12-10",
  "price": {
-  "last": 9.8,
-  "date": "2026-12-10"
+  "last": 9.9,
+  "date": "2026-12-11"
  },
  "history": [
   {
@@ -629,6 +629,10 @@
   {
    "date": "2026-12-10",
    "close": 9.8
+  },
+  {
+   "date": "2026-12-11",
+   "close": 9.9
   }
  ],
  "history_weekly": [
@@ -762,19 +766,19 @@
   },
   {
    "date": "2026-12-11",
-   "close": 9.8
+   "close": 9.9
   }
  ],
  "regimes": [
   {
    "regime": "Recent",
    "from": "2026-04-29",
-   "to": "2026-12-10",
-   "days": 155,
+   "to": "2026-12-11",
+   "days": 156,
    "start": 13.7,
-   "end": 9.8,
-   "ann_return": -0.4195,
-   "ann_vol": 0.3047,
+   "end": 9.9,
+   "ann_return": -0.4085,
+   "ann_vol": 0.3041,
    "max_drawdown": -0.3862
   }
  ],
@@ -785,21 +789,21 @@
   "roe": -0.1899,
   "payout_cash": 0.3,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1494,
+  "cost_of_equity": 0.1488,
   "coe_fallback": 0.14,
   "coe_premium": 0.01,
   "dps_annual": 0.0,
   "roe_incremental": 0.12
  },
  "valuation": {
-  "pe": -8.6,
+  "pe": -8.68,
   "pe_basis": "reported TTM EPS",
-  "pb": 1.63,
-  "fair_pb": 1.633,
-  "fair_value": 9.8,
+  "pb": 1.65,
+  "fair_pb": 1.65,
+  "fair_value": 9.9,
   "implied_coe": null,
   "mode": "neutral",
-  "pb_override": 1.6333,
+  "pb_override": 1.65,
   "neutral_reason": "ROE -19.0% is at or below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B",
   "reference_fair_value": null,
   "coe_basis": "sector-relative: Diversified median implied 13.9% + premium +1.0%",
@@ -819,8 +823,8 @@
   "dividend_yield": 0.0
  },
  "model": {
-  "sigma": 0.4261,
-  "vol_method": "50% EWMA + 50% last 154 days x 1.20 sector band calibration (backtest)",
+  "sigma": 0.4196,
+  "vol_method": "50% EWMA + 50% last 155 days x 1.20 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.4,
   "event_study": {
@@ -885,13 +889,13 @@
    "date": "2027-01-22",
    "type": "macro",
    "label": "CBSL policy review (date TBC)",
-   "week": 7
+   "week": 6
   },
   {
    "date": "2027-05-28",
    "type": "results",
    "label": "Full-year / Q1 results (est.)",
-   "week": 25
+   "week": 24
   }
  ],
  "events": [
@@ -988,11 +992,11 @@
  "sector_coe": {
   "members": {
    "HAYL.N0000": {
-    "implied": 0.1297,
+    "implied": 0.1296,
     "used": true
    },
    "VONE.N0000": {
-    "implied": 0.1503,
+    "implied": 0.1513,
     "used": true
    },
    "JKH.N0000": {
@@ -1000,7 +1004,7 @@
     "used": false
    },
    "CARS.N0000": {
-    "implied": 0.0895,
+    "implied": 0.0898,
     "used": false
    },
    "BUKI.N0000": {
@@ -1012,23 +1016,23 @@
     "used": true
    },
    "CTHR.N0000": {
-    "implied": 0.1144,
+    "implied": 0.114,
     "used": true
    },
    "CIC.N0000": {
-    "implied": 0.1596,
+    "implied": 0.1588,
     "used": true
    },
    "AEL.N0000": {
-    "implied": 0.1658,
+    "implied": 0.1651,
     "used": true
    },
    "SPEN.N0000": {
-    "implied": 0.1394,
+    "implied": 0.1388,
     "used": true
    }
   },
-  "median": 0.1394,
+  "median": 0.1388,
   "n": 7
  },
  "sector_pb_fit": null,
@@ -1048,6 +1052,17 @@
  "debt_verdict": "Debt/equity 6.3x.",
  "news": [
   {
+   "date": "2026-12-11",
+   "title": "Janashakthi buys 25.44 % stake in Amana Takaful, upping total holding in insurer",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2hNTWgyNGVvUHpmSWhpbVdjcTVpZHV4NEJJaUtGWGpzN0lGWkJBY3JpYVAyWVNQSmcwM0FkUjQ0UjY0Zy1wNkk0UjF2aFpzQldiUGVheTJielc4NU5RWE5TaVpFRjlXUi1NWXlvUENSYmkxMG9GZzJUeXlaWjBIOFo5VGlHYklUTXgxakladUQ5TUdfeHhLSjRNN2I?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-10",
    "title": "Sri Lanka\u2019s Janashakthi buys 25.44-pct stake in Amana Takaful for Rs2.2bn",
    "source": "EconomyNext",
@@ -1056,8 +1071,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-10",
@@ -1070,6 +1084,17 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Janashakthi Life ICA Int\u2019l Half-Marathon on 13 Dec.",
+   "source": "The Morning",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wWHpsREllWTk4dU43X1V5Nlc4Y3V4R2FyUGxBdkpyd1Z0V1dMcnFfVzZVLUdYMVFXckIyY0tQSzF4QlRXTUplNHlJcld1TDZ1RjVNVm9uY2RFTEJHZm5jQXUxNDJ0UQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-12-03",
@@ -1106,6 +1131,28 @@
    "also_in": []
   },
   {
+   "date": "2026-11-27",
+   "title": "Late market pick-up spurred by Janashakthi Insurance\u2019s dividend announcement",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZkhucVd1VWtyendUbTBzc05QdFM2UUpWZmh5QXhmY1NKR3R0OHRTVGh6Vkxmel9xblFXZC16MW9oc193Umplb3NLOGRnZG9Od1Z1dkIwaHVPQ3pQVHNrWGFPQ0tXY3Z2d0hFeE8xVUZQOHZ1T0JPalBlRXl3eHZ0VjVadHRFa2N5ZE1mMF8xcEdYMV96Nlp6ZU9B?oc=5",
+   "tags": [
+    "dividend"
+   ],
+   "weight": 1.2,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Sri Lanka\u2019s Janashakthi Finance meets central bank capital adequacy requirements",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZjlURTNFZTNXQnNGUnlSRVJWRWZqSy1JS1NmNmdhUnQzOG8zZ0dleHk4eEVOS190aUFONU15cUVFRzRncHJZVkk2NjNXTGo1T3pTWVZJUnRiN3ZjTVRNMmVfcmtsWFdTT3lWQ0o5ak0xUE9FQjhWRHZKMllwZWJXWXdfT0VfbTVkV2Q2NzVUbDVPZlYzWWpBR01JZkFib3FWM21mN09yOWsycHQxLWxycw?oc=5",
+   "tags": [
+    "regulatory"
+   ],
+   "weight": 1.0,
+   "tone": 0.0
+  },
+  {
    "date": "2026-11-23",
    "title": "Janashakthi Life Spearheads a Life-Saving Cause Through the Janashakthi Life \u2013 ICA International Half Marathon 2026",
    "source": "Colombo Gazette",
@@ -1128,8 +1175,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-17",
@@ -1152,8 +1198,7 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0,
-   "also_in": []
+   "tone": 1.0
   },
   {
    "date": "2026-11-13",
@@ -1234,8 +1279,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-10-30",
@@ -1463,215 +1507,169 @@
    ],
    "weight": 1.5,
    "tone": 0.0
-  },
-  {
-   "date": "2026-08-11",
-   "title": "Janashakthi Life strengthens healthcare and safety support for Poson devotees",
-   "source": "dailynews.lk",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQVF3N0xMRTA5bWVFV3RMelEyZzE5VlJtM0tJdm9SdDhqdVI5REJ4ZFEzSTJ5ak01cFJCMFFCYmlrWGFHVkZqUzlDU3ZURkxpYm1sNTN1VktxSV9jTkNMclhBVms5bWpyMEZ5NFBuS1VfWlFxUjBCYXRQUFQ4Q0Jlb2pGMGlmaDZNRFpOVDZaUGZXYkNtX0ZCTHNRME9qYkhXeFVGTzcxT3BZSEx4U1RZNEhUM2tIR2VNQ3YzTkVZUVdVdDFrbDNWZw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-08-07",
-   "title": "Janashakthi Life named among Lanka\u2019s 50 Best Workplaces by \u2018Great Place To Work",
-   "source": "dailynews.lk",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGJoNmZGUUVwT0x2YVpKd3RCaTl2LVB6OENHNlA1SzlXa1ZaRXVMckh0UGp0UlpCT2JCSll0NG9qbHU3OEp1LVZjd2kydXdjWHRtT0hRX1FjaVFHZUNxUUlLcGtLY0RnVW9hNWdMaWZYLUdLT3lQOWxIVjh1Y3pQcjZVdFV4VGV3azg4X1puUURfMjM1RndYUC02NDlfQ1EzRmdKZkdEdjlJVHAzRWpzVDdLc3BNV0d4di1WOUlNOC1SamZ0TkE?oc=5",
-   "tags": [
-    "award"
-   ],
-   "weight": 0.01,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-07-28",
-   "title": "Janashakthi Life named among Sri Lanka\u2019s 50 Best Workplaces\u2122 for 2026 by Great Place To Work",
-   "source": "Colombo Gazette",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd0FsRXhkUl9DNmpnbVU0ZU1jcENoVTh5ZkMxa1JublNZQmZiYkxYT3JidjV5TndVQUZZcGdOdl82SjFTZ3dJNHp0eFJ4ZHNUWGEtSkl4Z0JUS21LM2VCVkZmSnRIQjYyY2NwMzJzdndCbzYzckkydFVOa2I3ZlVkT0VNS0ozXzk0LVJzY3E3ckxEUkxLOUFvcVNnbDNkMGh6elpzUVA0c01hNi1tdEdhcWIzQWx4Q0VzUlFqbGxDRVZJVExoNEhWTHVrNnA?oc=5",
-   "tags": [
-    "award"
-   ],
-   "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-07-23",
-   "title": "Sri Lankan skipper Sanath Jayasuriya holds the Janashakthi National trophy Sena Vidanagama/AFP",
-   "source": "Cricinfo",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWWlRbnd2dmFVd2tPZ0NqNlUwR1dGU3VqRnp3SEdpR0FNYlBmVmY5eDVtNHlWSm1PMUZsV3hIZXhrNDFtcmZ2ZUZCNjE1TFRNRDdKX3VWMUljUVNlN0dHMlFJOGJfQzZfMmVYNmNuWlNKbG9BNE5YaDJlS05zcEtjQ0JxN0NXVXk3VXRyQlZHQzVfbnNOLWpyWGtvNl9ZckJuU2xLME83NWtGRU0zMGJQcTBB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
- "sentiment": 0.204,
+ "sentiment": 0.147,
  "news_calibration": {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "window_days": 6,
   "shrink_k": 15,
-  "baseline_ratio": 1.369,
-  "events": 7858,
+  "baseline_ratio": 1.368,
+  "events": 7941,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
     "n": 111,
-    "excess_move": -0.09,
+    "excess_move": -0.088,
     "se": 0.091,
     "n_toned": 76,
-    "hit_rate": 0.553,
+    "hit_rate": 0.566,
     "prior": 1.5,
-    "t": -0.99,
+    "t": -0.97,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
     "n": 50,
-    "excess_move": -0.171,
+    "excess_move": -0.17,
     "se": 0.139,
     "n_toned": 24,
     "hit_rate": 0.292,
     "prior": 1.5,
-    "t": -1.23,
+    "t": -1.22,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 261,
-    "excess_move": 0.036,
-    "se": 0.087,
-    "n_toned": 146,
-    "hit_rate": 0.596,
+    "n": 267,
+    "excess_move": 0.057,
+    "se": 0.086,
+    "n_toned": 149,
+    "hit_rate": 0.597,
     "prior": 1.5,
-    "t": 0.41,
+    "t": 0.66,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
     "n": 8,
-    "excess_move": 0.43,
+    "excess_move": 0.427,
     "se": 0.576,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 0.75,
+    "t": 0.74,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 57,
-    "excess_move": 0.032,
-    "se": 0.171,
+    "n": 58,
+    "excess_move": 0.034,
+    "se": 0.168,
     "n_toned": 14,
     "hit_rate": 0.429,
     "prior": 1.0,
-    "t": 0.19,
+    "t": 0.2,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 301,
-    "excess_move": 0.022,
-    "se": 0.081,
+    "n": 302,
+    "excess_move": 0.02,
+    "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.27,
+    "t": 0.25,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
-    "n": 18,
-    "excess_move": -0.37,
-    "se": 0.2,
+    "n": 19,
+    "excess_move": -0.196,
+    "se": 0.256,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -1.85,
+    "t": -0.77,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
-    "n": 10,
-    "excess_move": -0.54,
-    "se": 0.209,
+    "n": 11,
+    "excess_move": -0.573,
+    "se": 0.194,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -2.58,
+    "t": -2.95,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
     "n": 251,
-    "excess_move": -0.108,
+    "excess_move": -0.107,
     "se": 0.073,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.48,
+    "t": -1.47,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5599,
-    "excess_move": 0.001,
-    "se": 0.02,
-    "n_toned": 278,
-    "hit_rate": 0.489,
+    "n": 5654,
+    "excess_move": -0.007,
+    "se": 0.019,
+    "n_toned": 279,
+    "hit_rate": 0.491,
     "prior": 0.5,
-    "t": 0.05,
+    "t": -0.37,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 163,
-    "excess_move": -0.056,
-    "se": 0.109,
+    "n": 164,
+    "excess_move": -0.062,
+    "se": 0.108,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.51,
+    "t": -0.57,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 399,
-    "excess_move": -0.143,
-    "se": 0.06,
-    "n_toned": 12,
-    "hit_rate": 0.667,
+    "n": 410,
+    "excess_move": -0.154,
+    "se": 0.059,
+    "n_toned": 13,
+    "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.38,
+    "t": -2.61,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 630,
-    "excess_move": -0.129,
+    "n": 636,
+    "excess_move": -0.125,
     "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.8,
+    "t": -2.72,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -1690,8 +1688,8 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.96,
-  "usd_lkr_date": "2026-12-10",
+  "usd_lkr": 332.84,
+  "usd_lkr_date": "2026-12-11",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
@@ -1699,245 +1697,245 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 8.74539677462287,
-   "p25": 9.218101394053944,
-   "p50": 9.777832074042621,
-   "p75": 10.396422283267054,
-   "p90": 10.950461588930247,
-   "fair_value": 9.764077152477984
+   "p10": 8.839968640691199,
+   "p25": 9.310305596980262,
+   "p50": 9.86675840923462,
+   "p75": 10.481161856448285,
+   "p90": 11.030976846794859,
+   "fair_value": 9.863911897133823
   },
   {
    "week": 2,
-   "p10": 8.528596740442998,
-   "p25": 9.108308902048824,
-   "p50": 9.80266274020289,
-   "p75": 10.516614079371909,
-   "p90": 11.21193452090073,
-   "fair_value": 9.728484524127287
+   "p10": 8.614357463792318,
+   "p25": 9.190674501848084,
+   "p50": 9.880228218856109,
+   "p75": 10.588467302629741,
+   "p90": 11.277518965443535,
+   "fair_value": 9.827955344890727
   },
   {
    "week": 3,
-   "p10": 8.34850803427606,
-   "p25": 8.97603407233276,
-   "p50": 9.746831464632171,
-   "p75": 10.582325579765017,
-   "p90": 11.348553089603481,
-   "fair_value": 9.693021640264792
+   "p10": 8.437628009160848,
+   "p25": 9.061828705977625,
+   "p50": 9.827634984441257,
+   "p75": 10.656677429736337,
+   "p90": 11.416108129226943,
+   "fair_value": 9.7921298637341
   },
   {
    "week": 4,
-   "p10": 8.187129715979506,
-   "p25": 8.873172180511265,
-   "p50": 9.686318484805833,
-   "p75": 10.595660004381697,
-   "p90": 11.483280977992413,
-   "fair_value": 9.657688027937727
+   "p10": 8.278918373131292,
+   "p25": 8.961644891707412,
+   "p50": 9.769822476942943,
+   "p75": 10.672384909008453,
+   "p90": 11.552247672156803,
+   "fair_value": 9.756434975875376
   },
   {
    "week": 5,
-   "p10": 8.025429499543604,
-   "p25": 8.734786054082893,
-   "p50": 9.641191226572563,
-   "p75": 10.625655635452134,
-   "p90": 11.56244271178893,
-   "fair_value": 9.62248321591736
+   "p10": 8.119392764408357,
+   "p25": 8.8256441367777,
+   "p50": 9.72681693378121,
+   "p75": 10.704136893356463,
+   "p90": 11.632840147770416,
+   "fair_value": 9.720870205267644
   },
   {
    "week": 6,
-   "p10": 7.879324052317152,
-   "p25": 8.63722499986877,
-   "p50": 9.608720635286147,
-   "p75": 10.68369355700759,
-   "p90": 11.65582283313039,
-   "fair_value": 9.587406734692706
+   "p10": 7.974994155601783,
+   "p25": 8.729858598031889,
+   "p50": 9.695995061435546,
+   "p75": 10.763305718330269,
+   "p90": 11.72708944611702,
+   "fair_value": 9.685435077599317
   },
   {
    "week": 7,
-   "p10": 7.734964969027921,
-   "p25": 8.552476381581416,
-   "p50": 9.523929420170681,
-   "p75": 10.694122351938926,
-   "p90": 11.758828742204857,
-   "fair_value": 9.552458116464276
+   "p10": 7.831998563506119,
+   "p25": 8.64650342364331,
+   "p50": 9.612847238899407,
+   "p75": 10.774900561945426,
+   "p90": 11.830508394911936,
+   "fair_value": 9.650129120287794
   },
   {
    "week": 8,
-   "p10": 7.605217444656648,
-   "p25": 8.478586412646099,
-   "p50": 9.498612736034541,
-   "p75": 10.676031159011869,
-   "p90": 11.839657714855186,
-   "fair_value": 9.517636895137834
+   "p10": 7.703293391305832,
+   "p25": 8.573695495948012,
+   "p50": 9.588533102642092,
+   "p75": 10.757903781207244,
+   "p90": 11.911640831368214,
+   "fair_value": 9.614951862473166
   },
   {
    "week": 9,
-   "p10": 7.4603621174795105,
-   "p25": 8.367824538550428,
-   "p50": 9.459556886677872,
-   "p75": 10.706501143957256,
-   "p90": 11.968062738402555,
-   "fair_value": 9.482942606318172
+   "p10": 7.559283509558131,
+   "p25": 8.463944494077566,
+   "p50": 9.550334873368785,
+   "p75": 10.78884687846774,
+   "p90": 12.039635980073463,
+   "fair_value": 9.579902835011929
   },
   {
    "week": 10,
-   "p10": 7.360640001536219,
-   "p25": 8.30377738620776,
-   "p50": 9.446991328633725,
-   "p75": 10.722256687441108,
-   "p90": 12.044210257847574,
-   "fair_value": 9.448374787302935
+   "p10": 7.4601162928481415,
+   "p25": 8.400535729056392,
+   "p50": 9.538284473179871,
+   "p75": 10.804982322973196,
+   "p90": 12.115628559771851,
+   "fair_value": 9.54498157047073
   },
   {
    "week": 11,
-   "p10": 7.273416000083786,
-   "p25": 8.234667818595627,
-   "p50": 9.434453317904072,
-   "p75": 10.719531608670282,
-   "p90": 12.15524011639739,
-   "fair_value": 9.413932977076433
+   "p10": 7.373276473787226,
+   "p25": 8.331934252971784,
+   "p50": 9.526105529169744,
+   "p75": 10.802603841121302,
+   "p90": 12.225973973264951,
+   "fair_value": 9.510187603120134
   },
   {
    "week": 12,
-   "p10": 7.172906494925883,
-   "p25": 8.146697804302544,
-   "p50": 9.351879178698175,
-   "p75": 10.754049008763545,
-   "p90": 12.160230309769123,
-   "fair_value": 9.379616716303502
+   "p10": 7.273050774715974,
+   "p25": 8.244411916806163,
+   "p50": 9.444151529754876,
+   "p75": 10.837036198829756,
+   "p90": 12.231118580880421,
+   "fair_value": 9.475520468928414
   },
   {
    "week": 13,
-   "p10": 7.086592181736992,
-   "p25": 8.085471225987074,
-   "p50": 9.369423167958466,
-   "p75": 10.823502659706818,
-   "p90": 12.226863539613513,
-   "fair_value": 9.345425547323375
+   "p10": 7.186894744881198,
+   "p25": 8.183433898949735,
+   "p50": 9.46164579348509,
+   "p75": 10.906009734369281,
+   "p90": 12.297177087514248,
+   "fair_value": 9.440979705555359
   },
   {
    "week": 14,
-   "p10": 7.02326233908417,
-   "p25": 8.026997746700317,
-   "p50": 9.315268231829743,
-   "p75": 10.822436207856303,
-   "p90": 12.327300415801059,
-   "fair_value": 9.311359014143578
+   "p10": 7.1236111507314925,
+   "p25": 8.125114111044171,
+   "p50": 9.407746344931766,
+   "p75": 10.904901312324885,
+   "p90": 12.396587293425442,
+   "fair_value": 9.406564852346111
   },
   {
    "week": 15,
-   "p10": 6.954283327963981,
-   "p25": 7.9341140444977665,
-   "p50": 9.305786522870982,
-   "p75": 10.79817093142659,
-   "p90": 12.34586791807414,
-   "fair_value": 9.277416662433852
+   "p10": 7.054618931374339,
+   "p25": 8.032418927688553,
+   "p50": 9.398196978286247,
+   "p75": 10.88068532161479,
+   "p90": 12.414816217372172,
+   "fair_value": 9.37227545032502
   },
   {
    "week": 16,
-   "p10": 6.88220310359893,
-   "p25": 7.868430119615986,
-   "p50": 9.231574668668355,
-   "p75": 10.829541385825282,
-   "p90": 12.397718437131354,
-   "fair_value": 9.243598039520085
+   "p10": 6.982472028546681,
+   "p25": 7.966775751977938,
+   "p50": 9.324204791179682,
+   "p75": 10.911599392416278,
+   "p90": 12.465915705066667,
+   "fair_value": 9.338111042189519
   },
   {
    "week": 17,
-   "p10": 6.764118622558976,
-   "p25": 7.847229133549747,
-   "p50": 9.216157561196056,
-   "p75": 10.833425174351799,
-   "p90": 12.467376439837134,
-   "fair_value": 9.20990269437829
+   "p10": 6.864305685474342,
+   "p25": 7.945435970248474,
+   "p50": 9.308635046745676,
+   "p75": 10.915177009732961,
+   "p90": 12.534568652942221,
+   "fair_value": 9.304071172304035
   },
   {
    "week": 18,
-   "p10": 6.676520429802953,
-   "p25": 7.783242833176453,
-   "p50": 9.158968473016788,
-   "p75": 10.81478726762801,
-   "p90": 12.470357280042592,
-   "fair_value": 9.176330177628575
+   "p10": 6.776553439322928,
+   "p25": 7.881395985952691,
+   "p50": 9.251472091981086,
+   "p75": 10.896356692364318,
+   "p90": 12.537142467581827,
+   "fair_value": 9.2701553866939
   },
   {
    "week": 19,
-   "p10": 6.645831664597043,
-   "p25": 7.732281448404359,
-   "p50": 9.158520402896201,
-   "p75": 10.812840549082928,
-   "p90": 12.495233347748574,
-   "fair_value": 9.142880041529155
+   "p10": 6.745648546168751,
+   "p25": 7.830309137461506,
+   "p50": 9.250710430363394,
+   "p75": 10.894053107676598,
+   "p90": 12.561340826185043,
+   "fair_value": 9.236363233039311
   },
   {
    "week": 20,
-   "p10": 6.569571198737604,
-   "p25": 7.673187702946308,
-   "p50": 9.094016304230674,
-   "p75": 10.761010872013983,
-   "p90": 12.55557101762435,
-   "fair_value": 9.109551839970388
+   "p10": 6.669166242961632,
+   "p25": 7.771083714375672,
+   "p50": 9.186202362681673,
+   "p75": 10.842221531626533,
+   "p90": 12.620596097936302,
+   "fair_value": 9.202694260669283
   },
   {
    "week": 21,
-   "p10": 6.488931106545447,
-   "p25": 7.634625954597491,
-   "p50": 9.074671409249206,
-   "p75": 10.822461233694177,
-   "p90": 12.505485708697899,
-   "fair_value": 9.076345128468812
+   "p10": 6.5882784433421095,
+   "p25": 7.732311595580961,
+   "p50": 9.166588483714209,
+   "p75": 10.902747649171129,
+   "p90": 12.570509573632235,
+   "fair_value": 9.169148020555648
   },
   {
    "week": 22,
-   "p10": 6.400437893518074,
-   "p25": 7.577803961676974,
-   "p50": 9.060875870703317,
-   "p75": 10.74170372060862,
-   "p90": 12.601195383042265,
-   "fair_value": 9.043259464161228
+   "p10": 6.499513232974412,
+   "p25": 7.675308348241645,
+   "p50": 9.152473458926083,
+   "p75": 10.822163816509587,
+   "p90": 12.664701113095301,
+   "fair_value": 9.135724065307063
   },
   {
    "week": 23,
-   "p10": 6.306906690110208,
-   "p25": 7.525455080561754,
-   "p50": 9.007779039983795,
-   "p75": 10.765958725954453,
-   "p90": 12.608879819551086,
-   "fair_value": 9.010294405798787
+   "p10": 6.405685140788043,
+   "p25": 7.622749881244834,
+   "p50": 9.09924731174759,
+   "p75": 10.845740588241295,
+   "p90": 12.671737753884909,
+   "fair_value": 9.102421949163041
   },
   {
    "week": 24,
-   "p10": 6.300048252584269,
-   "p25": 7.4659863917091185,
-   "p50": 8.969663206738296,
-   "p75": 10.795175712091664,
-   "p90": 12.697783961034755,
-   "fair_value": 8.97744951374111
+   "p10": 6.315422621722978,
+   "p25": 7.518853235608214,
+   "p50": 9.078897661990759,
+   "p75": 10.916036652614245,
+   "p90": 12.872816146563576,
+   "fair_value": 9.069241227988018
   },
   {
    "week": 25,
-   "p10": 6.172962114873222,
-   "p25": 7.3923190171382425,
-   "p50": 8.939105409481666,
-   "p75": 10.857568764080405,
-   "p90": 12.842156977441805,
-   "fair_value": 8.944724349950425
+   "p10": 6.2653898420277425,
+   "p25": 7.489106284897499,
+   "p50": 9.06088215151622,
+   "p75": 10.966128701760617,
+   "p90": 12.935035943466701,
+   "fair_value": 9.036181459265414
   },
   {
    "week": 26,
-   "p10": 6.1159603921133465,
-   "p25": 7.3330789621342545,
-   "p50": 8.920962679966957,
-   "p75": 10.907054228285931,
-   "p90": 12.933257049846523,
-   "fair_value": 8.912118477985718
+   "p10": 6.224214074060105,
+   "p25": 7.424215188001542,
+   "p50": 9.040084643280386,
+   "p75": 10.962857637418988,
+   "p90": 12.990659537126675,
+   "fair_value": 9.003242202091737
   }
  ],
  "data_status": {
-  "rows": 155,
+  "rows": 156,
   "first": "2026-04-29",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "traded_today": true,
-  "backfilled_cse": 154,
+  "backfilled_cse": 155,
   "yahoo": {
    "tried": "2026-12-10",
    "rows": 0,

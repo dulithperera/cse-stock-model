@@ -1,19 +1,15 @@
 {
- "generated": "2026-12-10 14:12 (Colombo)",
+ "generated": "2026-12-11 10:16 (Colombo)",
  "symbol": "SINS.N0000",
  "name": "Singer (Sri Lanka) PLC",
  "sector": "Consumer durables retail",
  "sector_group": "Consumer",
  "as_of": "2026-12-08",
  "price": {
-  "last": 71.5,
-  "date": "2026-12-10"
+  "last": 72.0,
+  "date": "2026-12-11"
  },
  "history": [
-  {
-   "date": "2024-10-15",
-   "close": 18.0
-  },
   {
    "date": "2024-10-16",
    "close": 18.299999237060547
@@ -2089,6 +2085,10 @@
   {
    "date": "2026-12-10",
    "close": 71.5
+  },
+  {
+   "date": "2026-12-11",
+   "close": 72.0
   }
  ],
  "history_weekly": [
@@ -4182,7 +4182,7 @@
   },
   {
    "date": "2026-12-11",
-   "close": 71.5
+   "close": 72.0
   }
  ],
  "regimes": [
@@ -4233,12 +4233,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-10",
-   "days": 468,
+   "to": "2026-12-11",
+   "days": 469,
    "start": 26.2,
-   "end": 71.5,
-   "ann_return": 0.6798,
-   "ann_vol": 0.4196,
+   "end": 72.0,
+   "ann_return": 0.6846,
+   "ann_vol": 0.4192,
    "max_drawdown": -0.379
   }
  ],
@@ -4256,12 +4256,12 @@
   "dps_annual": 2.0
  },
  "valuation": {
-  "pe": 10.55,
+  "pe": 10.62,
   "pe_basis": "reported TTM EPS",
-  "pb": 3.72,
+  "pb": 3.74,
   "fair_pb": 4.28,
   "fair_value": 82.3,
-  "implied_coe": 0.1433,
+  "implied_coe": 0.1428,
   "mode": "justified_pb",
   "pb_override": null,
   "neutral_reason": null,
@@ -4281,21 +4281,21 @@
    "text": "Profit has held at a much higher level for a full year (last 12 months Rs 7,917 mn, 2.1x the three-year average; Rs mn: 7,342, 4,007, -160). Likely a recovery from the 2022-23 crisis, but the fair value assumes it lasts.",
    "fair_value_avg_profit": 38.82
   },
-  "dividend_yield": 0.028
+  "dividend_yield": 0.0278
  },
  "model": {
-  "sigma": 0.3742,
+  "sigma": 0.3704,
   "vol_method": "50% EWMA + 50% last 756 days x 1.13 sector band calibration (backtest)",
   "half_life_months": 24,
-  "runup_share": 1.364,
+  "runup_share": 1.362,
   "event_study": {
-   "runup_share": 1.364,
+   "runup_share": 1.362,
    "events_used": 22,
    "detail": [
     {
      "xd": "2017-03-07",
      "yield": 0.0606,
-     "runup": 0.1237,
+     "runup": 0.1236,
      "xd_return": -0.0096
     },
     {
@@ -4313,31 +4313,31 @@
     {
      "xd": "2020-05-14",
      "yield": 0.0114,
-     "runup": 0.0679,
+     "runup": 0.0678,
      "xd_return": -0.0045
     },
     {
      "xd": "2020-09-15",
      "yield": 0.0186,
-     "runup": 0.2419,
+     "runup": 0.2418,
      "xd_return": -0.0117
     },
     {
      "xd": "2020-12-08",
      "yield": 0.0039,
-     "runup": 0.2131,
+     "runup": 0.213,
      "xd_return": 0.0392
     },
     {
      "xd": "2021-03-23",
      "yield": 0.0175,
-     "runup": -0.2261,
+     "runup": -0.2262,
      "xd_return": 0.0234
     },
     {
      "xd": "2021-05-28",
      "yield": 0.0134,
-     "runup": -0.153,
+     "runup": -0.1531,
      "xd_return": 0.0108
     },
     {
@@ -4355,73 +4355,73 @@
     {
      "xd": "2022-04-25",
      "yield": 0.0168,
-     "runup": -0.4201,
+     "runup": -0.4202,
      "xd_return": -0.084
     },
     {
      "xd": "2022-05-25",
      "yield": 0.02,
-     "runup": -0.2245,
+     "runup": -0.2246,
      "xd_return": -0.03
     },
     {
      "xd": "2024-07-09",
      "yield": 0.0098,
-     "runup": -0.105,
+     "runup": -0.1051,
      "xd_return": 0.0065
     },
     {
      "xd": "2024-10-09",
      "yield": 0.0105,
-     "runup": 0.1136,
+     "runup": 0.1135,
      "xd_return": -0.0117
     },
     {
      "xd": "2025-01-09",
      "yield": 0.0089,
-     "runup": 0.1486,
+     "runup": 0.1485,
      "xd_return": -0.0391
     },
     {
      "xd": "2025-04-08",
      "yield": 0.0132,
-     "runup": -0.0498,
+     "runup": -0.0499,
      "xd_return": 0.0329
     },
     {
      "xd": "2025-07-11",
      "yield": 0.0067,
-     "runup": 0.2401,
+     "runup": 0.24,
      "xd_return": 0.0312
     },
     {
      "xd": "2025-10-10",
      "yield": 0.0044,
-     "runup": 0.1402,
+     "runup": 0.1401,
      "xd_return": -0.0074
     },
     {
      "xd": "2026-01-09",
      "yield": 0.0034,
-     "runup": 0.0638,
+     "runup": 0.0637,
      "xd_return": 0.0
     },
     {
      "xd": "2026-04-15",
      "yield": 0.0095,
-     "runup": 0.1365,
+     "runup": 0.1364,
      "xd_return": 0.0178
     },
     {
      "xd": "2026-07-09",
      "yield": 0.0067,
-     "runup": 0.0029,
+     "runup": 0.0028,
      "xd_return": -0.0161
     },
     {
      "xd": "2026-10-09",
      "yield": 0.0046,
-     "runup": -0.1196,
+     "runup": -0.1197,
      "xd_return": -0.004
     }
    ],
@@ -4441,7 +4441,7 @@
     {
      "day": "2017-02-27",
      "runup": -0.0078,
-     "post": 0.085
+     "post": 0.0849
     },
     {
      "day": "2017-05-04",
@@ -4451,11 +4451,11 @@
     {
      "day": "2017-08-10",
      "runup": -0.018,
-     "post": -0.0414
+     "post": -0.0415
     },
     {
      "day": "2017-11-13",
-     "runup": -0.0114,
+     "runup": -0.0115,
      "post": 0.0358
     },
     {
@@ -4471,12 +4471,12 @@
     {
      "day": "2018-08-10",
      "runup": -0.0295,
-     "post": -0.0722
+     "post": -0.0723
     },
     {
      "day": "2018-11-07",
      "runup": 0.0575,
-     "post": -0.0958
+     "post": -0.0959
     },
     {
      "day": "2019-02-11",
@@ -4495,7 +4495,7 @@
     },
     {
      "day": "2019-11-05",
-     "runup": 0.0041,
+     "runup": 0.004,
      "post": 0.1258
     },
     {
@@ -4510,13 +4510,13 @@
     },
     {
      "day": "2020-08-04",
-     "runup": 0.2154,
-     "post": -0.0045
+     "runup": 0.2153,
+     "post": -0.0046
     },
     {
      "day": "2020-11-09",
      "runup": 0.119,
-     "post": -0.0241
+     "post": -0.0242
     },
     {
      "day": "2021-03-01",
@@ -4526,32 +4526,32 @@
     {
      "day": "2021-05-17",
      "runup": -0.0229,
-     "post": 0.003
+     "post": 0.0029
     },
     {
      "day": "2021-08-02",
-     "runup": -0.0014,
+     "runup": -0.0015,
      "post": -0.0763
     },
     {
      "day": "2021-11-15",
-     "runup": -0.0361,
+     "runup": -0.0362,
      "post": -0.0624
     },
     {
      "day": "2022-02-15",
-     "runup": -0.0731,
+     "runup": -0.0732,
      "post": -0.216
     },
     {
      "day": "2022-05-19",
-     "runup": -0.1114,
+     "runup": -0.1115,
      "post": -0.1882
     },
     {
      "day": "2022-08-09",
-     "runup": -0.0368,
-     "post": -0.0178
+     "runup": -0.0369,
+     "post": -0.0179
     },
     {
      "day": "2022-11-16",
@@ -4571,7 +4571,7 @@
     {
      "day": "2023-08-02",
      "runup": -0.007,
-     "post": -0.0454
+     "post": -0.0455
     },
     {
      "day": "2023-11-09",
@@ -4591,7 +4591,7 @@
     {
      "day": "2024-08-13",
      "runup": 0.0443,
-     "post": -0.0722
+     "post": -0.0723
     },
     {
      "day": "2024-11-06",
@@ -4601,11 +4601,11 @@
     {
      "day": "2025-02-25",
      "runup": -0.0609,
-     "post": -0.0142
+     "post": -0.0143
     },
     {
      "day": "2025-05-02",
-     "runup": 0.1092,
+     "runup": 0.1091,
      "post": -0.0156
     },
     {
@@ -4687,7 +4687,7 @@
    "date": "2027-01-22",
    "type": "macro",
    "label": "CBSL policy review (date TBC)",
-   "week": 7
+   "week": 6
   },
   {
    "date": "2027-02-03",
@@ -4812,11 +4812,11 @@
  "sector_coe": {
   "members": {
    "CTC.N0000": {
-    "implied": 0.1208,
+    "implied": 0.1207,
     "used": true
    },
    "DIST.N0000": {
-    "implied": 0.1087,
+    "implied": 0.1086,
     "used": true
    },
    "LION.N0000": {
@@ -4824,11 +4824,11 @@
     "used": true
    },
    "CCS.N0000": {
-    "implied": 0.1125,
+    "implied": 0.1124,
     "used": true
    },
    "CARG.N0000": {
-    "implied": 0.1114,
+    "implied": 0.1106,
     "used": true
    },
    "KFP.N0000": {
@@ -4836,7 +4836,7 @@
     "used": false
    },
    "BFL.N0000": {
-    "implied": 0.1577,
+    "implied": 0.1582,
     "used": true
    },
    "HARI.N0000": {
@@ -4848,7 +4848,7 @@
     "used": true
    },
    "RICH.N0000": {
-    "implied": 0.0818,
+    "implied": 0.0814,
     "used": false
    },
    "SUN.N0000": {
@@ -4860,23 +4860,23 @@
     "used": true
    },
    "SINS.N0000": {
-    "implied": 0.1433,
+    "implied": 0.1428,
     "used": true
    },
    "RAL.N0000": {
-    "implied": 0.0892,
+    "implied": 0.0895,
     "used": false
    },
    "LMF.N0000": {
-    "implied": 0.1038,
+    "implied": 0.1042,
     "used": false
    },
    "LAMB.N0000": {
-    "implied": 0.0753,
+    "implied": 0.0755,
     "used": false
    },
    "CTEA.N0000": {
-    "implied": 0.1048,
+    "implied": 0.1036,
     "used": true
    },
    "GRAN.N0000": {
@@ -4892,7 +4892,7 @@
     "used": true
    },
    "BREW.N0000": {
-    "implied": 0.1585,
+    "implied": 0.1589,
     "used": true
    }
   },
@@ -4922,6 +4922,28 @@
  "news": [
   {
    "date": "2026-12-10",
+   "title": "Singer and actress victim of Beverly Glen burglary; suspects take keepsakes from tours with Bob Hope",
+   "source": "ABC7 Los Angeles",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ2VwamJ6MDdGSWh4MmZOLU5sNmx3ZmNfakJrR3hjT1hERDhHb1hJaG50bHNKYXBKeThPZ2EyUF9LUmozdWIxMWQtT3NaMGhOSWUtSl9TMk5NWW43OWdYekFQVlB5T3dYSTZrZlY3ZVRrWDlhY3J5NFpfYVdid3hMbmxqUW15Rm9pclVVNjlYbks1dkZiN2RkcXVpWmJUeUlPVjZpMVVhN0ZjUVl5b0Z1djFsejV0YnRVMC1Pejdta0pnQQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-10",
+   "title": "BMI Remembers Singer/Songwriter Don McLean",
+   "source": "Broadcast Music, Inc. (BMI)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KaE8wY0dJcHhqaWg3VGNaSV92OTBtRXFQbE56ck5PSmpOTEw0X1haWUFDMTYzTWUyZ1E1cl9GcHNjOHp3RzNvUzJDc1dYYmtFMzlIVEVtN25ZeUY1bm0zTUlWV0hUNUNsdVhlejJ1TjNMd0F3RUE?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-10",
    "title": "Singer and Hikvision Revolutionize CCTV Technology with 4G and Solar Camera Solutions",
    "source": "Colombo Gazette",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN25QLUNoU1huQVpVYXdfMmtQSi0wb2tHejk1QVNPb0FkdXI1Mng5RGVQSFRNNWJsdE9CQXhRdVRSTDRoMVJVem92eTMxaUxYY3N5ZW12eG1OM2lwcDgzNGJxQk8tNE1Yb0UxTUd1b2FuNWQ2SEdBbFdfZ0tKekxoUlpwcDZ0cEdpYnI4Wnh0dTZhcl9MUXB2cVM3RFN2OTBWNUVBeVB1bXZwQlFvWGNfVE1LRHVNWHI3YldtOG54Yw?oc=5",
@@ -4934,9 +4956,63 @@
   },
   {
    "date": "2026-12-10",
+   "title": "Don McLean, Singer and Writer of \u2018American Pie\u2019 and \u2018Vincent,\u2019 Dies at 81",
+   "source": "Deadline",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUzNiMENud1huaFBDSVdpcWVIclBFMVFETzdsanBpcTRlUV9GeU1YSWpTakpWSzBKTE5vci1FY2x5RG5NWlR2Uk15VHB2dlZqSjdwUncxd3NLbENKOFhMMjQ2R2djcVMtSWFkZDBUV0loYlJ5SWhuQW5Hck1Mb2NWSFRB?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": [
+    "Billboard",
+    "Extra",
+    "Forbes",
+    "MyNewsLA.com",
+    "NDTV Profit",
+    "Newsweek",
+    "People.com",
+    "Rolling Stone Australia",
+    "SPIN Magazine",
+    "TV Insider",
+    "Texas Border Business",
+    "The Hollywood Reporter",
+    "TheWrap",
+    "Ultimate Classic Rock",
+    "Variety",
+    "Vulture"
+   ]
+  },
+  {
+   "date": "2026-12-10",
    "title": "Watch: Singer Eliad cheers up hundreds of orphans and bereaved siblings",
    "source": "Israel National News",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lT3BjTl9haThQWGZCMVhuMGdCRUNHdHpjbEQweTJWR2dRRVhmZ0FXc3lNWTBhZjFlRm5vQm91TGxodXVOR0ZGTkJ3bFdiQ2ZHaFpNUi1oT293QQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Singer-songwriter Don McLean, a longtime Camden resident, dies at 81",
+   "source": "Maine Public",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaVVrc1NKeGNDRkNtcGluY3c4SWxkalYxYjFuSVVMT2VkT0h5LXEwWG1rRDd5clVFZkxIS3kwTmdsVkwwTmg1OWloWHNpWFZyRG9zV0ZtZExZTENIb1RvMjF2ck0td3BzY3d4aG5ZZUZUYl9vejBmVlhBMlRaSlhKczFvRndreWk0Y3RPRHJXbXd3Qjg1N3NqQ0M3YUt3a0VMWHlVQk5ibzZGUUYzcjVzRA?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": [
+    "NBC News"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Don McLean Wife, Girlfriend and Family History: \u2018American Pie\u2019 Singer Dead at 81",
+   "source": "Men's Journal",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ01lSnZNNVNqVU1adjNxQUpzbmlTWk1VRnB0bmlkaW4tckdTeHBlR0ZFS3NfR1kzX3Q0N0hGRkVCNFU3VmwxMXRUM0l3QWhjZHBPVjhST3RsY0pVRFZCZ2p2Sy16OGhWc1YyeE5URzI1V1NDVUNtQWQ0c1JBTUJFTGIwUUtHdU5yVF9hZGFxQWs4NVA1Ym80VThlTlVOcFVrWnVEVFJTUEx3SHJLYlE?oc=5",
    "tags": [
     "general"
    ],
@@ -4952,8 +5028,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-10",
@@ -4964,8 +5039,7 @@
     "legal"
    ],
    "weight": 1.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-10",
@@ -4976,8 +5050,30 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Singer-Songwriter Don McLean dead at 81",
+   "source": "WABI",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pZDVPLXV5WkdtRk83OHZMTWdNRzFHSDhNV0JFVC1vcWNOVkk5OFd0b0N4RmZ3cDluSU8wZzQ4dlNzMUE0QzJkNE56clJwUGliY0pHd0tHWlI4QTB5aG5zREUwT01TdldaanU5eTNTQWxlS2Fsd3pxZ3FQQ29melE?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Singer Keia Johnson talks Memphis roots, music journey",
+   "source": "WREG.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2JEUGNGZmJteDRkbG9zeXhkUWQ0Z0YtU1VRaTZfZ0lqTEFIdXZrcWwyWnl1cnNyZ3hwdkpXNXM0X2VMOXpGOURZSmVPUmxtbHVfV1dyUC1PSVE0OXNxLWpOTDU0TTFoNC12RVpoLXBZZTg3Y2RmUk5SZ01WQkV6Ny1SX1B2NVRIUjQ40gGQAUFVX3lxTE5xZVgxbFR1TW9GbURieHNjX1k2R1VtSjdrN0RfUzlFX3pNaGo2dzl6NEM4TjJHaE5CWDI2TE9qejdXVURkODBRUXBVcnhIaC1uVFIwTnZQZXJXaUkzbkVDWjRwczNOV2Y5VDdGNlk5Y3AwUFpGUkd4M2pUUXJ0ckRibW8ycEVJR013d2tUN0NTMg?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-12-10",
@@ -4988,8 +5084,7 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-10",
@@ -5000,8 +5095,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-10",
@@ -5012,8 +5106,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-09",
@@ -5047,8 +5140,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-09",
@@ -5070,8 +5162,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-09",
@@ -5082,8 +5173,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-09",
@@ -5094,8 +5184,7 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-09",
@@ -5117,8 +5206,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-09",
@@ -5141,8 +5229,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-09",
@@ -5153,8 +5240,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-09",
@@ -5165,8 +5251,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-09",
@@ -5177,8 +5262,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-09",
@@ -5233,8 +5317,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-08",
@@ -5269,7 +5352,8 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": [
-    "The New York Times"
+    "The New York Times",
+    "The Seattle Times"
    ]
   },
   {
@@ -5304,247 +5388,169 @@
    ],
    "weight": 0.5,
    "tone": 0.0
-  },
-  {
-   "date": "2026-12-08",
-   "title": "DSA Wants to Cancel a 9:30 Club Concert Over a Singer's Politics",
-   "source": "City Cast DC",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5paFdvU05vUW9JdWF3R3lWM2FOWExOdC12enFPaEhhRWZ1T1JFZXlyQS1PNHFDQTVBNnFrQVN1THh2VmZRTkdtRmFnR2laVHBDOEExOXZzY1JzWjNTYmFGYUJpdGlibi0tcnlBaWlaVjdaNnktWkVwQTduTzI?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Singer James Taylor's Home Burns to the Ground in Massachusetts",
-   "source": "GV Wire",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUko3UjBVWjRFc20xSEhwc3l0eE95S05WMkZrTllFWDFtelNQdUdJMHg4SVloc2xYQmFsV1g1eFNvTlNJSWJ0ZFJuYWcwNDlTWGFvYVpjZUZnbmVWYi1XSk5wWWhDZW5oT1FDODZaNUJ0Nms1bDEtRklnUkdiYjlXOXNXZjAxRFZySXpvSlMwdjh0SFVvQ1RjbQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Singer James Taylor\u2019s home burns down in brush fire",
-   "source": "Modern Ghana",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EVFZTaDZHSFBsbmJpQVJOTTVzNTNOYzFTenNqTk8teEgwUkFPVms5T0N1VUV6VGVTVDBkMVlVTzFpVERENWtFaDFBcWVhZTRGQUtwMmpWRXE5aWFQY1lN0gFcQVVfeXFMTXBuaVVPYkFzNmJOYWpJYVdYUW5YdFdMMzdYYTQ2V2xXRmJDSmtPNVNVblNVYWg2dVhDVzNvU0dJY1VQN3d1ZlFCaTZuVjRxQWVVcE5mcXVaWkNyQ2I?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Super Bowl Announces 2027 Anthem Singer",
-   "source": "Newser",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHBMSnJpN0xxeGJuMmQ3SzE1Z0k3OVc3NTRwTmlSV3pOSzlVNmJUXzE3ejhoQ2JJekdHY0JRMjhtZ2NsUGJkYnFjRU5meGlHRjBvdm10QVNQWEhfTjhtcGF5WmdXSlJ0Nll4b0FZMVd1cVh4RFZHN1NRenhGNE91YlZoVVR3c28wSFFNM2tnZzhqZlR3S3FF?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Singer Svetlana gets jolly at Judson\u2019s with the Orlando Jazz Orchestra",
-   "source": "Orlando Weekly",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUs4LVRUZFRMRGhFVkNmM202WlNBNWxPR3I0SzRJS2VlZm5HVEhHNENZOTVvM3F5amlfZnNuSUpUN2lkNmZCWHJhQktCZVVwWmt4WWg2amtuRDdiWlU5aU1qOGdnOV9EcXg2RXdaTkp5S0NkQWlPTHcxZHZ6RFdzWkFZN3lDQnFWMVpJdTVJaVQ3WnAwQmZHTTFpdjRZSERWeVk4RkNiamhxZw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-08",
-   "title": "1967 Pop Song, Reimagined by Country Singer Anne Murray, Became The Monkees' Third and Final No.1 Hit",
-   "source": "Parade Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVHZMWnJ3WlNLdUpSbVJuYU9OdERTVzdqcm1YdnBYNU95UXRpcVBsNzRvSlV0UXRDdUZqTXdYdkt0MFAzWm9sVThaNlVSRENVSWlOcHV5RXlzc1ppdG40VzRZYXR4OWZhQTFyT1NwNGc5SVl5X0NxM09waWVqWWhPR1dZN2JhNm0zV2UxcXJKVmhEalFtQkRCc2MtaF9MRElTTGVaTXFnWjQ5aU1ITDhOblNyTUYwRFhMWU9WSy05Vks2dnBTRVZvczVPdw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2026-12-08",
-   "title": "David Bowie\u2019s Best Friend Recalls \u2018Really Wonderful Experience\u2019 of Singer\u2019s 1992 Wedding to Iman (Exclusive)",
-   "source": "People.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVXJySVlkS003VlVoSlI1OXJjNTZMczdSel9DT25hY1I2akw0Ti0tSTRNc1A5aExzamlwNEdkRU5vbm8zNmkyT01sSl9wQi1zeDN3dHplOEFKRkNjc2lPeTl2cTZLdW10NDlpUENuV1lwdng2d0hRSW9ZRDZlbWhvLXJ0d0hBTlp5dkw2NE8zWDlNcy12cTllWnlUTFBzcnBSeUp4b0hBNFVWOVBQVG9yTnhXeENfZGdFQVNPaW53?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   }
  ],
- "sentiment": -0.018,
+ "sentiment": -0.016,
  "news_calibration": {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "window_days": 6,
   "shrink_k": 15,
-  "baseline_ratio": 1.369,
-  "events": 7858,
+  "baseline_ratio": 1.368,
+  "events": 7941,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
     "n": 111,
-    "excess_move": -0.09,
+    "excess_move": -0.088,
     "se": 0.091,
     "n_toned": 76,
-    "hit_rate": 0.553,
+    "hit_rate": 0.566,
     "prior": 1.5,
-    "t": -0.99,
+    "t": -0.97,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
     "n": 50,
-    "excess_move": -0.171,
+    "excess_move": -0.17,
     "se": 0.139,
     "n_toned": 24,
     "hit_rate": 0.292,
     "prior": 1.5,
-    "t": -1.23,
+    "t": -1.22,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 261,
-    "excess_move": 0.036,
-    "se": 0.087,
-    "n_toned": 146,
-    "hit_rate": 0.596,
+    "n": 267,
+    "excess_move": 0.057,
+    "se": 0.086,
+    "n_toned": 149,
+    "hit_rate": 0.597,
     "prior": 1.5,
-    "t": 0.41,
+    "t": 0.66,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
     "n": 8,
-    "excess_move": 0.43,
+    "excess_move": 0.427,
     "se": 0.576,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 0.75,
+    "t": 0.74,
     "significant": false,
     "measured": null,
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 57,
-    "excess_move": 0.032,
-    "se": 0.171,
+    "n": 58,
+    "excess_move": 0.034,
+    "se": 0.168,
     "n_toned": 14,
     "hit_rate": 0.429,
     "prior": 1.0,
-    "t": 0.19,
+    "t": 0.2,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 301,
-    "excess_move": 0.022,
-    "se": 0.081,
+    "n": 302,
+    "excess_move": 0.02,
+    "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.27,
+    "t": 0.25,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
-    "n": 18,
-    "excess_move": -0.37,
-    "se": 0.2,
+    "n": 19,
+    "excess_move": -0.196,
+    "se": 0.256,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -1.85,
+    "t": -0.77,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
-    "n": 10,
-    "excess_move": -0.54,
-    "se": 0.209,
+    "n": 11,
+    "excess_move": -0.573,
+    "se": 0.194,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -2.58,
+    "t": -2.95,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
     "n": 251,
-    "excess_move": -0.108,
+    "excess_move": -0.107,
     "se": 0.073,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.48,
+    "t": -1.47,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5599,
-    "excess_move": 0.001,
-    "se": 0.02,
-    "n_toned": 278,
-    "hit_rate": 0.489,
+    "n": 5654,
+    "excess_move": -0.007,
+    "se": 0.019,
+    "n_toned": 279,
+    "hit_rate": 0.491,
     "prior": 0.5,
-    "t": 0.05,
+    "t": -0.37,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 163,
-    "excess_move": -0.056,
-    "se": 0.109,
+    "n": 164,
+    "excess_move": -0.062,
+    "se": 0.108,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.51,
+    "t": -0.57,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 399,
-    "excess_move": -0.143,
-    "se": 0.06,
-    "n_toned": 12,
-    "hit_rate": 0.667,
+    "n": 410,
+    "excess_move": -0.154,
+    "se": 0.059,
+    "n_toned": 13,
+    "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.38,
+    "t": -2.61,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 630,
-    "excess_move": -0.129,
+    "n": 636,
+    "excess_move": -0.125,
     "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.8,
+    "t": -2.72,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5563,8 +5569,8 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.96,
-  "usd_lkr_date": "2026-12-10",
+  "usd_lkr": 332.84,
+  "usd_lkr_date": "2026-12-11",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
@@ -5572,243 +5578,243 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 67.54884747183068,
-   "p25": 69.66310439590085,
-   "p50": 72.10931502114883,
-   "p75": 74.74616965801239,
-   "p90": 77.05313444471116,
+   "p10": 68.06681841680015,
+   "p25": 70.1753210861385,
+   "p50": 72.61406437717338,
+   "p75": 75.24192962218041,
+   "p90": 77.54025638945964,
    "fair_value": 82.9111350631192
   },
   {
    "week": 2,
-   "p10": 66.1022288966585,
-   "p25": 69.20293783468728,
-   "p50": 72.92993435103494,
-   "p75": 76.51493657739678,
-   "p90": 79.94426797185402,
+   "p10": 66.62935427782918,
+   "p25": 69.72232524329874,
+   "p50": 73.43816378000855,
+   "p75": 77.01061207795208,
+   "p90": 80.42634274195532,
    "fair_value": 83.53096899487198
   },
   {
    "week": 3,
-   "p10": 65.54689897318022,
-   "p25": 69.25650086568068,
-   "p50": 73.55292654675203,
-   "p75": 78.0514038437853,
-   "p90": 82.19471087794284,
+   "p10": 66.07765437115769,
+   "p25": 69.77827413812001,
+   "p50": 74.06178753531482,
+   "p75": 78.54402405972365,
+   "p90": 82.67004764704161,
    "fair_value": 84.15543673247798
   },
   {
    "week": 4,
-   "p10": 65.1320616346471,
-   "p25": 69.25421183816054,
-   "p50": 74.08624175253387,
-   "p75": 79.33997713783428,
-   "p90": 84.29612872671913,
+   "p10": 65.66620252305742,
+   "p25": 69.7786596638363,
+   "p50": 74.59617217282579,
+   "p75": 79.8305078841878,
+   "p90": 84.76512699519449,
    "fair_value": 84.78457291772686
   },
   {
    "week": 5,
-   "p10": 63.5498817708988,
-   "p25": 67.9405867172019,
-   "p50": 73.43977343922313,
-   "p75": 79.3244560933766,
-   "p90": 84.64897703182272,
+   "p10": 64.07779213779662,
+   "p25": 68.45851004150818,
+   "p50": 73.94115301895995,
+   "p75": 79.8035198021797,
+   "p90": 85.10403244695055,
    "fair_value": 84.09174946796082
   },
   {
    "week": 6,
-   "p10": 63.04359525157178,
-   "p25": 67.71500525856794,
-   "p50": 73.86374236682404,
-   "p75": 80.25397267709977,
-   "p90": 86.2584767539337,
+   "p10": 63.57217179797941,
+   "p25": 68.23320035803329,
+   "p50": 74.36332811675777,
+   "p75": 80.72872855924797,
+   "p90": 86.7052007625083,
    "fair_value": 84.72040953468186
   },
   {
    "week": 7,
-   "p10": 62.453041540711375,
-   "p25": 67.71293705438566,
-   "p50": 74.1014840213227,
-   "p75": 81.16840734886088,
-   "p90": 87.77183753249835,
+   "p10": 62.98248087534542,
+   "p25": 68.23091533827693,
+   "p50": 74.60000041577402,
+   "p75": 81.63891343326027,
+   "p90": 88.21053077261699,
    "fair_value": 85.35376939040704
   },
   {
    "week": 8,
-   "p10": 62.22280553597912,
-   "p25": 68.22192560205161,
-   "p50": 74.82765641894235,
-   "p75": 82.23979266487338,
-   "p90": 89.58735487825341,
+   "p10": 62.75625399024772,
+   "p25": 68.74252128361586,
+   "p50": 75.32792836078056,
+   "p75": 82.71024942235334,
+   "p90": 90.02157981034627,
    "fair_value": 85.99186417020834
   },
   {
    "week": 9,
-   "p10": 61.980780269845816,
-   "p25": 68.19259188340853,
-   "p50": 75.56572228737366,
-   "p75": 83.41706416424375,
-   "p90": 91.77452945294377,
+   "p10": 62.517881530126516,
+   "p25": 68.71684011223704,
+   "p50": 76.0673056488564,
+   "p75": 83.8865129907663,
+   "p90": 92.20156814301508,
    "fair_value": 86.6347292718234
   },
   {
    "week": 10,
-   "p10": 62.23313327385602,
-   "p25": 68.7257411183337,
-   "p50": 76.30053271774415,
-   "p75": 84.71030966933493,
-   "p90": 93.62934768993098,
+   "p10": 62.77286752718321,
+   "p25": 69.25196092456743,
+   "p50": 76.80316088266696,
+   "p75": 85.17784889491143,
+   "p90": 94.05045489352302,
    "fair_value": 87.28240035761921
   },
   {
    "week": 11,
-   "p10": 62.097637233361404,
-   "p25": 68.96923231770569,
-   "p50": 77.10595497345966,
-   "p75": 85.87281486935511,
-   "p90": 95.18580979521053,
+   "p10": 62.640459508013556,
+   "p25": 69.49801219786866,
+   "p50": 77.6091772006378,
+   "p75": 86.33878469018904,
+   "p90": 95.60230097802929,
    "fair_value": 87.9349133565704
   },
   {
    "week": 12,
-   "p10": 62.152056953406806,
-   "p25": 69.08849007157721,
-   "p50": 77.74812155828339,
-   "p75": 87.26825785590518,
-   "p90": 96.76639142351789,
+   "p10": 62.69757693511418,
+   "p25": 69.62004951218964,
+   "p50": 78.25241339685743,
+   "p75": 87.73132774049395,
+   "p90": 97.1778541220789,
    "fair_value": 88.59230446625247
   },
   {
    "week": 13,
-   "p10": 62.02232171690487,
-   "p25": 69.34366019567648,
-   "p50": 78.6800659373024,
-   "p75": 88.73493843792572,
-   "p90": 97.98596492519769,
+   "p10": 62.570742367504906,
+   "p25": 69.8775953338877,
+   "p50": 79.18425275728751,
+   "p75": 89.19455949774353,
+   "p90": 98.39436300942113,
    "fair_value": 89.2546101548497
   },
   {
    "week": 14,
-   "p10": 62.38287199808296,
-   "p25": 69.70303881308887,
-   "p50": 79.32791744536931,
-   "p75": 89.83714581173986,
-   "p90": 100.03517368375307,
+   "p10": 62.93346685934227,
+   "p25": 70.23905690446033,
+   "p50": 79.83302069660024,
+   "p75": 90.29501643322268,
+   "p90": 100.43529522520251,
    "fair_value": 89.92186716317826
   },
   {
    "week": 15,
-   "p10": 62.36613504964527,
-   "p25": 69.9435028202239,
-   "p50": 79.99473328991667,
-   "p75": 90.99158872910559,
-   "p90": 101.96253074260542,
+   "p10": 62.9194241930771,
+   "p25": 70.48189674417675,
+   "p50": 80.50065622886908,
+   "p75": 91.44736684301373,
+   "p90": 102.35486894828884,
    "fair_value": 90.59411250672439
   },
   {
    "week": 16,
-   "p10": 62.68839054125446,
-   "p25": 70.29581985356207,
-   "p50": 80.65396528175638,
-   "p75": 92.08355080067514,
-   "p90": 103.21960367318127,
+   "p10": 63.243905649956865,
+   "p25": 70.83630983591867,
+   "p50": 81.16072864642098,
+   "p75": 92.53750515750767,
+   "p90": 103.6082719051024,
    "fair_value": 91.2713834776977
   },
   {
    "week": 17,
-   "p10": 62.32543456671621,
-   "p25": 70.8007927061648,
-   "p50": 81.32954614716328,
-   "p75": 93.0369043397028,
-   "p90": 104.94469391533191,
+   "p10": 62.8841037057874,
+   "p25": 71.34300029710198,
+   "p50": 81.83708720215824,
+   "p75": 93.48973829448266,
+   "p90": 105.32658862907165,
    "fair_value": 91.95371764710004
   },
   {
    "week": 18,
-   "p10": 62.465606007356726,
-   "p25": 71.19695871182212,
-   "p50": 81.93951857453851,
-   "p75": 94.034959452631,
-   "p90": 106.25686043957946,
+   "p10": 63.0267686016716,
+   "p25": 71.74117980854943,
+   "p50": 82.44810924862169,
+   "p75": 94.48642269487962,
+   "p90": 106.63459971724788,
    "fair_value": 92.64115286680963
   },
   {
    "week": 19,
-   "p10": 62.74964395542126,
-   "p25": 71.73182536666171,
-   "p50": 82.78421916885182,
-   "p75": 95.0955664514131,
-   "p90": 107.78004170447649,
+   "p10": 63.31313816575663,
+   "p25": 72.27772013473339,
+   "p50": 83.29292555240494,
+   "p75": 95.54530900403807,
+   "p90": 108.15216999816214,
    "fair_value": 93.33372727168097
   },
   {
    "week": 20,
-   "p10": 62.90760522427286,
-   "p25": 72.06867613326423,
-   "p50": 83.26817594437833,
-   "p75": 96.32079506717199,
-   "p90": 109.70000908584751,
+   "p10": 63.473613066151245,
+   "p25": 72.61678654395982,
+   "p50": 83.77848159888798,
+   "p75": 96.76789195380604,
+   "p90": 110.06373937290878,
    "fair_value": 94.03147928166017
   },
   {
    "week": 21,
-   "p10": 63.1222150325654,
-   "p25": 72.5448073178178,
-   "p50": 84.0520192778057,
-   "p75": 97.48805983666122,
-   "p90": 110.6443271298022,
+   "p10": 63.69068969395236,
+   "p25": 73.09479398227414,
+   "p50": 84.56271872918016,
+   "p75": 97.9328059692545,
+   "p90": 111.00629919435183,
    "fair_value": 94.73444760391642
   },
   {
    "week": 22,
-   "p10": 62.836858460782715,
-   "p25": 72.65718181743469,
-   "p50": 84.46852264615977,
-   "p75": 97.75352892514347,
-   "p90": 112.3136669417429,
+   "p10": 63.40603877670258,
+   "p25": 73.20728331875641,
+   "p50": 84.97796714983662,
+   "p75": 98.19732912561447,
+   "p90": 112.6646027922982,
    "fair_value": 95.44267123498915
   },
   {
    "week": 23,
-   "p10": 62.54621167342769,
-   "p25": 72.68981072463433,
-   "p50": 84.76836220228874,
-   "p75": 98.8504674546408,
-   "p90": 113.54455587750276,
+   "p10": 63.11610191401564,
+   "p25": 73.24025608339898,
+   "p50": 85.2770479863456,
+   "p75": 99.28857979259509,
+   "p90": 113.88740106082125,
    "fair_value": 96.15618946295136
   },
   {
    "week": 24,
-   "p10": 63.15428866413154,
-   "p25": 73.22564951255849,
-   "p50": 85.57286259652756,
-   "p75": 100.22251408514538,
-   "p90": 115.50007552911805,
+   "p10": 63.72764492592689,
+   "p25": 73.77949698640067,
+   "p50": 86.08377431997968,
+   "p75": 100.65922983521403,
+   "p90": 115.83634835594061,
    "fair_value": 96.87504186958907
   },
   {
    "week": 25,
-   "p10": 63.30991843594209,
-   "p25": 73.63194405215964,
-   "p50": 86.64221689809054,
-   "p75": 101.72801677090908,
-   "p90": 117.2108734336742,
+   "p10": 63.88689116834249,
+   "p25": 74.18910913891473,
+   "p50": 87.15370608359692,
+   "p75": 102.16190114236827,
+   "p90": 117.54156824132961,
    "fair_value": 97.59926833259709
   },
   {
    "week": 26,
-   "p10": 63.64096282701961,
-   "p25": 74.00856735899254,
-   "p50": 87.42597179614143,
-   "p75": 103.43130037457425,
-   "p90": 119.9833337067719,
+   "p10": 64.22109369744965,
+   "p25": 74.56883212318672,
+   "p50": 87.93889667079526,
+   "p75": 103.86066453323188,
+   "p90": 120.2999245084479,
    "fair_value": 98.32890902779123
   }
  ],
  "data_status": {
-  "rows": 2306,
+  "rows": 2307,
   "first": "2016-12-08",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
