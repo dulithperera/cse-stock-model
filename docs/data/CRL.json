@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 10:16 (Colombo)",
+ "generated": "2026-12-12 10:01 (Colombo)",
  "symbol": "CRL.N0000",
  "name": "Softlogic Finance PLC",
  "sector": "Licensed finance company",
@@ -4634,19 +4634,19 @@
     "used": true
    },
    "SFCL.N0000": {
-    "implied": 0.1076,
+    "implied": 0.1105,
     "used": true
    },
    "MERC.N0000": {
-    "implied": 0.1019,
+    "implied": 0.1029,
     "used": false
    },
    "CALF.N0000": {
-    "implied": 0.0634,
+    "implied": 0.0633,
     "used": false
    },
    "COCR.N0000": {
-    "implied": 0.3212,
+    "implied": 0.3234,
     "used": true
    },
    "CFIN.N0000": {
@@ -4654,11 +4654,11 @@
     "used": true
    },
    "VFIN.N0000": {
-    "implied": 0.2189,
+    "implied": 0.2209,
     "used": true
    },
    "ALLI.N0000": {
-    "implied": 0.2115,
+    "implied": 0.2128,
     "used": true
    },
    "HNBF.N0000": {
@@ -4666,19 +4666,19 @@
     "used": true
    },
    "LFIN.N0000": {
-    "implied": 0.2157,
+    "implied": 0.2168,
     "used": true
    },
    "LCBF.N0000": {
-    "implied": 0.0709,
+    "implied": 0.0711,
     "used": false
    },
    "SDF.N0000": {
-    "implied": 0.177,
+    "implied": 0.1817,
     "used": true
    },
    "SFIN.N0000": {
-    "implied": 0.1996,
+    "implied": 0.2,
     "used": true
    },
    "PLC.N0000": {
@@ -4686,11 +4686,11 @@
     "used": true
    },
    "AFSL.N0000": {
-    "implied": 0.1883,
+    "implied": 0.1822,
     "used": false
    },
    "AAF.N0000": {
-    "implied": 0.208,
+    "implied": 0.2084,
     "used": false
    },
    "CDB.N0000": {
@@ -4698,7 +4698,7 @@
     "used": true
    },
    "PMB.N0000": {
-    "implied": 0.1103,
+    "implied": 0.1119,
     "used": false
    }
   },
@@ -4749,7 +4749,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-26",
@@ -4760,7 +4761,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-30",
@@ -4771,7 +4773,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-09-21",
@@ -4782,7 +4785,8 @@
     "capital_raise"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-14",
@@ -4793,7 +4797,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": [
+    "Daily FT"
+   ]
   },
   {
    "date": "2026-03-06",
@@ -4804,7 +4811,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-02-05",
@@ -4815,7 +4823,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-11-10",
@@ -4826,7 +4835,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-09-25",
@@ -4837,7 +4847,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": [
+    "Newswire"
+   ]
   },
   {
    "date": "2025-09-22",
@@ -4848,7 +4861,8 @@
     "regulatory"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-06-02",
@@ -4859,7 +4873,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-10-28",
@@ -4870,7 +4885,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-05-13",
@@ -4881,7 +4897,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-10-31",
@@ -4892,7 +4909,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-06-06",
@@ -4903,7 +4921,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-03-28",
@@ -4914,7 +4933,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2022-12-23",
@@ -4925,7 +4945,8 @@
     "capital_raise"
    ],
    "weight": 1.0,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2022-10-14",
@@ -4936,7 +4957,8 @@
     "legal"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2022-09-15",
@@ -4947,7 +4969,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2022-08-22",
@@ -4958,7 +4981,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2020-09-24",
@@ -4969,7 +4993,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2020-08-19",
@@ -4980,7 +5005,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2020-06-28",
@@ -4991,7 +5017,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2020-06-18",
@@ -5002,7 +5029,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "The Sunday Times, Sri Lanka"
+   ]
   },
   {
    "date": "2019-12-18",
@@ -5013,7 +5043,8 @@
     "capital_raise"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2019-11-10",
@@ -5024,7 +5055,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2019-09-09",
@@ -5035,7 +5067,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2018-05-02",
@@ -5046,7 +5079,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2018-01-08",
@@ -5057,7 +5091,10 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "PressReader"
+   ]
   },
   {
    "date": "2017-10-23",
@@ -5068,7 +5105,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2017-08-11",
@@ -5090,7 +5128,10 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2017-06-21",
@@ -5101,7 +5142,8 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2017-03-17",
@@ -5112,7 +5154,8 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2017-02-02",
@@ -5123,62 +5166,63 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 7941,
+  "events": 7983,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 111,
-    "excess_move": -0.088,
-    "se": 0.091,
-    "n_toned": 76,
-    "hit_rate": 0.566,
+    "n": 112,
+    "excess_move": -0.085,
+    "se": 0.09,
+    "n_toned": 77,
+    "hit_rate": 0.558,
     "prior": 1.5,
-    "t": -0.97,
+    "t": -0.94,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
-    "n": 50,
-    "excess_move": -0.17,
-    "se": 0.139,
-    "n_toned": 24,
-    "hit_rate": 0.292,
+    "n": 51,
+    "excess_move": 0.011,
+    "se": 0.226,
+    "n_toned": 25,
+    "hit_rate": 0.32,
     "prior": 1.5,
-    "t": -1.22,
+    "t": 0.05,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 267,
-    "excess_move": 0.057,
+    "n": 268,
+    "excess_move": 0.055,
     "se": 0.086,
-    "n_toned": 149,
-    "hit_rate": 0.597,
+    "n_toned": 150,
+    "hit_rate": 0.593,
     "prior": 1.5,
-    "t": 0.66,
+    "t": 0.64,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 8,
-    "excess_move": 0.427,
-    "se": 0.576,
+    "n": 10,
+    "excess_move": 1.404,
+    "se": 0.862,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 0.74,
+    "t": 1.63,
     "significant": false,
     "measured": null,
     "weight": 1.2
@@ -5196,25 +5240,25 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 302,
-    "excess_move": 0.02,
+    "n": 305,
+    "excess_move": 0.016,
     "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.25,
+    "t": 0.2,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
     "n": 19,
-    "excess_move": -0.196,
+    "excess_move": -0.195,
     "se": 0.256,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -0.77,
+    "t": -0.76,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5232,49 +5276,49 @@
     "weight": 0.8
    },
    "management": {
-    "n": 251,
-    "excess_move": -0.107,
+    "n": 253,
+    "excess_move": -0.111,
     "se": 0.073,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.47,
+    "t": -1.52,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5654,
-    "excess_move": -0.007,
+    "n": 5681,
+    "excess_move": -0.009,
     "se": 0.019,
-    "n_toned": 279,
-    "hit_rate": 0.491,
+    "n_toned": 280,
+    "hit_rate": 0.489,
     "prior": 0.5,
-    "t": -0.37,
+    "t": -0.47,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 164,
-    "excess_move": -0.062,
-    "se": 0.108,
+    "n": 166,
+    "excess_move": -0.064,
+    "se": 0.107,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.57,
+    "t": -0.6,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 410,
-    "excess_move": -0.154,
-    "se": 0.059,
+    "n": 413,
+    "excess_move": -0.153,
+    "se": 0.058,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.61,
+    "t": -2.64,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5305,10 +5349,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.84,
-  "usd_lkr_date": "2026-12-11",
+  "usd_lkr": 332.92,
+  "usd_lkr_date": "2026-12-12",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 2.0,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [

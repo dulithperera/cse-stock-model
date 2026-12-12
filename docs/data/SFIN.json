@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11 10:16 (Colombo)",
+ "generated": "2026-12-12 10:01 (Colombo)",
  "symbol": "SFIN.N0000",
  "name": "Singer Finance (Lanka) PLC",
  "sector": "Licensed finance company",
  "sector_group": "Finance companies",
  "as_of": "2026-12-10",
  "price": {
-  "last": 40.0,
+  "last": 39.9,
   "date": "2026-12-11"
  },
  "history": [
@@ -2088,7 +2088,7 @@
   },
   {
    "date": "2026-12-11",
-   "close": 40.0
+   "close": 39.9
   }
  ],
  "history_weekly": [
@@ -4178,7 +4178,7 @@
   },
   {
    "date": "2026-12-11",
-   "close": 40.0
+   "close": 39.9
   }
  ],
  "regimes": [
@@ -4232,8 +4232,8 @@
    "to": "2026-12-11",
    "days": 469,
    "start": 26.9,
-   "end": 40.0,
-   "ann_return": 0.2271,
+   "end": 39.9,
+   "ann_return": 0.2255,
    "ann_vol": 0.4927,
    "max_drawdown": -0.512
   }
@@ -4251,12 +4251,12 @@
   "dps_annual": 1
  },
  "valuation": {
-  "pe": 8.0,
+  "pe": 7.98,
   "pe_basis": "reported TTM EPS",
   "pb": 1.08,
   "fair_pb": 1.094,
   "fair_value": 40.53,
-  "implied_coe": 0.1996,
+  "implied_coe": 0.2,
   "mode": "justified_pb",
   "pb_override": null,
   "neutral_reason": null,
@@ -4276,10 +4276,10 @@
    "text": null,
    "fair_value_avg_profit": 20.67
   },
-  "dividend_yield": 0.025
+  "dividend_yield": 0.0251
  },
  "model": {
-  "sigma": 0.3901,
+  "sigma": 0.3898,
   "vol_method": "50% EWMA + 50% last 756 days x 1.03 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.0,
@@ -4296,7 +4296,7 @@
     {
      "xd": "2018-03-23",
      "yield": 0.0466,
-     "runup": 0.0105,
+     "runup": 0.0106,
      "xd_return": -0.0307
     },
     {
@@ -4350,7 +4350,7 @@
     },
     {
      "day": "2017-05-04",
-     "runup": 0.0435,
+     "runup": 0.0436,
      "post": 0.0215
     },
     {
@@ -4396,12 +4396,12 @@
     {
      "day": "2019-08-09",
      "runup": 0.0041,
-     "post": -0.0633
+     "post": -0.0632
     },
     {
      "day": "2019-11-13",
      "runup": -0.0032,
-     "post": -0.0185
+     "post": -0.0184
     },
     {
      "day": "2020-02-14",
@@ -4425,7 +4425,7 @@
     },
     {
      "day": "2021-02-19",
-     "runup": -0.1473,
+     "runup": -0.1472,
      "post": 0.0105
     },
     {
@@ -4441,7 +4441,7 @@
     {
      "day": "2021-11-16",
      "runup": -0.0231,
-     "post": 0.0359
+     "post": 0.036
     },
     {
      "day": "2022-02-22",
@@ -4490,7 +4490,7 @@
     },
     {
      "day": "2024-05-08",
-     "runup": 0.1846,
+     "runup": 0.1847,
      "post": -0.0372
     },
     {
@@ -4501,7 +4501,7 @@
     {
      "day": "2024-11-13",
      "runup": 0.0591,
-     "post": 0.0551
+     "post": 0.0552
     },
     {
      "day": "2025-03-05",
@@ -4510,8 +4510,8 @@
     },
     {
      "day": "2025-05-07",
-     "runup": 0.125,
-     "post": -0.0005
+     "runup": 0.1251,
+     "post": -0.0004
     },
     {
      "day": "2025-08-18",
@@ -4530,7 +4530,7 @@
     },
     {
      "day": "2026-05-08",
-     "runup": 0.0506,
+     "runup": 0.0507,
      "post": -0.0834
     },
     {
@@ -4690,19 +4690,19 @@
     "used": true
    },
    "SFCL.N0000": {
-    "implied": 0.1076,
+    "implied": 0.1105,
     "used": true
    },
    "MERC.N0000": {
-    "implied": 0.1019,
+    "implied": 0.1029,
     "used": false
    },
    "CALF.N0000": {
-    "implied": 0.0634,
+    "implied": 0.0633,
     "used": false
    },
    "COCR.N0000": {
-    "implied": 0.3212,
+    "implied": 0.3234,
     "used": true
    },
    "CFIN.N0000": {
@@ -4710,11 +4710,11 @@
     "used": true
    },
    "VFIN.N0000": {
-    "implied": 0.2189,
+    "implied": 0.2209,
     "used": true
    },
    "ALLI.N0000": {
-    "implied": 0.2115,
+    "implied": 0.2128,
     "used": true
    },
    "HNBF.N0000": {
@@ -4722,19 +4722,19 @@
     "used": true
    },
    "LFIN.N0000": {
-    "implied": 0.2157,
+    "implied": 0.2168,
     "used": true
    },
    "LCBF.N0000": {
-    "implied": 0.0709,
+    "implied": 0.0711,
     "used": false
    },
    "SDF.N0000": {
-    "implied": 0.177,
+    "implied": 0.1817,
     "used": true
    },
    "SFIN.N0000": {
-    "implied": 0.1996,
+    "implied": 0.2,
     "used": true
    },
    "PLC.N0000": {
@@ -4742,11 +4742,11 @@
     "used": true
    },
    "AFSL.N0000": {
-    "implied": 0.1883,
+    "implied": 0.1822,
     "used": false
    },
    "AAF.N0000": {
-    "implied": 0.208,
+    "implied": 0.2084,
     "used": false
    },
    "CDB.N0000": {
@@ -4754,7 +4754,7 @@
     "used": true
    },
    "PMB.N0000": {
-    "implied": 0.1103,
+    "implied": 0.1119,
     "used": false
    }
   },
@@ -4796,6 +4796,400 @@
  ],
  "debt_verdict": "Debt/equity 4.27x.",
  "news": [
+  {
+   "date": "2026-12-12",
+   "title": "Sri Lanka lawmakers question Finance Ministry over plan to double direct taxes",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbmJUMElPWE1PQ2ZSOWNFVXBfY3ljTmV4aEUtYS1WdTlvYXV5SExCRWJueEwwWHRfM3pYYnppSTI1ckpFVllXLWlYY3IyR01ZLUhoUWc1dUVDeUdmLWlPM1lJQVBwM0Z2SnowenBJc2pxWmoyQTJiNXhKMjJMR01VNmk0N1FLbjYyQ2RZdXFyVHlNUW1oT3lEOE55d2pJOURKVEpmVnhfUFotTDVPbEtr?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Sri Lanka lawmakers slam maize tax, VAT on chicken amid high protein prices",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWklhaXlGSmVpRmdsLVdFTzdaYzUydkM2bUFteHpwMU5WSUs2S0MzcDc3Y25CSTlDbUZvWjctMXNHQW9iV25IQm5ONzFVQXVNZmg3elgyM3dQMnFkQ2VkaV9adVJwaFIzSkl6VUV0bFlMOHJnZmpIeWVMNmRTZXdJanBaamJ6VldGRkdqQk9weVlHSWxLbUczRDcxY1pPdnROUzFvOWkwYTVDZw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Lanka defends abstention on UN resolution on colonialism",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2duZjFIdm9vM09JQ3dSSFl6TE5ZUGV5LWhoN3B2MGF0Umd4ZTdEelVQMHRaVDJkaV9uc1RkeUFBZGFnamZicVh3Ty1XNU96WHU4NzRhX0FPd0plcTdKV0owcTJsV3NxN2JRQnZoaTNEdUxGOVNjUHF1RVV3MDRyVw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Lanka risks becoming \u2018scam capital of world\u2019: Harsha",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54Nm9sM28zNEFNS1BrSXFlaTE5YWk4OC00Qjh2b3pldDhNaEZYMUIxMXZBMnpLWDhZdW13bEJTbXp6YmhQd0Y0SmVydzJwYUZuS3RpUmZhcmRqQ1ppVW13bTVVVlh6OGg4SkRXa2t0Tk1UQWxrdVZJ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-12",
+   "title": "US backs Lanka\u2019s digital leap with $15m",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IRnJXWjZNWTdQUzQ0MGh0amwzT2hXNFdhSmZLT1lsb1k3OWl6V1JEU2NtbXpqVzZQbUFRYU1kUzlnY1ppTzF0QUxQeEpLMVZSLUh4RHR6U0xtaW9naWUtRURkUHFJc3M?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-12",
+   "title": "India Vs Sri Lanka: X User\u2019s Post On Queues, Littering And Honking Sparks Civic Sense Debate",
+   "source": "News18",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQUJ5WVBXak5BeEdENlRWcHV4Szl6cmtmZzVSOHFqUmwyRmd6VmNVZ19hajgxRkpGd2xqYVQ0cGlGXzRoa2JXaGNkNTZVRGE2N2hVTWxTZ0tXMEhYbVdCN25CZE5CQWVxWkJRSWd6d2dwSi14cXZwVUhIVzFPcHc4WlM5MXhFQkpsY1J0NzdOQVlmYWRSNWFRc3BZTTdOTVROVkQwSUdNWEZBbDdIS1JFakhFWTNWU2gtV29sNEhqVXlFb0RIeU5CRXFOWGdFaTBPNG5j0gHYAUFVX3lxTE1SZ2pORDNPUm9qRnBOY2JRQnRwcmNxN1hfbnNFUEIyQ3hCMnpnazY3Q3B0Z1BwaXFfQnlZNHhHMFJETEwtWkpLcTByNmoyOVZDVWFRcl80Nkktd2VJdi16WDQ2N0F1R1doTDZRODloTkdEN3NrWGNmdzljajNrOVVEdElfQkNTcVUwYVhYcHBTRWxMb0RNYXdjOUtZZVp1X0p3YlNkLXJKV21JTDVvUEtnZXFNQVhUenpHR2R0czNuekJzRnhCZVZvaC1md1Bsb0JYaEFvNU51Ng?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-12",
+   "title": "India's Perfect Home Record Vs Sri Lanka In ODIs, T20Is",
+   "source": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZkxrNHJBWXJ6RGVTeG5nSTIwZl9WY1gzQlhxa1J5YmJfdmFwcGZqNlE2MGpOdnJ5b09mSXZCZm9pRGhfdFJuMzlfMjNwQ0xIZ1pVYXFrVlU1TnBmaFRLVnlFb1hLdy01bXRQRVdxQWJoRGM2TnZLLXZGYjhvRFVGc0w5aktYRHdGRGxzTElGNldNUTMzZmY2cGV5RlNZYkxLYTFyX2UwY9IBqgFBVV95cUxPdDZ1Qy1WWVJTTUVXWDdva0hjblZmN2EyUnE3dUQyRkJqMGVXRHNEMUZ1M1pYMF9Felh3Z2pnYUxLS1dJOWNGeVdzemZkNHFrN0pNZXNvLXBHTGk4SjJTUW9PNUpoNGFXbUlydDdCVnV6LWxidlJ1NHJDOW8tRVVoQmJQZDc2aG5mc281TEdQQ3QxVlJrNDBOamJaU3JQWV9udXg2Y3hqYVZiZw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 1.0
+  },
+  {
+   "date": "2026-12-12",
+   "title": "What is Sri Lanka's ODI record in India? Matches, wins and titles for Sri Lanka listed",
+   "source": "Sporting News",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ05PdmREMm9rZmVablpNOU5BWG02ZkdzRi10amZ1WjYtWnVEUUM3WHV2WEdKTXZJU0V0VHJWcmg3ZnZMcWtTTUo0NVVQNlVxbkl1NmFTRHFNbFkyTE9idE0tWEREcnVQN2dVTU1ZNDRtYU5hSE9JRzRBbzgxMGtldnQ5MW1xWjVqMTVvcWhqTlQwYnpneVFfaENtcW94V25zZWRaWU9SSEhveWRCZGNpbHVsbURnOUtpMGstZGZMUzBKZw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 1.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Sri Lanka sends final group of 244 to Haiti\u2019s anti-gang force",
+   "source": "Antigua News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPampFZUNIM29tMlBLQnM4NWVrUzV0UWFfdy12V0RLLXJnRmpMUkE0N0xaTERqQVpOSTEydXEteEFmcG8tLVJwcGFfb2RSNEhFOE1qNTZ6SEhHMVF6VEJEU0IzUTBUYjFEd1p4TGJSVF9NSmNRb2NoZl8zVkhkSVVqX2sxMzRMQWJsUGlZRm9VUXZSZWVmUzZHNFJB?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "PropertyGuru Asia Property Awards 2026 champion excellence across Sri Lanka and the Middle East",
+   "source": "Asia Property Awards",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdllwbER3eF8yTUZ1RnYyczdBenFIeDZVc1k2ZWhSdy02QURoUmhYcUhxMjRZeGFZYW9SOVhVZWFyaDVPZ08xeEQtcGFoelktZ2ZqU3B2UlpLa2xXSjRrZWJEeDNrTUFfUTlDS01UZE5qUFMteGdNUGE1aVhRYm5ObV9XUGxGV3lmd1BYSXR5VVp5azBLYkUyYUFFNl95bW9oTEhxbFNVTHIyMG5JZHRNQUxYNFBmdTFlc2xJenFtdm1EOEFURWZmYW1iZkNoWjA?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Cyclone Kaani lashes Maldives after triggering floods in Sri Lanka",
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2Z6Z2J2cXd2U2ZSb2JGQzFuNmJIQ0loSXh5MjRxZ2YyMFlEd2xMM0RERU52TmxfVEZwUzNfdjhzWHE4c0lWQXJzWExHbmQtS0Nza1pGb1RKWElGVzAwOWVpalVuZHZNZFFBOGZqZ1BDQllxUFE2MHR4R3dUc3NuV0lpSllrZGwwY1p1WWQydEl6RjBudFF4Z01xellKOGhfd0pmTDNJbXhrcXN6dFE?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": [
+    "Saudi Gazette"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "IND vs SRI: India vs Sri Lanka, 2nd ODI, 12 Jan 2023 \u2013 Photos | Sri Lanka in India 2022/23 | Match Centre",
+   "source": "BCCI",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLVluajhvOUxBQWd6cDZVTjlmSlpIaHZvR29jN2dSZG1KQ1VQU0pTWVBkTzEtWE5fZE05dFR6NmIzd01od0NrSDBVUWtHNGlpdWI0M3hJcDVyUWtJVGxMTjVUaVlCOWszc2lzSWlxSXpkX3lrR0ZROGxxUXNjV2p4NTJSOXNibXphRHFFMTFuc2hRb0FD?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Google, OpenAI, Royal Enfield among 16 sponsors for India-Sri Lanka cricket series on JioStar",
+   "source": "BusinessLine",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdUFibDNUa1VoUmhSRUhldUItckdEMWlSSVkzYVQ2TTc3UExBWXhQWWhxZEtvTU1hYlpGVE41cHlsY05PWWVsdDBtZkpDSFUyODZaWUhySDdCMjBsMDA5QzVDc0RQdU0xdjhvMlJnbW80VUNjdUJzd0VxYTBZOUp2SzZYY0toc0d0dlNmSElrNE4zRVl6bmpMa0JJbEo1SUtleWhFaWZaNm9tWWx1YTd6OFdlcjRLNndzQ0lDMHptb1RXdmZOSjQ3c2pTSDhhLV9GNzJIa2NKUDhLamdtV3o3c1AxOEhfNV9sZ25GU3R3NVN5RE3SAfgBQVVfeXFMTXIzc2FjUmU5dWhZOXJraXNyTjlfa2VES3VsR3ZiYTBuUThmV3NEV3VWWkJWOHR2TnV1VzREbEQ0Y0h6MnQ1Z0xwaWRZSlZmQjNjX25acUxGcDhVUE5jb3NMbWNpSnhnN01DTjBIa2hDZjN0RTZSMnFBTWRINVJteWZvTFFJMW5rSFIwUDFjUTZRR281T094d2NWWVRuMHBKMEpjdnlJYmc0N2locFRjLWtyM2Y3MXpfcEVZcHA1S0wzbmhHZTNFM2VFYnJGaGJEMmJTbV9kSUVuU19WdTNfaXRSVGxrc3NTbTI4ODFnNTU2ZTlySEZ1Zks?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": [
+    "ET BrandEquity"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Nitish Kumar Reddy: I 'really want game time' during ODI series against Sri Lanka",
+   "source": "Cricinfo",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPenB1Z3RZajJLX0ttRkRvMDBfNFNxbjAxMHNIUGZ6T2FJVHV1ODJBdzdpODhZZVBGZjBORWlnSDlqQjRBdXd4WjR3NDd6eEVOZ3AxYnZmTG5PcVlQNm5iTXdZRHc5VFpEaFFRU2RIdGNaaWw0SmZNaUVDUEZSSGRFTnB0MFJnTTlJVjJjY1JVc3VJbExPVWNzdnpxcENnM2I1RzF1OTNJTTZDSDJ3QWt3Y1dEaDBMTHhrcThtVC1NONIB0AFBVV95cUxPMVRaSFRKOTdxb1FHU28yNVlxNTUxallkQjhEd0k1V1J5MjRrVUp2cWNMdXFTakFXZncxNmgycmdhdkJkOWRQZGNWUG5jeFVWajNqWnZnYlZodVZzd1pXWVNhWnc0bW9SZlRHWTFFVGVsZEZmTFI3dzFzTXdBVVlhSm02cko3ZjdpemJReGJJOUtIVmRhR0h5VEF0UjQxRmMyelBxZTB4a2ZLb2MtNktETjNzMzRZZlhQekplZ3I2bWQ3NlE4ZzhGNFNSMHN5aThy?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Sri Lanka faces $1.5bn post-IMF gap, wages \u2018game of wits\u2019 to cap T-bill yields",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFB4SEVjbHMyUERxc3p1dHRDWTZkYXJQRVNWOFVKX3l0MGcySzZmZ0lZTDhtVTdWSkp6cTJhdnVVWnlyOUlGd29kUXVOM2o2VkY5VWhzb2lyUFo5Z2ZJaFE3VWNsckpvU1RHWk9TRnFaQmVQX2lvZS05ZktLbC1nMkdUN3JVOExFWlZtcDE0aTRCd0ROa29GY2xjekFsdFI1Ui1hNFc2MXQ5Zw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Sri Lanka rupee at 332.85/90 to US dollar spot, bond yields steady",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYmdZT2pQUElTTzczQVo4Q0k2Zm1zYXBfZEFGVXV4NEUwdEVocXl1MWFUTzAtcS1mNGZPMFV0ZGhNSGVUUlhSZlpGUEYzclhSMlNVVnRhX3YycDNzUnREM0Z2cXVHdGJBbGxYc2s5ZEtER213T1Y5OTVvSFdMZnVTX0d4ZDBzbDI2dDhJR2xQZG9KQXI2Y2JpUzkzSTAtZw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Nitish Kumar Reddy hopes \u2018increased\u2019 pace helps him in Sri Lanka ODIs | Cricket",
+   "source": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTlk2eXhGWjgtdEdLNXRYQU5jR0hkRFJhQXN2bHcwSnFUc2JqMzNnNDFGYk93QTk3NFgxOGVRcnp0WU94Mm1RVkNKOFA2cmozaVEyT0lBRU5ZZ0VqZUxEZFFEZC1ZM3NvMjh6VlBTRkotRE1iUkxybkh4UGJ5d0VCNHFVR3hCcnRlNFVSV05iRnVwb0Q1M01Zb2MtamVCeXk2TnZpbUp3VkFEU2RsQTk1eTZOWkt6NGszUVpERjEyaDNqRExhSXfSAcsBQVVfeXFMUFhhQUVCVXljd1Y4X0VnNkRtd1RINExiM29WN29xOThfcnItYTZsV2txVWFyS2ttQVFaaDVReVBDRWFGMC11ay0zNTNzOXVxc2J5MGM4aWtBQnhvYzl5b2FGNEpkNlZsMGQybVRueEVFQUpYT1hkeWNTRkZzSjBDWHJDcFZHY3dDMlg1TGswaGQzRXlYUnlxQXpVSDFDRzl5TFBEeDh2LU5vVlAwTEt5SC1kRHhGZHBJVG9WMTRJaEZYMURPUERkdE9uVXc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Sri Lanka seeks New Zealand transit waiver to bring woman stranded in Rarotonga home",
+   "source": "Islands Business",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3NoOThVc3RFX0NXT3FoU2ZaMWhreXFSUlNZa3A0MURSYTlqNklMM0hQdjliRUtfcVIzTGc4ZWxCcWZOX3FEcnNNdHgza1VnQ09kRnJsbmpGSDlMcEdwMUNYOUhkU3hadlE1bUJmd3p3YXFLNlhpbnRSOWtBOG0taGFzOFRVTFZnRTVOX0VzemlTWlNEYWJXZllObkJ2TnkwWUpZUGdqVWtvQklpOS1sUDA3ZDExbW9xck5iZWNSd0NfQQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "2,000-Year-Old Godawaya Shipwreck Artefacts Go On Display At Sri Lanka\u2019s Galle Fort",
+   "source": "Marine Insight",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWoxSExReGRtMVVJdUEtaGwwV0xZd3R6OWNRMnZiMWRzMy0tZnFhb2NGLU1KSnRfdFoxaTRrMVJEUHA3NEQ5dF9HeVlFbWhtT2sxVTNpeFgzRXktUmUxUThxbFFrcTNURFBndEtzZU1TTFROUFEwT2lVclc0dmg2VUVVZTlDelBqSE9RUmJfMllfam91c2FZUmhpSjdzZkc3eXhSYnIyX00zX2ZFWWFLdw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "JioStar onboards 16 brands for Sri Lanka\u2019s Tour of India 2026",
+   "source": "MediaNews4U",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2FLUHRZS3dvaVp5RkNOLWpBNnJ3RWlJeFJCcXZZaHBUc2RuV0E2WEx3NVZqYlBRVG1ZRUszVFFCNnV3ZE15VGxWQnJKUlo1ZjBISXBibDR5SlJwcm5VVV81TWFfdEVzQ0xmSU90bllZTU94NlNPTGRtRUNPN3NkOGZaZ3FMTVVKRWl1SXV4Z0pxUjQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": [
+    "afaqs!"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Video | Rahul Gandhi Warns PM Modi, Amit Shah Of 'Nepal-Sri Lanka-Like Exit' At Mathura Rally",
+   "source": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHFsMjg2V3ZUWWp0Q01HVF9WTU9yaVhES0ljTndldEJSSG90Mm5EUzA4ckdZUC1NTWJaeHN0ckhualJNZ1Npb0huWHlOdnZ4VGlpZFhncUhjczdWT3ZlYXVJU0htWlhueTNSQjRvT29UZWhFckV2S1pxQ2ZPYzZHWldUbXdNNHVXdmw5QUYycHBWVGNndFZpMFFOSXdPdXZKZ2pxUjNfLU1MVXBYcVRKQTBnWVJXYkd0?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Dissanayake pledges to consult IMF as Sri Lanka breaches bailout conditions",
+   "source": "Tamil Guardian",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdjFRQ0hWNGNVTFRDY05QY0hfMnZwaWRYcElLOEVlU1Z4TVdvOGltN0d4VUhGN2hhR3FpUS1NZWNlUmU3aVlqejFHbUp6SHJ4dWNmeHNGUDVrTmM3YTgzZFZKUzlNSmFPVzlha3JVLW9Ib0FDRV9mZTF3eldmVFg4dGN5azZqdE5oXzZyM0MwdTBuajBzOURXWjhjUWpOWlRlM3JQdDNTcHJLNkN2bi1PbmlySHBJcG1VZ0s5dHBkYw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Sri Lanka backs UN aid worker resolution despite impunity at home",
+   "source": "Tamil Guardian",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVk4alhKR0FIbFdjbVBQWDZLQTRfdTlCZHU5ODBRWjBnWGt3XzROYjVRYTA0cElwMGRZQ2ZDNVVjY3UwZERyRkg4NUNxOUhwS2ZMaWtFRWRzQ1MtdlZOb1hRMFFQVUxPZGNuMkdvVHZLVmVyTEdFblluZW83YVpOTlZvQU5GWnViZ3o0ZUxlN29NSGNKY3R2S3ItS2NhLTc5MkQ3VnhMU0RTdjg1M0JEMFlRNHk5ZnM?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Sri Lanka says Interpol Red Notices issued for 98 suspects abroad",
+   "source": "Tamil Guardian",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWZ3NUxnY3JIaklNbF9nWVRSOFFpeEM1WTV1RVdMcjNtRkduVWp6ZFJXWGw3SUZnZmFrclVZQy13RHNxWGppd195NmM3aDNkRjVPTFlTS3dCXzJ5allJZlREQkRUUkFva3RWTmFoTjVlZWo0Z2I0OVMycUozcmhYMXlSYjlyeEstZ2ZmTkc1Q1RudEI3TVNtZ2tVRUwzQkpBTFc5WFIxWjhPdjFoNTJuVXN3?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Shanakiyan presses Sri Lanka over archaeology halt at Thanthamalai Murugan temple",
+   "source": "Tamil Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbFBRNHF1elhYakdJTWZTUUxxVDR0QnNIZVRtcHY1b0ViLV9wRmNqUHZzNDE1UTlCV1VxVEY5ODl4bWg1cWFGU0czZ2h3UlBObVhwV3FRclZ4SXVlLUJVR3BtMng3OFFoNm5hLXUwM1o2Zlpmb181dENtVkJETUM4bVdjNnB0cGlsV2FSQzBiclNnTTNFZ3lRaExDU2VQODZ0RTZ2TW1DNks?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Why Shubman Gill & Co. need to make plans to stop Sri Lanka\u2019s Pavan Rathnayake",
+   "source": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa3hmNlp3YWlJZlRuSzJTYU9tVWFERXBGSUZITjA4MWFmc0h6M2NBTHVidUR5V3BVYXB0eXQyYXN6eDlEdkVjVEppM2pKM2FiY0NXcHRBRFVwNFZLMkp4dTduRDhOcEJhc19Vd1RORXNHRUVfZWphZUY0MmZzaENvNjdHR18welc0ZUs3S2JsR0ZtLXRDUjZTbTcxT1JoVG5sb0k3YmVibl9kWGhXeS1aQU1vdTd6LXE4SGfSAcABQVVfeXFMTU9YM1dyeVRkaHNlOGk4NUp4V1VWTkJuZUNaQWgtbWhhYXp2WnZONVBkYU9fdXAwMzFHcDNwSVVGaFV5WFRFVncxVWJRMUdyTTQ0T2xvYVBqREs5aFhSeEVySXVYTDh4cWUyeUJQMkVGZDRNaV95V1BhUC1FVVZfcGtUSnpIdjNybTVwSXlGaGp4Rk5QQ2k4d29ObGRTQ1dvcmNHazF0RFBPSDY2NExGZU5mSXg2X1k5THp1TmQ5RmdJ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Discovering a different side of Sri Lanka through its home-cooked food",
+   "source": "The National",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb25DWE5kNUJnTnU1c0gybmJjRF9HSW5DdFVJSUJFV0FEOHNqaS1ObzhDbDZGMTFFZkIydW9QSlozT3VGaU95T1JfclJ1T2dubnRSaldlNnZ4c1pHZHRyMG9lSVMxWUo1dGZjcDBpWVE5TkNnd01fMFFubloyb0l0YVpCTmU4Vl85OTdNcDlCQ21DYmVQMFhFMXNCQWI3QkViamRKdzZKdnc3QQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "BJP accuses Rahul Gandhi of seeking \u2018regime change through anarchy\u2019 over Nepal, Sri Lanka remarks",
+   "source": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNck5YTHpqUFR5LXU5a2UzcHhvOFJ4ajlBQlh1LWxwaTNqSmF4TlJsNVRTUHBqWVFoT25Yb0RaLUxvVGd6MnB6RkFuUlhtNG1EbVVkVXNnODRJaGpzLWcyV2hqdVp3RGtyN2RtOG5SNmxwVUVhZVI2ZkpGUFlnWDBDbDFtVDgxcE81NGZQMVVjc1VrMnRvMUtPY19Zbk5fZHdnaWJVV290dlFXRFFTTjFkaEJMOGpObUFJOWdkazFuakpEdGFBY1RqREpnTWRucEdYVlhJUGZITFZFUklsSVHSAesBQVVfeXFMUGloMHlpM2RvNnhyR1FwQ0pCNkpWdlZBS04xOHoxOXRaQjZJZ1pic3liX01sbllENDhyODdHT1pSekJ5UExabXh1dzJEUXRVc3kzN1FvNDVLdm9MVFA0V2pXZWxQcXp0VXBmaFNwaVBPVmQ2bXM1aTY3WS1GY3owdlcxd0ZRRGdKZERZZHN4MTJyMUpaeDdDdHdtWmRvZnVieFoyTUN3Wnl5a0dJWUdhR1JpMlUtQ3VTUjJ0aFBkbFM4MXg5NUhEMWtJQ3NEX2hRSUtGNzhUNXlyTkhpbjlNdFhRRGZRdTZqVGdrbw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "India vs Sri Lanka: Upskilled Nitish Reddy for homecoming",
+   "source": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHl6WUh6R0NQVE1jSEVuSnVJWU53UGkyQi1FeWhnR1FUSDBiYm5pLXFYdjRWMmdZdmZOdjdyZm9TdklPdVV6SWpKRmNYLWE4MXVjSWk2a2o2NUFjN25XZk1uaUJSaDFYbkF5TUtOeldlRkt3ZENTTlhFbUlDdzVKY2w4REMwQnAtc0xseFp1UGVjSTdUMW1Ud1ZuMWxGdHRxMTBpS2xWZGxfQjhSdW9UMFlWUktEUdIBwwFBVV95cUxPNEQ1THF4MktCVThCWEFZWno0ZGF0Umo1Vm1QNF9XTnNJSlJOX0E0a2ZaZGFzX0RQUHNZUTdXX05TY2NFQlR5MzJqYjg5OG1RR0pBVkxtaC1HdVRvMGFRNThaWEstaG9Rc29pbkd2b3QxdFFVMEQ5Y0ZaYWxFT2RBZmpkMXlZLTF4V242U0l6NGpiQjFiSEpER2dQM1pfcmF6SW82NUhRRVhKeDVqQnZxQ01zRjZpNlZVYVZIUEFaZlZzcUE?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "PM Modi, Amit Shah will flee': Rahul warns of Nepal-Sri Lanka-style uprising in UP",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWWJFSzZoWnFjNFItXzhhQzFLWEU2T3MtVlBaVFhMTUxKem5UYXlLckZZU2huNG10RGhHVGRVaUhidXhmV2NYNjAybzJidy1mSERUdEFJUHdYcFJ6N3RWT0RwUldjYnRxVG5aZUtNbkhBQkxSWU9WZTN6MVRyM2tXWU5VNDlsVUJDd1JYWVhjNTgtRUdGT05MT25KWEZyUTI1bnl5VE5CelZPaXNrZzRqOGppNW9pN1I3X2ktdGtrY0dMV1RlNU43Zk5FWHZtQnl4Rzdvd2FWTm1XYm12amlzd9IB5gFBVV95cUxQdmZCSjBRb1BFMXVoTVVXakpvLTJxMUYxU3BIcGlGSWZKLWpSTFB0dU1Vcl95YW50UWFLbGRoZTNDbktzcHFOc0syZTJLQjVSU2FwZFBjLW82RzJ0dHg5dkdVV0dUdU1uX0daNjhkNWYwRFlhQW5lQ185TklIYndkaG1oT25ZTEdVNjNuU1FYcHJPd01qcU1UOVY1c2o4LTNKakk1M0dNZXFhbUs5SVowbGtwMzdLX0pQRGx6clc5bElQUGZILUpGTENtVjRWU0NpMWs3MXpZdjRxUjFOcGl2ZFJoc3dldw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Trusted ports are the new frontier of maritime geopolitics. Sri Lanka must bet on India",
+   "source": "ThePrint",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYXhGLWFSVS1uNkxxcjJCN1lVallwZ2tLeXE5U3VwQWdLNlItbDVDamNXTUhpcVhweE8xN194Q29ieTI5aGc3UjQ0Y2diUnBaMjljT2RPSjRSa1h3ajdtSDZkUzBQUzg0TEhQek5VcTJlN01Xalo0WEcwR1VBamptVVl5S1p5TUk4aHFjeWdYY0LSAZYBQVVfeXFMTWt4THU3alJiUFZEc291dERRUFRycjVXc255bTlDWmlySXBldlVwdkNsM3VIa1NOc291MS1EQVVRb2Z5WlBLUXBscDVyaENHTTNrUUpyUFpIQ1hvLWxPZ1B2UlJ6ekpoMVhGUUVrb2dKQXhsZFVUQVNlZUduZjRsQldEWU1VNDJXVnh3N1cxeGRDNzFzN1ln?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Rahul provoking anarchy by seeking regime change like Nepal, Sri Lanka: BJP",
+   "source": "ThePrint",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2pMVFJ1UjJxQ3Nwcy1rV3BiY0Z4ck1fRXpCY2FKeTZMdHBNVmVEdHpKN2pmM0xjY2s1R0VMdUZGalRwWUhEVDNaVk1NX0kyX29RRjV2cFB1UHFhaE1GLWFCYm1fbmtFQzJOLU1NbzVTX3oybDRWbmIxUS1uTDFLUDdXYjZwbFM5Yy1PeThpb1I2U1FMVzVBWGxKLXprRlloNEFON1BfY3lVZjlD0gGyAUFVX3lxTE1zVk1EMWY3Z0NVQ08tTjhSOUV3X1JrdUphRXNrQUtIOE0xSHV0QW5EYXgxQ3BlYzFhTnphMlVKRkRHNGtSdnBQTF9RNHJNeWJzSnRUYjdWZkZRSXBRTHBHUkF6T2VaX3RwU3pCMXpmSFlBX0VZTk9JWVB3WVF2RXJmZTI4WDR6VURVZkZLSENxcHoxVXFhY21rTDl5OEZ6cC1jT0Qwbk9fNmNTZS1tQ3VhT0E?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Legal Cigs Bring in $545M, Impact 81,000 Jobs in Sri Lanka: Study",
+   "source": "Tobacco Reporter",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2hBN2RtZlgzaTZnX1lnSUVxTHJWU0ppa2lGM2U2dkdYeHlaa1Z6dWtrQTlCdWluZDk4WEZlVF85ZmlmTlpyNW9DUS1SMTZMRzY4VWtCQ0pkeXFiRjV4MGV5NHNxLUxlYzBqbURnSnp0VXpRb3ZZQ1RacS04aXV1WE0yZXFSNXl3S0NJZGhvWkQ0Mlo3TnowTFF1Z2V3MERDMGxv?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Appointments of non-resident Ambassadors to Sri Lanka, Libya and Timor-Leste",
+   "source": "Valtioneuvosto",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONzlndUx3ZTVSV1JrYzM3cDFhQmJxaG4ySUthQzc1dWhEZHg2LTBRd2JydHE0dzVoYmtOeVlteEI5WnBaM0hCSXRTNTZsNkZqck9TamJ4Z1FFZTNqaGtCbnpGaDVXUzQ1VXFlVmxkT2VQN2VNcl90aWltWVJSOW5DbnFxQjFqQWp1dk0yR1J5bzg0ZU9QRlhPWk50VnhMbjNHLVNESEE2WlBTdw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11%",
+   "source": "pv magazine Global",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWRveE5ZZVVSMVROZlpsRXJSRnQzTHdLb043M1NBcXM1d0RzZ0syc0R0amt5a2dpREpadzBiYjk0VmZ5NHBpYVM4MXE4RnBpanQ4bUtpaWdLVW1leGk0clZNck1fTGZxUXpzY2JDeXdVWHQ2TWdHYkNjX3RXcDdYd2oySE85bVFZS3J6WHBvZ1hpWHc4Y3hydlA0TTlMVzIx?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
   {
    "date": "2026-12-10",
    "title": "Sri Lanka reinforce ties with Indonesia to safeguard Indian Ocean",
@@ -4850,446 +5244,61 @@
    ],
    "weight": 0.5,
    "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "IND vs SRI: India vs Sri Lanka, 1st Test, 4, 5, 6 Mar 2022 \u2013 Photos | Sri Lanka in India 2021/22 | Match Centre",
-   "source": "BCCI",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1doMFVTUE1tUzRaZ3lhR1VSbDNRbVJYdWo4OW1FbDFUMlB1aWkxUUJmQVBlR2cxQ29QNmRmRzNIYmh3cDlqY0pSX3pMUTdRMng4a0pqLWx5aG10a1NueFJyMUxROVBKdk9odW8tN2g0TnRJY0Z2ajhuOGJxUUxHR0FwdUN4Y1piVFJyOGM5dVRqOXZt?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Deputy High Commissioner of Sri Lanka to Southern India Highlights Sri Lanka-India Tourism Ties at Bengaluru Roadshow",
-   "source": "Colombo Gazette",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZHpqV2pJeE1RemI5djByd0tvRkk4cGtrMW5XdExNYjRIblBPTGFBWWZBSEFldXczU2JaWlR2eV9SX19BeVloR092RldwWGFDMkFuT05taDE0NjUwN2ppOWhfOFNHY1BRTjNWNVAtbDg1a1NRYWNRTW9HYmh5bVpNNDdJLUVPVXIwbzF1c21CSEFYZURZNXk0WlZQckR2em1GRWFULXRtUVI5WHlBOEQ4R2xnRGxNc3BRWVQ2V19ael9vLU41elJJSEEzTXI5QmRmSnc5UFYyZ3hYZzc0MWNaN2hyZmVIMzJpdHc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka\u2019s Quiet Drift towards the US and Israel",
-   "source": "Countercurrents",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXdLSzhCZGRpVGg3N19ETGtCRGJvUXlZdHFxRjZWQWVONDdsU1J4SndZd2VZOVJLc3VVUFdVOWpUR3NOM0FYcDREOHVlQktVQTBtMXZIWGd6WEh4NzBHb2lmZE15REJqNG12Q195UmhPX1BBdEtSNGEtRUNXZ2l6VmdHQUQ2MnQwUk9ueXN3?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka- Infosys and Sri Lankan Governemnt sign contract",
-   "source": "DD India",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONHIwLWxWNl9HdllEQl90bjRmZGY4RTFjS2JLaG1FWWtVYWhNaEZ5YW15V1p0dzljdWZlUFQwcmxTdjhCWVVyS1RoSDdqNUNZdExjNC1JVENCWlRETHZyamdFcTRFM00taWFoeUpvTnh3SEF1YjdZbDVmOFFfcmNBS2k3M1dMQXFvOERKVWQ0ODk1QQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "EXPLAINER \u2013 U.S. rate hike; Why should Sri Lanka be concerned?",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUxHWGowTmxhb1pQbFUwdktHa3EzSHpQcHZtaUY1cmtRVVVPRF82cG5tS3RIZllDdGpaSGRRR3ItLUdscV80WlVLbGF0X2NCcWttU3dQMGN5Rm5HS3lieU1zOHBuUXI0SW1IU01aNlQ4aUwzUGRhSjZjaWZTVGVrRDZKOWNFNFpUanJzQkJHMUZ2SEU?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka inks delayed digital identity deal with Indian Infosys",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdC1IV0ZYa2d2bmJKalNWLVdpVGJxZ19XUG1sekdLUUJ5Ujg4b0dZd1pZWHZUMkZLLUlaM2ZpLUVaY1lwd0JrRk9OaXVEV1NSSEVwSHdvTVozeDliTVFXaFFwdnJlamI4eEJqNmlhVDhHUmk4bFJMZ05xYkJSaUktM3hiM3JsSi1aRURsUjRYODdCbUhoSzVkaVNRanY?oc=5",
-   "tags": [
-    "product"
-   ],
-   "weight": 0.01,
-   "tone": -1.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka rupee at 333.10/15 to US dollar spot, bond yields steady to higher",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWnhjN2RQNmcwSW4xamRZS1lYZWtoRkFEUFYyUW5BRFZzQ3BvZ25KeDJpMUJiNzNYTXFxUEI0OGFwbVhoeWlEWHRDZzNzQjkwbWROUWc2aXNGTTdmSnluQWJiNThUS1E5TGNST2d6V1JsRXo5Q05lMUszYndDMXBzMUhXeGt6VmtDclBZdnhoQThVS200QV9YOENzeHRYZV96UkEyOUpDbXZHRVk?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka awards 25 battery energy storage projects",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOU9qNUJrWDVqR3Njcy1vWDRnZGQzakp2anNDN2c1SlpOcTEwX3duOFRWbDhtQmJURDh2blk1bUlZWEVUNWs4M1NuV2dzeVY3VVJFNm5OdjNmdE1DMkFhUDhPRkhkZkEwVzV6TkRySENTQVFRM202UVRRaHJUT3VKcUVvTElVVlBpS0k4?oc=5",
-   "tags": [
-    "award"
-   ],
-   "weight": 0.01,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka sells only 28.21-pct of offered Treasury bills at weekly auction",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0ttaUhWVVNhM1FrNFhDVnVOQ0oydE16N0pSeE1NTm1fZ3gyVnptSnQtZzJ0V2dhcmZkU0RoaHV6cm1LcUxjLVdOZVNBcktHNFRkS0ozTFc0cFpCckRwNEpIdnYzTmtpRWhSVGJnbDctQUVEX0xxTE1XbG9Nai1tQ3dBV0JCMlNJMW5XU2tlaGFYa1BWR1RFOFAwcWJaMkhyQXRvcWZNNFA1UQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka to spin off East Container Terminal, faces opposition fire over delays",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcVRMN0dZOWloMFlBZTJ2WVhzTkVGMEd1MHpQUFhOeFo4c1ZCWm1VSXVVZDlsX0Zzc1pWSDlFYkJ1MHNuMXZmNFFiLUpqVDhuX3lQM29BM2UzTGJpNEoxUGxETUFrNjh1XzhuRTJ5OVBuYVlJZnByZkxueXZ0amtRbzJCV09YTERSSmJGSVFXZ2UycC1ILXYzcTl2cVhIZEE2dFk4NVJHNHg2WFBJUmRWeA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka\u2019s 30-pct crypto tax will push investors out: Namal",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHY0dzVvX1F3SFBsX2dnM2ZTM2dZVkZTSmhsanBrQUMxc193Q0VOY3FTSjdfb1N5Umo4MkRYZGRORXlOWVNDSVJ2aUkycTBMTEd3VDhkeEdxazV4UElNOFBKTTF4eGZPaWx3aDBBWjZ5WThtSk5BaW12VGU3WUhUc1cxRGpwZkxpcmk0bDlJd0k4VmVGck93WFJpREktX0Qxd09vek1pdS13R2J2dEhfNw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "The Magic of Christmas Rolls into Sri Lanka with Coca-Cola\u2019s Iconic Christmas Truck",
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9LQVRpc1VOZWlGdXBGNURVaUNYY2Vld0xMRDNENWw2RjRoQjd3LVo2eWNBcEhXS3ZaZTFr?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "CDS and Lanka Milk Foods Sign Strategic Agreement on Registrar and Corporate Solutions",
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBJUVBnMnAxd2FZZnh1c2JiYmp5ZHY5VzMtRUhnaG1wdDd2VUkzckY5ZklUaWVsWEtnbkdZ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "CMA CGM \u201cConnecting Sri Lanka to the World\u201d Surpasses 1 Million TEUs at the Port of Colombo, Marking a Major Maritime Milestone",
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9iZnZDUnJvdkJkV3d4TklyRnVKc3AyT0M4WFBaNDZOVGpweEFVWXFsXzVfQ1BEaHRnLS1z?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "SENARO records 272.5% sales growth, securing third place in Sri Lanka\u2019s motorcycle market",
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkV0Z6eUUxek9IVXZFOE56NzlsaVhqME03aE1FWTd6NUFXYk5YclNZN2cyNmtBcGpFRk5Z?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka evacuates over 2,400 as Cyclone Kaani intensifies; Maldives on \u2018white alert",
-   "source": "Inshorts",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMElrODIwYlppUGxoRGhXejJlUlJaaHVOMk9pQ2NUc3BkbE13dkQxdlRDMFQ1T1o0Y3VGN3NmdjloR1JwV25RWmNjOEpCV1JmcWZvSm9OcFN1WFNNYkZLMUFPcHJ3M2pXRF9sOXd1dHVQV0w0SDFpZnB4c0o4VkdkOXk4dHk2OGJ0THkwZ3RYc18tRHhoWl9WUFNkZjJERTRNelFhamFFWGZrT2s5WWfSAbQBQVVfeXFMUFNNQWtnMTA2SnozWmRzUVE2bFR1dm1kTjFER3lWamhaalQ3Z19JbHBEWWQ3M01jTTVLOG9mRW8wSXZIbEpyR2dERkdDU2lWTk9QUUxBVEVmVGNNVzB0WTVPcFRTZ3l2R2ZwQXZNTTJwcTFER1N6ZkpLcmQycGtYejFiYVJ0TmdXNEFIZWdaQkdpcGdVbmxwck05QWg3dzdESTk3QV9WRjd4b2o5Um9OS2dzMGdz?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka and Indian Ocean in US military strategy",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBaXZ2RWxVX0FnVUo3a1k1Ymdacm4tdTdDXzB6dVZKUFQwa0I2ZXJUd0VUT0tucDA1RDdBTWpYN2lleHB2RExmZjRhOVIyNG41LUJiUzFSVEwxdEdyOFNMcjVrWWdURVpzSU5wTzNBbHdyRXAxYm1aSw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka\u2019s digital future to be built in partnership with US govt.",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdk5CeEdKNU81aXBVb1lJWTNqcFcwazVaeEtKbjJUWTBjUWFoZXRLbEhST29DeDlDQ2tMb2lLSE1UU3ItcmlmNXh3SGVaMWUyc0FJX0lpY2hKUUpzWWhBdnJ2UWRRX3hMcmxFcDVfd1dPWlVFWHhZMW1MRXVtS0xPNDJxUzFxakd3a0k3Zg?oc=5",
-   "tags": [
-    "product"
-   ],
-   "weight": 0.01,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Rohit Sharma, Virat Kohli Eye Redemption Against Sri Lanka After New Zealand Failure",
-   "source": "NDTV Sports",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3ZzZlMxRUZaMlBlZERHRnRncTFvbFNGRnhKUGlfY3FueWNoQnpmOUN2S1F3OERvLWFXMjJDSDR3NzVWem0yeEYzNE11cVROemExaER0ejFHUzMtSC1Nam43ZkllbTFZTGh5U0s5WUN3RWtkN3RzMlpIYlFGdXNPWnpwY0VWYjJJeTlUdk1OYUc5eTBOZF9UR2ExMXh5VjkxRm1UakVEdjZjRDlRbzZzUjViZ2YwOFBFczVzN2xWR1FzZw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Haiti gang suppression mission: Sri Lanka deploys final 244 personnel",
-   "source": "Newswire",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaUktWDFuZVdtT3J1by1sUjJFVFpKVzFMZVZwNFg4d0RrZ3BiOGExMUpvRklzdDU0Q1pLX2hLR05ac1lfejRCU0YyNEplZTAzcDlId2ZWUGphZmItNnFDRENnbE1kQVlFaEk1dmZjdjlVaGV3dEF3UnI1MkwxNVdpRkVfLUg4UFQ2cUNfTzEtdXI4RWtWM0ZSTFNSQUh3MU50bWRwMFNjTQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "UNP raises 8 concerns over new Sri Lanka Cricket Act",
-   "source": "Newswire",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHNOd3Y0cFhrX3RQVnFGZnFMQ001LURpZFNvWnVxai12RHEyTEV6SjdiNWpRMl9fNVREejFpUktKbVA4ZDJvaWNfRVBjczNvYkFDcnQxdEJ1YjJoeVBzZ0xXXzFVZVBOZnc5YlVQc1c2UWlsODhJY2hwSC15WFJDRWtjUThyWDBuM1IxSm0yUnhXdw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka backs UN resolution on aid worker safety; US, Israel vote against",
-   "source": "Newswire",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeVNvSHJ4YVp4NzNPampTby1vbkh1VnV6cEk3N24zb1Q0LTZreXZHTXZneDJtVjVYNk83eVltSjBUOGdDWjNsc2tzWjRCbHBrWHNjQlhENTVSNXJ0Y3dUR1l1LVVxTXhqSzhPcUtyNW1Wa09IeWV0UlJ3dUF6RWI5ZFptU05JaFVIdk1CTFVQMlhYRXBGdmZqOFJNeGRUVUFWX3R6cWo5ZTFIZm1ZblE?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Google reveals Sri Lanka among India\u2019s top 3 trending travel destinations",
-   "source": "Newswire",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc0dCbTltd3VPZ1owMV9lcHdldENDQ1ZCV0xKUDlDLURVNGJKM0VBeWdEUmlYUVowTUtwREJ1cFVqdWdYYjdtQ1EtZUdGZE82eXZBcG92TEdRSWd2TkVsZ1FwU29Pb1VaRExCTjljR2Q3WUxLOC1DYkFwTzhNOVFITk1DZVhKam1haFBqbmN4ZlJhbHhlOVkzaUpIXzBKcjFkVHQyV2VzazNXVjI0?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Virat Kohli Mania Takes Over Vizag Ahead Of Sri Lanka ODI",
-   "source": "Rediff.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0JLMDNQRlpqNk5Ic2gyX2o5cWdON3ZYUDQ1YmMwS2N2am4tWHhQeDNBbjh4VHd6c0hyaGdRY1N4VUlyck1PWEV5MWVOLVZyWWN3OUNCSmNyZ1hWZVotbXpnYmZGX1l3VjFubmMxblhNRjNkM1ViVnkwQlBsOUFGTWkwcDdkcTgwRmVTQ2MtdXJhd3RvaWUyZXAzTWdJT2hSU2MxTi1nbDBZWWph0gGvAUFVX3lxTE80TEVXNFlxUUNfcjl6WFdEcHZXeGc4dkg2YVo3UktaVFkxd281cGt6SE5UazlMdUVQekt3RDBWSWxwb3BVNjBIUEdaRFFaLVp1SVRrRnFfTW5INTBkek5uaEhvRWZqbWgydFNlckp1Z1EzdktPM0U4SFU0SXlSRnAyVWFuTHZMbVFEMUh3TndDUS1kQXdZQkk1bGFXcHU3S2U0dkJZOXpkSDAyalZvRzA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Dushmantha Chameera backs Sri Lanka\u2019s pace attack ahead of India T20I series",
-   "source": "Telangana Today",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSldEbExRWExVMEd3by1fWEh2VUg5dFlPX1ZRUXp1ZGZaaXF2SUdhWWxWbWdNZGhSUTY4SVYzLWZ0VEZGR2ozMjAtTXVqR1ZQU3ZLNVpPT0FRcmVHVGZBVm1SaGZ6N2xsOGcyR2tWQlJfWW1sZFRJX19uRWhNUHNyM01EaEVSWEFzcGNtbi0xRzNyZmhEdEJwRWpkUERiSzdQaTAwaQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "New solar battery incentives could significantly reduce upfront costs for households in Sri Lanka",
-   "source": "The Cool Down",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnQ4d1BpWTJFSTh4MEprc0k0VTVIV1AzbTFqTjEzQUlNelVpZUEzdTdVbDlTMXBRSW5VX2hwNVJIdDZtNlBHTUhjWlcwVjBRc3ZjMzFETk55VUtUTkhSRS0xYy1OaWxMS1B4MVgtbzY4WHNJaWFhckJPVlEtM3FyY2l0b2w0Zw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Virat Kohli lands in Visakhapatnam ahead of India-Sri Lanka first ODI",
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMVN0NkJrbnJ3VnRfeTdoMkZoU0g2UDNtN2t4MGJXNUtBbG5TVWFwSW81T3daLXgwbUtwVnI2SXk1anRVRWZqN0tYSUFGdEVqN2xjZ1NEQmMtVmx1eG5NV0tlTjdBRDlOeG4xeV9fdThGanNZbXJrbjlRVkxuQk1rcldueENWYzJ5VFFGOC1nemxxSVBtYzF0b1M5ejloS2l1cGc2QzRYeFg4LS01OXd2aXhYOGE4Z0c2U1ZqSmVNTlhhUVNCd2pNcklpVVNoMlhxTEc3czN1VdIB3gFBVV95cUxQcE5ibFZxb3NLVGgzZUtjWk0tWXJ1VWNyeEg3UUt3YWUwQkVZcDdSMGFYMmN0QlNGQ1ZteDcxYW5ZTXB0RlduV3NGbHJHLTFnQ0pfUlpvUHJrTmYyX2dlZlVYRFNjR2xHaHByUEp4LXNIaTBHVVJLNk4xcUFGbWcyWEREM0VRbzduNFFLVnRCSzE3cUcxSWJSc2ZIUnZPdHotMS13M3pLSFRMSFBVNDJleVd4Q2QxSThXZXhzSG1DZUhDTDFvQS1MOW9wZmRoZ2RNcDNiRk1XTVdEVFA0T1E?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Over 2,400 evacuated as Cyclone Kaani hits Sri Lanka",
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWHVzLTJWNS1FRGxTcUkwN2FGQi04YmZMYUF4c3RCbEZUdTV4eWZiMWxTYU1QekRfRnlWSWVGeFRuZGdJTlc3bW8tWFdBY0ZtbGU3bEJuaExIdE1JM1pHY3Z6eEVzbElfTnViYU5venF0dHZqQ3hXd3JpRk9UQVJhR0Y3dHpzSGUwQ1kzeUd2TnFnNDhmdDlaWTlPcFVTbTR5QWlmeExB0gGsAUFVX3lxTE9mSWx1RmZiWDRibW9lNkVOQ3dfNnJsQzZpS1pwVjRuMFl3Z0d3bFhxTjNnQlB6UGZnTjJNaEgyV3dxX0pwdWlMaUtEZW9RaFBISTFXbWhnaUxPeFVBdWZuemMtWXBDc3lIdjZfVllqb05Xc2xPa2hyUl9BcWRtb2tpUWxmSW5EOW5yMXJsazdudXgtMkxuT2lPUFFsTkVMbXVSY0ZyRURwaGlMVWM?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "U.S. and Sri Lanka Strengthen Cooperation to Combat Maritime Drug Trafficking",
-   "source": "U.S. Embassy in Sri Lanka (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSExQOXR2TlV5Y3huWmpnRTFKQUItbEdCQlFKdGZBTzdacjZHOTh1VU8tYkphUldteWtQbGxGUHU4QjN3a2FNZDEwcVVfVlJfZVJDYlBLZUhoY1hDb01YOGdOQ0FyMUt1RThZeUEtVXlPRzJvZ055ZlQxajZoMkZrazZSYkgzYVIyeDVCX1hLTVVDWm9zNFI0U2FiYVRBVHVQd1c2VA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "RestoringVision Forms New Partnership With Sri Lanka to Bolster Access to Near-Vision Care",
-   "source": "VisionMonday.com",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS1JiZU5MTURPRldQbUtTUDFIMTVnanY3YnRnOUNUY0NfYWt0UXN6SjBiWm9Ld0ZwRGFPOTVYc25sSmFNMndnUzJKRVgwcXNWc1JkNGNERXUtdHV5cUp0eTh4bWV0VXp2aWZaQzNXcGxFRlNpSUVGYzZ4U2RxTXlyaTE0YkdZVExobXFkQWM3dWgyczJoTFpUelc2MTdZcy0zNjd4VHdCZDdZdTY3SXpJQl8wc1NJRlVDVUJfWWF5SUUtTUw5eUhZLWliY1BwYWFtNlE?oc=5",
-   "tags": [
-    "product"
-   ],
-   "weight": 0.01,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Sri Lanka: Public-Private Partnerships Bill to accelerate privatisation",
-   "source": "World Socialist Web Site",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvczBoOFZWM2ExVkdPZThGeFc0UjFici1oc1p5MlVEdnYwRGE2RTdJUUdteUJPZ0poVFZVX1U5c0tGUFdscmotdkpjMjR1dlgtWHBzTWYya1NWeEpxVUNaNnFKSHgySC1n?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Cyclone Kaani and Heavy Rains Affect Over 23k People in Sri Lanka",
-   "source": "\u0627\u0633\u0644\u0627\u0645 \u062a\u0627\u064a\u0645\u0632",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaW9wblpxYWNoU3ZEN0ZkT3dDWERqRGU5amlfMWxRQUdxRW83M3lvNTUyZnVZdWxfeVhydnBFamhTRGVOb0lqTjhJWmo5bnZXcXdPdWNzQlpWbTFWUDR3eUtkU0llMVdNRGdwQnR2eGlzbGItWjRveXV0aFBFQ2ZvRXJUblB5d25vYkV1UzZ1WERTbDBlQmJfWExBdU1FTENnR1g1dXVIcnhFVlFQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Sri Lanka calls for joint search and rescue training with Indonesia",
-   "source": "ANTARA News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2NWVXBPcjBWNTVINXF6by1MS0NCaDJSNmJpVUtqVEduaUZpVDIwbno1YzdSS2FBZHh1VjBMTnFudVFuZjg4TmlHeWtmVkpvYWdRTnc3aUJzdFp5UTc3blhnVWUxWlR3ZnljRm9PeWYwNGs0a3J4SlNsU2hwSWUybUZERF9OczVJczZKQTJvQ1IzNjRxcklJcFBsNEExWXNrTTRXWEM4dlPSAa4BQVVfeXFMUGZwMjd2VWxyNTFVdTl1alFVTHg0cXp2alBvUVNEVnM5V0NOaEJfN1RrUHdFWVRzZlBHZnNnVE5RMDZPczZUSlFpMlV0RlBaWlNObi1VbGpjVkVTRF9EX3VKSDFqR3hfS2JtWDBxQkYzMzBodjAxNEo2clBmdUw5ZE9JTVkxUEt5OGUyVGNEX2J6Q1NPNnBwcG1rOWNMY3JtRVhaN05CVDVmcDJiMUtB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Indonesia, Sri Lanka renew search and rescue cooperation",
-   "source": "ANTARA News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHNuYm92TDBQLVB5TWpDWWhtY2JqeEQ5enNITW5wTExrRzRiWU5KUWxUcDdCQm5jekc4Z0ZTTEJfWWhXYlJwRVJKLV9fTWdHbFhLZjdJdFVtYXNjeFVyZUNyQWdkcTlwNUVaVVNZSU83R01FTC1KY1drb21PZF9UMVo3Sm9KNzlQWDEtampnaWY3T2dOWUp4Q9IBngFBVV95cUxPZG5nTEFwTUU5dmpvZWNGV0Q1Y2FKQTQzcnJoaHh2NWx5TzJPWnI1SFRQMFNQV1NKZGdTZ252TkhRVjA3VlNkX3hSTm5FY0VWNDZQUWp5MDNpWWRIelJEeEpKSFNLSXhGa3l4RDF2SXBNX3dJaXFXLUZMVDFGNENxVXRlVVd0bnVTck5NYTBCVk1xbDl5LXMyaW5pc3ZXQQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Over 23,000 affected by Cyclone Kaani in Sri Lanka",
-   "source": "Anadolu Ajans\u0131",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2xwWFVSeDFaMkNWeXFCY0ZoMEtQMjNLcjdLcXg5VGN2ZGZGdC1URzMtY2RxVGlPakQ3T01vbFBDZjFMSl8xZ1pDaFhadlVmODl2S1lGYm03LURGUnVlaU1KcExVQ055a19ET1BWMDdodjB2bExzYUJ2aFUtU3NWOGFSN0J4dTF5d2pkVjhKazY5clZIb0E?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   }
  ],
- "sentiment": 0.041,
+ "sentiment": 0.048,
  "news_calibration": {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 7941,
+  "events": 7983,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 111,
-    "excess_move": -0.088,
-    "se": 0.091,
-    "n_toned": 76,
-    "hit_rate": 0.566,
+    "n": 112,
+    "excess_move": -0.085,
+    "se": 0.09,
+    "n_toned": 77,
+    "hit_rate": 0.558,
     "prior": 1.5,
-    "t": -0.97,
+    "t": -0.94,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
-    "n": 50,
-    "excess_move": -0.17,
-    "se": 0.139,
-    "n_toned": 24,
-    "hit_rate": 0.292,
+    "n": 51,
+    "excess_move": 0.011,
+    "se": 0.226,
+    "n_toned": 25,
+    "hit_rate": 0.32,
     "prior": 1.5,
-    "t": -1.22,
+    "t": 0.05,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 267,
-    "excess_move": 0.057,
+    "n": 268,
+    "excess_move": 0.055,
     "se": 0.086,
-    "n_toned": 149,
-    "hit_rate": 0.597,
+    "n_toned": 150,
+    "hit_rate": 0.593,
     "prior": 1.5,
-    "t": 0.66,
+    "t": 0.64,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
-    "n": 8,
-    "excess_move": 0.427,
-    "se": 0.576,
+    "n": 10,
+    "excess_move": 1.404,
+    "se": 0.862,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 0.74,
+    "t": 1.63,
     "significant": false,
     "measured": null,
     "weight": 1.2
@@ -5307,25 +5316,25 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 302,
-    "excess_move": 0.02,
+    "n": 305,
+    "excess_move": 0.016,
     "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.25,
+    "t": 0.2,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
     "n": 19,
-    "excess_move": -0.196,
+    "excess_move": -0.195,
     "se": 0.256,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -0.77,
+    "t": -0.76,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5343,49 +5352,49 @@
     "weight": 0.8
    },
    "management": {
-    "n": 251,
-    "excess_move": -0.107,
+    "n": 253,
+    "excess_move": -0.111,
     "se": 0.073,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.47,
+    "t": -1.52,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5654,
-    "excess_move": -0.007,
+    "n": 5681,
+    "excess_move": -0.009,
     "se": 0.019,
-    "n_toned": 279,
-    "hit_rate": 0.491,
+    "n_toned": 280,
+    "hit_rate": 0.489,
     "prior": 0.5,
-    "t": -0.37,
+    "t": -0.47,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 164,
-    "excess_move": -0.062,
-    "se": 0.108,
+    "n": 166,
+    "excess_move": -0.064,
+    "se": 0.107,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.57,
+    "t": -0.6,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 410,
-    "excess_move": -0.154,
-    "se": 0.059,
+    "n": 413,
+    "excess_move": -0.153,
+    "se": 0.058,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.61,
+    "t": -2.64,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5416,245 +5425,245 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.84,
-  "usd_lkr_date": "2026-12-11",
+  "usd_lkr": 332.92,
+  "usd_lkr_date": "2026-12-12",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 2.0,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 37.490585323346714,
-   "p25": 38.714694247745555,
-   "p50": 40.13296560439727,
-   "p75": 41.66405884827839,
-   "p90": 43.005487828901245,
+   "p10": 37.404723083552625,
+   "p25": 38.625074128946615,
+   "p50": 40.038954497415446,
+   "p75": 41.565264354446896,
+   "p90": 42.902466979277776,
    "fair_value": 40.69899311389221
   },
   {
    "week": 2,
-   "p10": 36.49176444432742,
-   "p25": 38.2779977761585,
-   "p50": 40.42951165250135,
-   "p75": 42.50347294746534,
-   "p90": 44.49124862025318,
+   "p10": 36.41478382330352,
+   "p25": 38.19584527053288,
+   "p50": 40.341044998554736,
+   "p75": 42.40883654985339,
+   "p90": 44.39062596905162,
    "fair_value": 40.86431543982564
   },
   {
    "week": 3,
-   "p10": 35.95623346035609,
-   "p25": 38.08013418935934,
-   "p50": 40.546051020292296,
-   "p75": 43.13449970668481,
-   "p90": 45.52420733015396,
+   "p10": 35.87988783346144,
+   "p25": 37.99760183550349,
+   "p50": 40.45622199996354,
+   "p75": 43.036887790062494,
+   "p90": 45.419304139042715,
    "fair_value": 41.030309317297835
   },
   {
    "week": 4,
-   "p10": 35.45188079623563,
-   "p25": 37.79401925584349,
-   "p50": 40.54703134513804,
-   "p75": 43.548966975296196,
-   "p90": 46.3886338073878,
+   "p10": 35.3763048490665,
+   "p25": 37.71159495967712,
+   "p50": 40.4564154336949,
+   "p75": 43.44925563104005,
+   "p90": 46.28017237041622,
    "fair_value": 41.19697747420092
   },
   {
    "week": 5,
-   "p10": 34.985192091913326,
-   "p25": 37.50866919710619,
-   "p50": 40.67897126350974,
-   "p75": 44.082695610483675,
-   "p90": 47.17170909053554,
+   "p10": 34.91049551630623,
+   "p25": 37.42658010781804,
+   "p50": 40.58741116917347,
+   "p75": 43.98075648433221,
+   "p90": 47.06017560595226,
    "fair_value": 41.3643226495079
   },
   {
    "week": 6,
-   "p10": 34.69533363482633,
-   "p25": 37.37955180616603,
-   "p50": 40.92459116642256,
-   "p75": 44.62217570298638,
-   "p90": 48.10801542519903,
+   "p10": 34.62124818913266,
+   "p25": 37.29759722437266,
+   "p50": 40.83201881676237,
+   "p75": 44.51827782285241,
+   "p90": 47.99322489568177,
    "fair_value": 41.5323475933177
   },
   {
    "week": 7,
-   "p10": 34.34923136456827,
-   "p25": 37.37035902689584,
-   "p50": 41.05312826117606,
-   "p75": 45.14267704952425,
-   "p90": 48.97774721121631,
+   "p10": 34.276056448370674,
+   "p25": 37.288330724384494,
+   "p50": 40.96005551012054,
+   "p75": 45.03704366697328,
+   "p90": 48.860075916590795,
    "fair_value": 41.70105506690036
   },
   {
    "week": 8,
-   "p10": 33.99590888724147,
-   "p25": 37.41963772165201,
-   "p50": 41.20436687310408,
-   "p75": 45.46802280814491,
-   "p90": 49.710705740691424,
+   "p10": 33.923776666463134,
+   "p25": 37.33748571781983,
+   "p50": 41.1108595459212,
+   "p75": 45.361404704756396,
+   "p90": 49.59073660462677,
    "fair_value": 41.87044784274239
   },
   {
    "week": 9,
-   "p10": 33.65776109082082,
-   "p25": 37.18158510305261,
-   "p50": 41.38186870283201,
-   "p75": 45.87375466407496,
-   "p90": 50.67497278473307,
+   "p10": 33.58671805617269,
+   "p25": 37.10026319231308,
+   "p50": 41.28796160515401,
+   "p75": 45.766027150893116,
+   "p90": 50.552100491021996,
    "fair_value": 42.040528704592354
   },
   {
    "week": 10,
-   "p10": 33.61403211918618,
-   "p25": 37.27774444017598,
-   "p50": 41.570685510023324,
-   "p75": 46.35806822985919,
-   "p90": 51.457463038427825,
+   "p10": 33.543306685463264,
+   "p25": 37.19635097965034,
+   "p50": 41.47644184506457,
+   "p75": 46.24909425116948,
+   "p90": 51.33238198341798,
    "fair_value": 42.2113004475066
   },
   {
    "week": 11,
-   "p10": 33.362120544332626,
-   "p25": 37.2195142072745,
-   "p50": 41.80816999165191,
-   "p75": 46.775251374786535,
-   "p90": 52.075407068546646,
+   "p10": 33.29237330668405,
+   "p25": 37.13857762868012,
+   "p50": 41.71352540522345,
+   "p75": 46.66533343785232,
+   "p90": 51.94874582027892,
    "fair_value": 42.38276587789521
   },
   {
    "week": 12,
-   "p10": 33.22458334619802,
-   "p25": 37.09899900182798,
-   "p50": 41.959035286451815,
-   "p75": 47.32858260795209,
-   "p90": 52.7106314598976,
+   "p10": 33.15553783121764,
+   "p25": 37.01876166239964,
+   "p50": 41.86432318651262,
+   "p75": 47.217377203455115,
+   "p90": 52.58242471859295,
    "fair_value": 42.5549278135681
   },
   {
    "week": 13,
-   "p10": 32.990401291285096,
-   "p25": 37.059997313018215,
-   "p50": 42.276038736790056,
-   "p75": 47.922946024894024,
-   "p90": 53.14259637695837,
+   "p10": 32.92237322221115,
+   "p25": 36.98026928445422,
+   "p50": 42.18081752921991,
+   "p75": 47.81039595551439,
+   "p90": 53.01357256068554,
    "fair_value": 42.72778908378137
   },
   {
    "week": 14,
-   "p10": 33.03187562357361,
-   "p25": 37.08233310800409,
-   "p50": 42.43539760977336,
-   "p75": 48.31187949691247,
-   "p90": 54.04243326274627,
+   "p10": 32.96411982432123,
+   "p25": 37.002977264179975,
+   "p50": 42.34019542931564,
+   "p75": 48.1986861021777,
+   "p90": 53.911165858532925,
    "fair_value": 42.90135252928372
   },
   {
    "week": 15,
-   "p10": 32.86758177305317,
-   "p25": 37.040963255283536,
-   "p50": 42.60632627029739,
-   "p75": 48.72937739414522,
-   "p90": 54.86949095817047,
+   "p10": 32.80070740812096,
+   "p25": 36.962199443554816,
+   "p50": 42.5111517961937,
+   "p75": 48.61550462724518,
+   "p90": 54.73627397333762,
    "fair_value": 43.07562100236322
   },
   {
    "week": 16,
-   "p10": 32.89143716756836,
-   "p25": 37.06285038827859,
-   "p50": 42.773183134402814,
-   "p75": 49.11040446132295,
-   "p90": 55.317218203991544,
+   "p10": 32.82494050653463,
+   "p25": 36.98452412536513,
+   "p50": 42.67808565150882,
+   "p75": 48.99601138290405,
+   "p90": 55.18331667081719,
    "fair_value": 43.250597366894134
   },
   {
    "week": 17,
-   "p10": 32.5427956303334,
-   "p25": 37.16896688495021,
-   "p50": 42.948607757784956,
-   "p75": 49.41260382725352,
-   "p90": 56.02288333602864,
+   "p10": 32.47773065726127,
+   "p25": 37.0908609328428,
+   "p50": 42.853593235178145,
+   "p75": 49.297973539098756,
+   "p90": 55.887521605119765,
    "fair_value": 43.426284498383986
   },
   {
    "week": 18,
-   "p10": 32.47039437909819,
-   "p25": 37.215373884085764,
-   "p50": 43.08713720740157,
-   "p75": 49.73754455747324,
-   "p90": 56.49458953114539,
+   "p10": 32.40600634728797,
+   "p25": 37.1376810590982,
+   "p50": 42.992342150306975,
+   "p75": 49.622640255094616,
+   "p90": 56.35855368413481,
    "fair_value": 43.60268528402084
   },
   {
    "week": 19,
-   "p10": 32.47644639161299,
-   "p25": 37.336865196168205,
-   "p50": 43.352880621693245,
-   "p75": 50.094396611059,
-   "p90": 57.0791881137746,
+   "p10": 32.412532326547165,
+   "p25": 37.25938932726106,
+   "p50": 43.25795113856485,
+   "p75": 49.97914963674267,
+   "p90": 56.94215568554987,
    "fair_value": 43.77980262272073
   },
   {
    "week": 20,
-   "p10": 32.41474371920505,
-   "p25": 37.35035849801207,
-   "p50": 43.42030063074358,
-   "p75": 50.53834140963235,
-   "p90": 57.87723059136971,
+   "p10": 32.35149922300891,
+   "p25": 37.27342129400966,
+   "p50": 43.32584246096155,
+   "p75": 50.42251155012324,
+   "p90": 57.73855960103401,
    "fair_value": 43.95763942517529
   },
   {
    "week": 21,
-   "p10": 32.38377454998278,
-   "p25": 37.438550650835225,
-   "p50": 43.649349600217406,
-   "p75": 50.9468796162387,
-   "p90": 58.13415356267984,
+   "p10": 32.32112347679363,
+   "p25": 37.3619526790023,
+   "p50": 43.55490315643476,
+   "p75": 50.83059956389002,
+   "p90": 57.99558320656283,
    "fair_value": 44.136198613899595
   },
   {
    "week": 22,
-   "p10": 32.15919770407074,
-   "p25": 37.41527347587482,
-   "p50": 43.77688509446786,
-   "p75": 50.97742625103126,
-   "p90": 58.91695052721784,
+   "p10": 32.097626051269046,
+   "p25": 37.339291427002244,
+   "p50": 43.682708637893924,
+   "p75": 50.86180281799651,
+   "p90": 58.77677615052395,
    "fair_value": 44.31548312328022
   },
   {
    "week": 23,
-   "p10": 31.933038601573855,
-   "p25": 37.3496249891634,
-   "p50": 43.84127610955425,
-   "p75": 51.459333495516745,
-   "p90": 59.45784372588876,
+   "p10": 31.87254811573821,
+   "p25": 37.27438231829801,
+   "p50": 43.74756390932826,
+   "p75": 51.34301100050053,
+   "p90": 59.316849941030114,
    "fair_value": 44.49549589962341
   },
   {
    "week": 24,
-   "p10": 32.07039947178802,
-   "p25": 37.41926215343872,
-   "p50": 44.01933830014053,
-   "p75": 51.90256757435411,
-   "p90": 60.17608969002715,
+   "p10": 32.010086855048925,
+   "p25": 37.3444600427717,
+   "p50": 43.92585470278796,
+   "p75": 51.7857812567685,
+   "p90": 60.03385810489265,
    "fair_value": 44.67623990120354
   },
   {
    "week": 25,
-   "p10": 31.97969816404062,
-   "p25": 37.43312001619584,
-   "p50": 44.352881943420364,
-   "p75": 52.431819975544315,
-   "p90": 60.7766268872115,
+   "p10": 31.920164033609275,
+   "p25": 37.358909687095284,
+   "p50": 44.259179580423805,
+   "p75": 52.31431699415577,
+   "p90": 60.63353553555062,
    "fair_value": 44.8577180983117
   },
   {
    "week": 26,
-   "p10": 31.989947448027266,
-   "p25": 37.4406899121194,
-   "p50": 44.54273420120967,
-   "p75": 53.07508459378019,
-   "p90": 61.95822418676888,
+   "p10": 31.93092216785879,
+   "p25": 37.36708578302309,
+   "p50": 44.449230596131684,
+   "p75": 52.95653202782196,
+   "p90": 61.812472816944855,
    "fair_value": 45.03993347330454
   }
  ],
