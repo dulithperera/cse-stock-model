@@ -27,6 +27,9 @@ concurrency:
 
 jobs:
   run:
+    # Manual runs: only the repository owner. (GitHub already limits "Run workflow" to people with write
+    # access; this also blocks any collaborator added later.) Scheduled runs always go ahead.
+    if: github.event_name == 'schedule' || github.actor == github.repository_owner
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
