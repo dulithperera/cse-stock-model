@@ -464,7 +464,7 @@ function renderHero() {
     ['Data checks', C ? `✓${C.n.ok}${C.n.warn ? ' ⚠' + C.n.warn : ''}${C.n.fail ? ' ✗' + C.n.fail : ''}` : '–', C ? (C.n.fail ? 'some inputs look wrong' : C.n.warn ? 'worth a look' : 'all clear') : '', dqs, 'click'],
     ['News, 30 days', (D.sentiment >= 0 ? '+' : '') + D.sentiment.toFixed(2), D.sentiment > 0.15 ? 'positive tone' : D.sentiment < -0.15 ? 'negative tone' : 'neutral tone', D.sentiment < -0.15 ? 'warn' : '', 'news'],
   ];
-  $('#hero').innerHTML = `<div><div class="eyebrow">CSE · ${esc(D.sector_group || '')}${D.sector && D.sector !== D.sector_group ? ' · ' + esc(D.sector) : ''}</div>
+  $('#hero').innerHTML = `<div><div class="eyebrow">CSE · ${esc(D.sector_group || '')}${D.sector && D.sector.toLowerCase() !== (D.sector_group || '').toLowerCase() ? ' · ' + esc(D.sector) : ''}</div>
     <h2>${esc(D.name)} <span class="sym">${esc(D.symbol)}</span></h2>
     <p>${method}. Data as of ${esc(D.as_of)}; prices to ${esc(D.price.date)}.</p></div>
     <div class="chips">${chips.map(([k, val, sub, cls, act]) => `<div class="hchip ${cls} ${act ? 'click' : ''}" ${act ? `data-act="${act}"` : ''}><div class="k">${k}</div><div class="v">${val}</div><div class="s">${sub}</div></div>`).join('')}</div>`;
