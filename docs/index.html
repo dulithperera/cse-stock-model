@@ -64,7 +64,7 @@
   <span class="meta" id="gen"></span>
   <span class="sp"></span>
   <a class="btn" href="methods.html">How it works</a>
-  <a class="btn primary" id="runnow" target="_blank" rel="noopener" title="Opens GitHub Actions: press 'Run workflow' there">▶ Run now</a>
+  <a class="btn primary" id="runnow" hidden target="_blank" rel="noopener" title="Opens GitHub Actions: press 'Run workflow' there">▶ Run now</a>
 </header>
 <main>
   <section class="card full">
@@ -559,6 +559,13 @@ async function load(name) {
     .map(s => `<option value="${s.name}">${s.symbol} · ${esc(s.label)}</option>`).join('')}</optgroup>`).join('');
   $('#pick').onchange = e => load(e.target.value);
   $('#runnow').href = `https://github.com/${idx.repo}/actions/workflows/${idx.workflow}`;
+  // The run button is only shown on the owner's own browser. Open the dashboard once with ?owner=1 to turn it on
+  // (?owner=0 turns it off). This only hides the button: GitHub itself lets only people with write access run it.
+  try {
+    const o = new URLSearchParams(location.search).get('owner');
+    if (o === '1') localStorage.setItem('cse_owner', '1'); else if (o === '0') localStorage.removeItem('cse_owner');
+    $('#runnow').hidden = localStorage.getItem('cse_owner') !== '1';
+  } catch (e) {}
   $('#reset').onclick = resetSliders;
   const want = (new URLSearchParams(location.search).get('s') || '').toUpperCase().split('.')[0];
   const hit = idx.stocks.find(s => s.symbol.split('.')[0] === want || s.name.toUpperCase() === want);
