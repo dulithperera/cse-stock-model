@@ -1,0 +1,76 @@
+# Sum-of-the-parts inputs for holding companies (researched 2026-12-14).
+#
+# stakes: the parent's DIRECT holding in listed subsidiaries that this model also tracks (so their prices are
+#   available every day). Stakes held through another listed company are not repeated (e.g. Hayleys' plantation
+#   companies are held through Dipped Products, whose price already carries them).
+# Everything else the group owns (unlisted businesses, listed companies outside this model, holding-company
+#   debt and cash) is taken at book value: group equity attributable to the parent minus the book value of
+#   the listed stakes above.
+# shares_mn: shares in issue (StockAnalysis.com, Dec 2026); prices in this model are split-adjusted, so
+#   current shares x adjusted price gives a consistent market value through time.
+# Sources: Simply Wall St top-shareholder tables (Dec 2026), company annual reports / websites, Wikipedia
+#   where noted. Stakes change slowly; check the annual report's "twenty largest shareholders" page yearly.
+
+parents:
+  JKH:
+    stakes: {CCS: 0.814, KHL: 0.801, KFP: 0.90, AHPL: 0.786, TRAN: 0.921, UAL: 0.90, NTB: 0.226}
+    notes: "NTB stake is economic interest across voting and non-voting shares; TRAN is the John Keells group's combined holding."
+  HAYL:
+    stakes: {HAYC: 0.677, DIPD: 0.421, SINS: 0.873, ALUM: 0.526, HEXP: 0.65, CONN: 0.463}
+    notes: "Hayleys Fabric (MGT) is not tracked by this model, so it sits in the book-value remainder. Plantations are held via Dipped Products."
+  VONE:
+    stakes: {LFIN: 0.5175, RCL: 0.5596, SAMP: 0.1495, RHTL: 0.1859}
+    notes: "Royal Ceramics also owns ~26% of LB Finance and the tile companies; those come through RCL's price. Delmege is unlisted."
+  LOLC:
+    stakes: {LOFC: 0.967, BRWN: 0.733, SEYB: 0.273, LGIL: 0.828}
+    notes: "Seylan: direct voting stake only (more is held via LOLC Investments and Browns). Overseas microfinance is in the book-value remainder."
+  CTHR:
+    stakes: {CARG: 0.7118}
+  SPEN:
+    stakes: {AHUN: 0.73}
+  MELS:
+    stakes: {SPEN: 0.5133}
+    notes: "Distilleries, Melstacorp's largest business, is not tracked by this model and sits at book value, so the look-through value understates it; the stock's own normal discount absorbs this."
+  CARS:
+    stakes: {BREW: 0.756, BUKI: 0.0615}
+    notes: "Cross-holding: Bukit Darah owns ~46% of Carson Cumberbatch."
+  BUKI:
+    stakes: {CARS: 0.457}
+  BREW:
+    stakes: {LION: 0.5225}
+
+shares_mn:
+  JKH: 17740
+  CCS: 950.4
+  KHL: 1460
+  KFP: 25.5
+  AHPL: 442.78
+  TRAN: 200
+  UAL: 589.29
+  NTB: 333.43
+  HAYL: 795
+  HAYC: 297.12
+  DIPD: 598.62
+  SINS: 1170
+  ALUM: 598.61
+  HEXP: 24
+  CONN: 107.99
+  VONE: 1140
+  LFIN: 554.06
+  RCL: 1110
+  SAMP: 1173
+  RHTL: 110.89
+  LOLC: 475.2
+  LOFC: 29560
+  BRWN: 212.63
+  SEYB: 635.65
+  LGIL: 1200
+  CTHR: 201.41
+  CARG: 257.68
+  SPEN: 406
+  AHUN: 336.29
+  MELS: 1170
+  CARS: 196.39
+  BUKI: 102
+  BREW: 20.99
+  LION: 80

@@ -71,6 +71,8 @@
     <div class="kpis" id="kpis"></div>
   </section>
 
+  <section class="card full" id="sotpcard" hidden></section>
+
   <section class="card full" id="peercard">
     <h2><span id="peertitle">Peer comparison</span> <span class="meta">click a row to open it · click a heading to sort</span></h2>
     <div id="sectortabs" class="tabs" style="margin-bottom:8px"></div>
@@ -265,7 +267,9 @@ function kpis(sim, sc) {
     ['Median in 6 months', 'Rs ' + fmt(end.p50), `<span class="${ret >= 0 ? 'pos' : 'neg'}">${ret >= 0 ? '+' : ''}${pctf(ret)}</span> price only`],
     ['80% range in 6 months', `${fmt(end.p10, 0)} – ${fmt(end.p90, 0)}`, '1 in 10 chance below / above'],
     ['P/E · P/B', `${D.valuation.pe}× · ${D.valuation.pb}×`, D.valuation.implied_coe != null ? `market-implied required return ${pctf(D.valuation.implied_coe)}` : `dividend yield ${pctf(D.valuation.dividend_yield)}`],
-    D.valuation.mode === 'pb_roe_fit'
+    D.valuation.mode === 'sotp'
+      ? ['Sum of the parts', 'Rs ' + fmt(D.valuation.sotp.navps), `look-through value a share · trades at a ${pctf(D.valuation.sotp.discount, 0)} discount vs its normal ${pctf(D.valuation.sotp.normal_discount, 0)}`]
+      : D.valuation.mode === 'pb_roe_fit'
       ? ['Valuation basis', 'Peer P/B vs ROE', `${esc(D.valuation.coe_basis || '')} · ROE ${pctf(sc.roe)}`]
       : ['Required return used', pctf(sc.coe), `ROE ${pctf(sc.roe)} · growth ${pctf(D.fundamentals.long_run_growth)}${D.valuation.coe_basis && D.valuation.coe_basis !== 'prior' ? ' · ' + esc(D.valuation.coe_basis) : ''}`],
   ];
@@ -471,13 +475,18 @@ function renderPeers() {
   $('#peers').querySelectorAll('tr[data-n]').forEach(tr => tr.onclick = () => { $('#pick').value = tr.dataset.n; load(tr.dataset.n); window.scrollTo({top: $('#peercard').offsetTop + $('#peercard').offsetHeight - 40, behavior: 'smooth'}); });
 }
 
-let BT = null;
+let BT = null, SOTP = null;
 function btLine(group) {
   if (!BT || !BT.value) return '';
   const g = (BT.value.by_group || []).find(x => x.group === group);
   const pc = x => (x >= 0 ? '+' : '') + (x * 100).toFixed(1) + '%';
   if (!g) return group === 'All stocks' && BT.value.overall['6m'] ? `Backtest (${BT.value.start.slice(0, 7)} to ${BT.value.end.slice(0, 7)}): within each sector, the cheapest third beat the dearest third by ${pc(BT.value.overall['6m'].spread)} over 6 months on average, in ${(BT.value.overall['6m'].spread_positive_share * 100).toFixed(0)}% of months.` : '';
   const works = g.spread > 0.03 && g.spread_positive_share >= 0.7;
+  if (group === 'Diversified' && SOTP && SOTP.backtest && SOTP.backtest.by_horizon.length) {
+    const h6 = SOTP.backtest.by_horizon.find(r => r.months_ahead === 6) || SOTP.backtest.by_horizon[0];
+    return `Backtest: the book-value signal did not work for ${esc(group)} (6-month spread ${pc(g.spread)}), so the main holding companies (${SOTP.used.join(', ')}) are valued by the sum of their parts instead. `
+      + `Since ${SOTP.backtest.start.slice(0, 7)}, those trading at an unusually wide discount to their parts beat the rest by <b class="pos">${pc(h6.spread)}</b> over ${h6.months_ahead} months, in ${(h6.hit_rate * 100).toFixed(0)}% of months (only ${SOTP.used.length} stocks, so treat it as encouraging, not proven). Other ${esc(group)} stocks still use the book-value method.`;
+  }
   return `Backtest for ${esc(group)} (${g.months} monthly formations, ~${g.stocks_per_month} stocks): cheapest third ${pc(g.cheap)} vs dearest third ${pc(g.dear)} over the next 6 months (spread ${pc(g.spread)}, positive in ${(g.spread_positive_share * 100).toFixed(0)}% of months). `
     + (works ? '<b class="pos">The value signal has worked here.</b>' : '<b class="warn">The value signal has not worked here — treat fair values in this sector as a reference, not a call.</b>');
 }
@@ -496,8 +505,29 @@ function renderBacktest() {
     <p class="note">Price returns only (dividends excluded, which slightly understates the cheap side). Limits: today's listed companies only (firms that delisted since 2022 are missing, which flatters results), ~4 years of fundamentals, overlapping 6-month windows (non-overlapping t-stat ${v.overall['6m'].t_stat_nonoverlap}). Research overrides made today are not used — only mechanical rules.</p>`;
 }
 
+function renderSotp() {
+  const v = D.valuation.sotp, box = $('#sotpcard');
+  if (!v) { box.hidden = true; return; }
+  box.hidden = false;
+  const sym = x => x.split('.')[0];
+  const rows = v.parts.map(p => `<tr><td><a href="?s=${p.symbol}" onclick="event.preventDefault();load('${p.symbol}')">${p.symbol}</a></td>
+    <td class="n">${pctf(p.stake, 1)}</td><td class="n">${fmt(p.price)}</td><td class="n">${fmt(p.value_mn / 1000, 1)}</td>
+    <td class="n">${fmt(p.per_share)}</td><td class="n">${pctf(p.share_of_value, 0)}</td></tr>`).join('');
+  const rng = v.discount_range ? ` (it has ranged ${pctf(v.discount_range[0], 0)} to ${pctf(v.discount_range[1], 0)} over the last three years)` : '';
+  box.innerHTML = `<h2>Sum of the parts <span class="meta">what the listed subsidiaries are worth at today's prices, plus everything else at book value</span></h2>
+    <div style="overflow-x:auto"><table><tr><th>Listed holding</th><th class="n">Stake</th><th class="n">Price</th><th class="n">Stake value (Rs bn)</th><th class="n">Per ${sym(D.symbol)} share</th><th class="n">Share of total</th></tr>
+    ${rows}
+    <tr><td>Everything else, at book value</td><td></td><td></td><td class="n">${fmt(v.rest_mn / 1000, 1)}</td><td class="n">${fmt(v.navps - v.parts.reduce((a, p) => a + p.per_share, 0))}</td><td class="n">${pctf(1 - v.listed_share, 0)}</td></tr>
+    <tr><th>Look-through value</th><th></th><th></th><th class="n">${fmt((v.listed_mn + v.rest_mn) / 1000, 1)}</th><th class="n">Rs ${fmt(v.navps)}</th><th class="n">100%</th></tr></table></div>
+    <p class="note">${sym(D.symbol)} trades at Rs ${fmt(v.price)}, a <b>${pctf(v.discount, 0)}</b> discount to this. Its normal discount, the median of the last three years, is <b>${pctf(v.normal_discount, 0)}</b>${rng}.
+    Fair value = look-through value × (1 − normal discount) = <b>Rs ${fmt(v.fair_value)}</b>. The model assumes unusual gaps narrow back toward normal, not that the discount disappears.
+    "Everything else" is group equity attributable to shareholders minus the book value of the listed stakes: unlisted businesses, companies outside this model, and holding-company debt and cash.
+    ${v.notes ? esc(v.notes) : ''}</p>`;
+}
+
 async function renderTrack() {
   try { BT = await (await fetch('data/backtest.json?ts=' + Date.now())).json(); } catch (e) { BT = null; }
+  try { SOTP = await (await fetch('data/sotp.json?ts=' + Date.now())).json(); } catch (e) { SOTP = null; }
   renderBacktest(); if (IDX) $('#peerbt').innerHTML = btLine(peerGroup);
   let t;
   try { t = await (await fetch('data/track_record.json?ts=' + Date.now())).json(); } catch (e) { $('#track').innerHTML = '<p class="meta">No track record yet.</p>'; return; }
@@ -518,7 +548,7 @@ async function load(name) {
   $('#pick').value = name;
   try { history.replaceState(null, '', `?s=${encodeURIComponent(D.symbol.split('.')[0])}`); } catch (e) {}
   $('#gen').textContent = `${D.name} · updated ${D.generated}`;
-  buildRegimes(); renderTab(); renderNews(); renderModel(); renderHistory(); buildSliders(); resetSliders(); peerGroup = D.sector_group || 'Banks'; renderPeers();
+  buildRegimes(); renderTab(); renderNews(); renderModel(); renderHistory(); buildSliders(); resetSliders(); renderSotp(); peerGroup = D.sector_group || 'Banks'; renderPeers();
 }
 
 (async () => {

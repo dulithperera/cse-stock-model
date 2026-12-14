@@ -14,7 +14,7 @@ import yaml
 
 import pandas as pd
 
-from . import calibrate, history, macro as macro_mod, model, news, prices, track
+from . import calibrate, history, macro as macro_mod, model, news, prices, sotp, track
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "data"
@@ -155,6 +155,14 @@ def run(offline: bool = False) -> None:
     eh = json.loads(ehf.read_text()).get("data", {}) if ehf.exists() else {}
     sector_coe = sector_required_returns(stocks)
     pb_fits = sector_pb_fits(stocks)
+    try:
+        sotp_res = sotp.run()                # look-through values for holding companies
+    except Exception as e:                   # never let it break the daily run
+        print(f"sotp failed: {e}")
+        sotp_res = {"values": {}, "used": []}
+    (OUT / "sotp.json").write_text(json.dumps(
+        {k: v for k, v in sotp_res.items() if k != "values"} | {"values": {
+            p: {k: x for k, x in v.items() if k != "history"} for p, v in sotp_res["values"].items()}}, indent=1, default=str))
 
     index, track_rows = [], []
     for name, cfg in stocks.items():
@@ -242,6 +250,14 @@ def run(offline: bool = False) -> None:
         if pb_fit is not None:                       # peer-relative P/B: valued, not neutral
             neutral, neutral_reason = False, None
         pb_override = round(s0 / f["nav_per_share"], 4) if neutral else pb_fit
+        sv = sotp_res["values"].get(name)
+        if sv and sv.get("used"):
+            # holding company: fair value from the sum of its parts at the stock's own normal discount (sotp.py)
+            pb_override = round(sv["fair_value"] / f["nav_per_share"], 4)
+            neutral, neutral_reason = False, None
+            coe_basis = (f"sum of the parts: look-through value Rs {sv['navps']:,.2f} a share "
+                         f"({sv['listed_share']:.0%} from listed subsidiaries at market prices, rest at book) "
+                         f"less its normal {sv['normal_discount']:.0%} holding-company discount")
         if pb_override is not None:
             pb = pb_override
         base = model.simulate(s0, f["nav_per_share"], roe, coe, f["long_run_growth"], vol["sigma"],
@@ -252,7 +268,8 @@ def run(offline: bool = False) -> None:
                               xd_drop_ratio=study.get("xd_drop_ratio", 1.0), pb_override=pb_override, roe_inc=roe_inc)
 
         echeck = earnings_check(sym.split(".")[0], eh)
-        if echeck and echeck.get("ratio") and not neutral and f["roe"] > 0:
+        is_sotp = bool(sv and sv.get("used"))
+        if echeck and echeck.get("ratio") and not neutral and f["roe"] > 0 and not is_sotp:
             # what the fair value would be on the 3-year average profit instead of the last 12 months
             nroe = roe / echeck["ratio"]
             if pb_fit is not None:
@@ -275,8 +292,9 @@ def run(offline: bool = False) -> None:
                 "pe_basis": "normalised EPS (one-offs removed)" if "eps_normalised" in f else "reported TTM EPS", "pb": round(s0 / f["nav_per_share"], 2),
                 "fair_pb": round(pb, 3), "fair_value": round(pb * f["nav_per_share"], 2),
                 "implied_coe": (round(model.implied_coe(roe, f["long_run_growth"], s0 / f["nav_per_share"], roe_inc), 4)
-                                if roe > f["long_run_growth"] and pb_fit is None else None),
-                "mode": "neutral" if neutral else ("pb_roe_fit" if pb_fit is not None else "justified_pb"),
+                                if roe > f["long_run_growth"] and pb_fit is None and not is_sotp else None),
+                "mode": "sotp" if is_sotp else ("neutral" if neutral else ("pb_roe_fit" if pb_fit is not None else "justified_pb")),
+                "sotp": sv,
                 "pb_override": pb_override, "neutral_reason": neutral_reason,
                 "reference_fair_value": (reference_fv if low_conf and (roe_inc or roe > f["long_run_growth"]) and roe > 0
                                          and cfg["fundamentals"].get("coe_fallback") is None or (low_conf and coe_basis.startswith("sector-relative")) else None),

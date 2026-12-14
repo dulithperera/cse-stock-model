@@ -61,6 +61,18 @@ heavy debt. A stock looks cheap only <i>relative to its peers</i>, which removes
 the latest full year, the dashboard warns and shows the fair value on average profit instead (Dialog: Rs 50.7 on
 current profit vs Rs 26.1 on average profit, in the Airtel-deal year).</p>
 
+<h3>Holding companies: sum of the parts</h3>
+<p>A conglomerate such as John Keells or Hayleys is mostly a bundle of other listed companies, and the market prices it
+at a discount to that bundle. So for the main holding companies the model values the parts instead of using book value:</p>
+<pre>look-through value = Σ stake × subsidiary market value  +  (group equity − Σ stake × subsidiary book value)
+discount           = 1 − holding-company price ÷ look-through value per share
+fair value         = look-through value per share × (1 − the stock's normal discount)</pre>
+<p>The second term holds everything that isn't a tracked listed stake (unlisted businesses, holding-company debt and
+cash) at book value. The normal discount is the stock's own median over the last three years, so the model does not
+expect the gap to vanish, only that an unusually wide or narrow gap drifts back. It is used where listed holdings
+are at least 30% of the look-through value; otherwise the parts are mostly book value and the usual method stays.</p>
+<div id="sotp"><p class="meta">Loading…</p></div>
+
 <h2>2. The price path</h2>
 <pre>Price_t = FairValue_t × exp(gap_t + bumps_t)</pre>
 <ol>
@@ -84,6 +96,7 @@ weight because they only repeat the price move.</p>
 
 <h2>3. Does it work?</h2>
 <div id="bt"><p class="meta">Loading backtest…</p></div>
+<div id="sotpbt"></div>
 <h3>What the backtest cannot tell you</h3>
 <ul>
   <li><b>Survivorship</b>: only companies listed today are tested. Firms that delisted since 2022 are missing, which flatters results.</li>
@@ -113,6 +126,20 @@ const pc = x => x == null ? '–' : (x * 100).toFixed(0) + '%', ps = x => x == n
     document.getElementById('cov').textContent = `Covers ${idx.stocks.length} stocks in ${Object.keys(g).length} sectors: ` +
       Object.entries(g).map(([k, n]) => `${k} ${n}`).join(' · ') + `. Updated ${idx.generated}.`;
   } catch (e) {}
+  try {
+    const so = await (await fetch('data/sotp.json')).json(), vals = so.values;
+    document.getElementById('sotp').innerHTML = `<table><tr><th>Holding company</th><th class="n">Listed share of value</th><th class="n">Discount now</th><th class="n">Normal discount</th><th class="n">Price</th><th class="n">Fair value</th></tr>
+      ${Object.entries(vals).map(([k, v]) => `<tr><td><a href="./?s=${k}">${k}</a>${v.used ? '' : ' <span class="meta">(not used)</span>'}</td><td class="n">${pc(v.listed_share)}</td><td class="n">${pc(v.discount)}</td><td class="n">${pc(v.normal_discount)}</td><td class="n">${v.price.toLocaleString()}</td><td class="n">${v.used ? v.fair_value.toLocaleString() : '–'}</td></tr>`).join('')}</table>
+      <p class="meta">A negative discount is a premium. Melstacorp shows one because its main business, Distilleries, isn't tracked here and so sits at book value.</p>`;
+    const sb = so.backtest, sa = so.backtest_all;
+    const row = (n, h) => h ? `<tr><td>${n}</td><td class="n">${h.n_months}</td><td class="n">${ps(h.cheap)}</td><td class="n">${ps(h.dear)}</td><td class="n ${h.spread > 0 ? 'pos' : 'neg'}">${ps(h.spread)}</td><td class="n">${pc(h.hit_rate)}</td></tr>` : '';
+    document.getElementById('sotpbt').innerHTML = `<h3>Holding companies: did a wide discount pay off?</h3>
+      <p>Each month-end since ${sb.start.slice(0, 7)}, each holding company's discount to its parts was compared with its own normal discount up to that date (book values with a 90-day lag). Those with the most unusually wide discount (top half) were compared with the bottom half.</p>
+      <table><tr><th>Group, horizon</th><th class="n">Months</th><th class="n">Wide discount</th><th class="n">Narrow discount</th><th class="n">Spread</th><th class="n">Positive months</th></tr>
+      ${sb.by_horizon.map(h => row(`${so.used.length} used, ${h.months_ahead} months`, h)).join('')}
+      ${sa.by_horizon.map(h => row(`all ${sa.stocks.length}, ${h.months_ahead} months`, h)).join('')}</table>
+      <p><b>Caveats:</b> only ${so.used.length} stocks; today's stakes are applied to the past (stakes change slowly, but they do change); overlapping windows. Compare the book-value method for the Diversified group in the table above.</p>`;
+  } catch (e) { document.getElementById('sotp').innerHTML = '<p class="meta">Not available yet.</p>'; }
   try {
     const bt = await (await fetch('data/backtest.json')).json(), b = bt.bands, v = bt.value, o = v.overall['6m'];
     const works = v.by_group.filter(r => r.spread > 0.03 && r.spread_positive_share >= 0.7).map(r => r.group);
