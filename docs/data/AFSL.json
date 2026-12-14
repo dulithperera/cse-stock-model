@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 08:58 (Colombo)",
+ "generated": "2026-12-14 09:40 (Colombo)",
  "symbol": "AFSL.N0000",
  "name": "Abans Finance PLC",
  "sector": "Licensed finance company",
@@ -4638,7 +4638,7 @@
     "used": false
    },
    "COCR.N0000": {
-    "implied": 0.3234,
+    "implied": 0.322,
     "used": true
    },
    "CFIN.N0000": {
@@ -4654,7 +4654,7 @@
     "used": true
    },
    "HNBF.N0000": {
-    "implied": 0.153,
+    "implied": 0.1504,
     "used": true
    },
    "LFIN.N0000": {
@@ -4666,7 +4666,7 @@
     "used": false
    },
    "SDF.N0000": {
-    "implied": 0.1817,
+    "implied": 0.181,
     "used": true
    },
    "SFIN.N0000": {
@@ -4756,6 +4756,17 @@
    "tone": 0.0
   },
   {
+   "date": "2026-08-04",
+   "title": "Abans Finance ranked No. 1 Best Performing Finance Company by K Seeds Investments",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOG90RmdHSkV6NTQzUlBlRklvRktDZUlKVklMbzFLQ2J4LUl3MzlDMnQ4SWlrTVplX1g2TE5LSko5UVFSRnRmWC1HcFM4V1VYTjktRm9LQ0pETlRxTXIzWDE2YWpPWGdfYXBBRGVxUE1rLUE4VUtoaG1SdlNhdWJvTU90T2JWR0dkQXJjcDYyMHJ2V25ZMTg1QlYzNWVMQ01VOTJuTDNVVENDc0k0U2V2aUU5eUEtZ3hmcjF0dld6QUl5em1aUXc?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
+   "tone": 1.0
+  },
+  {
    "date": "2026-07-23",
    "title": "Abans Finance strengthens islandwide presence",
    "source": "Daily Mirror - Sri Lanka",
@@ -4814,7 +4825,8 @@
     "capital_raise"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-26",
@@ -5063,7 +5075,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2020-11-21",
@@ -5074,8 +5087,7 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0,
-   "also_in": []
+   "tone": 1.0
   },
   {
    "date": "2020-09-30",
@@ -5098,9 +5110,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "Mena FN"
-   ]
+   "also_in": []
   },
   {
    "date": "2020-08-18",
@@ -5169,7 +5179,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8017,
+  "events": 8142,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5185,25 +5195,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 51,
-    "excess_move": 0.011,
-    "se": 0.226,
-    "n_toned": 25,
-    "hit_rate": 0.32,
+    "n": 54,
+    "excess_move": -0.025,
+    "se": 0.215,
+    "n_toned": 26,
+    "hit_rate": 0.308,
     "prior": 1.5,
-    "t": 0.05,
+    "t": -0.12,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 273,
-    "excess_move": 0.065,
-    "se": 0.085,
-    "n_toned": 151,
+    "n": 281,
+    "excess_move": 0.061,
+    "se": 0.084,
+    "n_toned": 156,
     "hit_rate": 0.596,
     "prior": 1.5,
-    "t": 0.76,
+    "t": 0.73,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5221,25 +5231,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 58,
-    "excess_move": 0.034,
-    "se": 0.168,
-    "n_toned": 14,
-    "hit_rate": 0.429,
+    "n": 63,
+    "excess_move": -0.007,
+    "se": 0.158,
+    "n_toned": 16,
+    "hit_rate": 0.5,
     "prior": 1.0,
-    "t": 0.2,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 307,
-    "excess_move": 0.032,
+    "n": 311,
+    "excess_move": 0.037,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.39,
+    "t": 0.45,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5269,61 +5279,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 256,
-    "excess_move": -0.125,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.126,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.74,
+    "t": -1.77,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5700,
-    "excess_move": -0.01,
+    "n": 5781,
+    "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 282,
-    "hit_rate": 0.493,
+    "n_toned": 284,
+    "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.53,
+    "t": -0.74,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 166,
-    "excess_move": -0.064,
-    "se": 0.107,
+    "n": 173,
+    "excess_move": -0.085,
+    "se": 0.103,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.6,
+    "t": -0.83,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 415,
-    "excess_move": -0.15,
-    "se": 0.058,
-    "n_toned": 13,
-    "hit_rate": 0.692,
+    "n": 419,
+    "excess_move": -0.137,
+    "se": 0.059,
+    "n_toned": 14,
+    "hit_rate": 0.714,
     "prior": 0.2,
-    "t": -2.59,
+    "t": -2.32,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 638,
-    "excess_move": -0.125,
-    "se": 0.046,
+    "n": 647,
+    "excess_move": -0.13,
+    "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.72,
+    "t": -2.89,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5343,7 +5353,7 @@
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
   "usd_lkr": 332.92,
-  "usd_lkr_date": "2026-12-13",
+  "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
@@ -5382,7 +5392,7 @@
    "p25": 69.23961358697602,
    "p50": 76.0676047965322,
    "p75": 83.69329367522911,
-   "p90": 91.07227195751855,
+   "p90": 91.07227195751857,
    "fair_value": 76.3288839105967
   },
   {
@@ -5409,7 +5419,7 @@
    "p25": 67.9392719826435,
    "p50": 77.04076697459595,
    "p75": 87.47518474974018,
-   "p90": 97.55543897978326,
+   "p90": 97.55543897978329,
    "fair_value": 77.26193666733752
   },
   {
@@ -5497,7 +5507,7 @@
    "week": 17,
    "p10": 55.56263022811923,
    "p25": 66.37383816379744,
-   "p50": 80.52979097814065,
+   "p50": 80.52979097814067,
    "p75": 97.14077850127192,
    "p90": 114.90479921693323,
    "fair_value": 80.45527369995159
@@ -5533,7 +5543,7 @@
    "week": 21,
    "p10": 53.920026376927815,
    "p25": 65.46481859729619,
-   "p50": 80.3842741427981,
+   "p50": 80.38427414279812,
    "p75": 98.85023210677969,
    "p90": 117.9345121318419,
    "fair_value": 78.41659171618635
@@ -5544,7 +5554,7 @@
    "p25": 65.44064019303413,
    "p50": 80.73592184220219,
    "p75": 98.97528371124179,
-   "p90": 120.11902595143187,
+   "p90": 120.11902595143188,
    "fair_value": 78.73482289579349
   },
   {

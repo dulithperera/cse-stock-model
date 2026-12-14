@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 08:58 (Colombo)",
+ "generated": "2026-12-14 09:40 (Colombo)",
  "symbol": "CARE.N0000",
  "name": "Printcare PLC",
  "sector": "Manufacturing",
@@ -4065,7 +4065,7 @@
   "roe": -0.2572,
   "payout_cash": 0.3,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1528,
+  "cost_of_equity": 0.1524,
   "coe_fallback": 0.14,
   "coe_premium": 0.03,
   "dps_annual": 0.0,
@@ -4083,7 +4083,7 @@
   "pb_override": 0.4877,
   "neutral_reason": "Free float worth only about Rs 94 mn; the price is too thinly traded to judge value.",
   "reference_fair_value": 3.25,
-  "coe_basis": "sector-relative: Manufacturing median implied 12.3% + premium +3.0%",
+  "coe_basis": "sector-relative: Manufacturing median implied 12.2% + premium +3.0%",
   "earnings_check": {
    "ttm": -891.71,
    "fy": [
@@ -4470,11 +4470,11 @@
  "sector_coe": {
   "members": {
    "RCL.N0000": {
-    "implied": 0.1429,
+    "implied": 0.1427,
     "used": true
    },
    "TILE.N0000": {
-    "implied": 0.1184,
+    "implied": 0.1172,
     "used": false
    },
    "LWL.N0000": {
@@ -4486,7 +4486,7 @@
     "used": false
    },
    "DIPD.N0000": {
-    "implied": 0.1197,
+    "implied": 0.1193,
     "used": true
    },
    "HAYC.N0000": {
@@ -4494,11 +4494,11 @@
     "used": true
    },
    "ACL.N0000": {
-    "implied": 0.1228,
+    "implied": 0.1224,
     "used": true
    },
    "KCAB.N0000": {
-    "implied": 0.1279,
+    "implied": 0.1286,
     "used": true
    },
    "TKYO.N0000": {
@@ -4514,7 +4514,7 @@
     "used": true
    },
    "GLAS.N0000": {
-    "implied": 0.1189,
+    "implied": 0.1197,
     "used": true
    },
    "LALU.N0000": {
@@ -4538,7 +4538,7 @@
     "used": true
    },
    "SIRA.N0000": {
-    "implied": 0.1934,
+    "implied": 0.1901,
     "used": true
    },
    "JAT.N0000": {
@@ -4554,7 +4554,7 @@
     "used": false
    }
   },
-  "median": 0.1228,
+  "median": 0.1224,
   "n": 15
  },
  "sector_pb_fit": null,
@@ -4771,7 +4771,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8017,
+  "events": 8142,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4787,25 +4787,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 51,
-    "excess_move": 0.011,
-    "se": 0.226,
-    "n_toned": 25,
-    "hit_rate": 0.32,
+    "n": 54,
+    "excess_move": -0.025,
+    "se": 0.215,
+    "n_toned": 26,
+    "hit_rate": 0.308,
     "prior": 1.5,
-    "t": 0.05,
+    "t": -0.12,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 273,
-    "excess_move": 0.065,
-    "se": 0.085,
-    "n_toned": 151,
+    "n": 281,
+    "excess_move": 0.061,
+    "se": 0.084,
+    "n_toned": 156,
     "hit_rate": 0.596,
     "prior": 1.5,
-    "t": 0.76,
+    "t": 0.73,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4823,25 +4823,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 58,
-    "excess_move": 0.034,
-    "se": 0.168,
-    "n_toned": 14,
-    "hit_rate": 0.429,
+    "n": 63,
+    "excess_move": -0.007,
+    "se": 0.158,
+    "n_toned": 16,
+    "hit_rate": 0.5,
     "prior": 1.0,
-    "t": 0.2,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 307,
-    "excess_move": 0.032,
+    "n": 311,
+    "excess_move": 0.037,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.39,
+    "t": 0.45,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4871,61 +4871,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 256,
-    "excess_move": -0.125,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.126,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.74,
+    "t": -1.77,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5700,
-    "excess_move": -0.01,
+    "n": 5781,
+    "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 282,
-    "hit_rate": 0.493,
+    "n_toned": 284,
+    "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.53,
+    "t": -0.74,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 166,
-    "excess_move": -0.064,
-    "se": 0.107,
+    "n": 173,
+    "excess_move": -0.085,
+    "se": 0.103,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.6,
+    "t": -0.83,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 415,
-    "excess_move": -0.15,
-    "se": 0.058,
-    "n_toned": 13,
-    "hit_rate": 0.692,
+    "n": 419,
+    "excess_move": -0.137,
+    "se": 0.059,
+    "n_toned": 14,
+    "hit_rate": 0.714,
     "prior": 0.2,
-    "t": -2.59,
+    "t": -2.32,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 638,
-    "excess_move": -0.125,
-    "se": 0.046,
+    "n": 647,
+    "excess_move": -0.13,
+    "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.72,
+    "t": -2.89,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -4945,7 +4945,7 @@
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
   "usd_lkr": 332.92,
-  "usd_lkr_date": "2026-12-13",
+  "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
@@ -4953,7 +4953,7 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 28.735236559381505,
+   "p10": 28.73523655938151,
    "p25": 29.99635458074663,
    "p50": 31.47437482625899,
    "p75": 33.08982797538852,
@@ -4974,7 +4974,7 @@
    "p10": 26.5903862979604,
    "p25": 28.710736751058096,
    "p50": 31.22290164789782,
-   "p75": 33.91582263872761,
+   "p75": 33.91582263872762,
    "p90": 36.45087006810354,
    "fair_value": 31.23358605933405
   },
@@ -5027,7 +5027,7 @@
    "week": 9,
    "p10": 22.61986715324445,
    "p25": 25.840353308886055,
-   "p50": 29.815188289282013,
+   "p50": 29.815188289282016,
    "p75": 34.21894368205443,
    "p90": 39.08922227468398,
    "fair_value": 30.32028829120588
@@ -5045,7 +5045,7 @@
    "week": 11,
    "p10": 22.024111066935554,
    "p25": 25.4929990295947,
-   "p50": 29.779570306613195,
+   "p50": 29.7795703066132,
    "p75": 34.60157464800738,
    "p90": 39.940598598744735,
    "fair_value": 30.021829327931865
@@ -5054,7 +5054,7 @@
    "week": 12,
    "p10": 21.713438730877925,
    "p25": 25.163243843325738,
-   "p50": 29.66458873665837,
+   "p50": 29.664588736658374,
    "p75": 34.845943123799216,
    "p90": 40.242262657064636,
    "fair_value": 29.873703370205437
@@ -5128,12 +5128,12 @@
    "p25": 23.448730089755745,
    "p50": 28.677800637677265,
    "p75": 35.13023251621064,
-   "p90": 42.111722192804564,
+   "p90": 42.11172219280457,
    "fair_value": 28.71470545424438
   },
   {
    "week": 21,
-   "p10": 19.176634627772355,
+   "p10": 19.17663462777236,
    "p25": 23.2799382440787,
    "p50": 28.582070545704994,
    "p75": 35.14379467501486,

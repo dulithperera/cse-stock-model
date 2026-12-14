@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 08:58 (Colombo)",
+ "generated": "2026-12-14 09:40 (Colombo)",
  "symbol": "SFIN.N0000",
  "name": "Singer Finance (Lanka) PLC",
  "sector": "Licensed finance company",
@@ -7,13 +7,9 @@
  "as_of": "2026-12-10",
  "price": {
   "last": 39.9,
-  "date": "2026-12-11"
+  "date": "2026-12-14"
  },
  "history": [
-  {
-   "date": "2024-10-16",
-   "close": 16.600000381469727
-  },
   {
    "date": "2024-10-18",
    "close": 18.0
@@ -2088,6 +2084,10 @@
   },
   {
    "date": "2026-12-11",
+   "close": 39.9
+  },
+  {
+   "date": "2026-12-14",
    "close": 39.9
   }
  ],
@@ -4179,6 +4179,10 @@
   {
    "date": "2026-12-11",
    "close": 39.9
+  },
+  {
+   "date": "2026-12-18",
+   "close": 39.9
   }
  ],
  "regimes": [
@@ -4229,12 +4233,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-11",
-   "days": 469,
+   "to": "2026-12-14",
+   "days": 470,
    "start": 26.9,
    "end": 39.9,
-   "ann_return": 0.2255,
-   "ann_vol": 0.4927,
+   "ann_return": 0.2245,
+   "ann_vol": 0.4921,
    "max_drawdown": -0.512
   }
  ],
@@ -4280,7 +4284,7 @@
   "dividend_yield": 0.0251
  },
  "model": {
-  "sigma": 0.3898,
+  "sigma": 0.3852,
   "vol_method": "50% EWMA + 50% last 756 days x 1.03 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.0,
@@ -4576,12 +4580,6 @@
  },
  "schedule": [
   {
-   "date": "2026-12-14",
-   "type": "macro",
-   "label": "2027 Budget final vote in Parliament",
-   "week": 1
-  },
-  {
    "date": "2026-12-31",
    "type": "macro",
    "label": "CBSL monthly private-credit data (November)",
@@ -4703,7 +4701,7 @@
     "used": false
    },
    "COCR.N0000": {
-    "implied": 0.3234,
+    "implied": 0.322,
     "used": true
    },
    "CFIN.N0000": {
@@ -4719,7 +4717,7 @@
     "used": true
    },
    "HNBF.N0000": {
-    "implied": 0.153,
+    "implied": 0.1504,
     "used": true
    },
    "LFIN.N0000": {
@@ -4731,7 +4729,7 @@
     "used": false
    },
    "SDF.N0000": {
-    "implied": 0.1817,
+    "implied": 0.181,
     "used": true
    },
    "SFIN.N0000": {
@@ -4806,6 +4804,29 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "India vs. Sri Lanka | SL in IND, 3 ODIs, 2026 | ICC",
+   "source": "ICC",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxQTVFek5tUnlyeDNPdDNtbEdXSzMwNDVSXzdqaU80MWJScWh2VW44VzM4dU1QNzF5bGN4T095UXBqc0xQd285QkdKQ3J0UjlzNDJmMFl0WVRSSzJiLUpDMVRlVlc5VnlzdG1GUEl3?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-14",
+   "title": "India v Sri Lanka G2",
+   "source": "Kayo Sports",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONU5LT0lSUUJTYjgxVUtVV0M4c1F1V201MTMybThCRWN0OVl0N3pCdmtfanliV2x5SC1NMzdVd3dFYUhRWklxNm9wdlVveTBzUV9YS0ZwOUlETkYtSG5DbHR6Vmtid0NKdGpKT0ZxUlRLNUpCMV9sSmt0UlVEcE1sb1NjaUkwTkFGZ0gzNjlwWFFBdUJ4R0pOSm90SGt1SUF5b0xCN0ZZWWFnb25IN25DU3htdkx4aENZbnRJS3ZWOU9WVTBtZTNkcllsWjY?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
    "tone": 0.0
   },
   {
@@ -4817,7 +4838,19 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Sri Lanka: Bunker supplier Serdaka Global marks company milestone with first marine refuelling bunker tanker \u2018ELBE",
+   "source": "Manifold Times",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdVptYkVuSThGQ0JGMjByakl6S0ZMeXJTWnNYLTVScFRBeWo3TnB0b05DMVdhXzZBTXY5Q2ZsZTFFSEhfQTA2T1BfMmt4c2gwYkh3dTFqTWx2ZUdWd0Y0WjI3d1JvdHhha3B3dXBGMld3YWZmeEdhMXI2d0N3dzh2d01GalNRYkJ6Z2pXQlNtWWVZdUVHcl9RWnlHTWItV0hkdVA5ZU9jMW5nWVlLZEJBM3ZPTnNzd0lkbTlMbllRdzEyNDk1cjhUSDRhTF9vcnRPRXJwODcxbkFLOVlKNlMxWWNn?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 1.0
   },
   {
    "date": "2026-12-14",
@@ -4828,7 +4861,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-14",
@@ -4839,7 +4873,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-14",
@@ -4850,7 +4885,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-14",
@@ -4861,7 +4897,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-14",
@@ -4872,7 +4909,19 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Kohli, Rohit smash centuries but Sri Lanka chase down 341 to hand India six-wicket defeat",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdkVXQkZwQmpybG9oZXlkN1JDb2lfZ1k0a0NSbkNGTGJ0N3VqMFFHTUtoa29FZHQyRjhIOWR0RUZQN2tqb3FmMzRvb21PdGd5SE1BY1Y4ZnhjYjg5SHdXZlByb2FfSEgxVWpXbThZd2F5eFV0LU5wbFNQcXNQbmJPQ1gwVXBjN3BZbzZKWDhkYzAyd0FCQk5TbzRDNmxsYV9HVkpKWEtkYzFoRUZRbEJES2JKRERQLWc1cXpCQURlNTZiZVNXZEN4cVJxNnBjWDZnTjBvUkhOaE81ODctdUx6enpRT1Y4M2RqT2tpbE1peWFTaENudG9Xb2JBZ2szZlg2QzBxMkZCRzFudEFhVExKREpB0gGXAkFVX3lxTE1tVzJ3bHNKN1huNlJPWC1MTEcweWV5bVFTUm5hcUZiOXNaR0JkMjl0RlFBX3IzSDhzTEoyRUlGZVYwT3NiaEx4aEJHSG93czBqWmE5U1lqdVh2LTNIU2pQcndJODNCbWNBemZLSl9CdkpVOWVPc2wyekx2b1pCQ2o2ZjZ5U0FPbEtnU1lIdkpOdk03YnNCc1A2YmZnTC1qYjRqQWt3MW9DX3EwdkE4V1k3OHRvazRpaUJadjVBRlhvUGZEMzhjTXZqaXBrVVNkWk94MzM2RUVMazhsd05qOGFzQ25vUDZSWnlocmItSngzRXpzWjRSMUZKM19BbHk2eTBZYU1YX0JzYV85NjR0UG15eEZGckdONA?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-12-13",
@@ -4885,7 +4934,7 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": [
-    "San Francisco Chronicle"
+    "CT Insider"
    ]
   },
   {
@@ -4911,7 +4960,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -4922,7 +4972,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -4933,7 +4984,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -4944,7 +4996,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -4969,6 +5022,18 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Mendis, Rathnayake centuries power Sri Lanka to stunning win over India in ODI opener",
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR1d0eUs3bXh0TG1ySElvODJ1a3ZmbmowMzVUT2p6NFE1VmJYN2tseWpwNmoxSnhzUlViR3M2b29VNVRNV2JmNlZ0dEVfOXhLcTNzaHRmaWxTWlBEdU5FVkctWGx1VFh0dWRxeHdGNzRRY2NUTHRSdUtyd05DSTROT1JBdHdSUURQMXpOcUxTV3FxZXNydFA4b091enlIRlYtYmZlUkRTb2UtU2U1ZTFDdkhRcUNEQ2lDa3JrTVJFQlFlRFdWeFJNbTd1TdIB3gFBVV95cUxPUjNjNl9sajFMR1VBRF96czhfaU5nU28yLWdlV2QzNU5xZmNHNnZHdExlcHY5VUpSQ1E2OS1UZVdJaFdUTFQ5N2RvVl9rMmRhaGZEUWlSVkNra3BZMXJTVVh5M0ZNNVpnbEQ4Ylh1OExMTEVLMV9LUVJmR0pFV0N6Njk5UndHTVNrQVE4VWdaVHRxSFVPREJWSUJUTkEyM2FlNG1SakZNc05RYkV6N29fYjlsRng3OFRtSGJub0M2UU5qcV9XMUJyUXNKbEhvcU9TT2hFbkN2X29ORS1tWGc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
    "tone": 0.0
   },
   {
@@ -4980,7 +5045,19 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Industry leaders champion career readiness to keep young talent in Sri Lanka",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTE5aUHB6eFN3dXhaN2VrcUhQS2lzbXhLNHZRSVNfbFh0ck5uZG1DNU1LRXdLZGFRNzVYeGhMYVBPVDFLSnZza0lmY3R0OWxsVXVvOF94UldScFZKRVhJQzVJQnhaekVzeGxPN19yR2FKdmZIN3JCNTlxU3pSbm81ekZYT241TWMycV9jTWxHNktUN3BXQ3ZfZmJFYw?oc=5",
+   "tags": [
+    "csr"
+   ],
+   "weight": 0.2,
+   "tone": 0.0
   },
   {
    "date": "2026-12-13",
@@ -5025,9 +5102,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "NDTV Sports"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -5038,7 +5113,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -5067,6 +5143,17 @@
   },
   {
    "date": "2026-12-13",
+   "title": "ODI: Mendis-Rathnayake outmatch Kohli-Rohit show as Sri Lanka canter to 1-0 lead",
+   "source": "News Room Guyana",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3ZLbXpRV25pem9mTERJdk5KcnJ3OUN4dnVPOUtmX0U1aVRiTTJxRV9fMkV5ck55c2RwVEdkWlFUOWRZendycERndkZ5NHhoclFhZGF3ZjFCS3pwdHEzc0NTbTJQOTNqQXNNaDlOSG9Rd01nT0xYU3FxU1lUZDZzR2JKWEQ4UU0yNmtWREZxenBSOUh1eTNSVFdwOEJYLU1RdHRwdkdkSU1qUUpYWW1DWg?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-13",
    "title": "Sri Lanka President Dissanayake to be Republic Day Chief Guest; Reflects India\u2019s Neighbourhood First & MAHASAGAR vision",
    "source": "Organiser",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUlRMMXczZE1ZejUwVlZkR2piTTZXWHNJQUVJV3EwWk1XZl9ITzYzZUJKVVVoVHdCcVdRc1RKTHJ5Z3ZYTFNzVHI5QVlsMktSSGE0WUMwTXg2eURQQXN1YzBTam02M2lZZ2pMdlEwOWRmOGVpUEZQRU1KY3ZOMHRGcUNVc1pTUk9RYUpfdXFjb3hGU0lWTmY1VU5WT2g0cHVxRDVNNUNrQklDdHNleDVNcEJUUFBNOEJfaDNJQ3c0RFQtNHhGS2t6NFRYaWYwODNjUk9ETi1TRGpTRjdRSzZleGtGVnhteFZ2U0JjNURjM2EzUnPSAfgBQVVfeXFMTmVyV2dveHZZRWh5QlRmeVZSMEJjajdtWTNlZHlaWVItUks5aFFka1VsSHQ3OFR2eGlqUjl1Z21RU1RyZmhGaW1HbmVGdkNWdmhvcE9fS3RGWXI2VlR4QW43clpUUC12MWxuVjRaUFpMWF92eUczYWdBUC1jbUxSN3JaSXQwT3g4bXdFZFAyN2ZOS21ac2pCbjRJWkFxa29IZEM2dlZZM2lWaVpjRzFUR0tYS1hacFN5OGFRRks1S0lxVFB0YXdJd1A4YXY5QWpZaXVwV3JpSllYMUh5MHM5dVBHRXNOalRJTWh3OU9Id3plZzRLY3lSekk?oc=5",
@@ -5089,7 +5176,6 @@
    "also_in": [
     "The News-Enterprise",
     "Toronto Star",
-    "dailyrecordnews.com",
     "myMotherLode.com"
    ]
   },
@@ -5102,7 +5188,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -5113,13 +5200,26 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
    "title": "Gill points finger at bowlers after Sri Lanka rout in 1st ODI",
    "source": "Rediff.com",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYjkxQzVvOVhsekR6R1B5bTI2eS1BN2NEM2t1el9YcUV3Z2R1UUlkdEU3NTFEUWdPeFk3cUFjRXJLOEhOalF6bzZFOW5VWXNIQVlMV0VrS2ZGVFptWHNJaGg1dEo2bXJWcEVWRy1jcUhFWFZ2dm0wSWw2dktLREhTVzB2WjgzWXZpb3k3eEtlc0RLcGgxd0RMSkhLclRlOTMyZ1ljcU82Tkg0T1lLVGFTOUJn0gG0AUFVX3lxTE5oQmttdTQ0OUxDbG0zbFpNX3NtRlVWdUcxZkw4Qk0xcEhwa2w1Z0hqYVR6U3g5X01iUkRFWkdOSlNtQ1hvTjhmUGlKcDlmRTNjOFVuM1JLX3p0QWE5RGF1RU44TGNuSlhrR2hCUk0yMHRxRkYtWVVCd0RnNHJOamJFTWtEY3BYSnZjM0pYbU9lRFludWVLTExuZGszekNOTzZseGo1RGtxRmFIVS1ERHV1Nldkaw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Dew is no excuse': India's coach on Sri Lanka defeat",
+   "source": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVlJDZmJXMllKR3IzdjVuYVp5OG83Tk9iOHdpSGw0dVFOSW1qUWloRlhHd21Mb3FSZnotbEU5NWpJN3pWU0lSSGljcDBzNzg1RzNHYnhUdVM5NWJwUXk1UHJYZk8xQmV1V21EZGVoa054SElqT1NNY0VMX0FzeDlLQy1FVlZobTZfZTMtbjFDUGYza2N0OTdyZlAtM3gxS1FCUlHSAaQBQVVfeXFMT0VYVlp1TnRBWTlveV9KQ3F6aE1RZnVCUEZDR3U2YjA1SlVNRjZFNExUdmhQNzlrcUp3RC0yNzlYQ0ZvT0VxVExRSHgxNUU0R1NWNTRUNi1OOVZsbjhPMW5VY3NicXJmVjgzbGpsdFpERXNwRGx2SkUxSWYtcEVhaThBM1VNLWFUUkx2Ny1maXd2V0pVcXNoMWdCRlNKNkh5Yjc2dHk?oc=5",
    "tags": [
     "general"
    ],
@@ -5135,7 +5235,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -5146,7 +5247,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -5157,7 +5259,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -5168,104 +5271,17 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Mendis, Rathnayake Eclipse Kohli And Rohit As Sri Lanka Stun India",
-   "source": "Telecom Asia Sport",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZHVSRk8zWEJpaF9UU2g4V1NlLU9EeWdLa1JDdUhtaGZwekVSdFBiNlFISmJtSndUaDFUSi1MMWY4TVRORnR1ZXFuRDZYTzhqU0hYaURDSHZJZ2RPYUJ5YzN1NmdBVkFLZXhuNFFvdnBIdDJMeUpiX2FfOUpscUluU1E3TDVUU28xQzhkRjVIa2VKN2ktSFNjVHpWLU04aFRR?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-13",
-   "title": "India vs. Sri Lanka first ODI: Kusal and Rathnayake\u2019s tons trump Rohit and Kohli\u2019s",
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTmpXaUZtS0FrOEppMGl4bTJXWURFWnFTNFE3YmZhSkRTOTJoUWFGVVNsOHQ3UDhVbmVJMDVpenpER0FGR3dEd1BXb3RVTzYwTVZiUS10REJWY2J0Y3FrT2NNNkpmRW1acXJDYkh2aWtiRTdJdUs1Vkwwb0pLNnRJUXdhZHRmRDJjZjk5ajFRSURSMDJkQmV4V1FwN1Z0TDJ4UmF6Vld6MnMwMnkzN3dLSHczUTJNRzBmeWNZcVcxek5hc2s0dHfSAcwBQVVfeXFMUDJXZGwxRWd3S0tFVmxwZ3JhbFdaYXJJMHdjdFFjY25ZSmEtbGJUcjhLZHJqbklwZ3g1MElqUkRCSHR2eWZBM0VlQUZpb0RtWjF5WmVmLW90Y2xPMEpnSnpqVUhRMEZkaDVzWkUweXJjYVEwRFBMRHhxQkNBZkJuSU9FeFFZYXFmNEhUUVQwS2Flck11LW51Ti1kVXRYaVJjelM1WlVoclJvM3FBSUNIdWxHYzlxMGRsNzZvUV83U2I3eDBSZWg1a2YxVEcw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-13",
-   "title": "India vs Sri Lanka 1st ODI live streaming guide for 1st ODI in Visakhapatnam",
-   "source": "The Indian Express",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSG5NS19qM2tVV3FzMGY0UHVGV0tYMWwxNlNib0NpZGdOQ2FCTktLVThPV01paFE1TzRWZUFCZlViV1NLZk0tRS1qLWpFNnhzNll3aWhPQjdFOVV2T0plOFZZbHRvQW0xcjY2enRzYmVrWXhZOGh4cnQ1MUIycUh4ZUR6aHd0QUM0MTlPQWRpUnF3TU1pcERKNVpydnMxV0txOTJZejdCajRLTDlRazVnSWZjXzNWM2VGeFBpdmNtcE5GM2JUcERQbS1fU0tYX2Fra0V3VjFqak9aelnSAeIBQVVfeXFMUG5Vc3VESHkzRlNlTDZjb2FOQjFESjBMd1g0TzFCMmwzMGlycU9xbVlfa3pUc3A0eGdweUQyQmxvY1pfemNxY0NrZTJ6TXRnRW9Ta2MySWh6bVlfNGI0OHRjUUVMYXRueGRvREFIZG9YYXNQQXVqY0pEc1R6OWRIMkJXZE5YamFTRXVSR3dzR1lzUkhQYjVzam5uNjVSTm1iNDB6dmNXT2pKbkdqTHhEMGhtMXdQaWU0Skk0YVU1N2JnRmV3NU5fNnVBbTdXc2paQXRocm56bTJoZGVDMU1nb1U2dw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-13",
-   "title": "India vs Sri Lanka ODI: Rathnayake & Mendis's record stand helps Lanka chase mammoth target",
-   "source": "The New Indian Express",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeG9FdDk1S2haLXhQR2M0WE1IQ2dzcjlGam1IblppLUl6R2Z5S21KU0ZzdlhCRWNJQVF3c2V0T1RkQlg3N2NjQm5NNjBESXBGQWVQRTFHY25HRXlmajA2dE40RlJndzNFSDljLVcwTnoyV3lhSFdzN0lpU01jSUJnckhyZzBieV9ERjg5UWw2d1FjMUQ3cF9sUzQ5MFdjVUNBS3dpQXdORVZjRTJtOFNNYVBVMFBTZE03NTI4UVFZcDJsUUlUbTFyZThSNDlGMGNpZTdJSGFyUTBqUDdFSlBv0gHsAUFVX3lxTE5jTHZVdjBoT1AzUVJ5eXRYb3g2R3lESWdnNXRJOF9vc1M5eWk1TFVDMVJZeG5NdWduQ2tPR25VRThHOElkV3pjaVRGYWJhWHNud2lpaVpSekh3UEFmejVzS0ZMTUdrcjFQX01VcXhacHY4UmxzSVotaGJMSVp0bjJiNUNZVGlUMjZENWhiY1lYNTZVVmxRSEVvemd0NDRYbjl5cHJkSWhNdmlxdVBERWRqWW80NEdOeWQ4RURIM2paVU5ORHRuYU55bG0zc1djU2hOZUJ1dVVwcjRRdmgtbEo1VXN4ZGlHM1NJd1VV?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2026-12-13",
-   "title": "India vs Sri Lanka: Fired-up Kohli slams statement century",
-   "source": "The New Indian Express",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeUhFOTY5VHlrSndOMk1fbWkzUVA0UTM0Sjk3MjhqMkluMkdCeGZBRmtMcTdoNlc1YmIzMXRicWNmZEhSNWdlN2xkeFBMWnhvaW5yd2gzV05YYnFTVndPZVY0Qm1hWWFlNHloaHd3RVoxT2NpUVdEZGFDLXU0N3dxSzB2NnFYcGtWaDdfeXpfVU5OaEMwR1BKMlEwWnRJQkN3cUMwaVY2aU9UX1hfMmRJcExKVkFNWGPSAcQBQVVfeXFMTkVJRGV5ck1WaDRjSE5OZlFjVHlRLTZlcEVzUFBzeTduVWRHV296SVNwVll5cWw1NG83cHY1OVR5RW03S3JHdExzU2tVa01UcGdsSUNMclFESFp6Vk4wajNFTk5yeHdrSS04U3poUkktclpwU2JKRFVpZk5CRlkwNGJpU2tpT2Y5d295WDg5Sm9MWG50NEhxVm12aFRJaWtyekhoNlA3YVdacEVUQm1YVzA1TWFoeUhuUS1XUEdoRlhvYUNPNA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Sri Lanka chase 341 with centuries from Mendis and Rathnayake",
-   "source": "The News Mill",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNktmd01RUTYzaVEyeGJXMWpIM293NVBhUkk2aTBVQU11dzVoVWZxNldpQzRIbmZSM3M1ZzhocGEtaVEzMlk5S0NtelZVVHhQNVVXMkpxbzdLMXoycHdYUC1kUXBaQ2VqMGVhS0U1WHV5TWF4Xzg1akRwalJKYjNoR214Y25IeVJma3drOWhUQWtUTkVRTE1ETVVB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Shubman Gill regrets poor finish as Sri Lanka chase 341 to lead series",
-   "source": "The News Mill",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbnh5QjFTdXAtYmE5Zl9CYmF5UFVqWGh5Tm4ydTF3cEtiOENFX08wNEpzY09IZXVZSGJSV3lBLUdEX1RkR3VFcTh4VkRBZHNGZS1jbnhzUlBENTdCNEpVWDg3c0Zid29uT25WQWdmN1F5cUJUZE5fd3RHazBzUU9IdHlNdFVpNklfRzJwWERuR1ljY0Z4cFdWZ3ZJNnUyZnBrS2lwaHdB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-13",
-   "title": "341 chased in just 42.1 overs! Sri Lanka hammer India by six wickets as Virat Kohli, Rohit Sharma's centu",
-   "source": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNQllVY0dHaExYcmJGOHM3Ty03eDl4SEZ6cDQ4SFMtaTQ0ZzJweWJNcWZRZUxLZ3hlOHFOeXVKeUZqYXh4dERpNDFnd3hYVXVVQzBwMWVXRkVaRldlODB3dzYyV0gwUTcxTFR6LXhwenhwOTNJYXAtTkx6X1MxNmZtNjduSG9ITmNmVHNpT0FyWTZoSWVVRV9DVE9lQWVLT1lzOWdfWk5JbldxcGVoU1c3QkdPLUhIVW5KWnFIV2lXQndSV1JGRzF4REdmemQxQkp4RVJ3XzdYMFlkZzktZy1zUHJ1bjNNcWE2di1MMnlJeGg0TFVYWEZWb1JDMlNrTlBTVWJpNGh2M0E0clJKbU1taElBQXc5dS0wVTY1WVhQeHEzdnNLMzVpV1NCYURwLUw0N09XUm56enjSAb4CQVVfeXFMUGt0Q0RNNGVYZTdpU2tnRWhUamFRc3RpVHdLQ2JiSTdsV0o2LVEzVU1ONE5ueUZkUWlBVkg5Mm1ZM3pUUGJaNnByOGxCYTVOR213RExzT2NuNDJjTTFnOXZlWlV2cXppeHctVU01RkhJQU0yX3BmRUhIdzg0M0tGRGhrRi1QN1hRNW9hUUNqcWtPT1VjeTBjRU5GdVpDSS1xUmNrekQtRFRoSlNOZ0ZHYzI4bGoxMTBGd2xobllzOW1PRWwxSTFUU1p5TFFoNUYtamJlVGd1UWp6RmNzR3dtRk5rVndHdEtoVU9PMlAwRDJYSGFwUXpmUWQzeWttanR5b1ZYakhZb0ZMdy1ReDYybURUNVZoOE82US0tU2FPbHlYS20ySmxZU2lxZ1dFdkl0dXpoYzFFM3lPVEpNRHZn?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
- "sentiment": 0.052,
+ "sentiment": 0.056,
  "news_calibration": {
   "generated": "2026-12-14",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8017,
+  "events": 8142,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5281,25 +5297,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 51,
-    "excess_move": 0.011,
-    "se": 0.226,
-    "n_toned": 25,
-    "hit_rate": 0.32,
+    "n": 54,
+    "excess_move": -0.025,
+    "se": 0.215,
+    "n_toned": 26,
+    "hit_rate": 0.308,
     "prior": 1.5,
-    "t": 0.05,
+    "t": -0.12,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 273,
-    "excess_move": 0.065,
-    "se": 0.085,
-    "n_toned": 151,
+    "n": 281,
+    "excess_move": 0.061,
+    "se": 0.084,
+    "n_toned": 156,
     "hit_rate": 0.596,
     "prior": 1.5,
-    "t": 0.76,
+    "t": 0.73,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5317,25 +5333,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 58,
-    "excess_move": 0.034,
-    "se": 0.168,
-    "n_toned": 14,
-    "hit_rate": 0.429,
+    "n": 63,
+    "excess_move": -0.007,
+    "se": 0.158,
+    "n_toned": 16,
+    "hit_rate": 0.5,
     "prior": 1.0,
-    "t": 0.2,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 307,
-    "excess_move": 0.032,
+    "n": 311,
+    "excess_move": 0.037,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.39,
+    "t": 0.45,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5365,61 +5381,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 256,
-    "excess_move": -0.125,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.126,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.74,
+    "t": -1.77,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5700,
-    "excess_move": -0.01,
+    "n": 5781,
+    "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 282,
-    "hit_rate": 0.493,
+    "n_toned": 284,
+    "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.53,
+    "t": -0.74,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 166,
-    "excess_move": -0.064,
-    "se": 0.107,
+    "n": 173,
+    "excess_move": -0.085,
+    "se": 0.103,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.6,
+    "t": -0.83,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 415,
-    "excess_move": -0.15,
-    "se": 0.058,
-    "n_toned": 13,
-    "hit_rate": 0.692,
+    "n": 419,
+    "excess_move": -0.137,
+    "se": 0.059,
+    "n_toned": 14,
+    "hit_rate": 0.714,
     "prior": 0.2,
-    "t": -2.59,
+    "t": -2.32,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 638,
-    "excess_move": -0.125,
-    "se": 0.046,
+    "n": 647,
+    "excess_move": -0.13,
+    "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.72,
+    "t": -2.89,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5439,7 +5455,7 @@
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
   "usd_lkr": 332.92,
-  "usd_lkr_date": "2026-12-13",
+  "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
@@ -5447,244 +5463,244 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 37.40771558109762,
-   "p25": 38.62816425848046,
-   "p50": 40.04215774190331,
-   "p75": 41.56858970860765,
-   "p90": 42.90589931392768,
+   "p10": 37.44149129662825,
+   "p25": 38.648396635867506,
+   "p50": 40.046137263032094,
+   "p75": 41.55437079374473,
+   "p90": 42.87519877486318,
    "fair_value": 40.69899311389221
   },
   {
    "week": 2,
-   "p10": 36.42061065484935,
-   "p25": 38.20195709470906,
-   "p50": 40.34750008214742,
-   "p75": 42.41562250656342,
-   "p90": 44.39772903743699,
+   "p10": 36.47015532641861,
+   "p25": 38.232374366003334,
+   "p50": 40.35359591425064,
+   "p75": 42.397013571006134,
+   "p90": 44.35433853952812,
    "fair_value": 40.86431543982564
   },
   {
    "week": 3,
-   "p10": 35.8847155612731,
-   "p25": 38.00271450698142,
-   "p50": 40.461665484876605,
-   "p75": 43.042678509952026,
-   "p90": 45.42541541895518,
+   "p10": 35.940525543890104,
+   "p25": 38.03606938224848,
+   "p50": 40.46722630990338,
+   "p75": 43.017191426443446,
+   "p90": 45.369660905779526,
    "fair_value": 41.030309317297835
   },
   {
    "week": 4,
-   "p10": 35.380307447491724,
-   "p25": 37.71586178096448,
-   "p50": 40.46099281353703,
-   "p75": 43.454171631252855,
-   "p90": 46.28540867041529,
+   "p10": 35.441447275168954,
+   "p25": 37.75254717331943,
+   "p50": 40.46678321446201,
+   "p75": 43.4238028455357,
+   "p90": 46.21862137249841,
    "fair_value": 41.19697747420092
   },
   {
    "week": 5,
-   "p10": 34.91381693907061,
-   "p25": 37.43014091362514,
-   "p50": 40.5912726999083,
-   "p75": 43.98494086165546,
-   "p90": 47.064652962582166,
+   "p10": 34.97995787649068,
+   "p25": 37.47026297861839,
+   "p50": 40.595923241389166,
+   "p75": 43.94831742090463,
+   "p90": 46.98792444425563,
    "fair_value": 41.3643226495079
   },
   {
    "week": 6,
-   "p10": 34.624017999778744,
-   "p25": 37.30058115150611,
-   "p50": 40.83528550893365,
-   "p75": 44.52183942754052,
-   "p90": 47.997064507255836,
+   "p10": 34.69450145638758,
+   "p25": 37.34368446618267,
+   "p50": 40.838816766311695,
+   "p75": 44.48029675546397,
+   "p90": 47.90976637747157,
    "fair_value": 41.5323475933177
   },
   {
    "week": 7,
-   "p10": 34.27836233496999,
-   "p25": 37.290839258651204,
-   "p50": 40.96281105591241,
-   "p75": 45.04007348796862,
-   "p90": 48.86336292816599,
+   "p10": 34.35365784145935,
+   "p25": 37.335620696491866,
+   "p50": 40.96657337660511,
+   "p75": 44.99379954215505,
+   "p90": 48.76625046164287,
    "fair_value": 41.70105506690036
   },
   {
    "week": 8,
-   "p10": 33.92569573934414,
-   "p25": 37.33959790470842,
-   "p50": 41.11318519310504,
-   "p75": 45.36397080588568,
-   "p90": 49.59354195966442,
+   "p10": 34.00580139921796,
+   "p25": 37.38543923236014,
+   "p50": 41.116918670079585,
+   "p75": 45.315444663647895,
+   "p90": 49.48840405612498,
    "fair_value": 41.87044784274239
   },
   {
    "week": 9,
-   "p10": 33.58831575673561,
-   "p25": 37.10202803016618,
-   "p50": 41.289925649374936,
-   "p75": 45.76820421407682,
-   "p90": 50.55450522491937,
+   "p10": 33.6730283616234,
+   "p25": 37.1519562819954,
+   "p50": 41.293341478203175,
+   "p75": 45.71640429204456,
+   "p90": 50.438051864735264,
    "fair_value": 42.040528704592354
   },
   {
    "week": 10,
-   "p10": 33.54464844456569,
-   "p25": 37.197838863447004,
-   "p50": 41.47810093591997,
-   "p75": 46.2509442519393,
-   "p90": 51.33443531976377,
+   "p10": 33.631214620843814,
+   "p25": 37.248365538765704,
+   "p50": 41.4810917944132,
+   "p75": 46.1948662451837,
+   "p90": 51.20913699875888,
    "fair_value": 42.2113004475066
   },
   {
    "week": 11,
-   "p10": 33.29349314301202,
-   "p25": 37.139826837560925,
-   "p50": 41.71492849897969,
-   "p75": 46.66690309271469,
-   "p90": 51.95049319023139,
+   "p10": 33.38382754674012,
+   "p25": 37.192581667452515,
+   "p50": 41.716952843378074,
+   "p75": 46.60742881481098,
+   "p90": 51.81865584767591,
    "fair_value": 42.38276587789521
   },
   {
    "week": 12,
-   "p10": 33.15647562470535,
-   "p25": 37.019808725903395,
-   "p50": 41.8655073051311,
-   "p75": 47.21871273144666,
-   "p90": 52.58391199518971,
+   "p10": 33.24952581645543,
+   "p25": 37.07544777732781,
+   "p50": 41.867609166779225,
+   "p75": 47.15407787104154,
+   "p90": 52.44528442255435,
    "fair_value": 42.5549278135681
   },
   {
    "week": 13,
-   "p10": 32.923156261932654,
-   "p25": 36.98114883890085,
-   "p50": 42.181820775716986,
-   "p75": 47.81153309829815,
-   "p90": 53.014833458033785,
+   "p10": 33.01978133781774,
+   "p25": 37.03884456415458,
+   "p50": 42.18207998992398,
+   "p75": 47.741194568555855,
+   "p90": 52.872344421033695,
    "fair_value": 42.72778908378137
   },
   {
    "week": 14,
-   "p10": 32.96477911331059,
-   "p25": 37.0037173311259,
-   "p50": 42.34104224169233,
-   "p75": 48.199650085539545,
-   "p90": 53.9122440926324,
+   "p10": 33.062531096401024,
+   "p25": 37.06286033523607,
+   "p50": 42.3413379639056,
+   "p75": 48.12632893165835,
+   "p90": 53.75912863493067,
    "fair_value": 42.90135252928372
   },
   {
    "week": 15,
-   "p10": 32.801259052705255,
-   "p25": 36.96282107640233,
-   "p50": 42.511866751708794,
-   "p75": 48.61632224619183,
-   "p90": 54.737194531809905,
+   "p10": 32.90196315018124,
+   "p25": 37.02407690874336,
+   "p50": 42.512090082284175,
+   "p75": 48.53965899483037,
+   "p90": 54.57445418014965,
    "fair_value": 43.07562100236322
   },
   {
    "week": 16,
-   "p10": 32.82540472457762,
-   "p25": 36.985047169219754,
-   "p50": 42.6786892150521,
-   "p75": 48.99670429604167,
-   "p90": 55.184097086284076,
+   "p10": 32.92741881462067,
+   "p25": 37.04778924362427,
+   "p50": 42.67891339880933,
+   "p75": 48.91720291947879,
+   "p90": 55.017291389447095,
    "fair_value": 43.250597366894134
   },
   {
    "week": 17,
-   "p10": 32.478116887041566,
-   "p25": 37.09130202262276,
-   "p50": 42.85410285618815,
-   "p75": 49.29855979759354,
-   "p90": 55.88818622745496,
+   "p10": 32.58465956891549,
+   "p25": 37.154697892154445,
+   "p50": 42.85425065772174,
+   "p75": 49.217294900583745,
+   "p90": 55.713512657040226,
    "fair_value": 43.426284498383986
   },
   {
    "week": 18,
-   "p10": 32.40633040897174,
-   "p25": 37.13805243776568,
-   "p50": 42.992772075878094,
-   "p75": 49.62313648397831,
-   "p90": 56.359117272489584,
+   "p10": 32.51501258571126,
+   "p25": 37.20272124516917,
+   "p50": 42.99329909553079,
+   "p75": 49.53982517376754,
+   "p90": 56.1800454719072,
    "fair_value": 43.60268528402084
   },
   {
    "week": 19,
-   "p10": 32.412804883515555,
-   "p25": 37.25970264144759,
-   "p50": 43.25831489465469,
-   "p75": 49.97956991138738,
-   "p90": 56.942634512109024,
+   "p10": 32.52296791922464,
+   "p25": 37.3249054116056,
+   "p50": 43.25774464460193,
+   "p75": 49.893802216892695,
+   "p90": 56.75748971541023,
    "fair_value": 43.77980262272073
   },
   {
    "week": 20,
-   "p10": 32.351727983462524,
-   "p25": 37.27368485783105,
-   "p50": 43.32614882201475,
-   "p75": 50.42286809238222,
-   "p90": 57.738967875747775,
+   "p10": 32.463947029299845,
+   "p25": 37.34051935422673,
+   "p50": 43.32683331832951,
+   "p75": 50.333483867713355,
+   "p90": 57.5445342013,
    "fair_value": 43.95763942517529
   },
   {
    "week": 21,
-   "p10": 32.32131565991501,
-   "p25": 37.36217483516255,
-   "p50": 43.555162136208345,
-   "p75": 50.830901805341895,
-   "p90": 57.99592805138901,
+   "p10": 32.435335849169924,
+   "p25": 37.42990543729775,
+   "p50": 43.55521746430014,
+   "p75": 50.73838784825305,
+   "p90": 57.80035640699691,
    "fair_value": 44.136198613899595
   },
   {
    "week": 22,
-   "p10": 32.09778653980052,
-   "p25": 37.33947812392613,
-   "p50": 43.68292705198315,
-   "p75": 50.86205712764638,
-   "p90": 58.77707003513941,
+   "p10": 32.21458998699647,
+   "p25": 37.40852008083211,
+   "p50": 43.6827387233862,
+   "p75": 50.770590904465756,
+   "p90": 58.57131392460697,
    "fair_value": 44.31548312328022
   },
   {
    "week": 23,
-   "p10": 31.872682123577203,
-   "p25": 37.27453903809983,
-   "p50": 43.747747845563275,
-   "p75": 51.343226871723836,
-   "p90": 59.3170993381868,
+   "p10": 31.992255456875046,
+   "p25": 37.345316192519014,
+   "p50": 43.74806845131357,
+   "p75": 51.246694136701706,
+   "p90": 59.10479570584378,
    "fair_value": 44.49549589962341
   },
   {
    "week": 24,
-   "p10": 32.0102000279964,
-   "p25": 37.34459207560978,
-   "p50": 43.92601000441114,
-   "p75": 51.78596434747764,
-   "p90": 60.03407035700871,
+   "p10": 32.13055928573619,
+   "p25": 37.41688862042258,
+   "p50": 43.9268248684201,
+   "p75": 51.6864224455302,
+   "p90": 59.814261330081024,
    "fair_value": 44.67623990120354
   },
   {
    "week": 25,
-   "p10": 31.920258932965798,
-   "p25": 37.35902075596341,
-   "p50": 44.259311163947565,
-   "p75": 52.31447252578193,
-   "p90": 60.63371580039825,
+   "p10": 32.04314084516587,
+   "p25": 37.43327381017043,
+   "p50": 44.258666145974445,
+   "p75": 52.21058645383328,
+   "p90": 60.408013701136646,
    "fair_value": 44.8577180983117
   },
   {
    "week": 26,
-   "p10": 31.93100199526399,
-   "p25": 37.36717920085432,
-   "p50": 44.449341719347075,
-   "p75": 52.95666441931751,
-   "p90": 61.81262734832006,
+   "p10": 32.055525123246426,
+   "p25": 37.44336943314968,
+   "p50": 44.4488415744617,
+   "p75": 52.8467413673753,
+   "p90": 61.57186161712761,
    "fair_value": 45.03993347330454
   }
  ],
  "data_status": {
-  "rows": 2354,
+  "rows": 2355,
   "first": "2016-12-14",
-  "last": "2026-12-11",
-  "traded_today": false,
+  "last": "2026-12-14",
+  "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-10",

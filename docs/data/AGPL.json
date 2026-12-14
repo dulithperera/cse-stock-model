@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 08:58 (Colombo)",
+ "generated": "2026-12-14 09:40 (Colombo)",
  "symbol": "AGPL.N0000",
  "name": "Agarapatana Plantations PLC",
  "sector": "Tea, rubber & palm oil plantations",
@@ -2826,7 +2826,7 @@
   "pb_override": 1.5478,
   "neutral_reason": "Priced far from what peers with the same ROE trade at (left out of the sector fit as an outlier); usually thin trading or a special situation, so no value call.",
   "reference_fair_value": null,
-  "coe_basis": "Plantations P/B-vs-ROE fit: log P/B = -0.5917 + 4.902 x ROE (R2 0.89, n 13)",
+  "coe_basis": "Plantations P/B-vs-ROE fit: log P/B = -0.5825 + 4.879 x ROE (R2 0.89, n 13)",
   "earnings_check": {
    "ttm": 137.86,
    "fy": [
@@ -3134,8 +3134,8 @@
  ],
  "sector_coe": null,
  "sector_pb_fit": {
-  "a": -0.5917,
-  "b": 4.902,
+  "a": -0.5825,
+  "b": 4.879,
   "r2": 0.89,
   "n": 13,
   "excluded": [
@@ -3264,7 +3264,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8017,
+  "events": 8142,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -3280,25 +3280,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 51,
-    "excess_move": 0.011,
-    "se": 0.226,
-    "n_toned": 25,
-    "hit_rate": 0.32,
+    "n": 54,
+    "excess_move": -0.025,
+    "se": 0.215,
+    "n_toned": 26,
+    "hit_rate": 0.308,
     "prior": 1.5,
-    "t": 0.05,
+    "t": -0.12,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 273,
-    "excess_move": 0.065,
-    "se": 0.085,
-    "n_toned": 151,
+    "n": 281,
+    "excess_move": 0.061,
+    "se": 0.084,
+    "n_toned": 156,
     "hit_rate": 0.596,
     "prior": 1.5,
-    "t": 0.76,
+    "t": 0.73,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -3316,25 +3316,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 58,
-    "excess_move": 0.034,
-    "se": 0.168,
-    "n_toned": 14,
-    "hit_rate": 0.429,
+    "n": 63,
+    "excess_move": -0.007,
+    "se": 0.158,
+    "n_toned": 16,
+    "hit_rate": 0.5,
     "prior": 1.0,
-    "t": 0.2,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 307,
-    "excess_move": 0.032,
+    "n": 311,
+    "excess_move": 0.037,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.39,
+    "t": 0.45,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -3364,61 +3364,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 256,
-    "excess_move": -0.125,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.126,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.74,
+    "t": -1.77,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5700,
-    "excess_move": -0.01,
+    "n": 5781,
+    "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 282,
-    "hit_rate": 0.493,
+    "n_toned": 284,
+    "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.53,
+    "t": -0.74,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 166,
-    "excess_move": -0.064,
-    "se": 0.107,
+    "n": 173,
+    "excess_move": -0.085,
+    "se": 0.103,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.6,
+    "t": -0.83,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 415,
-    "excess_move": -0.15,
-    "se": 0.058,
-    "n_toned": 13,
-    "hit_rate": 0.692,
+    "n": 419,
+    "excess_move": -0.137,
+    "se": 0.059,
+    "n_toned": 14,
+    "hit_rate": 0.714,
     "prior": 0.2,
-    "t": -2.59,
+    "t": -2.32,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 638,
-    "excess_move": -0.125,
-    "se": 0.046,
+    "n": 647,
+    "excess_move": -0.13,
+    "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.72,
+    "t": -2.89,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -3438,7 +3438,7 @@
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
   "usd_lkr": 332.92,
-  "usd_lkr_date": "2026-12-13",
+  "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
@@ -3495,7 +3495,7 @@
    "p25": 11.414155117074714,
    "p50": 12.369025281068168,
    "p75": 13.355047477137106,
-   "p90": 14.276142003347609,
+   "p90": 14.276142003347612,
    "fair_value": 12.073426391085716
   },
   {
@@ -3519,9 +3519,9 @@
   {
    "week": 9,
    "p10": 10.356095385058746,
-   "p25": 11.311993283469697,
+   "p25": 11.311993283469699,
    "p50": 12.438118912813056,
-   "p75": 13.628186008216886,
+   "p75": 13.628186008216888,
    "p90": 14.885698944739474,
    "fair_value": 12.0958061644501
   },
@@ -3536,7 +3536,7 @@
   },
   {
    "week": 11,
-   "p10": 10.174869481287729,
+   "p10": 10.17486948128773,
    "p25": 11.211455942238734,
    "p50": 12.42887119905037,
    "p75": 13.729746297787017,
@@ -3546,7 +3546,7 @@
   {
    "week": 12,
    "p10": 10.095222340461842,
-   "p25": 11.132455343866944,
+   "p25": 11.132455343866946,
    "p50": 12.416427108942912,
    "p75": 13.815578014583657,
    "p90": 15.200014528548959,
@@ -3608,7 +3608,7 @@
   },
   {
    "week": 19,
-   "p10": 9.65380721580596,
+   "p10": 9.653807215805962,
    "p25": 10.9245914414095,
    "p50": 12.471943045476767,
    "p75": 14.177284820280454,
@@ -3626,7 +3626,7 @@
   },
   {
    "week": 21,
-   "p10": 9.567185763472267,
+   "p10": 9.567185763472269,
    "p25": 10.880241958892693,
    "p50": 12.46650113824543,
    "p75": 14.298061658266155,
@@ -3636,7 +3636,7 @@
   {
    "week": 22,
    "p10": 9.534053955928922,
-   "p25": 10.903659441784642,
+   "p25": 10.903659441784644,
    "p50": 12.532604092666183,
    "p75": 14.344361154977117,
    "p90": 16.308761908001806,
@@ -3672,7 +3672,7 @@
   {
    "week": 26,
    "p10": 9.35267113036698,
-   "p25": 10.752856801145988,
+   "p25": 10.75285680114599,
    "p50": 12.543247926639623,
    "p75": 14.652097753040692,
    "p90": 16.80711182676547,

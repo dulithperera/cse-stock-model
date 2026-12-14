@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 08:58 (Colombo)",
+ "generated": "2026-12-14 09:40 (Colombo)",
  "symbol": "CARS.N0000",
  "name": "Carson Cumberbatch PLC",
  "sector": "Diversified holding company",
@@ -4209,7 +4209,7 @@
   "roe": 0.0795,
   "payout_cash": 0.3,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1388,
+  "cost_of_equity": 0.1382,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "dps_annual": 7.4,
@@ -4922,15 +4922,15 @@
  "sector_coe": {
   "members": {
    "HAYL.N0000": {
-    "implied": 0.1297,
+    "implied": 0.1294,
     "used": true
    },
    "VONE.N0000": {
-    "implied": 0.1515,
+    "implied": 0.1516,
     "used": true
    },
    "JKH.N0000": {
-    "implied": 0.0904,
+    "implied": 0.09,
     "used": false
    },
    "CARS.N0000": {
@@ -4942,7 +4942,7 @@
     "used": false
    },
    "MELS.N0000": {
-    "implied": 0.0964,
+    "implied": 0.0965,
     "used": true
    },
    "CTHR.N0000": {
@@ -4950,19 +4950,19 @@
     "used": true
    },
    "CIC.N0000": {
-    "implied": 0.16,
+    "implied": 0.1573,
     "used": true
    },
    "AEL.N0000": {
-    "implied": 0.1658,
+    "implied": 0.1624,
     "used": true
    },
    "SPEN.N0000": {
-    "implied": 0.1388,
+    "implied": 0.1382,
     "used": true
    }
   },
-  "median": 0.1388,
+  "median": 0.1382,
   "n": 7
  },
  "sector_pb_fit": null,
@@ -5057,14 +5057,15 @@
   },
   {
    "date": "2023-01-22",
-   "title": "Tilak De Zoysa, Chairman, Carson Cumberbatch: Interview: Interview",
+   "title": "Tilak De Zoysa, Chairman, Carson Cumberbatch: Interview: Interview - Asia 2017",
    "source": "Oxford Business Group",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPei1QSGlYcUMzako5T19iemM5d1haR0MtQnVxcG1yWk9hMFVPaEJtWnlYQzNoZU1wR2xpZkpqNG55Z29mTGM4YXFhLWFwcUd2d0FZMXVHMmxRZXlTRmFWVVFOU3JXc1BBelVnbnZSSXRVSU0wUGtWZGRIVTM4TFZzZUlzYVVQeWtvZGVJdnRIUVl1VU4tYXBEY0RqVmJPT0N1MWNhRHNybERxREEzMGZpYnpUeWFrU2Z0THBMOTZHbXI0VEY1NXRSOXdHUFoyZEJnVkhlRWlKQ1dHelNkMmkxRWhNNUdfSnZLVHFBTUFjSHh3TmNSUE9PanJ6RFBINFQtS0Q0YktB?oc=5",
    "tags": [
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5073,7 +5074,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8017,
+  "events": 8142,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5089,25 +5090,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 51,
-    "excess_move": 0.011,
-    "se": 0.226,
-    "n_toned": 25,
-    "hit_rate": 0.32,
+    "n": 54,
+    "excess_move": -0.025,
+    "se": 0.215,
+    "n_toned": 26,
+    "hit_rate": 0.308,
     "prior": 1.5,
-    "t": 0.05,
+    "t": -0.12,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 273,
-    "excess_move": 0.065,
-    "se": 0.085,
-    "n_toned": 151,
+    "n": 281,
+    "excess_move": 0.061,
+    "se": 0.084,
+    "n_toned": 156,
     "hit_rate": 0.596,
     "prior": 1.5,
-    "t": 0.76,
+    "t": 0.73,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5125,25 +5126,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 58,
-    "excess_move": 0.034,
-    "se": 0.168,
-    "n_toned": 14,
-    "hit_rate": 0.429,
+    "n": 63,
+    "excess_move": -0.007,
+    "se": 0.158,
+    "n_toned": 16,
+    "hit_rate": 0.5,
     "prior": 1.0,
-    "t": 0.2,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 307,
-    "excess_move": 0.032,
+    "n": 311,
+    "excess_move": 0.037,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.39,
+    "t": 0.45,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5173,61 +5174,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 256,
-    "excess_move": -0.125,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.126,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.74,
+    "t": -1.77,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5700,
-    "excess_move": -0.01,
+    "n": 5781,
+    "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 282,
-    "hit_rate": 0.493,
+    "n_toned": 284,
+    "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.53,
+    "t": -0.74,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 166,
-    "excess_move": -0.064,
-    "se": 0.107,
+    "n": 173,
+    "excess_move": -0.085,
+    "se": 0.103,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.6,
+    "t": -0.83,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 415,
-    "excess_move": -0.15,
-    "se": 0.058,
-    "n_toned": 13,
-    "hit_rate": 0.692,
+    "n": 419,
+    "excess_move": -0.137,
+    "se": 0.059,
+    "n_toned": 14,
+    "hit_rate": 0.714,
     "prior": 0.2,
-    "t": -2.59,
+    "t": -2.32,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 638,
-    "excess_move": -0.125,
-    "se": 0.046,
+    "n": 647,
+    "excess_move": -0.13,
+    "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.72,
+    "t": -2.89,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5247,7 +5248,7 @@
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
   "usd_lkr": 332.92,
-  "usd_lkr_date": "2026-12-13",
+  "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
@@ -5282,9 +5283,9 @@
   },
   {
    "week": 4,
-   "p10": 590.094256670934,
+   "p10": 590.0942566709339,
    "p25": 629.5434177473595,
-   "p50": 675.9489818456,
+   "p50": 675.9489818456001,
    "p75": 726.5918637757486,
    "p90": 774.5344104940244,
    "fair_value": 600.8676238890175
@@ -5294,7 +5295,7 @@
    "p10": 581.2757760742049,
    "p25": 623.7040102596641,
    "p50": 677.054039895732,
-   "p75": 734.3854837347474,
+   "p75": 734.3854837347473,
    "p90": 786.4603843950308,
    "fair_value": 601.7869606279204
   },
@@ -5399,7 +5400,7 @@
   },
   {
    "week": 17,
-   "p10": 517.1600754855748,
+   "p10": 517.1600754855749,
    "p25": 591.5841308363138,
    "p50": 684.7139611290606,
    "p75": 789.0421693747523,
@@ -5456,7 +5457,7 @@
    "p10": 495.5803277421741,
    "p25": 580.6908770187641,
    "p50": 682.8806083257887,
-   "p75": 803.0237715484279,
+   "p75": 803.023771548428,
    "p90": 929.3882878873827,
    "fair_value": 618.5776486503427
   },

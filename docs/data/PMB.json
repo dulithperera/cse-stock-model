@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 08:58 (Colombo)",
+ "generated": "2026-12-14 09:40 (Colombo)",
  "symbol": "PMB.N0000",
  "name": "PMF Finance PLC",
  "sector": "Licensed finance company",
@@ -4602,7 +4602,7 @@
     "used": false
    },
    "COCR.N0000": {
-    "implied": 0.3234,
+    "implied": 0.322,
     "used": true
    },
    "CFIN.N0000": {
@@ -4618,7 +4618,7 @@
     "used": true
    },
    "HNBF.N0000": {
-    "implied": 0.153,
+    "implied": 0.1504,
     "used": true
    },
    "LFIN.N0000": {
@@ -4630,7 +4630,7 @@
     "used": false
    },
    "SDF.N0000": {
-    "implied": 0.1817,
+    "implied": 0.181,
     "used": true
    },
    "SFIN.N0000": {
@@ -4851,9 +4851,7 @@
    ],
    "weight": 0.5,
    "tone": 1.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
+   "also_in": []
   },
   {
    "date": "2025-07-08",
@@ -5010,8 +5008,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2024-09-19",
@@ -5037,7 +5034,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-08-27",
@@ -5092,7 +5090,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8017,
+  "events": 8142,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5108,25 +5106,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 51,
-    "excess_move": 0.011,
-    "se": 0.226,
-    "n_toned": 25,
-    "hit_rate": 0.32,
+    "n": 54,
+    "excess_move": -0.025,
+    "se": 0.215,
+    "n_toned": 26,
+    "hit_rate": 0.308,
     "prior": 1.5,
-    "t": 0.05,
+    "t": -0.12,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 273,
-    "excess_move": 0.065,
-    "se": 0.085,
-    "n_toned": 151,
+    "n": 281,
+    "excess_move": 0.061,
+    "se": 0.084,
+    "n_toned": 156,
     "hit_rate": 0.596,
     "prior": 1.5,
-    "t": 0.76,
+    "t": 0.73,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5144,25 +5142,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 58,
-    "excess_move": 0.034,
-    "se": 0.168,
-    "n_toned": 14,
-    "hit_rate": 0.429,
+    "n": 63,
+    "excess_move": -0.007,
+    "se": 0.158,
+    "n_toned": 16,
+    "hit_rate": 0.5,
     "prior": 1.0,
-    "t": 0.2,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 307,
-    "excess_move": 0.032,
+    "n": 311,
+    "excess_move": 0.037,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.39,
+    "t": 0.45,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5192,61 +5190,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 256,
-    "excess_move": -0.125,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.126,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.74,
+    "t": -1.77,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5700,
-    "excess_move": -0.01,
+    "n": 5781,
+    "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 282,
-    "hit_rate": 0.493,
+    "n_toned": 284,
+    "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.53,
+    "t": -0.74,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 166,
-    "excess_move": -0.064,
-    "se": 0.107,
+    "n": 173,
+    "excess_move": -0.085,
+    "se": 0.103,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.6,
+    "t": -0.83,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 415,
-    "excess_move": -0.15,
-    "se": 0.058,
-    "n_toned": 13,
-    "hit_rate": 0.692,
+    "n": 419,
+    "excess_move": -0.137,
+    "se": 0.059,
+    "n_toned": 14,
+    "hit_rate": 0.714,
     "prior": 0.2,
-    "t": -2.59,
+    "t": -2.32,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 638,
-    "excess_move": -0.125,
-    "se": 0.046,
+    "n": 647,
+    "excess_move": -0.13,
+    "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.72,
+    "t": -2.89,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5266,7 +5264,7 @@
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
   "usd_lkr": 332.92,
-  "usd_lkr_date": "2026-12-13",
+  "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
@@ -5296,7 +5294,7 @@
    "p25": 8.474597052409612,
    "p50": 9.171605636065529,
    "p75": 9.915182382296994,
-   "p90": 10.612051617369623,
+   "p90": 10.612051617369625,
    "fair_value": 9.159849952635593
   },
   {
@@ -5349,7 +5347,7 @@
    "p10": 7.09065917429871,
    "p25": 8.038192752160718,
    "p50": 9.198372067027126,
-   "p75": 10.47337841278441,
+   "p75": 10.473378412784411,
    "p90": 11.872486128400634,
    "fair_value": 9.280276450665248
   },
@@ -5359,7 +5357,7 @@
    "p25": 8.050968680872245,
    "p50": 9.23587768714273,
    "p75": 10.595194754199916,
-   "p90": 12.083739053645633,
+   "p90": 12.083739053645635,
    "fair_value": 9.300500904183753
   },
   {
@@ -5368,7 +5366,7 @@
    "p25": 8.018557206173034,
    "p50": 9.283204137867392,
    "p75": 10.693341035745252,
-   "p90": 12.241516025289739,
+   "p90": 12.24151602528974,
    "fair_value": 9.320769432738418
   },
   {
@@ -5448,7 +5446,7 @@
    "p10": 6.570714862690232,
    "p25": 7.855041440751223,
    "p50": 9.495741875964816,
-   "p75": 11.496802913636946,
+   "p75": 11.496802913636948,
    "p90": 13.638147407092962,
    "fair_value": 9.505185484304873
   },
@@ -5501,8 +5499,8 @@
    "week": 26,
    "p10": 6.337889553750171,
    "p25": 7.727140250923937,
-   "p50": 9.617009548035279,
-   "p75": 11.99275273874552,
+   "p50": 9.61700954803528,
+   "p75": 11.992752738745521,
    "p90": 14.574027623285698,
    "fair_value": 9.630152182112816
   }
