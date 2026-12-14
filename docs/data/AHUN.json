@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:48 (Colombo)",
+ "generated": "2026-12-14 11:18 (Colombo)",
  "symbol": "AHUN.N0000",
  "name": "Aitken Spence Hotel Holdings PLC",
  "sector": "Hotels & travel",
@@ -5015,9 +5015,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "Daily FT"
-   ]
+   "also_in": []
   },
   {
    "date": "2025-03-02",
@@ -5275,7 +5273,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8138,
+  "events": 8143,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5303,11 +5301,11 @@
     "weight": 1.5
    },
    "results": {
-    "n": 282,
-    "excess_move": 0.063,
-    "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.59,
+    "n": 284,
+    "excess_move": 0.062,
+    "se": 0.083,
+    "n_toned": 158,
+    "hit_rate": 0.582,
     "prior": 1.5,
     "t": 0.75,
     "significant": false,
@@ -5375,19 +5373,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 259,
-    "excess_move": -0.127,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.131,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.76,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5782,
+    "n": 5784,
     "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 285,
@@ -5436,6 +5434,154 @@
    }
   }
  },
+ "news_weekly": [
+  {
+   "week": "2026-01-12",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-01-26",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-02-23",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-03-02",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-04-06",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-08-03",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-08-31",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-09-14",
+   "n": 1,
+   "pos": 1,
+   "neg": 0,
+   "tone": 1.0
+  },
+  {
+   "week": "2026-09-21",
+   "n": 3,
+   "pos": 1,
+   "neg": 0,
+   "tone": 0.662
+  },
+  {
+   "week": "2026-10-19",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-11-09",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  }
+ ],
+ "fund_hist": [
+  [
+   "2026-09-30",
+   29134,
+   86.63,
+   2438
+  ],
+  [
+   "2026-03-31",
+   29639,
+   88.13,
+   3082
+  ],
+  [
+   "2025-03-31",
+   23573,
+   70.1,
+   2276
+  ],
+  [
+   "2024-03-31",
+   21195,
+   63.03,
+   1125
+  ],
+  [
+   "2023-03-31",
+   20876,
+   62.08,
+   -317.59
+  ],
+  [
+   "2022-03-31",
+   19706,
+   58.6,
+   623.54
+  ]
+ ],
+ "earnings_hist": {
+  "latest_fy": "2026",
+  "ttm": 2438,
+  "fy": [
+   3082,
+   2276,
+   1125
+  ]
+ },
+ "dividends": [
+  {
+   "xd": "2017-03-21",
+   "cash": 0.5
+  },
+  {
+   "xd": "2017-07-03",
+   "cash": 0.25
+  },
+  {
+   "xd": "2018-07-02",
+   "cash": 1.25
+  },
+  {
+   "xd": "2019-07-01",
+   "cash": 1.0
+  },
+  {
+   "xd": "2026-07-01",
+   "cash": 0.28
+  }
+ ],
  "macro": {
   "as_of": "2026-12-07",
   "opr": 9.0,
@@ -5448,7 +5594,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.87,
+  "usd_lkr": 332.92,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
@@ -5828,7 +5974,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 27.6,
-    "ref": 28.2,
+    "ref": 27.6,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",

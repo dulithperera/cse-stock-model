@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:48 (Colombo)",
+ "generated": "2026-12-14 11:18 (Colombo)",
  "symbol": "LALU.N0000",
  "name": "Lanka Aluminium Industries PLC",
  "sector": "Aluminium extrusions",
@@ -4901,7 +4901,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2020-08-16",
@@ -4913,9 +4914,7 @@
    ],
    "weight": 0.8,
    "tone": 0.0,
-   "also_in": [
-    "Daily FT"
-   ]
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -4924,7 +4923,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8138,
+  "events": 8143,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4952,11 +4951,11 @@
     "weight": 1.5
    },
    "results": {
-    "n": 282,
-    "excess_move": 0.063,
-    "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.59,
+    "n": 284,
+    "excess_move": 0.062,
+    "se": 0.083,
+    "n_toned": 158,
+    "hit_rate": 0.582,
     "prior": 1.5,
     "t": 0.75,
     "significant": false,
@@ -5024,19 +5023,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 259,
-    "excess_move": -0.127,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.131,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.76,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5782,
+    "n": 5784,
     "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 285,
@@ -5085,6 +5084,107 @@
    }
   }
  },
+ "news_weekly": [
+  {
+   "week": "2026-09-21",
+   "n": 2,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-09-28",
+   "n": 2,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  }
+ ],
+ "fund_hist": [
+  [
+   "2026-09-30",
+   3122,
+   45.57,
+   251.5
+  ],
+  [
+   "2026-03-31",
+   3083,
+   45,
+   266.67
+  ],
+  [
+   "2025-03-31",
+   2921,
+   42.63,
+   292.02
+  ],
+  [
+   "2024-03-31",
+   2704,
+   39.46,
+   213.96
+  ],
+  [
+   "2023-03-31",
+   2292,
+   33.45,
+   197.02
+  ],
+  [
+   "2022-03-31",
+   2179,
+   31.81,
+   363.38
+  ]
+ ],
+ "earnings_hist": {
+  "latest_fy": "2026",
+  "ttm": 251.5,
+  "fy": [
+   266.67,
+   292.02,
+   213.96
+  ]
+ },
+ "dividends": [
+  {
+   "xd": "2017-03-17",
+   "cash": 0.4
+  },
+  {
+   "xd": "2017-09-21",
+   "cash": 0.2
+  },
+  {
+   "xd": "2018-03-16",
+   "cash": 0.3
+  },
+  {
+   "xd": "2018-09-17",
+   "cash": 0.4
+  },
+  {
+   "xd": "2019-09-12",
+   "cash": 0.3
+  },
+  {
+   "xd": "2020-11-18",
+   "cash": 0.2
+  },
+  {
+   "xd": "2024-09-24",
+   "cash": 1.0
+  },
+  {
+   "xd": "2025-09-23",
+   "cash": 1.5
+  },
+  {
+   "xd": "2026-09-22",
+   "cash": 1.25
+  }
+ ],
  "macro": {
   "as_of": "2026-12-07",
   "opr": 9.0,
@@ -5097,7 +5197,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.87,
+  "usd_lkr": 332.92,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,

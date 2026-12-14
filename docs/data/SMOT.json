@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:48 (Colombo)",
+ "generated": "2026-12-14 11:18 (Colombo)",
  "symbol": "SMOT.N0000",
  "name": "Sathosa Motors PLC",
  "sector": "Vehicle distribution (Toyota)",
@@ -4656,9 +4656,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "Daily FT"
-   ]
+   "also_in": []
   },
   {
    "date": "2025-09-09",
@@ -4756,7 +4754,6 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": [
-    "Daily Mirror - Sri Lanka",
     "Island.lk"
    ]
   },
@@ -4910,7 +4907,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8138,
+  "events": 8143,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4938,11 +4935,11 @@
     "weight": 1.5
    },
    "results": {
-    "n": 282,
-    "excess_move": 0.063,
-    "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.59,
+    "n": 284,
+    "excess_move": 0.062,
+    "se": 0.083,
+    "n_toned": 158,
+    "hit_rate": 0.582,
     "prior": 1.5,
     "t": 0.75,
     "significant": false,
@@ -5010,19 +5007,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 259,
-    "excess_move": -0.127,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.131,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.76,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5782,
+    "n": 5784,
     "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 285,
@@ -5071,6 +5068,128 @@
    }
   }
  },
+ "news_weekly": [
+  {
+   "week": "2026-03-09",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-06-22",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-09-14",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-11-02",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-12-07",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  }
+ ],
+ "fund_hist": [
+  [
+   "2026-09-30",
+   5183,
+   859.09,
+   2826
+  ],
+  [
+   "2026-03-31",
+   3912,
+   648.44,
+   2074
+  ],
+  [
+   "2025-03-31",
+   1993,
+   330.32,
+   297.91
+  ],
+  [
+   "2024-03-31",
+   1727,
+   286.23,
+   85.16
+  ],
+  [
+   "2023-03-31",
+   1639,
+   271.69,
+   -32.39
+  ],
+  [
+   "2022-03-31",
+   1672,
+   277.05,
+   20
+  ]
+ ],
+ "earnings_hist": {
+  "latest_fy": "2026",
+  "ttm": 2826,
+  "fy": [
+   2074,
+   297.91,
+   85.16
+  ]
+ },
+ "dividends": [
+  {
+   "xd": "2017-02-27",
+   "cash": 15.0
+  },
+  {
+   "xd": "2017-07-04",
+   "cash": 5.0
+  },
+  {
+   "xd": "2017-10-27",
+   "cash": 10.0
+  },
+  {
+   "xd": "2018-01-30",
+   "cash": 30.0
+  },
+  {
+   "xd": "2024-11-04",
+   "cash": 5.0
+  },
+  {
+   "xd": "2025-07-08",
+   "cash": 10.0
+  },
+  {
+   "xd": "2026-03-06",
+   "cash": 15.0
+  },
+  {
+   "xd": "2026-06-09",
+   "cash": 25.0
+  },
+  {
+   "xd": "2026-12-15",
+   "cash": 25.0
+  }
+ ],
  "macro": {
   "as_of": "2026-12-07",
   "opr": 9.0,
@@ -5083,7 +5202,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.87,
+  "usd_lkr": 332.92,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,

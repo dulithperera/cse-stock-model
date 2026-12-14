@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:48 (Colombo)",
+ "generated": "2026-12-14 11:18 (Colombo)",
  "symbol": "SHAW.N0000",
  "name": "Lee Hedges PLC",
  "sector": "Real estate",
@@ -5042,7 +5042,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8138,
+  "events": 8143,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5070,11 +5070,11 @@
     "weight": 1.5
    },
    "results": {
-    "n": 282,
-    "excess_move": 0.063,
-    "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.59,
+    "n": 284,
+    "excess_move": 0.062,
+    "se": 0.083,
+    "n_toned": 158,
+    "hit_rate": 0.582,
     "prior": 1.5,
     "t": 0.75,
     "significant": false,
@@ -5142,19 +5142,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 259,
-    "excess_move": -0.127,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.131,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.76,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5782,
+    "n": 5784,
     "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 285,
@@ -5203,6 +5203,160 @@
    }
   }
  },
+ "news_weekly": [
+  {
+   "week": "2026-01-05",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-01-26",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-02-16",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-06-22",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-06-29",
+   "n": 2,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-07-20",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-08-24",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-08-31",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-09-07",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  }
+ ],
+ "fund_hist": [
+  [
+   "2026-09-30",
+   8445,
+   329.84,
+   2283
+  ],
+  [
+   "2026-03-31",
+   6803,
+   265.7,
+   697.84
+  ],
+  [
+   "2025-03-31",
+   6143,
+   239.94,
+   398.91
+  ],
+  [
+   "2024-03-31",
+   5781,
+   225.78,
+   264.33
+  ],
+  [
+   "2023-03-31",
+   5539,
+   216.34,
+   431.74
+  ],
+  [
+   "2022-03-31",
+   5131,
+   200.42,
+   288.84
+  ]
+ ],
+ "earnings_hist": {
+  "latest_fy": "2026",
+  "ttm": 2283,
+  "fy": [
+   697.84,
+   398.91,
+   264.33
+  ]
+ },
+ "dividends": [
+  {
+   "xd": "2017-09-27",
+   "cash": 1.0
+  },
+  {
+   "xd": "2018-09-28",
+   "cash": 1.0
+  },
+  {
+   "xd": "2019-09-19",
+   "cash": 1.0
+  },
+  {
+   "xd": "2020-10-09",
+   "cash": 1.0
+  },
+  {
+   "xd": "2021-09-28",
+   "cash": 1.0
+  },
+  {
+   "xd": "2022-09-27",
+   "cash": 1.0
+  },
+  {
+   "xd": "2023-10-02",
+   "cash": 1.0
+  },
+  {
+   "xd": "2024-09-27",
+   "cash": 1.5
+  },
+  {
+   "xd": "2025-09-29",
+   "cash": 1.5
+  },
+  {
+   "xd": "2026-09-22",
+   "cash": 2.0
+  }
+ ],
  "macro": {
   "as_of": "2026-12-07",
   "opr": 9.0,
@@ -5215,7 +5369,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.87,
+  "usd_lkr": 332.92,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
@@ -5595,7 +5749,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 6.7,
-    "ref": 6.7,
+    "ref": 6.4,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",

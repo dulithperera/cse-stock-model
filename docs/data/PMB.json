@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:48 (Colombo)",
+ "generated": "2026-12-14 11:18 (Colombo)",
  "symbol": "PMB.N0000",
  "name": "PMF Finance PLC",
  "sector": "Licensed finance company",
@@ -5064,8 +5064,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2024-09-19",
@@ -5147,7 +5146,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8138,
+  "events": 8143,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5175,11 +5174,11 @@
     "weight": 1.5
    },
    "results": {
-    "n": 282,
-    "excess_move": 0.063,
-    "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.59,
+    "n": 284,
+    "excess_move": 0.062,
+    "se": 0.083,
+    "n_toned": 158,
+    "hit_rate": 0.582,
     "prior": 1.5,
     "t": 0.75,
     "significant": false,
@@ -5247,19 +5246,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 259,
-    "excess_move": -0.127,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.131,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.76,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5782,
+    "n": 5784,
     "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 285,
@@ -5308,6 +5307,105 @@
    }
   }
  },
+ "news_weekly": [
+  {
+   "week": "2026-02-23",
+   "n": 2,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-03-02",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-03-09",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-06-01",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-06-29",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-09-21",
+   "n": 1,
+   "pos": 1,
+   "neg": 0,
+   "tone": 1.0
+  },
+  {
+   "week": "2026-11-23",
+   "n": 1,
+   "pos": 1,
+   "neg": 0,
+   "tone": 1.0
+  }
+ ],
+ "fund_hist": [
+  [
+   "2026-09-30",
+   null,
+   8.88,
+   385.98
+  ],
+  [
+   "2026-03-31",
+   null,
+   8.41,
+   368.4
+  ],
+  [
+   "2025-03-31",
+   null,
+   7.51,
+   322.48
+  ],
+  [
+   "2024-03-31",
+   null,
+   6.72,
+   19.26
+  ],
+  [
+   "2023-03-31",
+   null,
+   6.69,
+   -154.01
+  ],
+  [
+   "2022-03-31",
+   null,
+   6.99,
+   191.63
+  ]
+ ],
+ "earnings_hist": {
+  "latest_fy": "2026",
+  "ttm": 385.98,
+  "fy": [
+   368.4,
+   322.48,
+   19.26
+  ]
+ },
+ "dividends": [],
  "macro": {
   "as_of": "2026-12-07",
   "opr": 9.0,
@@ -5320,7 +5418,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.87,
+  "usd_lkr": 332.92,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
@@ -5686,7 +5784,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 3.7,
-    "ref": 3.5,
+    "ref": 3.6,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",

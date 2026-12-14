@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:48 (Colombo)",
+ "generated": "2026-12-14 11:18 (Colombo)",
  "symbol": "NAMU.N0000",
  "name": "Namunukula Plantations PLC",
  "sector": "Tea, rubber & palm oil plantations",
@@ -4838,7 +4838,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8138,
+  "events": 8143,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4866,11 +4866,11 @@
     "weight": 1.5
    },
    "results": {
-    "n": 282,
-    "excess_move": 0.063,
-    "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.59,
+    "n": 284,
+    "excess_move": 0.062,
+    "se": 0.083,
+    "n_toned": 158,
+    "hit_rate": 0.582,
     "prior": 1.5,
     "t": 0.75,
     "significant": false,
@@ -4938,19 +4938,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 259,
-    "excess_move": -0.127,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.131,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.76,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5782,
+    "n": 5784,
     "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 285,
@@ -4999,6 +4999,92 @@
    }
   }
  },
+ "news_weekly": [],
+ "fund_hist": [
+  [
+   "2026-09-30",
+   null,
+   55.49,
+   2098
+  ],
+  [
+   "2026-03-31",
+   null,
+   50.35,
+   1880
+  ],
+  [
+   "2025-03-31",
+   null,
+   44.44,
+   1526
+  ],
+  [
+   "2024-03-31",
+   null,
+   39.86,
+   1923
+  ],
+  [
+   "2023-03-31",
+   null,
+   33.17,
+   2814
+  ],
+  [
+   "2022-03-31",
+   null,
+   22.94,
+   1937
+  ]
+ ],
+ "earnings_hist": {
+  "latest_fy": "2026",
+  "ttm": 2098,
+  "fy": [
+   1880,
+   1526,
+   1923
+  ]
+ },
+ "dividends": [
+  {
+   "xd": "2017-03-27",
+   "cash": 0.07
+  },
+  {
+   "xd": "2018-03-22",
+   "cash": 0.14
+  },
+  {
+   "xd": "2019-03-26",
+   "cash": 0.085
+  },
+  {
+   "xd": "2021-04-06",
+   "cash": 0.085
+  },
+  {
+   "xd": "2022-04-05",
+   "cash": 0.1
+  },
+  {
+   "xd": "2023-01-19",
+   "cash": 0.14
+  },
+  {
+   "xd": "2024-03-15",
+   "cash": 0.13
+  },
+  {
+   "xd": "2025-03-05",
+   "cash": 0.15
+  },
+  {
+   "xd": "2026-04-10",
+   "cash": 2.0
+  }
+ ],
  "macro": {
   "as_of": "2026-12-07",
   "opr": 9.0,
@@ -5011,7 +5097,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.87,
+  "usd_lkr": 332.92,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
@@ -5391,7 +5477,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 15.7,
-    "ref": 15.7,
+    "ref": 15.8,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
@@ -5421,7 +5507,7 @@
   "rows": 2170,
   "first": "2016-12-14",
   "last": "2026-12-11",
-  "traded_today": false,
+  "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-10",
@@ -5430,6 +5516,7 @@
    "first": "2016-12-14",
    "overlap_days": 0,
    "median_abs_diff_pct": null
-  }
+  },
+  "intraday_skipped": true
  }
 }

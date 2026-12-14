@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:48 (Colombo)",
+ "generated": "2026-12-14 11:18 (Colombo)",
  "symbol": "LGIL.N0000",
  "name": "LOLC General Insurance PLC",
  "sector": "Insurance",
@@ -1695,7 +1695,9 @@
    ],
    "weight": 0.01,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2021-12-09",
@@ -1774,7 +1776,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8138,
+  "events": 8143,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -1802,11 +1804,11 @@
     "weight": 1.5
    },
    "results": {
-    "n": 282,
-    "excess_move": 0.063,
-    "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.59,
+    "n": 284,
+    "excess_move": 0.062,
+    "se": 0.083,
+    "n_toned": 158,
+    "hit_rate": 0.582,
     "prior": 1.5,
     "t": 0.75,
     "significant": false,
@@ -1874,19 +1876,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 259,
-    "excess_move": -0.127,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.131,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.76,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5782,
+    "n": 5784,
     "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 285,
@@ -1935,6 +1937,77 @@
    }
   }
  },
+ "news_weekly": [
+  {
+   "week": "2026-01-19",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-05-04",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-07-13",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  }
+ ],
+ "fund_hist": [
+  [
+   "2026-09-30",
+   null,
+   5.78,
+   -70.7
+  ],
+  [
+   "2025-12-31",
+   null,
+   5.58,
+   -86.07
+  ],
+  [
+   "2024-12-31",
+   null,
+   5.73,
+   350.29
+  ],
+  [
+   "2023-12-31",
+   null,
+   5.1,
+   717.2
+  ],
+  [
+   "2022-12-31",
+   null,
+   3.38,
+   1399
+  ],
+  [
+   "2021-12-31",
+   null,
+   3.34,
+   1095
+  ]
+ ],
+ "earnings_hist": {
+  "latest_fy": "2025",
+  "ttm": -70.7,
+  "fy": [
+   -86.07,
+   350.29,
+   717.2
+  ]
+ },
+ "dividends": [],
  "macro": {
   "as_of": "2026-12-07",
   "opr": 9.0,
@@ -1947,7 +2020,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.87,
+  "usd_lkr": 332.92,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,

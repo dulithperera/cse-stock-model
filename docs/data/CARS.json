@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:48 (Colombo)",
+ "generated": "2026-12-14 11:18 (Colombo)",
  "symbol": "CARS.N0000",
  "name": "Carson Cumberbatch PLC",
  "sector": "Diversified holding company",
@@ -5113,14 +5113,15 @@
   },
   {
    "date": "2023-01-22",
-   "title": "Tilak De Zoysa, Chairman, Carson Cumberbatch: Interview: Interview",
+   "title": "Tilak De Zoysa, Chairman, Carson Cumberbatch: Interview: Interview - Asia 2017",
    "source": "Oxford Business Group",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPei1QSGlYcUMzako5T19iemM5d1haR0MtQnVxcG1yWk9hMFVPaEJtWnlYQzNoZU1wR2xpZkpqNG55Z29mTGM4YXFhLWFwcUd2d0FZMXVHMmxRZXlTRmFWVVFOU3JXc1BBelVnbnZSSXRVSU0wUGtWZGRIVTM4TFZzZUlzYVVQeWtvZGVJdnRIUVl1VU4tYXBEY0RqVmJPT0N1MWNhRHNybERxREEzMGZpYnpUeWFrU2Z0THBMOTZHbXI0VEY1NXRSOXdHUFoyZEJnVkhlRWlKQ1dHelNkMmkxRWhNNUdfSnZLVHFBTUFjSHh3TmNSUE9PanJ6RFBINFQtS0Q0YktB?oc=5",
    "tags": [
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5129,7 +5130,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8138,
+  "events": 8143,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5157,11 +5158,11 @@
     "weight": 1.5
    },
    "results": {
-    "n": 282,
-    "excess_move": 0.063,
-    "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.59,
+    "n": 284,
+    "excess_move": 0.062,
+    "se": 0.083,
+    "n_toned": 158,
+    "hit_rate": 0.582,
     "prior": 1.5,
     "t": 0.75,
     "significant": false,
@@ -5229,19 +5230,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 259,
-    "excess_move": -0.127,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.131,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.76,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5782,
+    "n": 5784,
     "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 285,
@@ -5290,6 +5291,126 @@
    }
   }
  },
+ "news_weekly": [
+  {
+   "week": "2026-08-24",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-10-12",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-11-02",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  }
+ ],
+ "fund_hist": [
+  [
+   "2026-09-30",
+   113866,
+   579.81,
+   8103
+  ],
+  [
+   "2026-03-31",
+   104859,
+   533.94,
+   9102
+  ],
+  [
+   "2025-03-31",
+   90631,
+   461.49,
+   17448
+  ],
+  [
+   "2024-03-31",
+   71831,
+   365.76,
+   10770
+  ],
+  [
+   "2023-03-31",
+   68548,
+   349.05,
+   13730
+  ],
+  [
+   "2022-03-31",
+   57028,
+   290.39,
+   7354
+  ]
+ ],
+ "earnings_hist": {
+  "latest_fy": "2026",
+  "ttm": 8103,
+  "fy": [
+   9102,
+   17448,
+   10770
+  ]
+ },
+ "dividends": [
+  {
+   "xd": "2018-03-19",
+   "cash": 2.0
+  },
+  {
+   "xd": "2019-03-19",
+   "cash": 1.0
+  },
+  {
+   "xd": "2019-09-12",
+   "cash": 0.75
+  },
+  {
+   "xd": "2020-12-21",
+   "cash": 0.75
+  },
+  {
+   "xd": "2021-09-17",
+   "cash": 1.5
+  },
+  {
+   "xd": "2022-07-06",
+   "cash": 1.5
+  },
+  {
+   "xd": "2023-07-13",
+   "cash": 2.1
+  },
+  {
+   "xd": "2024-05-27",
+   "cash": 4.7
+  },
+  {
+   "xd": "2024-09-11",
+   "cash": 3.84
+  },
+  {
+   "xd": "2025-08-11",
+   "cash": 6.39
+  },
+  {
+   "xd": "2025-11-28",
+   "cash": 5.27
+  },
+  {
+   "xd": "2026-07-10",
+   "cash": 7.4
+  }
+ ],
  "macro": {
   "as_of": "2026-12-07",
   "opr": 9.0,
@@ -5302,7 +5423,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.87,
+  "usd_lkr": 332.92,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:48 (Colombo)",
+ "generated": "2026-12-14 11:18 (Colombo)",
  "symbol": "TAP.N0000",
  "name": "Ambeon Capital PLC",
  "sector": "Diversified holding company",
@@ -4800,7 +4800,9 @@
    ],
    "weight": 0.01,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-01-27",
@@ -4905,7 +4907,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8138,
+  "events": 8143,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4933,11 +4935,11 @@
     "weight": 1.5
    },
    "results": {
-    "n": 282,
-    "excess_move": 0.063,
-    "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.59,
+    "n": 284,
+    "excess_move": 0.062,
+    "se": 0.083,
+    "n_toned": 158,
+    "hit_rate": 0.582,
     "prior": 1.5,
     "t": 0.75,
     "significant": false,
@@ -5005,19 +5007,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 259,
-    "excess_move": -0.127,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.131,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.76,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5782,
+    "n": 5784,
     "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 285,
@@ -5066,6 +5068,79 @@
    }
   }
  },
+ "news_weekly": [
+  {
+   "week": "2026-01-26",
+   "n": 2,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-09-21",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  }
+ ],
+ "fund_hist": [
+  [
+   "2026-09-30",
+   6758,
+   6.61,
+   -3158
+  ],
+  [
+   "2026-03-31",
+   8659,
+   8.47,
+   2470
+  ],
+  [
+   "2025-03-31",
+   6390,
+   6.37,
+   1043
+  ],
+  [
+   "2024-03-31",
+   5326,
+   5.31,
+   1615
+  ],
+  [
+   "2023-03-31",
+   3635,
+   3.62,
+   170.74
+  ],
+  [
+   "2022-03-31",
+   3815,
+   3.8,
+   1623
+  ]
+ ],
+ "earnings_hist": {
+  "latest_fy": "2026",
+  "ttm": -3158,
+  "fy": [
+   2470,
+   1043,
+   1615
+  ]
+ },
+ "dividends": [
+  {
+   "xd": "2018-08-20",
+   "cash": 0.36
+  },
+  {
+   "xd": "2026-02-13",
+   "cash": 1.0
+  }
+ ],
  "macro": {
   "as_of": "2026-12-07",
   "opr": 9.0,
@@ -5078,7 +5153,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.87,
+  "usd_lkr": 332.92,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
@@ -5458,7 +5533,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 28.6,
-    "ref": 28.6,
+    "ref": 29.1,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:48 (Colombo)",
+ "generated": "2026-12-14 11:18 (Colombo)",
  "symbol": "WLTH.N0000",
  "name": "WealthTrust Securities Limited",
  "sector": "Licensed finance company",
@@ -1569,7 +1569,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8138,
+  "events": 8143,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -1597,11 +1597,11 @@
     "weight": 1.5
    },
    "results": {
-    "n": 282,
-    "excess_move": 0.063,
-    "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.59,
+    "n": 284,
+    "excess_move": 0.062,
+    "se": 0.083,
+    "n_toned": 158,
+    "hit_rate": 0.582,
     "prior": 1.5,
     "t": 0.75,
     "significant": false,
@@ -1669,19 +1669,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 259,
-    "excess_move": -0.127,
-    "se": 0.072,
+    "n": 260,
+    "excess_move": -0.131,
+    "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.76,
+    "t": -1.85,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5782,
+    "n": 5784,
     "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 285,
@@ -1730,6 +1730,58 @@
    }
   }
  },
+ "news_weekly": [
+  {
+   "week": "2026-01-05",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-11-09",
+   "n": 3,
+   "pos": 2,
+   "neg": 0,
+   "tone": 0.4
+  }
+ ],
+ "fund_hist": [
+  [
+   "2026-09-30",
+   null,
+   5.36,
+   -196.57
+  ],
+  [
+   "2026-03-31",
+   null,
+   5.6,
+   541.23
+  ],
+  [
+   "2025-03-31",
+   null,
+   5.04,
+   1194
+  ],
+  [
+   "2024-03-31",
+   null,
+   5.74,
+   4907
+  ]
+ ],
+ "earnings_hist": {
+  "latest_fy": "2026",
+  "ttm": -196.57,
+  "fy": [
+   541.23,
+   1194,
+   4907
+  ]
+ },
+ "dividends": [],
  "macro": {
   "as_of": "2026-12-07",
   "opr": 9.0,
@@ -1742,7 +1794,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.87,
+  "usd_lkr": 332.92,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
   "usd_lkr_1m_pct": 3.1,
