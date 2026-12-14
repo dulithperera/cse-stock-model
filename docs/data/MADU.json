@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "MADU.N0000",
  "name": "Madulsima Plantations PLC",
  "sector": "Tea, rubber & palm oil plantations",
@@ -4238,7 +4238,63 @@
    "max_drawdown": -0.4843
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": -2.12,
   "nav_per_share": 2.32,
@@ -4727,7 +4783,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4755,13 +4811,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4791,13 +4847,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4839,11 +4895,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -4863,13 +4919,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -4900,10 +4956,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5065,7 +5121,7 @@
    "p10": 4.209848068179911,
    "p25": 4.830107326890619,
    "p50": 5.59849550449046,
-   "p75": 6.469748901422491,
+   "p75": 6.4697489014224905,
    "p90": 7.35589278487545,
    "fair_value": 5.607896106967798
   },
@@ -5101,14 +5157,14 @@
    "p10": 3.557561847391495,
    "p25": 4.143828457382087,
    "p50": 4.854250127880291,
-   "p75": 5.659313918421275,
+   "p75": 5.659313918421274,
    "p90": 6.548013594576296,
    "fair_value": 4.9098194152597205
   },
   {
    "week": 23,
    "p10": 3.368587317367482,
-   "p25": 3.944728387621988,
+   "p25": 3.9447283876219874,
    "p50": 4.636062377190916,
    "p75": 5.4483543016604274,
    "p90": 6.302209993832428,
@@ -5135,7 +5191,7 @@
   {
    "week": 26,
    "p10": 3.0570658299883435,
-   "p25": 3.5822887570439437,
+   "p25": 3.5822887570439432,
    "p50": 4.267501915391241,
    "p75": 5.091818192907089,
    "p90": 5.951110431707276,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "TANG.N0000",
  "name": "Tangerine Beach Hotels PLC",
  "sector": "Hotels & travel",
@@ -4182,7 +4182,63 @@
    "max_drawdown": -0.4222
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 7.02,
   "nav_per_share": 173.39,
@@ -4591,7 +4647,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4619,13 +4675,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4655,13 +4711,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4703,11 +4759,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -4727,13 +4783,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -4764,10 +4820,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -4821,7 +4877,7 @@
    "p10": 80.72735943076744,
    "p25": 86.42632793604302,
    "p50": 93.90042050918126,
-   "p75": 101.63798570582085,
+   "p75": 101.63798570582084,
    "p90": 108.88281803292958,
    "fair_value": 143.4181115606732
   },
@@ -4857,14 +4913,14 @@
    "p10": 77.36455522505085,
    "p25": 85.04922076515619,
    "p50": 93.97307524815494,
-   "p75": 103.83339999029552,
+   "p75": 103.8333999902955,
    "p90": 114.24207207431908,
    "fair_value": 143.875571114928
   },
   {
    "week": 11,
    "p10": 77.06733032108562,
-   "p25": 85.1859017409895,
+   "p25": 85.18590174098948,
    "p50": 94.75169953240118,
    "p75": 105.00684674906628,
    "p90": 115.84857470697176,
@@ -4911,7 +4967,7 @@
    "p10": 76.45818873253327,
    "p25": 85.28905141137156,
    "p50": 97.2437146450961,
-   "p75": 110.35390196680314,
+   "p75": 110.35390196680312,
    "p90": 123.05581359264345,
    "fair_value": 144.56449781566917
   },
@@ -4956,7 +5012,7 @@
    "p10": 75.32080292384988,
    "p25": 86.01571673543188,
    "p50": 98.99144228166799,
-   "p75": 114.04017099751957,
+   "p75": 114.04017099751955,
    "p90": 128.68361138174956,
    "fair_value": 145.14112266420466
   },
@@ -4991,7 +5047,7 @@
    "week": 25,
    "p10": 73.59085199452946,
    "p25": 85.0003745666974,
-   "p50": 99.2784512839051,
+   "p50": 99.27845128390507,
    "p75": 115.71253199383489,
    "p90": 132.46345461661284,
    "fair_value": 145.6040780926055

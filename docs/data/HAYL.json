@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "HAYL.N0000",
  "name": "Hayleys PLC",
  "sector": "Diversified holding company",
@@ -4238,7 +4238,63 @@
    "max_drawdown": -0.2022
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 22.97,
   "nav_per_share": 153.11,
@@ -5220,7 +5276,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-03",
@@ -5231,7 +5288,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-03",
@@ -5242,7 +5300,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-03",
@@ -5253,7 +5312,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-03",
@@ -5359,7 +5419,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-27",
@@ -5503,9 +5564,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "dailynews.lk"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-11-10",
@@ -5517,7 +5576,8 @@
     "product"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-09",
@@ -5537,9 +5597,9 @@
    "source": "ThePapare",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaVlfWmRVVVE3NGh3ZUc4VDBvRHk4SWRkd2ZlbmJza053Vm1JcXVpb0NZVHBmX2xKdHpPOXVpNV9jNV81Zjk2VE82eUFUc2RFQ2FvV3hhZEN0NUJXU1M1WUdzUHJfSmczb2tYWXhfbmJOQ2R0ZGRESmMzMm5hOVVvVkFSaUQxTzNlRG1YRGNKM3llUms3NWxDNUF4YWdUbWRsb0hQUlN3emhUXzQ?oc=5",
    "tags": [
-    "general"
+    "product"
    ],
-   "weight": 0.5,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   },
@@ -5573,7 +5633,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5601,13 +5661,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5637,13 +5697,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5685,11 +5745,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -5709,13 +5769,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5746,10 +5806,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5775,7 +5835,7 @@
    "week": 3,
    "p10": 217.17453816489154,
    "p25": 224.69175259692014,
-   "p50": 233.20850764728317,
+   "p50": 233.20850764728314,
    "p75": 241.92455973027282,
    "p90": 249.78413658934372,
    "fair_value": 225.32113273890116
@@ -5800,7 +5860,7 @@
   },
   {
    "week": 6,
-   "p10": 216.43644477366067,
+   "p10": 216.43644477366064,
    "p25": 226.21387158146237,
    "p50": 238.69920970594396,
    "p75": 251.260968649162,
@@ -5811,8 +5871,8 @@
    "week": 7,
    "p10": 215.4310658949165,
    "p25": 226.47249054690243,
-   "p50": 239.45176872024223,
-   "p75": 253.32082670828834,
+   "p50": 239.4517687202422,
+   "p75": 253.32082670828828,
    "p90": 265.8687256350228,
    "fair_value": 228.27996562943056
   },
@@ -5839,7 +5899,7 @@
    "p10": 202.29724719186774,
    "p25": 215.09460070903475,
    "p50": 229.45478875025708,
-   "p75": 244.77389023696995,
+   "p75": 244.77389023696992,
    "p90": 260.3983615919067,
    "fair_value": 221.72353772286044
   },
@@ -5864,7 +5924,7 @@
   {
    "week": 13,
    "p10": 200.84879496847518,
-   "p25": 215.19019725169213,
+   "p25": 215.1901972516921,
    "p50": 232.66508098915625,
    "p75": 250.6198735003065,
    "p90": 266.4632951662338,
@@ -5873,7 +5933,7 @@
   {
    "week": 14,
    "p10": 201.18420321711562,
-   "p25": 215.46600415076347,
+   "p25": 215.4660041507634,
    "p50": 233.4001686815344,
    "p75": 252.05658619855112,
    "p90": 269.37804901114515,
@@ -5919,7 +5979,7 @@
    "week": 19,
    "p10": 199.88062115219498,
    "p25": 217.11196795076657,
-   "p50": 237.22081656985617,
+   "p50": 237.22081656985614,
    "p75": 258.4469417695411,
    "p90": 279.2437757383861,
    "fair_value": 228.32844175438996
@@ -5948,7 +6008,7 @@
    "p25": 217.1788048497522,
    "p50": 238.37049906872784,
    "p75": 260.8942067631608,
-   "p90": 284.27396763011853,
+   "p90": 284.2739676301185,
    "fair_value": 230.573513407988
   },
   {
@@ -6126,7 +6186,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 182.8,
-    "ref": 183.4,
+    "ref": 182.1,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",

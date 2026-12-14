@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "AFSL.N0000",
  "name": "Abans Finance PLC",
  "sector": "Licensed finance company",
@@ -4214,7 +4214,63 @@
    "max_drawdown": -0.3869
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 11.88,
   "nav_per_share": 60.93,
@@ -4764,8 +4820,7 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 1.0,
-   "also_in": []
+   "tone": 1.0
   },
   {
    "date": "2026-07-23",
@@ -5111,7 +5166,9 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "Mena FN"
+   ]
   },
   {
    "date": "2020-08-18",
@@ -5180,7 +5237,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5208,13 +5265,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5244,13 +5301,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5292,11 +5349,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -5316,13 +5373,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5353,10 +5410,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5393,7 +5450,7 @@
    "p25": 69.23961358697602,
    "p50": 76.0676047965322,
    "p75": 83.69329367522911,
-   "p90": 91.07227195751857,
+   "p90": 91.07227195751855,
    "fair_value": 76.3288839105967
   },
   {
@@ -5420,7 +5477,7 @@
    "p25": 67.9392719826435,
    "p50": 77.04076697459595,
    "p75": 87.47518474974018,
-   "p90": 97.55543897978329,
+   "p90": 97.55543897978326,
    "fair_value": 77.26193666733752
   },
   {
@@ -5508,7 +5565,7 @@
    "week": 17,
    "p10": 55.56263022811923,
    "p25": 66.37383816379744,
-   "p50": 80.52979097814067,
+   "p50": 80.52979097814065,
    "p75": 97.14077850127192,
    "p90": 114.90479921693323,
    "fair_value": 80.45527369995159
@@ -5544,7 +5601,7 @@
    "week": 21,
    "p10": 53.920026376927815,
    "p25": 65.46481859729619,
-   "p50": 80.38427414279812,
+   "p50": 80.3842741427981,
    "p75": 98.85023210677969,
    "p90": 117.9345121318419,
    "fair_value": 78.41659171618635
@@ -5555,7 +5612,7 @@
    "p25": 65.44064019303413,
    "p50": 80.73592184220219,
    "p75": 98.97528371124179,
-   "p90": 120.11902595143188,
+   "p90": 120.11902595143187,
    "fair_value": 78.73482289579349
   },
   {

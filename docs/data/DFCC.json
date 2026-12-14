@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "DFCC.N0000",
  "name": "DFCC Bank PLC",
  "sector": "banks",
@@ -4242,7 +4242,63 @@
    "max_drawdown": -0.3284
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 22.92,
   "nav_per_share": 246.64,
@@ -5083,8 +5139,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-09-28",
@@ -5163,7 +5218,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5191,13 +5246,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5227,13 +5282,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5275,11 +5330,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -5299,13 +5354,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5336,10 +5391,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5347,7 +5402,7 @@
    "week": 1,
    "p10": 119.55668208087755,
    "p25": 123.18609694462407,
-   "p50": 127.38128680920492,
+   "p50": 127.38128680920491,
    "p75": 131.89870414761296,
    "p90": 135.84707777686953,
    "fair_value": 128.62137936715396
@@ -5356,7 +5411,7 @@
    "week": 2,
    "p10": 116.36481826320754,
    "p25": 121.65346962564637,
-   "p50": 127.99247242951634,
+   "p50": 127.99247242951633,
    "p75": 134.07826325349328,
    "p90": 139.90461335383543,
    "fair_value": 128.85335413639925
@@ -5454,7 +5509,7 @@
   {
    "week": 13,
    "p10": 103.37565900767632,
-   "p25": 115.07759584472382,
+   "p25": 115.0775958447238,
    "p50": 129.8544217352877,
    "p75": 145.67603296387205,
    "p90": 160.33235991857867,
@@ -5475,7 +5530,7 @@
    "p25": 114.65627396206115,
    "p50": 130.29933082802015,
    "p75": 147.27856463825594,
-   "p90": 164.27540480854321,
+   "p90": 164.2754048085432,
    "fair_value": 130.60128716375806
   },
   {
@@ -5507,11 +5562,11 @@
   },
   {
    "week": 19,
-   "p10": 100.81965678607162,
+   "p10": 100.8196567860716,
    "p25": 114.64721249803955,
    "p50": 131.33399535658862,
    "p75": 149.9056043155833,
-   "p90": 168.87328638653827,
+   "p90": 168.87328638653824,
    "fair_value": 131.54602164437267
   },
   {
@@ -5562,9 +5617,9 @@
   {
    "week": 25,
    "p10": 98.5846033847274,
-   "p25": 113.86805593056289,
+   "p25": 113.86805593056287,
    "p50": 132.67378716403016,
-   "p75": 154.49218126920022,
+   "p75": 154.4921812692002,
    "p90": 176.60003267036427,
    "fair_value": 132.97595246425664
   },
@@ -5716,7 +5771,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 57.4,
-    "ref": 57.6,
+    "ref": 57.7,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",

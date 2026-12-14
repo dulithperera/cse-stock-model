@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "SDF.N0000",
  "name": "Sarvodaya Development Finance PLC",
  "sector": "Licensed finance company",
@@ -3172,7 +3172,63 @@
    "max_drawdown": -0.3861
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 5.99,
   "nav_per_share": 31.35,
@@ -4143,7 +4199,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4171,13 +4227,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4207,13 +4263,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4255,11 +4311,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -4279,13 +4335,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -4316,10 +4372,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -4355,7 +4411,7 @@
    "p10": 31.694206397454764,
    "p25": 34.31467891763312,
    "p50": 37.445313740035786,
-   "p75": 40.918012564365256,
+   "p75": 40.91801256436525,
    "p90": 44.256788094838825,
    "fair_value": 33.27866549258947
   },
@@ -4445,7 +4501,7 @@
    "p10": 28.12481231157891,
    "p25": 32.468828128073575,
    "p50": 38.38698591251218,
-   "p75": 45.09469301953966,
+   "p75": 45.094693019539655,
    "p90": 51.829161956242615,
    "fair_value": 33.55279599090295
   },
@@ -4487,8 +4543,8 @@
   },
   {
    "week": 19,
-   "p10": 27.2703062827627,
-   "p25": 32.42656689728431,
+   "p10": 27.270306282762697,
+   "p25": 32.4265668972843,
    "p50": 39.035948203324615,
    "p75": 46.70999106745556,
    "p90": 54.92902996042567,
@@ -4498,7 +4554,7 @@
    "week": 20,
    "p10": 27.15108351002898,
    "p25": 32.37565220640329,
-   "p50": 39.03241619382081,
+   "p50": 39.032416193820815,
    "p75": 47.12925765591375,
    "p90": 55.7714867525467,
    "fair_value": 34.35194566813657
@@ -4527,7 +4583,7 @@
    "p25": 31.90856158843181,
    "p50": 38.933911948913575,
    "p75": 47.50387279826711,
-   "p90": 56.838361106579754,
+   "p90": 56.83836110657975,
    "fair_value": 34.75863013141926
   },
   {
@@ -4554,7 +4610,7 @@
    "p25": 31.98522377700407,
    "p50": 39.684148554048974,
    "p75": 49.33215687020343,
-   "p90": 59.78397938044067,
+   "p90": 59.78397938044066,
    "fair_value": 35.17012923473059
   }
  ],

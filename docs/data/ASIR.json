@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "ASIR.N0000",
  "name": "Asiri Hospital Holdings PLC",
  "sector": "Private hospitals",
@@ -4238,7 +4238,63 @@
    "max_drawdown": -0.4816
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 3.23,
   "nav_per_share": 23.59,
@@ -4832,7 +4888,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4860,13 +4916,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4896,13 +4952,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4944,11 +5000,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -4968,13 +5024,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5005,16 +5061,16 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 28.052903245878,
+   "p10": 28.052903245877996,
    "p25": 28.927614240864006,
    "p50": 29.939537463632085,
    "p75": 31.03018060814854,
@@ -5035,7 +5091,7 @@
    "p10": 26.882958805122115,
    "p25": 28.398539998369948,
    "p50": 30.15349305742795,
-   "p75": 31.99056693722271,
+   "p75": 31.990566937222702,
    "p90": 33.68224638612993,
    "fair_value": 30.158891419861607
   },
@@ -5124,7 +5180,7 @@
    "week": 13,
    "p10": 24.515435700925586,
    "p25": 27.39788628725348,
-   "p50": 31.07204031350524,
+   "p50": 31.072040313505237,
    "p75": 35.02710951205864,
    "p90": 38.664498903647655,
    "fair_value": 31.04391648428656
@@ -5150,7 +5206,7 @@
   {
    "week": 16,
    "p10": 24.375974298074322,
-   "p25": 27.322363308370807,
+   "p25": 27.322363308370804,
    "p50": 31.332218251702876,
    "p75": 35.7546178278785,
    "p90": 40.0614602193246,
@@ -5178,7 +5234,7 @@
    "week": 19,
    "p10": 24.00916893919426,
    "p25": 27.432183130101194,
-   "p50": 31.641947267755814,
+   "p50": 31.64194726775581,
    "p75": 36.32876553457182,
    "p90": 41.155252702843775,
    "fair_value": 31.5873495235396
@@ -5196,8 +5252,8 @@
    "week": 21,
    "p10": 23.894323880974245,
    "p25": 27.44686724472135,
-   "p50": 31.78303565924982,
-   "p75": 36.84323007388307,
+   "p50": 31.783035659249816,
+   "p75": 36.84323007388306,
    "p90": 41.79552008910456,
    "fair_value": 31.770599696448027
   },
@@ -5371,7 +5427,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 34.0,
-    "ref": 34.1,
+    "ref": 34.2,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",

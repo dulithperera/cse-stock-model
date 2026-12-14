@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "HPWR.N0000",
  "name": "Resus Energy PLC",
  "sector": "Power - mini-hydro, solar",
@@ -4226,7 +4226,63 @@
    "max_drawdown": -0.313
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 0.17,
   "nav_per_share": 6.09,
@@ -4717,7 +4773,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-21",
@@ -4901,7 +4958,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4929,13 +4986,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4965,13 +5022,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5013,11 +5070,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -5037,13 +5094,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5074,10 +5131,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5131,7 +5188,7 @@
    "p10": 7.838362711696322,
    "p25": 8.353169885474284,
    "p50": 9.024886923493025,
-   "p75": 9.716491298039587,
+   "p75": 9.716491298039585,
    "p90": 10.360832486327112,
    "fair_value": 9.028925303388759
   },
@@ -5168,7 +5225,7 @@
    "p25": 8.202913397013932,
    "p50": 9.002782503751938,
    "p75": 9.880658503935642,
-   "p90": 10.801271237657314,
+   "p90": 10.801271237657312,
    "fair_value": 9.048393177303463
   },
   {
@@ -5213,7 +5270,7 @@
    "p25": 8.053937679757228,
    "p50": 9.076153194713193,
    "p75": 10.17847246902546,
-   "p90": 11.263636192655024,
+   "p90": 11.263636192655023,
    "fair_value": 9.072787059040504
   },
   {
@@ -5247,7 +5304,7 @@
    "week": 19,
    "p10": 7.115796134867443,
    "p25": 8.015435897837065,
-   "p50": 9.10564209437844,
+   "p50": 9.105642094378439,
    "p75": 10.301341289232298,
    "p90": 11.51555152343068,
    "fair_value": 9.092349506240511
@@ -5291,7 +5348,7 @@
   {
    "week": 24,
    "p10": 6.949682356980402,
-   "p25": 7.927754115203873,
+   "p25": 7.927754115203872,
    "p50": 9.106932457419326,
    "p75": 10.482024346219111,
    "p90": 11.892632926116985,
@@ -5301,7 +5358,7 @@
    "week": 25,
    "p10": 6.90838869194032,
    "p25": 7.902221886393426,
-   "p50": 9.133397755302308,
+   "p50": 9.133397755302306,
    "p75": 10.535814156159672,
    "p90": 11.95146577792296,
    "fair_value": 9.121772292784799
@@ -5310,7 +5367,7 @@
    "week": 26,
    "p10": 6.886974696294359,
    "p25": 7.876932227796586,
-   "p50": 9.135846632552955,
+   "p50": 9.135846632552953,
    "p75": 10.610152730900117,
    "p90": 12.108558516641727,
    "fair_value": 9.12668533895156
@@ -5454,7 +5511,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 3.9,
-    "ref": 4.1,
+    "ref": 3.9,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",

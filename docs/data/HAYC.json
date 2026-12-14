@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "HAYC.N0000",
  "name": "Haycarb PLC",
  "sector": "Activated carbon (exporter)",
@@ -4210,7 +4210,63 @@
    "max_drawdown": -0.1747
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 16.35,
   "nav_per_share": 107.67,
@@ -5299,7 +5355,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5327,13 +5383,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5363,13 +5419,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5411,11 +5467,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -5435,13 +5491,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5472,10 +5528,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5527,8 +5583,8 @@
   {
    "week": 6,
    "p10": 199.35988478542174,
-   "p25": 208.72441985423436,
-   "p50": 220.7053502373104,
+   "p25": 208.72441985423433,
+   "p50": 220.70535023731037,
    "p75": 232.78425612008073,
    "p90": 243.82383501723254,
    "fair_value": 171.5822714402347
@@ -5580,7 +5636,7 @@
   },
   {
    "week": 12,
-   "p10": 192.88424410814227,
+   "p10": 192.88424410814224,
    "p25": 206.44510434934267,
    "p50": 222.70899782869907,
    "p75": 239.85739880823468,
@@ -5592,7 +5648,7 @@
    "p10": 191.81287112424894,
    "p25": 206.06132850128964,
    "p50": 223.47277683499257,
-   "p75": 241.41548435627172,
+   "p75": 241.41548435627166,
    "p90": 257.2899847463617,
    "fair_value": 175.43365642267216
   },
@@ -5610,7 +5666,7 @@
    "p10": 190.95166462042087,
    "p25": 205.54294759161843,
    "p50": 224.05265263174144,
-   "p75": 243.37332942204645,
+   "p75": 243.37332942204642,
    "p90": 261.83123507646263,
    "fair_value": 176.54984652026505
   },
@@ -5681,7 +5737,7 @@
    "week": 23,
    "p10": 187.07185396743586,
    "p25": 206.0271747061047,
-   "p50": 227.40286600352886,
+   "p50": 227.4028660035288,
    "p75": 250.99064182973981,
    "p90": 274.3520373004305,
    "fair_value": 181.08607737280383

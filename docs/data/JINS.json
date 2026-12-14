@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "JINS.N0000",
  "name": "Janashakthi Insurance PLC",
  "sector": "Insurance",
@@ -4238,7 +4238,63 @@
    "max_drawdown": -0.4118
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 1.21,
   "nav_per_share": 24.73,
@@ -4975,7 +5031,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5003,13 +5059,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5039,13 +5095,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5087,11 +5143,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -5111,13 +5167,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5148,10 +5204,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5169,7 +5225,7 @@
    "p10": 27.583203046077593,
    "p25": 29.611449464263828,
    "p50": 32.11599294460909,
-   "p75": 34.5922541021244,
+   "p75": 34.59225410212439,
    "p90": 37.02127425525253,
    "fair_value": 32.08078718500112
   },
@@ -5211,7 +5267,7 @@
   },
   {
    "week": 7,
-   "p10": 24.654367922840756,
+   "p10": 24.654367922840752,
    "p25": 27.941572768980155,
    "p50": 32.12600582002999,
    "p75": 36.99042197493102,
@@ -5224,7 +5280,7 @@
    "p25": 27.835199995558433,
    "p50": 32.116013045919345,
    "p75": 37.171802537636886,
-   "p90": 42.43639373858961,
+   "p90": 42.4363937385896,
    "fair_value": 32.255608537714316
   },
   {
@@ -5311,7 +5367,7 @@
   {
    "week": 18,
    "p10": 21.356757057915548,
-   "p25": 26.15074372228018,
+   "p25": 26.150743722280176,
    "p50": 32.50509804470819,
    "p75": 40.2258974466685,
    "p90": 48.60105649022219,
@@ -5341,7 +5397,7 @@
    "p25": 25.991574992022116,
    "p50": 32.6440480343365,
    "p75": 41.06668785307188,
-   "p90": 49.95582638287277,
+   "p90": 49.955826382872765,
    "fair_value": 32.63766326109616
   },
   {
@@ -5364,7 +5420,7 @@
   },
   {
    "week": 24,
-   "p10": 20.16841702993776,
+   "p10": 20.168417029937757,
    "p25": 25.359244520331323,
    "p50": 32.276223512551695,
    "p75": 41.22013988503047,
@@ -5528,7 +5584,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 25.1,
-    "ref": 25.3,
+    "ref": 26.2,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",

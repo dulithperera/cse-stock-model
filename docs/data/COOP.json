@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "COOP.N0000",
  "name": "Co-operative Insurance Company PLC",
  "sector": "Insurance",
@@ -1218,7 +1218,63 @@
    "max_drawdown": -0.4167
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 0.21,
   "nav_per_share": 4.01,
@@ -1564,7 +1620,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -1592,13 +1648,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -1628,13 +1684,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -1676,11 +1732,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -1700,13 +1756,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -1737,10 +1793,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -1794,7 +1850,7 @@
    "p10": 2.691684804477269,
    "p25": 2.8792839025929684,
    "p50": 3.1250871084046388,
-   "p75": 3.379301353948009,
+   "p75": 3.3793013539480086,
    "p90": 3.6171104674365737,
    "fair_value": 3.119831469096975
   },
@@ -1810,10 +1866,10 @@
   {
    "week": 8,
    "p10": 2.6245982402462116,
-   "p25": 2.8624667679028484,
+   "p25": 2.862466767902849,
    "p50": 3.1230033384409532,
    "p75": 3.4137795964864455,
-   "p90": 3.7005378758013485,
+   "p90": 3.7005378758013476,
    "fair_value": 3.126426073167336
   },
   {
@@ -1856,7 +1912,7 @@
    "week": 13,
    "p10": 2.4922750376904355,
    "p25": 2.781335082111783,
-   "p50": 3.1475199532718765,
+   "p50": 3.147519953271876,
    "p75": 3.542192854885846,
    "p90": 3.9345389243588165,
    "fair_value": 3.1429736330037863
@@ -1876,7 +1932,7 @@
    "p25": 2.762990673026475,
    "p50": 3.1523163518216952,
    "p75": 3.5819429494641555,
-   "p90": 4.005611656205113,
+   "p90": 4.0056116562051125,
    "fair_value": 3.149617154270415
   },
   {
@@ -1935,7 +1991,7 @@
   },
   {
    "week": 22,
-   "p10": 2.384333975626484,
+   "p10": 2.3843339756264834,
    "p25": 2.743726750204293,
    "p50": 3.1689809594010683,
    "p75": 3.671044962472458,

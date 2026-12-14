@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "SLTL.N0000",
  "name": "Sri Lanka Telecom PLC",
  "sector": "Fixed & mobile telecom",
@@ -4238,7 +4238,63 @@
    "max_drawdown": -0.2762
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 7.67,
   "nav_per_share": 60.94,
@@ -4836,7 +4892,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-11-06",
@@ -4872,7 +4929,9 @@
    ],
    "weight": 0.8,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2024-11-04",
@@ -4895,7 +4954,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-07-25",
@@ -4930,18 +4990,20 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-03-05",
-   "title": "Sri Lanka Telecom records Rs.3.9bn loss in FY23",
+   "title": "Sri Lanka Telecom records Rs.3.9bn loss in FY23 - Business News",
    "source": "Daily Mirror - Sri Lanka",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1c2dndfeWZLZ09aeVF5ZjBRMENMNFlnZ3lpVWwtNEpUYnExQ0h6bFFjVHFmMDFVTTZrWUJUX3FwMTFxRTRUcVgxQVJlc21MQ2IyMlAxTkVNbDN4NnFjaTRCSHM4T3lHa05pcllDZGZ3R1V4N1oyZHFXa3ZraG82WkdvNF9FN0lGejZYOF9wSEE4TGNCOGpYa20xNEJaZk8x?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2024-01-27",
@@ -4964,7 +5026,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-01-16",
@@ -5047,7 +5110,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-06-09",
@@ -5095,9 +5159,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "Island.lk"
-   ]
+   "also_in": []
   },
   {
    "date": "2020-11-13",
@@ -5119,7 +5181,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2020-07-15",
@@ -5153,7 +5216,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2019-10-18",
@@ -5196,7 +5260,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5224,13 +5288,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5260,13 +5324,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5308,11 +5372,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -5332,13 +5396,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5369,10 +5433,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5406,7 +5470,7 @@
   {
    "week": 4,
    "p10": 77.53620480795153,
-   "p25": 82.21657326721719,
+   "p25": 82.21657326721717,
    "p50": 87.68709572840729,
    "p75": 93.61691832424117,
    "p90": 99.19469407798734,
@@ -5416,7 +5480,7 @@
    "week": 5,
    "p10": 76.58728222261573,
    "p25": 81.63352947791962,
-   "p50": 87.93323293607304,
+   "p50": 87.93323293607303,
    "p75": 94.65114984384351,
    "p90": 100.71027653370747,
    "fair_value": 80.71477995366604
@@ -5496,7 +5560,7 @@
   {
    "week": 14,
    "p10": 71.1431104396292,
-   "p25": 79.09623887509221,
+   "p25": 79.0962388750922,
    "p50": 89.49693924468122,
    "p75": 100.78882016134766,
    "p90": 111.68957996154771,
@@ -5513,10 +5577,10 @@
   },
   {
    "week": 16,
-   "p10": 70.71909448764244,
+   "p10": 70.71909448764242,
    "p25": 78.89434026375704,
-   "p50": 89.9625928571965,
-   "p75": 102.10200278059611,
+   "p50": 89.96259285719648,
+   "p75": 102.1020027805961,
    "p90": 113.8645285361609,
    "fair_value": 83.02668731302501
   },
@@ -5543,7 +5607,7 @@
    "p10": 69.60107597788974,
    "p25": 79.08754552601839,
    "p50": 90.68796425219631,
-   "p75": 103.52829682475648,
+   "p75": 103.52829682475647,
    "p90": 116.6798335416887,
    "fair_value": 83.66862136210443
   },
@@ -5552,7 +5616,7 @@
    "p10": 69.36966676837942,
    "p25": 78.98819726063421,
    "p50": 90.67306251661972,
-   "p75": 104.20295568648633,
+   "p75": 104.20295568648632,
    "p90": 117.98604204187485,
    "fair_value": 83.8837004262667
   },

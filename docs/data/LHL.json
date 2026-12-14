@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "LHL.N0000",
  "name": "The Lighthouse Hotel PLC",
  "sector": "Hotels & travel",
@@ -4178,7 +4178,63 @@
    "max_drawdown": -0.3472
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 3.77,
   "nav_per_share": 68.94,
@@ -4825,7 +4881,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4853,13 +4909,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4889,13 +4945,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4937,11 +4993,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -4961,13 +5017,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -4998,10 +5054,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5018,7 +5074,7 @@
    "week": 2,
    "p10": 60.6302835304079,
    "p25": 63.134646258119,
-   "p50": 66.12756012519844,
+   "p50": 66.12756012519843,
    "p75": 68.98958560780036,
    "p90": 71.71266923378346,
    "fair_value": 62.40868183289043
@@ -5027,7 +5083,7 @@
    "week": 3,
    "p10": 59.71811303954225,
    "p25": 62.69255955932893,
-   "p50": 66.11436066779093,
+   "p50": 66.11436066779092,
    "p75": 69.67210524182389,
    "p90": 72.92774441805024,
    "fair_value": 62.472923807048005
@@ -5044,7 +5100,7 @@
   {
    "week": 5,
    "p10": 58.19456683936117,
-   "p25": 61.73064886742065,
+   "p25": 61.73064886742064,
    "p50": 66.12205752265687,
    "p75": 70.7788992169789,
    "p90": 74.95763976104001,
@@ -5088,11 +5144,11 @@
   },
   {
    "week": 10,
-   "p10": 55.38126910997458,
+   "p10": 55.381269109974575,
    "p25": 60.45275384490748,
    "p50": 66.29934201537876,
    "p75": 72.71145626138434,
-   "p90": 79.4309486157083,
+   "p90": 79.43094861570829,
    "fair_value": 62.924473058450594
   },
   {
@@ -5191,7 +5247,7 @@
    "p25": 58.79331418602843,
    "p50": 66.95536637249154,
    "p75": 76.32209485845296,
-   "p90": 85.34790792399221,
+   "p90": 85.3479079239922,
    "fair_value": 63.64065365541426
   },
   {

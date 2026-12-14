@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:10 (Colombo)",
+ "generated": "2026-12-14 10:48 (Colombo)",
  "symbol": "CARG.N0000",
  "name": "Cargills (Ceylon) PLC",
  "sector": "Supermarkets & food manufacturing",
@@ -4242,7 +4242,63 @@
    "max_drawdown": -0.2679
   }
  ],
- "market_regimes": [],
+ "market_regimes": [
+  {
+   "regime": "Pre-COVID",
+   "from": "2016-12-05",
+   "to": "2020-02-28",
+   "days": 774,
+   "start": 8523.24,
+   "end": 7586.09,
+   "ann_return": -0.0354,
+   "ann_vol": 0.0903,
+   "max_drawdown": -0.2819
+  },
+  {
+   "regime": "COVID shock & rebound",
+   "from": "2020-03-02",
+   "to": "2021-12-31",
+   "days": 441,
+   "start": 7645.36,
+   "end": 14295.25,
+   "ann_return": 0.4073,
+   "ann_vol": 0.242,
+   "max_drawdown": -0.2884
+  },
+  {
+   "regime": "2022 economic crisis",
+   "from": "2022-01-03",
+   "to": "2022-12-30",
+   "days": 237,
+   "start": 15072.6,
+   "end": 9642.58,
+   "ann_return": -0.3636,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
+  },
+  {
+   "regime": "Recovery (IMF programme)",
+   "from": "2023-01-02",
+   "to": "2024-12-31",
+   "days": 479,
+   "start": 9641.89,
+   "end": 16191.58,
+   "ann_return": 0.2966,
+   "ann_vol": 0.1248,
+   "max_drawdown": -0.1716
+  },
+  {
+   "regime": "Recent",
+   "from": "2025-01-02",
+   "to": "2026-12-11",
+   "days": 469,
+   "start": 16626.48,
+   "end": 20967.19,
+   "ann_return": 0.1271,
+   "ann_vol": 0.1593,
+   "max_drawdown": -0.1825
+  }
+ ],
  "fundamentals": {
   "eps_ttm": 42.95,
   "nav_per_share": 168.97,
@@ -4903,8 +4959,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-09",
@@ -4927,8 +4982,7 @@
     "index"
    ],
    "weight": 0.8,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-02",
@@ -4962,8 +5016,7 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-18",
@@ -4997,8 +5050,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-10",
@@ -5046,10 +5098,7 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": [
-    "dailynews.lk"
-   ]
+   "tone": 0.0
   },
   {
    "date": "2026-10-22",
@@ -5060,8 +5109,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-10-21",
@@ -5098,8 +5146,7 @@
    "weight": 0.01,
    "tone": 1.0,
    "also_in": [
-    "Island.lk",
-    "dailynews.lk"
+    "Island.lk"
    ]
   },
   {
@@ -5123,10 +5170,7 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
+   "tone": 0.0
   },
   {
    "date": "2026-09-18",
@@ -5137,8 +5181,7 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-09-07",
@@ -5149,10 +5192,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "dailynews.lk"
-   ]
+   "tone": 0.0
   },
   {
    "date": "2026-08-24",
@@ -5210,8 +5250,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-08-13",
@@ -5222,8 +5261,7 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-08-06",
@@ -5294,8 +5332,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-05-30",
@@ -5318,8 +5355,7 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-05-20",
@@ -5330,8 +5366,7 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-04-23",
@@ -5342,8 +5377,7 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-04-23",
@@ -5354,10 +5388,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "Daily FT"
-   ]
+   "tone": 0.0
   },
   {
    "date": "2026-04-10",
@@ -5368,10 +5399,7 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": [
-    "dailynews.lk"
-   ]
+   "tone": 0.0
   },
   {
    "date": "2026-04-07",
@@ -5383,7 +5411,9 @@
    ],
    "weight": 0.01,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "The Morning"
+   ]
   }
  ],
  "sentiment": 0.0,
@@ -5392,7 +5422,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8125,
+  "events": 8138,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5420,13 +5450,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 281,
-    "excess_move": 0.065,
+    "n": 282,
+    "excess_move": 0.063,
     "se": 0.084,
-    "n_toned": 155,
-    "hit_rate": 0.594,
+    "n_toned": 156,
+    "hit_rate": 0.59,
     "prior": 1.5,
-    "t": 0.77,
+    "t": 0.75,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5456,13 +5486,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 311,
-    "excess_move": 0.035,
+    "n": 312,
+    "excess_move": 0.031,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.43,
+    "t": 0.38,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5504,11 +5534,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5770,
+    "n": 5782,
     "excess_move": -0.013,
     "se": 0.019,
-    "n_toned": 284,
-    "hit_rate": 0.5,
+    "n_toned": 285,
+    "hit_rate": 0.502,
     "prior": 0.5,
     "t": -0.68,
     "significant": false,
@@ -5528,13 +5558,13 @@
     "weight": 0.2
    },
    "award": {
-    "n": 417,
-    "excess_move": -0.142,
+    "n": 416,
+    "excess_move": -0.14,
     "se": 0.059,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.41,
+    "t": -2.37,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5565,10 +5595,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.97,
+  "usd_lkr": 332.87,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5649,7 +5679,7 @@
    "p10": 593.2113663354155,
    "p25": 628.4528534841666,
    "p50": 668.6726355762223,
-   "p75": 709.8275545507923,
+   "p75": 709.8275545507922,
    "p90": 751.9834838458414,
    "fair_value": 552.7253750020151
   },
@@ -5668,12 +5698,12 @@
    "p25": 633.4935026985208,
    "p50": 677.6511515123714,
    "p75": 723.2098248124266,
-   "p90": 769.6318495344584,
+   "p90": 769.6318495344583,
    "fair_value": 558.1644188768663
   },
   {
    "week": 12,
-   "p10": 595.1339069055751,
+   "p10": 595.133906905575,
    "p25": 634.4228677149883,
    "p50": 681.343144202847,
    "p75": 730.5964382466916,
@@ -5695,14 +5725,14 @@
    "p25": 638.2549883873377,
    "p50": 690.138108961667,
    "p75": 744.0156617240295,
-   "p90": 793.95761371391,
+   "p90": 793.9576137139098,
    "fair_value": 566.4235036083395
   },
   {
    "week": 15,
    "p10": 596.9389728643656,
    "p25": 639.7633087291993,
-   "p50": 693.8314164538931,
+   "p50": 693.831416453893,
    "p75": 749.9875769908706,
    "p90": 803.3900237932347,
    "fair_value": 569.2036005614988
@@ -5712,7 +5742,7 @@
    "p10": 598.9535650533685,
    "p25": 641.8722670876798,
    "p50": 697.4585517861157,
-   "p75": 755.6056997174537,
+   "p75": 755.6056997174536,
    "p90": 809.566721805107,
    "fair_value": 571.9973426741893
   },
@@ -5749,7 +5779,7 @@
    "p25": 652.176390246704,
    "p50": 711.6549194672266,
    "p75": 777.1074732074605,
-   "p90": 840.6429093829544,
+   "p90": 840.6429093829543,
    "fair_value": 583.3101071130498
   },
   {
@@ -5773,7 +5803,7 @@
   {
    "week": 23,
    "p10": 598.5637126191193,
-   "p25": 655.4649963175103,
+   "p25": 655.4649963175102,
    "p50": 719.2626983895186,
    "p75": 789.2531462252076,
    "p90": 858.1891240288949,
@@ -5945,7 +5975,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 167.5,
-    "ref": 167.5,
+    "ref": 165.3,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
