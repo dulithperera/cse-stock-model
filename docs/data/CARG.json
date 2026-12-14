@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 09:40 (Colombo)",
+ "generated": "2026-12-14 10:10 (Colombo)",
  "symbol": "CARG.N0000",
  "name": "Cargills (Ceylon) PLC",
  "sector": "Supermarkets & food manufacturing",
@@ -7,9 +7,13 @@
  "as_of": "2026-12-08",
  "price": {
   "last": 650.0,
-  "date": "2026-12-14"
+  "date": "2026-12-11"
  },
  "history": [
+  {
+   "date": "2024-10-15",
+   "close": 375.0
+  },
   {
    "date": "2024-10-16",
    "close": 376.25
@@ -2084,10 +2088,6 @@
   },
   {
    "date": "2026-12-11",
-   "close": 650.0
-  },
-  {
-   "date": "2026-12-14",
    "close": 650.0
   }
  ],
@@ -4183,10 +4183,6 @@
   {
    "date": "2026-12-11",
    "close": 650.0
-  },
-  {
-   "date": "2026-12-18",
-   "close": 650.0
   }
  ],
  "regimes": [
@@ -4237,12 +4233,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-14",
-   "days": 469,
+   "to": "2026-12-11",
+   "days": 468,
    "start": 426.0,
    "end": 650.0,
-   "ann_return": 0.2424,
-   "ann_vol": 0.2601,
+   "ann_return": 0.2436,
+   "ann_vol": 0.2604,
    "max_drawdown": -0.2679
   }
  ],
@@ -4289,7 +4285,7 @@
   "dividend_yield": 0.0304
  },
  "model": {
-  "sigma": 0.2232,
+  "sigma": 0.2261,
   "vol_method": "50% EWMA + 50% last 756 days x 1.13 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 1.083,
@@ -4336,7 +4332,7 @@
     {
      "xd": "2020-08-28",
      "yield": 0.0169,
-     "runup": 0.008,
+     "runup": 0.0079,
      "xd_return": -0.0885
     },
     {
@@ -4479,7 +4475,7 @@
     {
      "day": "2019-05-13",
      "runup": 0.0234,
-     "post": -0.0161
+     "post": -0.0162
     },
     {
      "day": "2019-08-02",
@@ -4504,7 +4500,7 @@
     {
      "day": "2020-08-11",
      "runup": 0.0472,
-     "post": -0.0173
+     "post": -0.0174
     },
     {
      "day": "2020-11-05",
@@ -4533,7 +4529,7 @@
     },
     {
      "day": "2022-03-03",
-     "runup": -0.0303,
+     "runup": -0.0304,
      "post": -0.0069
     },
     {
@@ -4663,6 +4659,12 @@
  },
  "schedule": [
   {
+   "date": "2026-12-14",
+   "type": "macro",
+   "label": "2027 Budget final vote in Parliament",
+   "week": 1
+  },
+  {
    "date": "2027-01-22",
    "type": "macro",
    "label": "CBSL policy review (date TBC)",
@@ -4784,7 +4786,7 @@
  "sector_coe": {
   "members": {
    "CTC.N0000": {
-    "implied": 0.1209,
+    "implied": 0.1208,
     "used": true
    },
    "DIST.N0000": {
@@ -4796,7 +4798,7 @@
     "used": true
    },
    "CCS.N0000": {
-    "implied": 0.1125,
+    "implied": 0.1124,
     "used": true
    },
    "CARG.N0000": {
@@ -4808,7 +4810,7 @@
     "used": false
    },
    "BFL.N0000": {
-    "implied": 0.1565,
+    "implied": 0.1582,
     "used": true
    },
    "HARI.N0000": {
@@ -4816,7 +4818,7 @@
     "used": false
    },
    "LLUB.N0000": {
-    "implied": 0.1235,
+    "implied": 0.1234,
     "used": true
    },
    "RICH.N0000": {
@@ -4832,11 +4834,11 @@
     "used": true
    },
    "SINS.N0000": {
-    "implied": 0.1428,
+    "implied": 0.1429,
     "used": true
    },
    "RAL.N0000": {
-    "implied": 0.088,
+    "implied": 0.0895,
     "used": false
    },
    "LMF.N0000": {
@@ -4852,7 +4854,7 @@
     "used": true
    },
    "GRAN.N0000": {
-    "implied": 0.1694,
+    "implied": 0.1698,
     "used": true
    },
    "TAFL.N0000": {
@@ -4894,14 +4896,15 @@
  "news": [
   {
    "date": "2026-12-10",
-   "title": "Cargills appoints Indira Malwatte as Co-Deputy Chairperson",
+   "title": "Cargills appoints Indira Malwatte as Non-Executive Co-Deputy Chairperson",
    "source": "Daily FT",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEJTU2p2MFZXYTVzOVNvYnZwbkJCUmMwT25BZ0gzQVJYRms2dzNCbFl5dG0xSDU2SWNXMmZ6bzEwUEtTWGZYMXEwT3dKbEY4b3UyNTdPNjZxckhhVzNBSVlRN212dkpuc1VMRGZucVpvTDQ0MTN5Z1BfRHdVM3hBbWpXR1d2d3NJTDRlUXdqdVRjOTRpV1JqZl85MA?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-09",
@@ -4924,7 +4927,8 @@
     "index"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-02",
@@ -4958,7 +4962,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-18",
@@ -4992,7 +4997,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-10",
@@ -5007,6 +5013,17 @@
    "also_in": [
     "Island.lk"
    ]
+  },
+  {
+   "date": "2026-11-09",
+   "title": "Cargills delivers strong Q2 performance strengthens leadership for next phase of growth",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMjRaazhFeWVKcXZHZzZGbGdEMWthbVhTR0Vyd1Rkd3hYMGwwZ2tFNlIxc3dWZk1XMVlKNEkwVlFMUFZ5UXF0S21rcWxBRFhYdG4xQ05kNUV4eW9OQ0llLVBJV0VyTDJ1ajV0R0xaZjJIR3Jjc0JaTkw5ZGhKNHdKLU93ZkpMMDFFUkJpMG5POFlTRlNxdjlpQXpNRkZPRVZBYUhta2pydkowRzMtWFFOYVRRM0VIYkxqYWZxRm5tMExYVFZXS2gwZ2N0aFp1LUhMM0hF?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 1.0
   },
   {
    "date": "2026-11-06",
@@ -5029,7 +5046,10 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-10-22",
@@ -5040,7 +5060,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-21",
@@ -5077,7 +5098,8 @@
    "weight": 0.01,
    "tone": 1.0,
    "also_in": [
-    "Island.lk"
+    "Island.lk",
+    "dailynews.lk"
    ]
   },
   {
@@ -5101,7 +5123,10 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2026-09-18",
@@ -5112,7 +5137,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-07",
@@ -5123,7 +5149,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-08-24",
@@ -5181,7 +5210,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-13",
@@ -5192,7 +5222,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-06",
@@ -5263,7 +5294,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-30",
@@ -5286,7 +5318,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-20",
@@ -5297,7 +5330,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-23",
@@ -5308,7 +5342,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-23",
@@ -5319,18 +5354,24 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily FT"
+   ]
   },
   {
    "date": "2026-04-10",
-   "title": "Cargills Food City wins SLIM Kantar People\u2019s Supermarket Brand of the Year 2026",
+   "title": "Cargills Food City wins SLIM Kantar People\u2019s Supermarket Brand of the Year Award",
    "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMFFaSkk4UjlkV0x4bzRXZ3JOZ3lIRnIyZDdodkMwb0lNU3ZFOUQ2Wl82WFQwcERrX1hNMzh2OFJIeFdSRm9kX2lGZjhWMGx4SzlkS0pLOHRRdWtMelgxY1hYM3kxYW1jM2NTOUM5TnhLQ3o1VWFMTzh2VGJvNkEzWXBNc3NIZGpDVGYtRGg1TzBQWjlzdklCX3ZFOUJKZjB6M01ZYm90UHpobzFOanc5TnVNNkU4TnVJdWZ2QXk0NlJfVnM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWmZVSG45SDA0X1d1VHZSQ2dVVDhHR3NtWjM2SHQxM1c1RFF2YXRlS2tza0VMa2ZYSnZUQ2dKYXNqdkJJVWd6ZWRieUJMRV9LaWhpZDZDazFtS0d4OGpxcmtxWjR1WWdoZElsbGNvQW52cXJGcURCQ3FBNGxOYUIzWEo0V24tZ1VvVzV5c3VMM1JtRGhDOE5Uelp0bjBRWGw2YjU2WUxFTThYaTBfWTFNblQtNS03Y3pCVjhPbGZQejRObWcxWHg4?oc=5",
    "tags": [
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-04-07",
@@ -5342,20 +5383,7 @@
    ],
    "weight": 0.01,
    "tone": 0.0,
-   "also_in": [
-    "The Morning"
-   ]
-  },
-  {
-   "date": "2026-03-26",
-   "title": "Cargills Bank \u2018Wasi Litha\u2019 offers wonderful savings for Avurudu",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ2hPWTZrTHFlQXBwX0N4a0QwNVM2dVlDdWFiSEtOTUlId0YxUGxUYU1ZTFNGUS1tMjRmcjNDbnNmWnVwT2xFUVlpWERucHpmV2hiMnVEM256S2s5NGJsVUpYbmNNTjNldXRjMWxvalNnR0Nvb21aMmVJRWhsNEs5SkZERDJCTWMyY0ZRZlFDQ2pTdkgxU1JMVVpJZlhXOTJyRWs3dHZkQXZxak9qa3BHTFRBNA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5364,7 +5392,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8142,
+  "events": 8125,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5393,12 +5421,12 @@
    },
    "results": {
     "n": 281,
-    "excess_move": 0.061,
+    "excess_move": 0.065,
     "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.596,
+    "n_toned": 155,
+    "hit_rate": 0.594,
     "prior": 1.5,
-    "t": 0.73,
+    "t": 0.77,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5429,12 +5457,12 @@
    },
    "expansion": {
     "n": 311,
-    "excess_move": 0.037,
+    "excess_move": 0.035,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.45,
+    "t": 0.43,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5464,61 +5492,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 260,
-    "excess_move": -0.126,
-    "se": 0.071,
+    "n": 259,
+    "excess_move": -0.127,
+    "se": 0.072,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.77,
+    "t": -1.76,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5781,
-    "excess_move": -0.014,
+    "n": 5770,
+    "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 284,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.74,
+    "t": -0.68,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 173,
-    "excess_move": -0.085,
-    "se": 0.103,
+    "n": 172,
+    "excess_move": -0.075,
+    "se": 0.104,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.83,
+    "t": -0.72,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 419,
-    "excess_move": -0.137,
+    "n": 417,
+    "excess_move": -0.142,
     "se": 0.059,
-    "n_toned": 14,
-    "hit_rate": 0.714,
+    "n_toned": 13,
+    "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.32,
+    "t": -2.41,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 647,
-    "excess_move": -0.13,
-    "se": 0.045,
+    "n": 645,
+    "excess_move": -0.129,
+    "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.89,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5537,252 +5565,416 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.92,
+  "usd_lkr": 332.97,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.1,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 626.7763619034062,
-   "p25": 638.4050621524664,
-   "p50": 651.6832780006708,
-   "p75": 665.794341284612,
-   "p90": 677.9760497390645,
+   "p10": 626.4514420299121,
+   "p25": 638.2265358886148,
+   "p50": 651.6753165759997,
+   "p75": 665.9715444750975,
+   "p90": 678.3162705288457,
    "fair_value": 531.4940686101343
   },
   {
    "week": 2,
-   "p10": 617.5972535677789,
-   "p25": 634.7170800084614,
-   "p50": 654.8903610309716,
-   "p75": 673.9060002895885,
-   "p90": 691.7621880506467,
+   "p10": 617.130429131308,
+   "p25": 634.462674645598,
+   "p50": 654.8940471657951,
+   "p75": 674.1604612159888,
+   "p90": 692.2585693036211,
    "fair_value": 534.1027263218152
   },
   {
    "week": 3,
-   "p10": 613.2069207645633,
-   "p25": 633.676712919284,
-   "p50": 656.8393870510063,
-   "p75": 680.5134319836053,
-   "p90": 701.8355366911707,
+   "p10": 612.6584036411185,
+   "p25": 633.3800523076261,
+   "p50": 656.8381938226515,
+   "p75": 680.8253378488871,
+   "p90": 702.438730629794,
    "fair_value": 536.7241877418697
   },
   {
    "week": 4,
-   "p10": 609.6260894638598,
-   "p25": 632.3541177225206,
-   "p50": 658.3121169929884,
-   "p75": 685.771753781203,
-   "p90": 711.0106368671787,
+   "p10": 609.0063096196819,
+   "p25": 632.0117359850435,
+   "p50": 658.2996816241641,
+   "p75": 686.1230075932684,
+   "p90": 711.7089538803505,
    "fair_value": 539.3585157129419
   },
   {
    "week": 5,
-   "p10": 606.3630697366324,
-   "p25": 631.014183492831,
-   "p50": 660.9994601964734,
-   "p75": 692.0994161423664,
-   "p90": 719.4452037616823,
+   "p10": 605.6763330736212,
+   "p25": 630.6259544716333,
+   "p50": 660.9913647453106,
+   "p75": 692.5044949427452,
+   "p90": 720.2288187716051,
    "fair_value": 542.0057733861173
   },
   {
    "week": 6,
-   "p10": 603.9397696693587,
-   "p25": 630.2465650254567,
-   "p50": 663.7815405893591,
-   "p75": 697.459821407396,
-   "p90": 728.1314767349037,
+   "p10": 603.1964003075063,
+   "p25": 629.819620501856,
+   "p50": 663.7788322927418,
+   "p75": 697.9056118806548,
+   "p90": 729.0043940144895,
    "fair_value": 544.6660242224375
   },
   {
    "week": 7,
-   "p10": 599.4700716324203,
-   "p25": 629.0924311756906,
-   "p50": 663.8492847658158,
-   "p75": 700.9160641947074,
-   "p90": 734.390567036247,
+   "p10": 598.6667943207049,
+   "p25": 628.6432903584238,
+   "p50": 663.8390014076127,
+   "p75": 701.4001780242809,
+   "p90": 735.3433965581648,
    "fair_value": 547.339331994421
   },
   {
    "week": 8,
-   "p10": 594.9910006470473,
-   "p25": 628.5705322952401,
-   "p50": 664.1945853717339,
-   "p75": 702.6880213056558,
-   "p90": 739.4865427515524,
+   "p10": 594.1281932258817,
+   "p25": 628.1069195557101,
+   "p50": 664.1802493963083,
+   "p75": 703.1873910582341,
+   "p90": 740.5029979793953,
    "fair_value": 550.0257607875914
   },
   {
    "week": 9,
-   "p10": 594.1363219008173,
-   "p25": 628.9670237361709,
-   "p50": 668.6874559994604,
-   "p75": 709.2997019995554,
-   "p90": 750.8684553970062,
+   "p10": 593.2113663354155,
+   "p25": 628.4528534841666,
+   "p50": 668.6726355762223,
+   "p75": 709.8275545507923,
+   "p90": 751.9834838458414,
    "fair_value": 552.7253750020151
   },
   {
    "week": 10,
-   "p10": 596.0000682855734,
-   "p25": 632.343332264935,
-   "p50": 673.034997391256,
-   "p75": 716.345747943728,
-   "p90": 760.422154093395,
+   "p10": 595.0474666947518,
+   "p25": 631.8183666894155,
+   "p50": 673.0213754978106,
+   "p75": 716.9119320814789,
+   "p90": 761.6138156552746,
    "fair_value": 555.4382393538436
   },
   {
    "week": 11,
-   "p10": 595.571879280811,
-   "p25": 634.0471980679598,
-   "p50": 677.6575132093635,
-   "p75": 722.6132996128831,
-   "p90": 768.3836546257769,
+   "p10": 594.5679838424097,
+   "p25": 633.4935026985208,
+   "p50": 677.6511515123714,
+   "p75": 723.2098248124266,
+   "p90": 769.6318495344584,
    "fair_value": 558.1644188768663
   },
   {
    "week": 12,
-   "p10": 596.1756712046874,
-   "p25": 635.0125022859398,
-   "p50": 681.3525596489532,
-   "p75": 729.9527838338192,
-   "p90": 776.3497846971059,
+   "p10": 595.1339069055751,
+   "p25": 634.4228677149883,
+   "p50": 681.343144202847,
+   "p75": 730.5964382466916,
+   "p90": 777.65674147031,
    "fair_value": 560.9039789240683
   },
   {
    "week": 13,
-   "p10": 595.6867521801341,
-   "p25": 636.6815257026474,
-   "p50": 686.5046886314597,
-   "p75": 737.5597823908015,
-   "p90": 782.5044773823303,
+   "p10": 594.596133197108,
+   "p25": 636.0656402382648,
+   "p50": 686.5123227667765,
+   "p75": 738.2557394488836,
+   "p90": 783.8450433255415,
    "fair_value": 563.6569851691975
   },
   {
    "week": 14,
-   "p10": 597.9765700001501,
-   "p25": 638.8898635528598,
-   "p50": 690.1324460091694,
-   "p75": 743.2925665502025,
-   "p90": 792.5253011423979,
+   "p10": 596.8688993426624,
+   "p25": 638.2549883873377,
+   "p50": 690.138108961667,
+   "p75": 744.0156617240295,
+   "p90": 793.95761371391,
    "fair_value": 566.4235036083395
   },
   {
    "week": 15,
-   "p10": 598.0873620205695,
-   "p25": 640.4247222870378,
-   "p50": 693.8263579498399,
-   "p75": 749.2338269222726,
-   "p90": 801.8748516898104,
+   "p10": 596.9389728643656,
+   "p25": 639.7633087291993,
+   "p50": 693.8314164538931,
+   "p75": 749.9875769908706,
+   "p90": 803.3900237932347,
    "fair_value": 569.2036005614988
   },
   {
    "week": 16,
-   "p10": 600.1210423928646,
-   "p25": 642.5527930990221,
-   "p50": 697.4546431472284,
-   "p75": 754.8258026798048,
-   "p90": 808.0159255289992,
+   "p10": 598.9535650533685,
+   "p25": 641.8722670876798,
+   "p50": 697.4585517861157,
+   "p75": 755.6056997174537,
+   "p90": 809.566721805107,
    "fair_value": 571.9973426741893
   },
   {
    "week": 17,
-   "p10": 598.2266572237077,
-   "p25": 645.4968322994257,
-   "p50": 701.1450292378527,
-   "p75": 759.7067220493518,
-   "p90": 816.2902342189168,
+   "p10": 596.9972355333781,
+   "p25": 644.8070925083686,
+   "p50": 701.1487613325744,
+   "p75": 760.502991152679,
+   "p90": 817.9088676015879,
    "fair_value": 574.8047969190318
   },
   {
    "week": 18,
-   "p10": 599.2012046398205,
-   "p25": 647.8351954786535,
-   "p50": 704.4796073807488,
-   "p75": 764.7774158962861,
-   "p90": 822.5994977013968,
+   "p10": 597.9415305873707,
+   "p25": 647.129101738795,
+   "p50": 704.4786044245157,
+   "p75": 765.5928111667495,
+   "p90": 824.2567251985878,
    "fair_value": 577.6260305973591
   },
   {
    "week": 19,
-   "p10": 600.99124895273,
-   "p25": 650.9139294096519,
-   "p50": 708.9986913389,
-   "p75": 770.1240027057449,
-   "p90": 829.8425242489369,
+   "p10": 599.7102473025585,
+   "p25": 650.200290087257,
+   "p50": 709.0083423124997,
+   "p75": 770.9624240955484,
+   "p90": 831.5524757178152,
    "fair_value": 580.4611113408298
   },
   {
    "week": 20,
-   "p10": 602.0545825417922,
-   "p25": 652.9104666503041,
-   "p50": 711.658835091197,
-   "p75": 776.2352586335926,
-   "p90": 838.8534030373459,
+   "p10": 600.7443983957339,
+   "p25": 652.176390246704,
+   "p50": 711.6549194672266,
+   "p75": 777.1074732074605,
+   "p90": 840.6429093829544,
    "fair_value": 583.3101071130498
   },
   {
    "week": 21,
-   "p10": 603.436312844509,
-   "p25": 655.6510396410914,
-   "p50": 715.8339464068274,
-   "p75": 782.0365860256017,
-   "p90": 843.3731486149231,
+   "p10": 602.1003809406395,
+   "p25": 654.9052830027922,
+   "p50": 715.8360565045546,
+   "p75": 782.938173053451,
+   "p90": 845.1742108808451,
    "fair_value": 586.1730862112006
   },
   {
    "week": 22,
-   "p10": 601.7245499575397,
-   "p25": 656.1659956803525,
-   "p50": 717.848460349442,
-   "p75": 783.1979149299931,
-   "p90": 850.822389670974,
+   "p10": 600.350081527287,
+   "p25": 655.4043231154916,
+   "p50": 717.8526742305195,
+   "p75": 784.0896198054584,
+   "p90": 852.7081424682011,
    "fair_value": 589.0501172676777
   },
   {
    "week": 23,
-   "p10": 599.9768264190345,
-   "p25": 656.2476218486629,
-   "p50": 719.2641151207803,
-   "p75": 788.3152224728517,
-   "p90": 856.2491466746923,
+   "p10": 598.5637126191193,
+   "p25": 655.4649963175103,
+   "p50": 719.2626983895186,
+   "p75": 789.2531462252076,
+   "p90": 858.1891240288949,
    "fair_value": 591.9412692517351
   },
   {
    "week": 24,
-   "p10": 551.7201191868782,
-   "p25": 602.6267028435273,
-   "p50": 661.3225764794452,
-   "p75": 726.6893564755064,
-   "p90": 790.8636730406763,
+   "p10": 550.4175152500825,
+   "p25": 601.8937105007474,
+   "p50": 661.3163163012423,
+   "p75": 727.5729688313552,
+   "p90": 792.6964386115136,
    "fair_value": 554.9374474840008
   },
   {
    "week": 25,
-   "p10": 551.954690587334,
-   "p25": 603.9886115171631,
-   "p50": 665.5450484295629,
-   "p75": 732.4165709609688,
-   "p90": 796.9985250728625,
+   "p10": 550.6203432560363,
+   "p25": 603.2341547194001,
+   "p50": 665.5524107763603,
+   "p75": 733.336357348574,
+   "p90": 798.8760503034202,
    "fair_value": 557.6611690406032
   },
   {
    "week": 26,
-   "p10": 553.0766794452153,
-   "p25": 605.1754302610959,
-   "p50": 668.407207320889,
-   "p75": 738.908196424194,
-   "p90": 807.3176209445661,
+   "p10": 551.7220948852912,
+   "p25": 604.3997616340449,
+   "p50": 668.4130022952627,
+   "p75": 739.8779401292965,
+   "p90": 809.3076621992111,
    "fair_value": 560.3982590572934
   }
  ],
+ "checks": {
+  "symbol": "CARG.N0000",
+  "label": "Cargills (Ceylon) PLC",
+  "group": "Consumer",
+  "worst": "ok",
+  "n": {
+   "ok": 9,
+   "warn": 0,
+   "fail": 0
+  },
+  "checks": [
+   {
+    "id": "price",
+    "label": "Last close (2026-12-11)",
+    "ours": 650.0,
+    "ref": 650.0,
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Matches the exchange.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=CARG.N0000"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "fresh",
+    "label": "Days since last trade",
+    "ours": 1,
+    "ref": null,
+    "diff": null,
+    "status": "ok",
+    "note": "Trades regularly.",
+    "source": null,
+    "fmt": "int"
+   },
+   {
+    "id": "shares",
+    "label": "Shares in issue, mn (equity \u00f7 book value per share)",
+    "ours": 257.67,
+    "ref": 257.68,
+    "diff": -1.851655163931376e-05,
+    "status": "ok",
+    "note": "Matches the exchange.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=CARG.N0000"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "range",
+    "label": "52-week high / low",
+    "ours": "804.75 / 600.00",
+    "ref": "806.00 / 600.00",
+    "diff": -0.0015508684863523303,
+    "status": "ok",
+    "note": "Price history matches the exchange's 52-week range.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=CARG.N0000"
+    },
+    "fmt": "text"
+   },
+   {
+    "id": "eps",
+    "label": "EPS, last 12 months (Rs)",
+    "ours": 42.95,
+    "ref": 42.95,
+    "diff": 2.3361927351750467e-05,
+    "status": "ok",
+    "note": "Consistent with reported profit and shares.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/CARG.N0000/statistics/"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "bvps",
+    "label": "Book value per share (Rs, 2026-09-30)",
+    "ours": 168.97,
+    "ref": 168.97,
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Research file and statements agree.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/CARG.N0000/statistics/"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "roe",
+    "label": "Return on equity",
+    "ours": 0.2546,
+    "ref": "25.4% \u2013 28.0%",
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Consistent with last-12-month profit \u00f7 equity (closing or average).",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/CARG.N0000/statistics/"
+    },
+    "fmt": "pct"
+   },
+   {
+    "id": "dps",
+    "label": "Dividend per share, Rs (assumed vs paid in 12 months)",
+    "ours": 19.75,
+    "ref": 19.75,
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Assumed dividend is in line with recent payments.",
+    "source": {
+     "name": "Yahoo/CSE dividend feed",
+     "url": null
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "stale",
+    "label": "Latest financials (period end)",
+    "ours": "2026-09-30",
+    "ref": null,
+    "diff": null,
+    "status": "ok",
+    "note": "75 days old. Current.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/CARG.N0000/statistics/"
+    },
+    "fmt": "text"
+   },
+   {
+    "id": "mcap",
+    "label": "Market value, Rs bn (price \u00d7 CSE shares)",
+    "ours": 167.5,
+    "ref": 167.5,
+    "diff": null,
+    "status": "info",
+    "note": "For reference: CSE values the listed (N) shares at its latest price.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=CARG.N0000"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "beta",
+    "label": "Beta vs S&P SL20 (CSE)",
+    "ours": null,
+    "ref": 1.0,
+    "diff": null,
+    "status": "info",
+    "note": "How much the stock has moved with the market: 1 = in line, below 1 = calmer.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=CARG.N0000"
+    },
+    "fmt": "num"
+   }
+  ]
+ },
  "data_status": {
-  "rows": 2224,
+  "rows": 2223,
   "first": "2016-12-08",
-  "last": "2026-12-14",
+  "last": "2026-12-11",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
@@ -5792,6 +5984,7 @@
    "first": "2016-12-08",
    "overlap_days": 0,
    "median_abs_diff_pct": null
-  }
+  },
+  "intraday_skipped": true
  }
 }

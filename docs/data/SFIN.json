@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 09:40 (Colombo)",
+ "generated": "2026-12-14 10:10 (Colombo)",
  "symbol": "SFIN.N0000",
  "name": "Singer Finance (Lanka) PLC",
  "sector": "Licensed finance company",
@@ -7,9 +7,13 @@
  "as_of": "2026-12-10",
  "price": {
   "last": 39.9,
-  "date": "2026-12-14"
+  "date": "2026-12-11"
  },
  "history": [
+  {
+   "date": "2024-10-16",
+   "close": 16.600000381469727
+  },
   {
    "date": "2024-10-18",
    "close": 18.0
@@ -2084,10 +2088,6 @@
   },
   {
    "date": "2026-12-11",
-   "close": 39.9
-  },
-  {
-   "date": "2026-12-14",
    "close": 39.9
   }
  ],
@@ -4179,10 +4179,6 @@
   {
    "date": "2026-12-11",
    "close": 39.9
-  },
-  {
-   "date": "2026-12-18",
-   "close": 39.9
   }
  ],
  "regimes": [
@@ -4233,12 +4229,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-14",
-   "days": 470,
+   "to": "2026-12-11",
+   "days": 469,
    "start": 26.9,
    "end": 39.9,
-   "ann_return": 0.2245,
-   "ann_vol": 0.4921,
+   "ann_return": 0.2255,
+   "ann_vol": 0.4927,
    "max_drawdown": -0.512
   }
  ],
@@ -4284,7 +4280,7 @@
   "dividend_yield": 0.0251
  },
  "model": {
-  "sigma": 0.3852,
+  "sigma": 0.3898,
   "vol_method": "50% EWMA + 50% last 756 days x 1.03 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.0,
@@ -4580,6 +4576,12 @@
  },
  "schedule": [
   {
+   "date": "2026-12-14",
+   "type": "macro",
+   "label": "2027 Budget final vote in Parliament",
+   "week": 1
+  },
+  {
    "date": "2026-12-31",
    "type": "macro",
    "label": "CBSL monthly private-credit data (November)",
@@ -4701,7 +4703,7 @@
     "used": false
    },
    "COCR.N0000": {
-    "implied": 0.322,
+    "implied": 0.3234,
     "used": true
    },
    "CFIN.N0000": {
@@ -4717,7 +4719,7 @@
     "used": true
    },
    "HNBF.N0000": {
-    "implied": 0.1504,
+    "implied": 0.153,
     "used": true
    },
    "LFIN.N0000": {
@@ -4729,7 +4731,7 @@
     "used": false
    },
    "SDF.N0000": {
-    "implied": 0.181,
+    "implied": 0.1817,
     "used": true
    },
    "SFIN.N0000": {
@@ -4809,6 +4811,17 @@
   },
   {
    "date": "2026-12-14",
+   "title": "Sri Lanka beat India despite Kohli and Rohit centuries, Star Sports says",
+   "source": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaRzVQNkRZOUlHcDRlM3kzWllPVkpVMVZXc0oyUHRMRm9CV3hieGw4VHZSSnM1Wm9wMkR4c0w5Um80VEtQX0lJ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-14",
    "title": "India vs. Sri Lanka | SL in IND, 3 ODIs, 2026 | ICC",
    "source": "ICC",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxQTVFek5tUnlyeDNPdDNtbEdXSzMwNDVSXzdqaU80MWJScWh2VW44VzM4dU1QNzF5bGN4T095UXBqc0xQd285QkdKQ3J0UjlzNDJmMFl0WVRSSzJiLUpDMVRlVlc5VnlzdG1GUEl3?oc=5",
@@ -4816,7 +4829,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-14",
@@ -4827,7 +4841,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-14",
@@ -4850,7 +4865,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-12-14",
@@ -4866,6 +4882,17 @@
   },
   {
    "date": "2026-12-14",
+   "title": "Virat Kohli's century against Sri Lanka draws heartfelt reactions from Anushka Sharma and entire...",
+   "source": "Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORWszS05IalJxd3ZMOGk2UHdxeFhnNDlkbmFndEdPODBVN0Y3ZEFyNnJhRkVUcVh3N3lURUtvMllhWEt6V0g4UUV2MmJCbEg4QWlna3BpSnh1Szg3UkxsSDBaMndjSzBFUFhzdUpYazJqVXB6OFFOSVpyYnhxQlh5V21OSW4yZ0x4OHEzaDhMRVc4bk1VLXJuVm4tZks2QWdQWlQzckROMGVhdEtHdXFxRXctM21Lak84QzRIdTdMeDBXYTdTLWFNUks0c3o3VU9SaG9XbTFIWXFjSV90UzdKdW9HZFBKcWhVdU9PZ0xNY3BOSnlkemF3STRTZU94d9IBgwJBVV95cUxOeFRrNnZYVGZjLVZ5WjA1MXN1RGFjVHZreE9NZHpyUzJ1cjJySGlPMGZzMEZMMlY2RmdmYS0tWUotdGlJMkpmaFpmNktPSGc0OUd2V2hfNS1xOGtvald2anAyVUxpR3A0bUR4emR2TDBJNXZTM1pYdVRIWjlqdWR4Yl9ocEVPRVRpeFJ5dnZKQmtlOC1MT2I0SXFiSmtCRGRWeFppazlRUEVyUDgyZWkwOWtNWFZtVXByUW1yaUlxWVIzSjY2ZVh0RHJYazNjeFZGX0FHcWJrYlJLMlZQR0taSjdKR0lNbFpfQV9waVFlbG40Ul9qN0tnSUFaQlJ3dzRDbG0w?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-14",
    "title": "Sri Lanka Secures Dominant Victory Over India in High-Scoring Match",
    "source": "Ratopati",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPczdyZld3WlhjM0RndVQzcTJTVVFTZWY5ZHViamtxbzdHblNFb3BBVUFNLXBQdVkzNXF1b3Ewd2x5UHVqa3NMQjBVUHk5TXNGMUJOU19JeXpPaGNSX3h6eW84U3BNYnBITHhSWlB1VVhiS3hmQmU0YW4tajJERTRhbUlVTUdkTUtLSm5YRkZvNThtZWM1Z2dTQ0x3Sk9yUTFjVV9iX1ZNUQ?oc=5",
@@ -4875,6 +4902,17 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Sri Lanka National Dengue Control Unit: Weekly Dengue Update, Week 49 (30th November - 06th December 2026)",
+   "source": "ReliefWeb",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOUV3MDZESVRDaTVlb2s3ZE4taHdhWnRHNkxQaTlRUnhCNnQ0WUJsSGlvN1NMb1pKQjE3RU5PQnZZUGpJSm82bDlqbGZZbkd3Z0MtaF9YYXk2WGo4QkhyeWJaTHV3MlhaMjlLdEluWGdCTGQ0Q25NY1VCZTgwaXFsVEJxcnI3MktTQktyQjR1SlQ4bjZBckRhYnlVejN0LWdXQXRvakFubjBSNGh0YkJuVnp1LTJFVk1tclBwMkQ5U2lfZmlzRFBfQTlOcUtnaGt3dk5sTVZn?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-12-14",
@@ -4921,7 +4959,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -4933,9 +4972,18 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "CT Insider"
-   ]
+   "also_in": []
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Kohli, Rohit tons help India to 340 in Sri Lanka ODI",
+   "source": "AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwc0JoWmhWZmRuVHRhRDR4ZFVtbmxuVF9Pc3AyOEt6a3ZGazRDWEtqZFpzcEloOHduUUd6YXhHTUFBZ2ZsYXNZZUZuV0wyQmZXUmozd3NiSTBXM1hWUUp0VmZZS2pieVBpZ3VmSWFESW9PSGwzYlY4?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-12-13",
@@ -4972,8 +5020,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-13",
@@ -5034,7 +5081,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -5057,7 +5105,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -5150,7 +5199,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-13",
@@ -5224,64 +5274,17 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Rathnayake, Kusal Mendis fire Sri Lanka to memorable win",
-   "source": "Revsportz",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLXpsTGdQb2FxM1R6UjJuXzBVMTl4MnoxUmZ1bng1d3VrOUFkY3luWFY4Z213Z19kb1N3d0p1anFiNm9fZ1ZjcElja2NMcTZCRnlvaVBrWGRlTlFsc29ZSUx5YjNjXy0zeGd6ZlRWcXB4REY3Zm9EbFR1c0dNOUNFY3ZmRdIBiwFBVV95cUxPQ3M1djY5WWVIREdNOUw3VW9RUWJlUUk5Q04tdmJEN1dZLTJldF9ldXdmUUdqMXRIS3NRdGRSdlR3LVdlSzNlOU5ZbGJtbHRMRERJRG4yWkZZem5neGM2MmtMZm5aSWlqYXNsNHpVbzNYSnVnbVY2cl9SRHFOcmJOREdFeUl0SlhPN09J?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Ishan Kishan retires hurt in first ODI between India and Sri Lanka",
-   "source": "Sportstar",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYlZ3SksyNzRQdlFBY2VhWDNUUlRGdUNXZDdQWDlYTEh5WVhFcXYyMk5rZlJaQktFZWxiRDk0NlZPRmk0eXNQZDJ0QmI1akdpakNsb2V2NUNJdHB2b0ZvVklyQmhfdmFOSE5qVU1LelczMWFkOEhzcUc0UV9VQU16cjNGTUYzckhoa2hCbkJQVjkzd3I0VlcxdzNhU3diT3RqYlBEb1JMZDR3WTBvaXAxQklJaUxLbHdpRW5lLW1sWEVUckhOQ0ZqNzMwanA0UjI0WGgyUlFkTGtEQTVERzlv0gHmAUFVX3lxTE9fVFY2cWZIeHdEOFZzYVBYV2tETFItVFl4UEdzeVVRVzZZU01IMUIxWkI1Z3Y3QnRqT0NVd2ptVDlremdobXdxUnVRTDBORXN2NDE4NWw4S2pKT0x1Qk9QczYyLUpEb3c5cFA0aldiTDBZaGo4M2dMOE5UWkFwQnMyZUMtX3dXeF9GVTlTWUxOa1dtUzVFbGVmX2Y2X1VRYk1UVUYzU3lIMk1yTWJxZ0JyWUM0cGU2cFFHakNublVSSTF5cnJ4dWc0NVpscldVRzJxcE9RamtEbmpIVlRYSGp3UW83TGRB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-13",
-   "title": "BOI union urges Sri Lanka to weigh IMF exit over investment curbs",
-   "source": "Tamil Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3dObXJWQWRpeHdJQk9NQkpuclU0T1A0UG53VWxtOVVFTTAwTzNXMGs3Y3l1S2NuYVlHYWV5SFlPRWczY0M2X3ZOemcwRHU3Wk9fZGJPNzk3UzhtUHZUY0RzODFmRWpCTFNaQXQ0Tmx3VkFNY2M5b0NYNWdSR1JBS3FJRW1aVzNOODFhT1Q0ZjlEYlZQWi1SVHMyaGxIdFVMUmc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-13",
-   "title": "How to watch India vs Sri Lanka ODI Series 2026: Free Streams, TV Channels, Schedule & Preview",
-   "source": "TechRadar",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaDJzV3BNcTVScWhMY016Qzc3ZUJsMTNIWWdKVmU0cjJyQW5VTWlxeUlaSEJqamVReDF6ajBwLU5pOUNqZ2lYMDR0cExWOGVGb2xZNmMxY2l3S0hyOGZnM0FPNFNYZ0hGa18tQzdoSlBlSmd1Sk0yc055WE05U0x6cDZtbnBKUWlzQjJrNFhfZ2lPUVo3YTFQSnFncVZLckFOVGc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
    "tone": 0.0,
    "also_in": []
   }
  ],
- "sentiment": 0.056,
+ "sentiment": 0.054,
  "news_calibration": {
   "generated": "2026-12-14",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8142,
+  "events": 8125,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5310,12 +5313,12 @@
    },
    "results": {
     "n": 281,
-    "excess_move": 0.061,
+    "excess_move": 0.065,
     "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.596,
+    "n_toned": 155,
+    "hit_rate": 0.594,
     "prior": 1.5,
-    "t": 0.73,
+    "t": 0.77,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5346,12 +5349,12 @@
    },
    "expansion": {
     "n": 311,
-    "excess_move": 0.037,
+    "excess_move": 0.035,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.45,
+    "t": 0.43,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5381,61 +5384,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 260,
-    "excess_move": -0.126,
-    "se": 0.071,
+    "n": 259,
+    "excess_move": -0.127,
+    "se": 0.072,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.77,
+    "t": -1.76,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5781,
-    "excess_move": -0.014,
+    "n": 5770,
+    "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 284,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.74,
+    "t": -0.68,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 173,
-    "excess_move": -0.085,
-    "se": 0.103,
+    "n": 172,
+    "excess_move": -0.075,
+    "se": 0.104,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.83,
+    "t": -0.72,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 419,
-    "excess_move": -0.137,
+    "n": 417,
+    "excess_move": -0.142,
     "se": 0.059,
-    "n_toned": 14,
-    "hit_rate": 0.714,
+    "n_toned": 13,
+    "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.32,
+    "t": -2.41,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 647,
-    "excess_move": -0.13,
-    "se": 0.045,
+    "n": 645,
+    "excess_move": -0.129,
+    "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.89,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5454,252 +5457,416 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.92,
+  "usd_lkr": 332.97,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.1,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 37.44149129662825,
-   "p25": 38.648396635867506,
-   "p50": 40.046137263032094,
-   "p75": 41.55437079374473,
-   "p90": 42.87519877486318,
+   "p10": 37.40921191964743,
+   "p25": 38.62970941595374,
+   "p50": 40.043759460247145,
+   "p75": 41.570252485451306,
+   "p90": 42.90761558422541,
    "fair_value": 40.69899311389221
   },
   {
    "week": 2,
-   "p10": 36.47015532641861,
-   "p25": 38.232374366003334,
-   "p50": 40.35359591425064,
-   "p75": 42.397013571006134,
-   "p90": 44.35433853952812,
+   "p10": 36.42352442025079,
+   "p25": 38.20501337352616,
+   "p50": 40.35072801126944,
+   "p75": 42.419015892097555,
+   "p90": 44.40128099783651,
    "fair_value": 40.86431543982564
   },
   {
    "week": 3,
-   "p10": 35.940525543890104,
-   "p25": 38.03606938224848,
-   "p50": 40.46722630990338,
-   "p75": 43.017191426443446,
-   "p90": 45.369660905779526,
+   "p10": 35.887129668766995,
+   "p25": 38.00527110068558,
+   "p50": 40.46438750198986,
+   "p75": 43.04557416207363,
+   "p90": 45.42847136726244,
    "fair_value": 41.030309317297835
   },
   {
    "week": 4,
-   "p10": 35.441447275168954,
-   "p25": 37.75254717331943,
-   "p50": 40.46678321446201,
-   "p75": 43.4238028455357,
-   "p90": 46.21862137249841,
+   "p10": 35.382308916526604,
+   "p25": 37.71799537264089,
+   "p50": 40.4632816976672,
+   "p75": 43.45662983993534,
+   "p90": 46.288027042580616,
    "fair_value": 41.19697747420092
   },
   {
    "week": 5,
-   "p10": 34.97995787649068,
-   "p25": 37.47026297861839,
-   "p50": 40.595923241389166,
-   "p75": 43.94831742090463,
-   "p90": 46.98792444425563,
+   "p10": 34.91547776895234,
+   "p25": 37.431921443568775,
+   "p50": 40.593203603044884,
+   "p75": 43.987033199604554,
+   "p90": 47.06689180063731,
    "fair_value": 41.3643226495079
   },
   {
    "week": 6,
-   "p10": 34.69450145638758,
-   "p25": 37.34368446618267,
-   "p50": 40.838816766311695,
-   "p75": 44.48029675546397,
-   "p90": 47.90976637747157,
+   "p10": 34.62540298819832,
+   "p25": 37.30207320459303,
+   "p50": 40.836918953022675,
+   "p75": 44.523620336735576,
+   "p90": 47.99898442823429,
    "fair_value": 41.5323475933177
   },
   {
    "week": 7,
-   "p10": 34.35365784145935,
-   "p25": 37.335620696491866,
-   "p50": 40.96657337660511,
-   "p75": 44.99379954215505,
-   "p90": 48.76625046164287,
+   "p10": 34.27951533644131,
+   "p25": 37.2920935890685,
+   "p50": 40.964188898323755,
+   "p75": 45.04158847490097,
+   "p90": 48.86500651687653,
    "fair_value": 41.70105506690036
   },
   {
    "week": 8,
-   "p10": 34.00580139921796,
-   "p25": 37.38543923236014,
-   "p50": 41.116918670079585,
-   "p75": 45.315444663647895,
-   "p90": 49.48840405612498,
+   "p10": 33.9266553164951,
+   "p25": 37.340654042959805,
+   "p50": 41.11434806603232,
+   "p75": 45.36525391088658,
+   "p90": 49.59494469669493,
    "fair_value": 41.87044784274239
   },
   {
    "week": 9,
-   "p10": 33.6730283616234,
-   "p25": 37.1519562819954,
-   "p50": 41.293341478203175,
-   "p75": 45.71640429204456,
-   "p90": 50.438051864735264,
+   "p10": 33.589114635517475,
+   "p25": 37.10291048057459,
+   "p50": 41.290907706520784,
+   "p75": 45.769292784503975,
+   "p90": 50.55570763476463,
    "fair_value": 42.040528704592354
   },
   {
    "week": 10,
-   "p10": 33.631214620843814,
-   "p25": 37.248365538765704,
-   "p50": 41.4810917944132,
-   "p75": 46.1948662451837,
-   "p90": 51.20913699875888,
+   "p10": 33.54531934424355,
+   "p25": 37.19858282766389,
+   "p50": 41.47893050623436,
+   "p75": 46.25186928007459,
+   "p90": 51.335462018737125,
    "fair_value": 42.2113004475066
   },
   {
    "week": 11,
-   "p10": 33.38382754674012,
-   "p25": 37.192581667452515,
-   "p50": 41.716952843378074,
-   "p75": 46.60742881481098,
-   "p90": 51.81865584767591,
+   "p10": 33.294053075301164,
+   "p25": 37.14045145775834,
+   "p50": 41.71563006355585,
+   "p75": 46.667687939944855,
+   "p90": 51.95136689724822,
    "fair_value": 42.38276587789521
   },
   {
    "week": 12,
-   "p10": 33.24952581645543,
-   "p25": 37.07544777732781,
-   "p50": 41.867609166779225,
-   "p75": 47.15407787104154,
-   "p90": 52.44528442255435,
+   "p10": 33.15694453139611,
+   "p25": 37.020332268761166,
+   "p50": 41.86609937699994,
+   "p75": 47.21938050960798,
+   "p90": 52.58465564926318,
    "fair_value": 42.5549278135681
   },
   {
    "week": 13,
-   "p10": 33.01978133781774,
-   "p25": 37.03884456415458,
-   "p50": 42.18207998992398,
-   "p75": 47.741194568555855,
-   "p90": 52.872344421033695,
+   "p10": 32.923547788777434,
+   "p25": 36.981588623969024,
+   "p50": 42.18232240791361,
+   "p75": 47.812101679832345,
+   "p90": 53.015463917954,
    "fair_value": 42.72778908378137
   },
   {
    "week": 14,
-   "p10": 33.062531096401024,
-   "p25": 37.06286033523607,
-   "p50": 42.3413379639056,
-   "p75": 48.12632893165835,
-   "p90": 53.75912863493067,
+   "p10": 32.96510876274996,
+   "p25": 37.00408737014941,
+   "p50": 42.341465654231804,
+   "p75": 48.200132084450395,
+   "p90": 53.91278321776895,
    "fair_value": 42.90135252928372
   },
   {
    "week": 15,
-   "p10": 32.90196315018124,
-   "p25": 37.02407690874336,
-   "p50": 42.512090082284175,
-   "p75": 48.53965899483037,
-   "p90": 54.57445418014965,
+   "p10": 32.80153487847649,
+   "p25": 36.963131896746575,
+   "p50": 42.51222423397539,
+   "p75": 48.61673106082168,
+   "p90": 54.737654816851794,
    "fair_value": 43.07562100236322
   },
   {
    "week": 16,
-   "p10": 32.92741881462067,
-   "p25": 37.04778924362427,
-   "p50": 42.67891339880933,
-   "p75": 48.91720291947879,
-   "p90": 55.017291389447095,
+   "p10": 32.82563683606102,
+   "p25": 36.98530869392094,
+   "p50": 42.678991000024624,
+   "p75": 48.997050756285226,
+   "p90": 55.18448729815631,
    "fair_value": 43.250597366894134
   },
   {
    "week": 17,
-   "p10": 32.58465956891549,
-   "p25": 37.154697892154445,
-   "p50": 42.85425065772174,
-   "p75": 49.217294900583745,
-   "p90": 55.713512657040226,
+   "p10": 32.47831000365413,
+   "p25": 37.09152256947981,
+   "p50": 42.85435766896583,
+   "p75": 49.29885292945538,
+   "p90": 55.888518541586464,
    "fair_value": 43.426284498383986
   },
   {
    "week": 18,
-   "p10": 32.51501258571126,
-   "p25": 37.20272124516917,
-   "p50": 42.99329909553079,
-   "p75": 49.53982517376754,
-   "p90": 56.1800454719072,
+   "p10": 32.40649244102887,
+   "p25": 37.13823812849209,
+   "p50": 42.99298704027589,
+   "p75": 49.62338460028102,
+   "p90": 56.35939906878044,
    "fair_value": 43.60268528402084
   },
   {
    "week": 19,
-   "p10": 32.52296791922464,
-   "p25": 37.3249054116056,
-   "p50": 43.25774464460193,
-   "p75": 49.893802216892695,
-   "p90": 56.75748971541023,
+   "p10": 32.41294116285922,
+   "p25": 37.25985929952884,
+   "p50": 43.25849677384667,
+   "p75": 49.97978005003502,
+   "p90": 56.94287392689851,
    "fair_value": 43.77980262272073
   },
   {
    "week": 20,
-   "p10": 32.463947029299845,
-   "p25": 37.34051935422673,
-   "p50": 43.32683331832951,
-   "p75": 50.333483867713355,
-   "p90": 57.5445342013,
+   "p10": 32.351842364295926,
+   "p25": 37.27381664044062,
+   "p50": 43.32630200335372,
+   "p75": 50.423046364457136,
+   "p90": 57.73917201418726,
    "fair_value": 43.95763942517529
   },
   {
    "week": 21,
-   "p10": 32.435335849169924,
-   "p25": 37.42990543729775,
-   "p50": 43.55521746430014,
-   "p75": 50.73838784825305,
-   "p90": 57.80035640699691,
+   "p10": 32.321411751904215,
+   "p25": 37.362285913738035,
+   "p50": 43.5552916266726,
+   "p75": 50.831052926741755,
+   "p90": 57.996100474571,
    "fair_value": 44.136198613899595
   },
   {
    "week": 22,
-   "p10": 32.21458998699647,
-   "p25": 37.40852008083211,
-   "p50": 43.6827387233862,
-   "p75": 50.770590904465756,
-   "p90": 58.57131392460697,
+   "p10": 32.09786678436718,
+   "p25": 37.33957147273812,
+   "p50": 43.68303625943729,
+   "p75": 50.86218428294814,
+   "p90": 58.77721697799817,
    "fair_value": 44.31548312328022
   },
   {
    "week": 23,
-   "p10": 31.992255456875046,
-   "p25": 37.345316192519014,
-   "p50": 43.74806845131357,
-   "p75": 51.246694136701706,
-   "p90": 59.10479570584378,
+   "p10": 31.872749127707987,
+   "p25": 37.27461739824784,
+   "p50": 43.747839813970785,
+   "p75": 51.34333480767585,
+   "p90": 59.31722403715836,
    "fair_value": 44.49549589962341
   },
   {
    "week": 24,
-   "p10": 32.13055928573619,
-   "p25": 37.41688862042258,
-   "p50": 43.9268248684201,
-   "p75": 51.6864224455302,
-   "p90": 59.814261330081024,
+   "p10": 32.01025661462018,
+   "p25": 37.34465809220388,
+   "p50": 43.92608765542864,
+   "p75": 51.78605589307496,
+   "p90": 60.03417648334813,
    "fair_value": 44.67623990120354
   },
   {
    "week": 25,
-   "p10": 32.04314084516587,
-   "p25": 37.43327381017043,
-   "p50": 44.258666145974445,
-   "p75": 52.21058645383328,
-   "p90": 60.408013701136646,
+   "p10": 31.92030638274986,
+   "p25": 37.3590762905213,
+   "p50": 44.25937695585614,
+   "p75": 52.31455029176841,
+   "p90": 60.63380593302304,
    "fair_value": 44.8577180983117
   },
   {
    "week": 26,
-   "p10": 32.055525123246426,
-   "p25": 37.44336943314968,
-   "p50": 44.4488415744617,
-   "p75": 52.8467413673753,
-   "p90": 61.57186161712761,
+   "p10": 31.93104190904143,
+   "p25": 37.36722590985752,
+   "p50": 44.44939728105895,
+   "p75": 52.956730615189414,
+   "p90": 61.81270461415254,
    "fair_value": 45.03993347330454
   }
  ],
+ "checks": {
+  "symbol": "SFIN.N0000",
+  "label": "Singer Finance (Lanka) PLC",
+  "group": "Finance companies",
+  "worst": "warn",
+  "n": {
+   "ok": 8,
+   "warn": 1,
+   "fail": 0
+  },
+  "checks": [
+   {
+    "id": "price",
+    "label": "Last close (2026-12-11)",
+    "ours": 39.9,
+    "ref": 39.9,
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Matches the exchange.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=SFIN.N0000"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "fresh",
+    "label": "Days since last trade",
+    "ours": 1,
+    "ref": null,
+    "diff": null,
+    "status": "ok",
+    "note": "Trades regularly.",
+    "source": null,
+    "fmt": "int"
+   },
+   {
+    "id": "shares",
+    "label": "Shares in issue, mn (profit \u00f7 EPS)",
+    "ours": 360.4,
+    "ref": 354.5,
+    "diff": 0.01664132397617113,
+    "status": "ok",
+    "note": "Matches the exchange.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=SFIN.N0000"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "range",
+    "label": "52-week high / low",
+    "ours": "66.10 / 36.10",
+    "ref": "66.10 / 36.10",
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Price history matches the exchange's 52-week range.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=SFIN.N0000"
+    },
+    "fmt": "text"
+   },
+   {
+    "id": "eps",
+    "label": "EPS, last 12 months (Rs)",
+    "ours": 5.0,
+    "ref": 5.08,
+    "diff": -0.016368923418423997,
+    "status": "ok",
+    "note": "Consistent with reported profit and shares.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/SFIN.N0000/statistics/"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "bvps",
+    "label": "Book value per share (Rs, 2026-09-30)",
+    "ours": 37.04,
+    "ref": 37.04,
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Research file and statements agree.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/SFIN.N0000/statistics/"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "roe",
+    "label": "Return on equity",
+    "ours": 0.2108,
+    "ref": "13.7% \u2013 15.1%",
+    "diff": 0.05962656892547638,
+    "status": "warn",
+    "note": "The ROE the model uses differs from last-12-month profit \u00f7 equity. Fair value depends directly on ROE, so check whether a one-off gain/loss was removed on purpose or the input is out of date.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/SFIN.N0000/statistics/"
+    },
+    "fmt": "pct"
+   },
+   {
+    "id": "dps",
+    "label": "Dividend per share, Rs (assumed vs paid in 12 months)",
+    "ours": 1,
+    "ref": 0.935,
+    "diff": 0.06951871657753994,
+    "status": "ok",
+    "note": "Assumed dividend is in line with recent payments.",
+    "source": {
+     "name": "Yahoo/CSE dividend feed",
+     "url": null
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "stale",
+    "label": "Latest financials (period end)",
+    "ours": "2026-09-30",
+    "ref": null,
+    "diff": null,
+    "status": "ok",
+    "note": "75 days old. Current.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/SFIN.N0000/statistics/"
+    },
+    "fmt": "text"
+   },
+   {
+    "id": "mcap",
+    "label": "Market value, Rs bn (price \u00d7 CSE shares)",
+    "ours": 14.1,
+    "ref": 14.1,
+    "diff": null,
+    "status": "info",
+    "note": "For reference: CSE values the listed (N) shares at its latest price.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=SFIN.N0000"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "beta",
+    "label": "Beta vs S&P SL20 (CSE)",
+    "ours": null,
+    "ref": 1.84,
+    "diff": null,
+    "status": "info",
+    "note": "How much the stock has moved with the market: 1 = in line, below 1 = calmer.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=SFIN.N0000"
+    },
+    "fmt": "num"
+   }
+  ]
+ },
  "data_status": {
-  "rows": 2355,
+  "rows": 2354,
   "first": "2016-12-14",
-  "last": "2026-12-14",
+  "last": "2026-12-11",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
@@ -5709,6 +5876,7 @@
    "first": "2016-12-14",
    "overlap_days": 0,
    "median_abs_diff_pct": null
-  }
+  },
+  "intraday_skipped": true
  }
 }

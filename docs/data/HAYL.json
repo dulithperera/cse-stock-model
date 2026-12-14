@@ -1,15 +1,19 @@
 {
- "generated": "2026-12-14 09:40 (Colombo)",
+ "generated": "2026-12-14 10:10 (Colombo)",
  "symbol": "HAYL.N0000",
  "name": "Hayleys PLC",
  "sector": "Diversified holding company",
  "sector_group": "Diversified",
  "as_of": "2026-12-10",
  "price": {
-  "last": 231.0,
-  "date": "2026-12-14"
+  "last": 230.0,
+  "date": "2026-12-11"
  },
  "history": [
+  {
+   "date": "2024-10-16",
+   "close": 103.5
+  },
   {
    "date": "2024-10-18",
    "close": 103.5
@@ -2085,10 +2089,6 @@
   {
    "date": "2026-12-11",
    "close": 230.0
-  },
-  {
-   "date": "2026-12-14",
-   "close": 231.0
   }
  ],
  "history_weekly": [
@@ -4179,10 +4179,6 @@
   {
    "date": "2026-12-11",
    "close": 230.0
-  },
-  {
-   "date": "2026-12-18",
-   "close": 231.0
   }
  ],
  "regimes": [
@@ -4233,12 +4229,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-14",
-   "days": 470,
+   "to": "2026-12-11",
+   "days": 469,
    "start": 134.0,
-   "end": 231.0,
-   "ann_return": 0.3228,
-   "ann_vol": 0.2655,
+   "end": 230.0,
+   "ann_return": 0.3214,
+   "ann_vol": 0.2657,
    "max_drawdown": -0.2022
   }
  ],
@@ -4249,33 +4245,33 @@
   "roe": 0.1696,
   "payout_cash": 0.25,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1482,
+  "cost_of_equity": 0.1488,
   "coe_fallback": 0.14,
   "coe_premium": 0.01,
   "dps_annual": 6,
   "roe_incremental": 0.17
  },
  "valuation": {
-  "pe": 10.06,
+  "pe": 10.01,
   "pe_basis": "reported TTM EPS",
-  "pb": 1.51,
-  "fair_pb": 1.476,
-  "fair_value": 226.02,
+  "pb": 1.5,
+  "fair_pb": 1.457,
+  "fair_value": 223.13,
   "implied_coe": null,
   "mode": "sotp",
   "sotp": {
-   "navps": 256.71,
-   "price": 231.0,
-   "discount": 0.1001,
-   "normal_discount": 0.1196,
+   "navps": 257.01,
+   "price": 230.0,
+   "discount": 0.1051,
+   "normal_discount": 0.1319,
    "discount_range": [
-    0.0067,
-    0.2279
+    0.015,
+    0.2462
    ],
-   "fair_value": 226.02,
-   "listed_share": 0.704,
-   "listed_mn": 143745,
-   "rest_mn": 60338,
+   "fair_value": 223.12,
+   "listed_share": 0.746,
+   "listed_mn": 152351,
+   "rest_mn": 51974,
    "group_book_mn": 121722,
    "parts": [
     {
@@ -4290,20 +4286,20 @@
     {
      "symbol": "DIPD",
      "stake": 0.421,
-     "price": 68.4,
-     "value_mn": 17238,
+     "price": 68.0,
+     "value_mn": 17137,
      "book_mn": 15555,
-     "per_share": 21.68,
+     "per_share": 21.56,
      "share_of_value": 0.084
     },
     {
      "symbol": "SINS",
      "stake": 0.873,
-     "price": 72.0,
-     "value_mn": 73542,
+     "price": 71.9,
+     "value_mn": 73439,
      "book_mn": 19642,
-     "per_share": 92.51,
-     "share_of_value": 0.36
+     "per_share": 92.38,
+     "share_of_value": 0.359
     },
     {
      "symbol": "ALUM",
@@ -4331,233 +4327,242 @@
      "book_mn": 645,
      "per_share": 1.69,
      "share_of_value": 0.007
+    },
+    {
+     "symbol": "MGT",
+     "stake": 0.631,
+     "price": 33.6,
+     "value_mn": 8809,
+     "book_mn": 8363,
+     "per_share": 11.08,
+     "share_of_value": 0.043
     }
    ],
    "history": [
     {
      "date": "2022-06-30",
-     "discount": 0.2278
+     "discount": 0.2187
     },
     {
      "date": "2022-07-29",
-     "discount": 0.1827
+     "discount": 0.19
     },
     {
      "date": "2022-08-31",
-     "discount": -0.1218
+     "discount": -0.0992
     },
     {
      "date": "2022-09-30",
-     "discount": -0.0157
+     "discount": -0.0068
     },
     {
      "date": "2022-10-31",
-     "discount": 0.1386
+     "discount": 0.1243
     },
     {
      "date": "2022-11-30",
-     "discount": 0.1418
+     "discount": 0.1178
     },
     {
      "date": "2022-12-30",
-     "discount": 0.1968
-    },
-    {
-     "date": "2023-01-31",
-     "discount": 0.1781
-    },
-    {
-     "date": "2023-02-28",
-     "discount": 0.1692
-    },
-    {
-     "date": "2023-03-31",
-     "discount": 0.2243
-    },
-    {
-     "date": "2023-04-28",
-     "discount": 0.2429
-    },
-    {
-     "date": "2023-05-31",
-     "discount": 0.2521
-    },
-    {
-     "date": "2023-06-30",
-     "discount": 0.2568
-    },
-    {
-     "date": "2023-07-31",
-     "discount": 0.2119
-    },
-    {
-     "date": "2023-08-31",
-     "discount": 0.1844
-    },
-    {
-     "date": "2023-09-29",
-     "discount": 0.168
-    },
-    {
-     "date": "2023-10-31",
-     "discount": 0.2242
-    },
-    {
-     "date": "2023-11-30",
-     "discount": 0.2752
-    },
-    {
-     "date": "2023-12-29",
-     "discount": 0.3017
-    },
-    {
-     "date": "2024-01-31",
-     "discount": 0.2935
-    },
-    {
-     "date": "2024-02-29",
-     "discount": 0.2326
-    },
-    {
-     "date": "2024-03-29",
-     "discount": 0.2667
-    },
-    {
-     "date": "2024-04-30",
-     "discount": 0.2203
-    },
-    {
-     "date": "2024-05-31",
-     "discount": 0.1878
-    },
-    {
-     "date": "2024-06-28",
-     "discount": 0.0838
-    },
-    {
-     "date": "2024-07-31",
-     "discount": 0.1159
-    },
-    {
-     "date": "2024-08-30",
-     "discount": 0.1828
-    },
-    {
-     "date": "2024-09-30",
-     "discount": 0.1433
-    },
-    {
-     "date": "2024-10-31",
-     "discount": 0.1039
-    },
-    {
-     "date": "2024-11-29",
-     "discount": 0.1873
-    },
-    {
-     "date": "2024-12-31",
-     "discount": 0.0377
-    },
-    {
-     "date": "2025-01-31",
-     "discount": 0.0479
-    },
-    {
-     "date": "2025-02-28",
-     "discount": 0.0414
-    },
-    {
-     "date": "2025-03-31",
-     "discount": 0.053
-    },
-    {
-     "date": "2025-04-30",
-     "discount": 0.1169
-    },
-    {
-     "date": "2025-05-30",
-     "discount": -0.0332
-    },
-    {
-     "date": "2025-06-30",
-     "discount": 0.0074
-    },
-    {
-     "date": "2025-07-31",
-     "discount": 0.0447
-    },
-    {
-     "date": "2025-08-29",
-     "discount": 0.149
-    },
-    {
-     "date": "2025-09-30",
-     "discount": 0.1944
-    },
-    {
-     "date": "2025-10-31",
-     "discount": 0.2231
-    },
-    {
-     "date": "2025-11-28",
-     "discount": 0.1722
-    },
-    {
-     "date": "2025-12-31",
      "discount": 0.1666
     },
     {
+     "date": "2023-01-31",
+     "discount": 0.1508
+    },
+    {
+     "date": "2023-02-28",
+     "discount": 0.1556
+    },
+    {
+     "date": "2023-03-31",
+     "discount": 0.2053
+    },
+    {
+     "date": "2023-04-28",
+     "discount": 0.2237
+    },
+    {
+     "date": "2023-05-31",
+     "discount": 0.2252
+    },
+    {
+     "date": "2023-06-30",
+     "discount": 0.2365
+    },
+    {
+     "date": "2023-07-31",
+     "discount": 0.2178
+    },
+    {
+     "date": "2023-08-31",
+     "discount": 0.213
+    },
+    {
+     "date": "2023-09-29",
+     "discount": 0.2057
+    },
+    {
+     "date": "2023-10-31",
+     "discount": 0.2499
+    },
+    {
+     "date": "2023-11-30",
+     "discount": 0.2948
+    },
+    {
+     "date": "2023-12-29",
+     "discount": 0.3206
+    },
+    {
+     "date": "2024-01-31",
+     "discount": 0.3087
+    },
+    {
+     "date": "2024-02-29",
+     "discount": 0.2536
+    },
+    {
+     "date": "2024-03-29",
+     "discount": 0.286
+    },
+    {
+     "date": "2024-04-30",
+     "discount": 0.2388
+    },
+    {
+     "date": "2024-05-31",
+     "discount": 0.2123
+    },
+    {
+     "date": "2024-06-28",
+     "discount": 0.1205
+    },
+    {
+     "date": "2024-07-31",
+     "discount": 0.1512
+    },
+    {
+     "date": "2024-08-30",
+     "discount": 0.2152
+    },
+    {
+     "date": "2024-09-30",
+     "discount": 0.1905
+    },
+    {
+     "date": "2024-10-31",
+     "discount": 0.1533
+    },
+    {
+     "date": "2024-11-29",
+     "discount": 0.2239
+    },
+    {
+     "date": "2024-12-31",
+     "discount": 0.0886
+    },
+    {
+     "date": "2025-01-31",
+     "discount": 0.0915
+    },
+    {
+     "date": "2025-02-28",
+     "discount": 0.0797
+    },
+    {
+     "date": "2025-03-31",
+     "discount": 0.0804
+    },
+    {
+     "date": "2025-04-30",
+     "discount": 0.1363
+    },
+    {
+     "date": "2025-05-30",
+     "discount": -0.0089
+    },
+    {
+     "date": "2025-06-30",
+     "discount": 0.034
+    },
+    {
+     "date": "2025-07-31",
+     "discount": 0.0659
+    },
+    {
+     "date": "2025-08-29",
+     "discount": 0.1665
+    },
+    {
+     "date": "2025-09-30",
+     "discount": 0.2083
+    },
+    {
+     "date": "2025-10-31",
+     "discount": 0.2339
+    },
+    {
+     "date": "2025-11-28",
+     "discount": 0.1829
+    },
+    {
+     "date": "2025-12-31",
+     "discount": 0.1768
+    },
+    {
      "date": "2026-01-30",
-     "discount": 0.043
+     "discount": 0.0534
     },
     {
      "date": "2026-02-27",
-     "discount": -0.048
+     "discount": -0.0391
     },
     {
      "date": "2026-03-31",
-     "discount": 0.0061
+     "discount": 0.004
     },
     {
      "date": "2026-04-30",
-     "discount": 0.0272
+     "discount": 0.026
     },
     {
      "date": "2026-05-29",
-     "discount": -0.054
+     "discount": -0.0537
     },
     {
      "date": "2026-06-30",
-     "discount": 0.0455
+     "discount": 0.0452
     },
     {
      "date": "2026-07-31",
-     "discount": 0.1069
+     "discount": 0.105
     },
     {
      "date": "2026-08-31",
-     "discount": 0.1222
+     "discount": 0.1179
     },
     {
      "date": "2026-09-30",
-     "discount": 0.1365
+     "discount": 0.1297
     },
     {
      "date": "2026-10-30",
-     "discount": 0.1287
+     "discount": 0.124
     },
     {
      "date": "2026-11-30",
-     "discount": 0.1318
+     "discount": 0.1341
     }
    ],
-   "notes": "Hayleys Fabric (MGT) is not tracked by this model, so it sits in the book-value remainder. Plantations are held via Dipped Products.",
+   "notes": "Plantations are held via Dipped Products. Hayleys Fabric's book value history is missing, so its current book value is used for every past date.",
    "used": true
   },
-  "pb_override": 1.4762,
+  "pb_override": 1.4573,
   "neutral_reason": null,
   "reference_fair_value": null,
-  "coe_basis": "sum of the parts: look-through value Rs 256.71 a share (70% from listed subsidiaries at market prices, rest at book) less its normal 12% holding-company discount",
+  "coe_basis": "sum of the parts: look-through value Rs 257.01 a share (75% from listed subsidiaries at market prices, rest at book) less its normal 13% holding-company discount",
   "earnings_check": {
    "ttm": 17682,
    "fy": [
@@ -4571,27 +4576,27 @@
    "flag": null,
    "text": null
   },
-  "dividend_yield": 0.026
+  "dividend_yield": 0.0261
  },
  "model": {
-  "sigma": 0.2296,
+  "sigma": 0.2313,
   "vol_method": "50% EWMA + 50% last 756 days x 1.20 sector band calibration (backtest)",
   "half_life_months": 24,
-  "runup_share": 0.903,
+  "runup_share": 0.904,
   "event_study": {
-   "runup_share": 0.903,
+   "runup_share": 0.904,
    "events_used": 9,
    "detail": [
     {
      "xd": "2018-07-02",
      "yield": 0.0232,
-     "runup": -0.029,
+     "runup": -0.0289,
      "xd_return": -0.0407
     },
     {
      "xd": "2019-04-09",
      "yield": 0.0292,
-     "runup": -0.053,
+     "runup": -0.0529,
      "xd_return": -0.0053
     },
     {
@@ -4603,7 +4608,7 @@
     {
      "xd": "2021-04-08",
      "yield": 0.0135,
-     "runup": 0.1655,
+     "runup": 0.1656,
      "xd_return": 0.0096
     },
     {
@@ -4621,13 +4626,13 @@
     {
      "xd": "2024-04-09",
      "yield": 0.0598,
-     "runup": 0.054,
+     "runup": 0.0541,
      "xd_return": 0.0079
     },
     {
      "xd": "2025-04-09",
      "yield": 0.0435,
-     "runup": -0.0198,
+     "runup": -0.0197,
      "xd_return": -0.0598
     },
     {
@@ -4652,7 +4657,7 @@
    "detail": [
     {
      "day": "2017-03-01",
-     "runup": -0.0094,
+     "runup": -0.0093,
      "post": -0.0259
     },
     {
@@ -4678,7 +4683,7 @@
     {
      "day": "2018-05-01",
      "runup": 0.0175,
-     "post": -0.0094
+     "post": -0.0093
     },
     {
      "day": "2018-08-08",
@@ -4687,8 +4692,8 @@
     },
     {
      "day": "2018-11-05",
-     "runup": 0.0409,
-     "post": -0.0712
+     "runup": 0.041,
+     "post": -0.0711
     },
     {
      "day": "2019-02-28",
@@ -4703,7 +4708,7 @@
     {
      "day": "2019-08-13",
      "runup": 0.0627,
-     "post": -0.0567
+     "post": -0.0566
     },
     {
      "day": "2019-11-19",
@@ -4743,12 +4748,12 @@
     {
      "day": "2021-08-05",
      "runup": 0.0495,
-     "post": -0.0576
+     "post": -0.0575
     },
     {
      "day": "2021-11-17",
      "runup": -0.0745,
-     "post": 0.0979
+     "post": 0.098
     },
     {
      "day": "2022-02-24",
@@ -4763,7 +4768,7 @@
     {
      "day": "2022-08-15",
      "runup": 0.4861,
-     "post": -0.1869
+     "post": -0.1868
     },
     {
      "day": "2022-11-01",
@@ -4773,26 +4778,26 @@
     {
      "day": "2023-02-23",
      "runup": 0.0466,
-     "post": 0.0491
+     "post": 0.0492
     },
     {
      "day": "2023-05-12",
-     "runup": -0.0296,
+     "runup": -0.0295,
      "post": -0.0117
     },
     {
      "day": "2023-08-14",
      "runup": 0.0335,
-     "post": -0.0304
+     "post": -0.0303
     },
     {
      "day": "2023-11-15",
-     "runup": -0.0577,
+     "runup": -0.0576,
      "post": -0.0597
     },
     {
      "day": "2024-02-27",
-     "runup": -0.0094,
+     "runup": -0.0093,
      "post": 0.0986
     },
     {
@@ -4813,7 +4818,7 @@
     {
      "day": "2025-02-14",
      "runup": -0.042,
-     "post": -0.0308
+     "post": -0.0307
     },
     {
      "day": "2025-05-15",
@@ -4882,6 +4887,12 @@
  },
  "schedule": [
   {
+   "date": "2026-12-14",
+   "type": "macro",
+   "label": "2027 Budget final vote in Parliament",
+   "week": 1
+  },
+  {
    "date": "2027-01-22",
    "type": "macro",
    "label": "CBSL policy review (date TBC)",
@@ -4893,7 +4904,7 @@
    "label": "XD - dividend (est. = 2026-01 Rs 6)",
    "dps_cash": 6,
    "dps_scrip": 0,
-   "week": 7
+   "week": 8
   },
   {
    "date": "2027-02-12",
@@ -5009,15 +5020,15 @@
  "sector_coe": {
   "members": {
    "HAYL.N0000": {
-    "implied": 0.1294,
+    "implied": 0.1297,
     "used": true
    },
    "VONE.N0000": {
-    "implied": 0.1516,
+    "implied": 0.1515,
     "used": true
    },
    "JKH.N0000": {
-    "implied": 0.09,
+    "implied": 0.0904,
     "used": false
    },
    "CARS.N0000": {
@@ -5029,7 +5040,7 @@
     "used": false
    },
    "MELS.N0000": {
-    "implied": 0.0965,
+    "implied": 0.0964,
     "used": true
    },
    "CTHR.N0000": {
@@ -5037,19 +5048,19 @@
     "used": true
    },
    "CIC.N0000": {
-    "implied": 0.1573,
+    "implied": 0.16,
     "used": true
    },
    "AEL.N0000": {
-    "implied": 0.1624,
+    "implied": 0.1658,
     "used": true
    },
    "SPEN.N0000": {
-    "implied": 0.1382,
+    "implied": 0.1388,
     "used": true
    }
   },
-  "median": 0.1382,
+  "median": 0.1388,
   "n": 7
  },
  "sector_pb_fit": null,
@@ -5151,7 +5162,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-03",
@@ -5162,7 +5174,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-03",
@@ -5184,13 +5197,58 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-03",
    "title": "Hayleys Fentons Named Overall Winner at NIBM Best Innovative Business Model Awards 2026",
    "source": "Ada Derana Biz English",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LVUwyYzUteDdwcV9YRmpLeVA4ejRUMENQM25Vdk1EbThab2t1SEJqWXBQSmxpQlI0U1pUQV9hY2N4WFdQM0VLRkRsd1g5aUM4ZXpiUFlR?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Hayleys Mattresses Launches Comfy Gel and SleepRoll, Expanding its Sleep Solutions Portfolio",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04LUVmckNZdU9NZFdzV3NyZGtKNGgyZnJ5Z283ekg5TmREVFRjSE9KcEx6Y0tyUjQ3VmFKZ2l1Ny1KdmxZUUVDTHlKaXJZdjdlWWhyUWFn?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Hayleys Mobility Delivers SRM X30L Electric Vans to Melwa Conglomerate",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42VVVEd2gyM1pkdzdLbVVzOWUxdkNrSm4weVR3V01uS1Rsck1IUTRzZUxybE8yRVZOT1BqcVVfZE1ZR0ROTDJhZjJXc1FXUkhjY05NQmtn?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Hayleys Fentons Wins Two Awards at Dragons of Asia Awards 2026",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MMzY3LWtySUpsbVZlVzNwOW9lMWxrbWd2cGdoYmtVSE9kYV9IZ0VJbS1PRC1ReXdJRU9kZzJTcTM3bUhhWTBiSG00M01HRXQ0cmg5MUp3?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Hayleys Group Companies recognised for sustainability leadership with 24 awards at Best Corporate Citizen Sustainability Awards",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xSjBtYnd6U2NxaDVUb2wzM3hhR0p1a1FiZ3JkR1VuLWZKUnlKMEk4dTY0Vmo3ZTNDVWVvY2xPaU1fc0VDRlMwMjBYTW9fc2pNVm52Z1F3?oc=5",
    "tags": [
     "award"
    ],
@@ -5218,7 +5276,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-02",
@@ -5262,7 +5321,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-30",
@@ -5273,7 +5333,10 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Ada Derana Biz English"
+   ]
   },
   {
    "date": "2026-11-28",
@@ -5286,6 +5349,17 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Hayleys Mobility delivers electric vans to Melwa",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk9CQlZURTJqbnFxLXl2VFI4c0pxN2VDY0RBUnJuRkpGRHFZQVh1OUdicGRhNzJic3loUlp4ek1Za3lwNXBMbmNjYzVvNFMwZDVOaV8wNWlWb3lKbHE4bWpZRmlfZU9lQ2s4Q0NYdG9ObWdHbU5qLWhTck1qOFBnaDMxbzhmS2R2NkVHTFQ1TzU0R2VSZ1NpUWE3QQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-11-27",
@@ -5319,7 +5393,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-23",
@@ -5366,7 +5441,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily FT"
+   ]
   },
   {
    "date": "2026-11-15",
@@ -5389,7 +5467,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-12",
@@ -5400,7 +5479,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-11",
@@ -5411,18 +5491,32 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-10",
    "title": "CDB and Hayleys joint champions",
-   "source": "dailynews.lk",
+   "source": "Ceylon Daily News",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRlV2U1A0WXI3Ni1rMGd0enlaYlhfYll5ZHVDQUZsTGNkdTJLMUIzUFJCRnRnSlJTSnh6d0ZYV0J6UkVlMHhvRmJ5SHV1NXBadXhvRTVMd3F5YmpkQkxlRTZpcEFHYjlqVWxreGJwU2tLcWZGSXVubVE4aktkUU42QnlieFdLUQ?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": [
+    "dailynews.lk"
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "title": "People\u2019s Bank partners Hayleys Mobility to expand access to mobility solutions",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMEZ4WXljZWpSdzVIN3JOVmtZblRKc1dIMjIyRUhJa093eG9qMXhBNjBrS05TRVFyRnYzZmxUNW5EdkhtcHNuSkN2NUI2Rk5mQWJfRUxXbG1CTGJEWTRXYWt5eTl3R3ZrLVBfTGM4a1NINFk3WTdPVVpNRmpLQ2c4Xzl3S21MOXNBTnJ4UmtiaklFYngzNTRKZ2Nwdi1IVmhtSzdqc192YV9FOTE4UjdjdFVpcWdrQjNZUF9QaXdPa2I5dko2U2c?oc=5",
+   "tags": [
+    "expansion",
+    "product"
+   ],
+   "weight": 1.0,
    "tone": 0.0
   },
   {
@@ -5439,9 +5533,9 @@
   },
   {
    "date": "2026-11-09",
-   "title": "Photos - CDB vs Hayleys Group - Singer MCA Super Premier T20 League 2026 - Semi Final 1",
+   "title": "Photos \u2013 BBK Partnership vs Hayleys Group \u2013 Singer MCA Super Premier T20 League 2026",
    "source": "ThePapare",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGFnUi1NZWo4T2tKc1VzSGNMbUJRSWw4dktSNTR1VGVtSGF3czVZVjVOVm5rXy1McFlReDdEeWpQcnlhS1VIajFOc3JyR21XWFRGMFVldnBEaENNWGhoQUlwSWFmVlRiakxGRndEYnBkenV4eVZEblhtZTJ3eHBTai1hZzlTd2ZLT2c5a1R5LXFWZmt5WWNTd1Q3NndfZExnWERoMHNJSi05NDla?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaVlfWmRVVVE3NGh3ZUc4VDBvRHk4SWRkd2ZlbmJza053Vm1JcXVpb0NZVHBmX2xKdHpPOXVpNV9jNV81Zjk2VE82eUFUc2RFQ2FvV3hhZEN0NUJXU1M1WUdzUHJfSmczb2tYWXhfbmJOQ2R0ZGRESmMzMm5hOVVvVkFSaUQxTzNlRG1YRGNKM3llUms3NWxDNUF4YWdUbWRsb0hQUlN3emhUXzQ?oc=5",
    "tags": [
     "general"
    ],
@@ -5458,87 +5552,13 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-06",
    "title": "HIGHLIGHTS \u2013 Dialog Axiata vs Hayleys B | MCA Challengers League 2026",
    "source": "ThePapare",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNTEzaXZ2dklVdjRWVUJfUXZFM1A1TXJnVV93cTBDT3dMTGg3LU5QQmJ4dmI1TUpIRE1iQXNPWnc5bV85RFZrZ3lqSXJlU0dUQWdrQmd5WXJ6d0RSNU1UR1Z2Z3UyNUJ4NkZDYzJWUW9sWnJVWXAwYWJuNmFaS1RQdWkxTFAzN2FhSHAzd0JDRFkzSThNeDdJ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-04",
-   "title": "Hayleys Mobility opens first CFMOTO flagship showroom",
-   "source": "Ceylon Daily News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDdiWDNIaW1LSndHNTU1RHNXdXhhZXZwYzd3eEVFVHlLU2N5YzdBeHVVcVdDRXdkemNrc2U2NkdRTzZFV2hvXzJja1lTSTRybFBuaTVwNWF5MF8zRThzQUc5Q3VsamprTE94YUJidTZkZ1l4eV9jZFV6bG5RcktJckhnY2xhOEpJVnR1dDgyem41SGU0bHBOQW0wbk9qTFNmMDZzb1B3?oc=5",
-   "tags": [
-    "expansion"
-   ],
-   "weight": 1.0,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-11-04",
-   "title": "Photos \u2013 Amzet Lanka vs Hayleys Group \u2013 Singer MCA Super Premier T20 League 2026",
-   "source": "ThePapare",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVBlMzdPV0twQmZfZzJHQ1pmRzhicS1HSEtKMUt4dGdjalBJNDFrOFVRQkFMMEFxdFVucjIyUE03aXEyVTlJRkdTa3BPaGRZR1dvMExRZ3B4TXFaYzlJOTlMb2RpYmxPaGhHVVctSnd6RVJRT05YMm1DUG5CRndxWmZhUjg4WGZ5TldYd1FQcXY1aXhtVkZTc21MR3l0ZmV4ektmcXV3?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-10-31",
-   "title": "Wins for Hayleys \u2018B\u2019 and Melwire Rolling",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iWHFscjJLM1MwckM0aXJEc2xWNm82b084S3hQMnB3SHoyRERlQjdObVA4emlmazh2NHlQeUJtTlR3WmpkZndJQWtIWVJFN25TQm1TYld0c2hNZnlYUUxPc05ZaXFFY1ZwaW04?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-10-31",
-   "title": "CDB, Hayleys Group \u2018A\u2019 in knockout stage final on Sunday",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByS1JwMXVVX1RZeUVONDVyZVdEVkhoU0lXeGUtTnA1WGt1bVJPa0tzVWE4WjBFOVhPaWVHSEg1UkhCZHlEd3hNM1BfN2VQckdhbWdwTkFldWdQck5sZnNUYnBQSHRQbVYxNlNWNU1HdmFTSFBkeU03dmF0Mjk?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-10-30",
-   "title": "Hayleys Mobility Enters Sri Lanka\u2019s Two-Wheeler Market with First CFMOTO Flagship Showroom",
-   "source": "Newswire",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2FQRktSa0J4MkV0QW12TU5QNE1HQ2ZfekxGajVJSFQySU93bzhGMUhPblRtV0h2T281VnJwbjM5SVBIc3RkYmh4UkNvbUEya2wwa1BuS2VIZXhMY1pBa0ZjeWRJY0plSnhkeE9XcnNFRnZ0VUx2bTlfQ1lDaUNsdkx2ZG1NWTZ6VFdqUEZTRWJiWnhKS2s1am9ISFA2RHNFWmlmeVN4czhlSTVpcFlyNmJhX1hHd1FYYjVqYXVyb1Q?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "Island.lk"
-   ]
-  },
-  {
-   "date": "2026-10-29",
-   "title": "HNB \u2018A\u2019, Hayleys Group \u2018A \u2018 qualify for semi-final two",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HOGRmOWk0dk8wZnZJNkFLWHRlaUNoT3ZVOG9iTmlyVm4yUUZnY2JSVU9KTk10V1JQb2I0SGlIT1hzRFU0dnZNcWhNWHNDMjhtamZEeGc5ejFWRWxLQ0JUc3dITHdFb1J0YWw2WDJocGJGLWdsTUE?oc=5",
    "tags": [
     "general"
    ],
@@ -5553,7 +5573,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8142,
+  "events": 8125,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5582,12 +5602,12 @@
    },
    "results": {
     "n": 281,
-    "excess_move": 0.061,
+    "excess_move": 0.065,
     "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.596,
+    "n_toned": 155,
+    "hit_rate": 0.594,
     "prior": 1.5,
-    "t": 0.73,
+    "t": 0.77,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5618,12 +5638,12 @@
    },
    "expansion": {
     "n": 311,
-    "excess_move": 0.037,
+    "excess_move": 0.035,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.45,
+    "t": 0.43,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5653,61 +5673,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 260,
-    "excess_move": -0.126,
-    "se": 0.071,
+    "n": 259,
+    "excess_move": -0.127,
+    "se": 0.072,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.77,
+    "t": -1.76,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5781,
-    "excess_move": -0.014,
+    "n": 5770,
+    "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 284,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.74,
+    "t": -0.68,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 173,
-    "excess_move": -0.085,
-    "se": 0.103,
+    "n": 172,
+    "excess_move": -0.075,
+    "se": 0.104,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.83,
+    "t": -0.72,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 419,
-    "excess_move": -0.137,
+    "n": 417,
+    "excess_move": -0.142,
     "se": 0.059,
-    "n_toned": 14,
-    "hit_rate": 0.714,
+    "n_toned": 13,
+    "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.32,
+    "t": -2.41,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 647,
-    "excess_move": -0.13,
-    "se": 0.045,
+    "n": 645,
+    "excess_move": -0.129,
+    "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.89,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5726,252 +5746,416 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.92,
+  "usd_lkr": 332.97,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.1,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 222.40076656315833,
-   "p25": 226.6464475372907,
-   "p50": 231.49708295603756,
-   "p75": 236.65506998493672,
-   "p90": 241.11034837824872,
-   "fair_value": 226.75936159808603
+   "p10": 221.35812432405422,
+   "p25": 225.61548841861932,
+   "p50": 230.48019380724085,
+   "p75": 235.65397005795623,
+   "p90": 240.1235594126235,
+   "fair_value": 223.8561290183517
   },
   {
    "week": 2,
-   "p10": 219.9826104408686,
-   "p25": 226.25786115772559,
-   "p50": 233.65857428913176,
-   "p75": 240.64059010352966,
-   "p90": 247.20203596290546,
-   "fair_value": 227.5001533812093
+   "p10": 217.86826273129324,
+   "p25": 224.12987086836262,
+   "p50": 231.51614478797688,
+   "p75": 238.4861276321953,
+   "p90": 245.03763122477673,
+   "fair_value": 224.58743633819014
   },
   {
    "week": 3,
-   "p10": 219.2942042371522,
-   "p25": 226.82805168384232,
-   "p50": 235.36141616021308,
-   "p75": 244.0920953088895,
-   "p90": 251.96287717029858,
-   "fair_value": 228.24336522964788
+   "p10": 217.17453816489154,
+   "p25": 224.69175259692014,
+   "p50": 233.20850764728317,
+   "p75": 241.92455973027282,
+   "p90": 249.78413658934372,
+   "fair_value": 225.32113273890116
   },
   {
    "week": 4,
-   "p10": 218.88684715746166,
-   "p25": 227.28579523832624,
-   "p50": 236.88893044980728,
-   "p75": 247.05941409937827,
-   "p90": 256.41769455184897,
-   "fair_value": 228.9890050494239
+   "p10": 216.7612759687907,
+   "p25": 225.1414222379823,
+   "p50": 234.72586570401097,
+   "p75": 244.8796889799383,
+   "p90": 254.22537769487153,
+   "fair_value": 226.05722602528482
   },
   {
    "week": 5,
-   "p10": 218.58183273243128,
-   "p25": 227.7281308096077,
-   "p50": 238.86734728492922,
-   "p75": 250.43596965285835,
-   "p90": 260.6204579436901,
-   "fair_value": 229.73708077238712
+   "p10": 216.45016307491812,
+   "p25": 225.57571862348536,
+   "p50": 236.69332916290912,
+   "p75": 248.24357605579968,
+   "p90": 258.415164796115,
+   "fair_value": 226.79572402763839
   },
   {
    "week": 6,
-   "p10": 218.57490001474412,
-   "p25": 228.37475586078165,
-   "p50": 240.8842260482002,
-   "p75": 253.46541066006125,
-   "p90": 264.9386044885686,
-   "fair_value": 230.48760035629982
+   "p10": 216.43644477366067,
+   "p25": 226.21387158146237,
+   "p50": 238.69920970594396,
+   "p75": 251.260968649162,
+   "p90": 262.7204803762027,
+   "fair_value": 227.5366346018397
   },
   {
    "week": 7,
-   "p10": 205.73516920850315,
-   "p25": 216.20021513521982,
-   "p50": 228.49717321186245,
-   "p75": 241.6317261684627,
-   "p90": 253.5105254497831,
-   "fair_value": 222.383371784921
+   "p10": 215.4310658949165,
+   "p25": 226.47249054690243,
+   "p50": 239.45176872024223,
+   "p75": 253.32082670828834,
+   "p90": 265.8687256350228,
+   "fair_value": 228.27996562943056
   },
   {
    "week": 8,
-   "p10": 203.81367617315826,
-   "p25": 215.6555456505986,
-   "p50": 228.2382525241354,
-   "p75": 241.85619826725505,
-   "p90": 254.89456803927808,
-   "fair_value": 223.10986780854935
+   "p10": 202.73203510663555,
+   "p25": 214.60077840051116,
+   "p50": 227.217325982212,
+   "p75": 240.87769526793053,
+   "p90": 253.96202769396334,
+   "fair_value": 220.2819250177008
   },
   {
    "week": 9,
-   "p10": 203.15397666533894,
-   "p25": 215.41529817110305,
-   "p50": 229.42166729543678,
-   "p75": 243.76720184436954,
-   "p90": 258.4750187112593,
-   "fair_value": 223.83873719520435
+   "p10": 202.05205873738748,
+   "p25": 214.3398585552685,
+   "p50": 228.38279927834526,
+   "p75": 242.77237372544352,
+   "p90": 257.5318542310221,
+   "fair_value": 221.00155590250148
   },
   {
    "week": 10,
-   "p10": 203.41658176344163,
-   "p25": 216.18725826211184,
-   "p50": 230.5108756161614,
-   "p75": 245.7837080018924,
-   "p90": 261.3537510809524,
-   "fair_value": 224.56998769833808
+   "p10": 202.29724719186774,
+   "p25": 215.09460070903475,
+   "p50": 229.45478875025708,
+   "p75": 244.77389023696995,
+   "p90": 260.3983615919067,
+   "fair_value": 221.72353772286044
   },
   {
    "week": 11,
-   "p10": 202.85095445783838,
-   "p25": 216.34358723309379,
-   "p50": 231.66533078474325,
-   "p75": 247.48940682483527,
-   "p90": 263.6292386615709,
-   "fair_value": 225.30362709673201
+   "p10": 201.7134392344926,
+   "p25": 215.2330092650521,
+   "p50": 230.59289778370038,
+   "p75": 246.46426716865022,
+   "p90": 262.6600800541044,
+   "fair_value": 222.44787815896217
   },
   {
    "week": 12,
-   "p10": 202.63164751310038,
-   "p25": 216.22265477036154,
-   "p50": 232.47054448095577,
-   "p75": 249.5449662676634,
-   "p90": 265.8758369262602,
-   "fair_value": 226.03966319457984
+   "p10": 201.47717854819982,
+   "p25": 215.0941174309787,
+   "p50": 231.38129959820674,
+   "p75": 248.5060946421502,
+   "p90": 264.8932782060757,
+   "fair_value": 223.1745849160813
   },
   {
    "week": 13,
-   "p10": 202.02038891480387,
-   "p25": 216.3357565751237,
-   "p50": 233.76947964803136,
-   "p75": 251.67195722277225,
-   "p90": 267.4613607368967,
-   "fair_value": 226.77810382157045
+   "p10": 200.84879496847518,
+   "p25": 215.19019725169213,
+   "p50": 232.66508098915625,
+   "p75": 250.6198735003065,
+   "p90": 266.4632951662338,
+   "fair_value": 223.90366572466462
   },
   {
    "week": 14,
-   "p10": 202.37108239016894,
-   "p25": 216.6279166639751,
-   "p50": 234.52094177716654,
-   "p75": 253.12384259778156,
-   "p90": 270.3865368469354,
-   "fair_value": 227.51895683297136
+   "p10": 201.18420321711562,
+   "p25": 215.46600415076347,
+   "p50": 233.4001686815344,
+   "p75": 252.05658619855112,
+   "p90": 269.37804901114515,
+   "fair_value": 224.63512834041313
   },
   {
    "week": 15,
-   "p10": 201.95789199160183,
-   "p25": 216.67859167167614,
-   "p50": 235.2859875049274,
-   "p75": 254.63575991231366,
-   "p90": 273.0575437889914,
-   "fair_value": 228.26223010971202
+   "p10": 200.75483224320058,
+   "p25": 215.50007169901707,
+   "p50": 234.1490501305783,
+   "p75": 253.5536501390635,
+   "p90": 272.0378016268921,
+   "fair_value": 225.3689805443647
   },
   {
    "week": 16,
-   "p10": 202.20934673458257,
-   "p25": 216.93115996631624,
-   "p50": 236.0206957483124,
-   "p75": 256.0149040505617,
-   "p90": 274.59106933266577,
-   "fair_value": 229.00793155846796
+   "p10": 200.99124371228592,
+   "p25": 215.73660041231173,
+   "p50": 234.86763788518846,
+   "p75": 254.91760079074118,
+   "p90": 273.5559880314828,
+   "fair_value": 226.10523014297675
   },
   {
    "week": 17,
-   "p10": 201.09890706006598,
-   "p25": 217.4628691736201,
-   "p50": 236.77107318064697,
-   "p75": 257.1376642110648,
-   "p90": 276.8591687530645,
-   "fair_value": 229.75606911174455
+   "p10": 199.8641834682148,
+   "p25": 216.25289849585903,
+   "p50": 235.602016157118,
+   "p75": 256.02442446697614,
+   "p90": 275.8114164432577,
+   "fair_value": 226.8438849682094
   },
   {
    "week": 18,
-   "p10": 200.98185375847908,
-   "p25": 217.78126584690838,
-   "p50": 237.39318343118612,
-   "p75": 258.3197263355378,
-   "p90": 278.4316373006667,
-   "fair_value": 230.50665072796173
+   "p10": 199.7319636537006,
+   "p25": 216.55558005366674,
+   "p50": 236.20787637625526,
+   "p75": 257.19075722497536,
+   "p90": 277.36870192659353,
+   "fair_value": 227.58495287760863
   },
   {
    "week": 19,
-   "p10": 201.14525156299808,
-   "p25": 218.3528704924761,
-   "p50": 238.42138142308494,
-   "p75": 259.59137156832605,
-   "p90": 280.32079502974614,
-   "fair_value": 231.25968439153846
+   "p10": 199.88062115219498,
+   "p25": 217.11196795076657,
+   "p50": 237.22081656985617,
+   "p75": 258.4469417695411,
+   "p90": 279.2437757383861,
+   "fair_value": 228.32844175438996
   },
   {
    "week": 20,
-   "p10": 201.05791113632236,
-   "p25": 218.5489672811097,
-   "p50": 238.80306521077947,
-   "p75": 261.12174411645975,
-   "p90": 282.81461062318823,
-   "fair_value": 232.01517811297765
+   "p10": 199.7783638721093,
+   "p25": 217.29227158580923,
+   "p50": 237.58576364654988,
+   "p75": 259.9625929782469,
+   "p90": 281.7255817407858,
+   "fair_value": 229.0743595075224
   },
   {
    "week": 21,
-   "p10": 201.0800274791744,
-   "p25": 218.99978662761475,
-   "p50": 239.70485701345956,
-   "p75": 262.5385694701442,
-   "p90": 283.74362031319254,
-   "fair_value": 232.77313992895154
+   "p10": 199.78576476341277,
+   "p25": 217.72775994507424,
+   "p50": 238.47202305925208,
+   "p75": 261.3643214468212,
+   "p90": 282.6370285300046,
+   "fair_value": 229.82271407181224
   },
   {
    "week": 22,
-   "p10": 199.83916946825966,
-   "p25": 218.46164541309088,
-   "p50": 239.61449105728624,
-   "p75": 262.0817684558838,
-   "p90": 285.38787708960166,
-   "fair_value": 233.53357790238695
+   "p10": 198.53466750519414,
+   "p25": 217.1788048497522,
+   "p50": 238.37049906872784,
+   "p75": 260.8942067631608,
+   "p90": 284.27396763011853,
+   "fair_value": 230.573513407988
   },
   {
    "week": 23,
-   "p10": 198.5933442126414,
-   "p25": 217.77815860141612,
-   "p50": 239.31878157974268,
-   "p75": 262.9843177305036,
-   "p90": 286.3251439736595,
-   "fair_value": 234.29650012255127
+   "p10": 197.27884553578858,
+   "p25": 216.4844390922404,
+   "p50": 238.06329481510943,
+   "p75": 261.78739540504387,
+   "p90": 285.2014979983913,
+   "fair_value": 231.32676550278455
   },
   {
    "week": 24,
-   "p10": 199.54823137789316,
-   "p25": 218.5126019655183,
-   "p50": 240.43566250978557,
-   "p75": 264.91595253064986,
-   "p90": 289.01127363502775,
-   "fair_value": 235.06191470513835
+   "p10": 198.2168755744957,
+   "p25": 217.20067386056405,
+   "p50": 239.16135418996538,
+   "p75": 263.70114447369355,
+   "p90": 287.87146294442203,
+   "fair_value": 232.0824783690285
   },
   {
    "week": 25,
-   "p10": 199.57376879071785,
-   "p25": 218.95287553520217,
-   "p50": 241.9401385922274,
-   "p75": 266.9813399397875,
-   "p90": 291.227629805066,
-   "fair_value": 235.82982979235496
+   "p10": 198.2258532879396,
+   "p25": 217.6233483310035,
+   "p50": 240.64884688158935,
+   "p75": 265.75011873283205,
+   "p90": 290.0712287794003,
+   "fair_value": 232.84066004572318
   },
   {
    "week": 26,
-   "p10": 199.902863909968,
-   "p25": 219.29866481448488,
-   "p50": 242.9032815780967,
-   "p75": 269.2969713369171,
-   "p90": 294.9769215950974,
-   "fair_value": 236.60025355300732
+   "p10": 198.5392715442957,
+   "p25": 217.95215590302115,
+   "p50": 241.59463741124947,
+   "p75": 268.0507769486323,
+   "p90": 293.8099668897572,
+   "fair_value": 233.60131859813424
   }
  ],
+ "checks": {
+  "symbol": "HAYL.N0000",
+  "label": "Hayleys PLC",
+  "group": "Diversified",
+  "worst": "warn",
+  "n": {
+   "ok": 8,
+   "warn": 1,
+   "fail": 0
+  },
+  "checks": [
+   {
+    "id": "price",
+    "label": "Last close (2026-12-11)",
+    "ours": 230.0,
+    "ref": 230.0,
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Matches the exchange.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=HAYL.N0000"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "fresh",
+    "label": "Days since last trade",
+    "ours": 1,
+    "ref": null,
+    "diff": null,
+    "status": "ok",
+    "note": "Trades regularly.",
+    "source": null,
+    "fmt": "int"
+   },
+   {
+    "id": "shares",
+    "label": "Shares in issue, mn (equity \u00f7 book value per share)",
+    "ours": 795.02,
+    "ref": 795.0,
+    "diff": 2.0949298999317634e-05,
+    "status": "ok",
+    "note": "Matches the exchange.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=HAYL.N0000"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "range",
+    "label": "52-week high / low",
+    "ours": "260.00 / 192.00",
+    "ref": "260.00 / 189.00",
+    "diff": 0.015873015873015817,
+    "status": "ok",
+    "note": "Price history matches the exchange's 52-week range.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=HAYL.N0000"
+    },
+    "fmt": "text"
+   },
+   {
+    "id": "eps",
+    "label": "EPS, last 12 months (Rs)",
+    "ours": 22.97,
+    "ref": 22.24,
+    "diff": 0.03275364777740064,
+    "status": "warn",
+    "note": "EPS doesn't match profit \u00f7 shares: a share-count change, preference dividends, or an EPS from a different period.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/HAYL.N0000/statistics/"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "bvps",
+    "label": "Book value per share (Rs, 2026-09-30)",
+    "ours": 153.11,
+    "ref": 153.11,
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Research file and statements agree.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/HAYL.N0000/statistics/"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "roe",
+    "label": "Return on equity",
+    "ours": 0.1696,
+    "ref": "14.5% \u2013 16.5%",
+    "diff": 0.005014465692730841,
+    "status": "ok",
+    "note": "Consistent with last-12-month profit \u00f7 equity (closing or average).",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/HAYL.N0000/statistics/"
+    },
+    "fmt": "pct"
+   },
+   {
+    "id": "dps",
+    "label": "Dividend per share, Rs (assumed vs paid in 12 months)",
+    "ours": 6,
+    "ref": 5.945,
+    "diff": 0.00925147182506314,
+    "status": "ok",
+    "note": "Assumed dividend is in line with recent payments.",
+    "source": {
+     "name": "Yahoo/CSE dividend feed",
+     "url": null
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "stale",
+    "label": "Latest financials (period end)",
+    "ours": "2026-09-30",
+    "ref": null,
+    "diff": null,
+    "status": "ok",
+    "note": "75 days old. Current.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/HAYL.N0000/statistics/"
+    },
+    "fmt": "text"
+   },
+   {
+    "id": "mcap",
+    "label": "Market value, Rs bn (price \u00d7 CSE shares)",
+    "ours": 182.8,
+    "ref": 183.4,
+    "diff": null,
+    "status": "info",
+    "note": "For reference: CSE values the listed (N) shares at its latest price.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=HAYL.N0000"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "beta",
+    "label": "Beta vs S&P SL20 (CSE)",
+    "ours": null,
+    "ref": 1.21,
+    "diff": null,
+    "status": "info",
+    "note": "How much the stock has moved with the market: 1 = in line, below 1 = calmer.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=HAYL.N0000"
+    },
+    "fmt": "num"
+   }
+  ]
+ },
  "data_status": {
-  "rows": 2353,
+  "rows": 2352,
   "first": "2016-12-14",
-  "last": "2026-12-14",
+  "last": "2026-12-11",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
@@ -5981,6 +6165,7 @@
    "first": "2016-12-14",
    "overlap_days": 0,
    "median_abs_diff_pct": null
-  }
+  },
+  "intraday_skipped": true
  }
 }

@@ -1,15 +1,19 @@
 {
- "generated": "2026-12-14 09:40 (Colombo)",
+ "generated": "2026-12-14 10:10 (Colombo)",
  "symbol": "MELS.N0000",
  "name": "Melstacorp PLC",
  "sector": "Diversified holding company",
  "sector_group": "Diversified",
  "as_of": "2026-12-10",
  "price": {
-  "last": 192.0,
-  "date": "2026-12-14"
+  "last": 192.5,
+  "date": "2026-12-11"
  },
  "history": [
+  {
+   "date": "2024-10-16",
+   "close": 90.0
+  },
   {
    "date": "2024-10-18",
    "close": 90.0
@@ -2085,10 +2089,6 @@
   {
    "date": "2026-12-11",
    "close": 192.5
-  },
-  {
-   "date": "2026-12-14",
-   "close": 192.0
   }
  ],
  "history_weekly": [
@@ -4171,10 +4171,6 @@
   {
    "date": "2026-12-11",
    "close": 192.5
-  },
-  {
-   "date": "2026-12-18",
-   "close": 192.0
   }
  ],
  "regimes": [
@@ -4225,12 +4221,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-14",
-   "days": 470,
+   "to": "2026-12-11",
+   "days": 469,
    "start": 126.25,
-   "end": 192.0,
-   "ann_return": 0.2403,
-   "ann_vol": 0.209,
+   "end": 192.5,
+   "ann_return": 0.2431,
+   "ann_vol": 0.2092,
    "max_drawdown": -0.1649
   }
  ],
@@ -4241,270 +4237,297 @@
   "roe": 0.1104,
   "payout_cash": 0.5,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1382,
+  "cost_of_equity": 0.1388,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "dps_annual": 8.75,
   "roe_incremental": 0.12
  },
  "valuation": {
-  "pe": 11.87,
+  "pe": 11.9,
   "pe_basis": "reported TTM EPS",
   "pb": 1.39,
-  "fair_pb": 0.73,
-  "fair_value": 101.19,
-  "implied_coe": 0.0965,
-  "mode": "justified_pb",
+  "fair_pb": 1.29,
+  "fair_value": 178.71,
+  "implied_coe": null,
+  "mode": "sotp",
   "sotp": {
-   "navps": 126.25,
-   "price": 192.0,
-   "discount": -0.5208,
-   "normal_discount": -0.4853,
+   "navps": 308.07,
+   "price": 192.5,
+   "discount": 0.3752,
+   "normal_discount": 0.4199,
    "discount_range": [
-    -0.7064,
-    -0.1059
+    0.3791,
+    0.4964
    ],
-   "fair_value": 187.52,
-   "listed_share": 0.214,
-   "listed_mn": 31677,
-   "rest_mn": 116036,
+   "fair_value": 178.71,
+   "listed_share": 0.744,
+   "listed_mn": 268252,
+   "rest_mn": 92195,
    "group_book_mn": 162150,
    "parts": [
     {
+     "symbol": "DIST",
+     "stake": 0.924,
+     "price": 55.0,
+     "value_mn": 233772,
+     "book_mn": 20104,
+     "per_share": 199.81,
+     "share_of_value": 0.649
+    },
+    {
      "symbol": "SPEN",
      "stake": 0.5133,
-     "price": 152.0,
-     "value_mn": 31677,
+     "price": 151.0,
+     "value_mn": 31468,
      "book_mn": 46115,
-     "per_share": 27.07,
-     "share_of_value": 0.214
+     "per_share": 26.9,
+     "share_of_value": 0.087
+    },
+    {
+     "symbol": "BALA",
+     "stake": 0.746,
+     "price": 58.0,
+     "value_mn": 2045,
+     "book_mn": 3517,
+     "per_share": 1.75,
+     "share_of_value": 0.006
+    },
+    {
+     "symbol": "MADU",
+     "stake": 0.559,
+     "price": 10.2,
+     "value_mn": 966,
+     "book_mn": 220,
+     "per_share": 0.83,
+     "share_of_value": 0.003
     }
    ],
    "history": [
     {
      "date": "2022-06-30",
-     "discount": 0.4097
+     "discount": 0.6612
     },
     {
      "date": "2022-07-29",
-     "discount": 0.3581
+     "discount": 0.6229
     },
     {
      "date": "2022-08-31",
-     "discount": 0.2577
+     "discount": 0.5722
     },
     {
      "date": "2022-09-30",
-     "discount": 0.2189
+     "discount": 0.5621
     },
     {
      "date": "2022-10-31",
-     "discount": 0.3381
+     "discount": 0.6106
     },
     {
      "date": "2022-11-30",
-     "discount": 0.3117
+     "discount": 0.5856
     },
     {
      "date": "2022-12-30",
-     "discount": 0.3283
+     "discount": 0.5935
     },
     {
      "date": "2023-01-31",
-     "discount": 0.2513
+     "discount": 0.5579
     },
     {
      "date": "2023-02-28",
-     "discount": 0.1811
+     "discount": 0.5582
     },
     {
      "date": "2023-03-31",
-     "discount": 0.208
+     "discount": 0.59
     },
     {
      "date": "2023-04-28",
-     "discount": 0.2175
+     "discount": 0.5755
     },
     {
      "date": "2023-05-31",
-     "discount": 0.2111
+     "discount": 0.5752
     },
     {
      "date": "2023-06-30",
-     "discount": 0.2058
+     "discount": 0.5821
     },
     {
      "date": "2023-07-31",
-     "discount": 0.0065
+     "discount": 0.4819
     },
     {
      "date": "2023-08-31",
-     "discount": -0.0067
+     "discount": 0.5115
     },
     {
      "date": "2023-09-29",
-     "discount": -0.1234
+     "discount": 0.484
     },
     {
      "date": "2023-10-31",
-     "discount": -0.0451
+     "discount": 0.5033
     },
     {
      "date": "2023-11-30",
-     "discount": -0.0885
+     "discount": 0.496
     },
     {
      "date": "2023-12-29",
-     "discount": -0.1628
+     "discount": 0.4813
     },
     {
      "date": "2024-01-31",
-     "discount": -0.1214
+     "discount": 0.4766
     },
     {
      "date": "2024-02-29",
-     "discount": -0.2049
+     "discount": 0.441
     },
     {
      "date": "2024-03-29",
-     "discount": -0.1727
+     "discount": 0.4532
     },
     {
      "date": "2024-04-30",
-     "discount": -0.2225
+     "discount": 0.4601
     },
     {
      "date": "2024-05-31",
-     "discount": -0.1734
+     "discount": 0.4679
     },
     {
      "date": "2024-06-28",
-     "discount": -0.1388
+     "discount": 0.4658
     },
     {
      "date": "2024-07-31",
-     "discount": 0.0896
+     "discount": 0.5368
     },
     {
      "date": "2024-08-30",
-     "discount": 0.139
+     "discount": 0.5661
     },
     {
      "date": "2024-09-30",
-     "discount": 0.0423
+     "discount": 0.5282
     },
     {
      "date": "2024-10-31",
-     "discount": -0.0904
+     "discount": 0.5115
     },
     {
      "date": "2024-11-29",
-     "discount": -0.1757
+     "discount": 0.4657
     },
     {
      "date": "2024-12-31",
-     "discount": -0.3311
+     "discount": 0.4585
     },
     {
      "date": "2025-01-31",
-     "discount": -0.4143
+     "discount": 0.4181
     },
     {
      "date": "2025-02-28",
-     "discount": -0.4734
+     "discount": 0.3773
     },
     {
      "date": "2025-03-31",
-     "discount": -0.4217
+     "discount": 0.4062
     },
     {
      "date": "2025-04-30",
-     "discount": -0.4779
+     "discount": 0.4105
     },
     {
      "date": "2025-05-30",
-     "discount": -0.6346
+     "discount": 0.381
     },
     {
      "date": "2025-06-30",
-     "discount": -0.3875
+     "discount": 0.4337
     },
     {
      "date": "2025-07-31",
-     "discount": -0.5126
+     "discount": 0.393
     },
     {
      "date": "2025-08-29",
-     "discount": -0.533
+     "discount": 0.3883
     },
     {
      "date": "2025-09-30",
-     "discount": -0.5776
+     "discount": 0.4278
     },
     {
      "date": "2025-10-31",
-     "discount": -0.7425
+     "discount": 0.4155
     },
     {
      "date": "2025-11-28",
-     "discount": -0.7037
+     "discount": 0.4309
     },
     {
      "date": "2025-12-31",
-     "discount": -0.6192
+     "discount": 0.4409
     },
     {
      "date": "2026-01-30",
-     "discount": -0.7069
+     "discount": 0.4164
     },
     {
      "date": "2026-02-27",
-     "discount": -0.7059
+     "discount": 0.4141
     },
     {
      "date": "2026-03-31",
-     "discount": -0.6094
+     "discount": 0.4217
     },
     {
      "date": "2026-04-30",
-     "discount": -0.7546
+     "discount": 0.4026
     },
     {
      "date": "2026-05-29",
-     "discount": -0.8136
+     "discount": 0.3674
     },
     {
      "date": "2026-06-30",
-     "discount": -0.5355
+     "discount": 0.4025
     },
     {
      "date": "2026-07-31",
-     "discount": -0.5011
+     "discount": 0.4122
     },
     {
      "date": "2026-08-31",
-     "discount": -0.5688
+     "discount": 0.359
     },
     {
      "date": "2026-09-30",
-     "discount": -0.5377
+     "discount": 0.3762
     },
     {
      "date": "2026-10-30",
-     "discount": -0.4926
+     "discount": 0.4136
     },
     {
      "date": "2026-11-30",
-     "discount": -0.582
+     "discount": 0.3951
     }
    ],
-   "notes": "Distilleries, Melstacorp's largest business, is not tracked by this model and sits at book value, so the look-through value understates it; the stock's own normal discount absorbs this.",
-   "used": false
+   "notes": "Distilleries is the largest part. Lanka Bell, Continental Insurance and the other unlisted businesses sit at book value.",
+   "used": true
   },
-  "pb_override": null,
+  "pb_override": 1.2895,
   "neutral_reason": null,
   "reference_fair_value": null,
-  "coe_basis": "sector-relative: Diversified median implied 13.8% + premium +0.0%",
+  "coe_basis": "sum of the parts: look-through value Rs 308.07 a share (74% from listed subsidiaries at market prices, rest at book) less its normal 42% holding-company discount",
   "earnings_check": {
    "ttm": 18852,
    "fy": [
@@ -4516,13 +4539,12 @@
    "avg3": 15458.33,
    "ratio": 1.22,
    "flag": null,
-   "text": null,
-   "fair_value_avg_profit": 82.94
+   "text": null
   },
-  "dividend_yield": 0.0456
+  "dividend_yield": 0.0455
  },
  "model": {
-  "sigma": 0.2124,
+  "sigma": 0.2146,
   "vol_method": "50% EWMA + 50% last 756 days x 1.20 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 1.335,
@@ -4545,7 +4567,7 @@
     {
      "xd": "2019-11-28",
      "yield": 0.0444,
-     "runup": 0.0362,
+     "runup": 0.0361,
      "xd_return": -0.0156
     },
     {
@@ -4587,13 +4609,13 @@
     {
      "xd": "2023-06-27",
      "yield": 0.0455,
-     "runup": 0.1387,
+     "runup": 0.1386,
      "xd_return": -0.0436
     },
     {
      "xd": "2023-11-14",
      "yield": 0.051,
-     "runup": 0.0487,
+     "runup": 0.0486,
      "xd_return": -0.0716
     },
     {
@@ -4617,7 +4639,7 @@
     {
      "xd": "2025-02-28",
      "yield": 0.0195,
-     "runup": 0.0946,
+     "runup": 0.0945,
      "xd_return": -0.0019
     },
     {
@@ -4672,11 +4694,11 @@
     {
      "day": "2017-05-02",
      "runup": 0.0664,
-     "post": -0.0492
+     "post": -0.0493
     },
     {
      "day": "2017-08-17",
-     "runup": -0.0713,
+     "runup": -0.0714,
      "post": -0.0389
     },
     {
@@ -4731,13 +4753,13 @@
     },
     {
      "day": "2020-05-13",
-     "runup": -0.2755,
+     "runup": -0.2756,
      "post": 0.4484
     },
     {
      "day": "2020-08-07",
      "runup": -0.0524,
-     "post": 0.0227
+     "post": 0.0226
     },
     {
      "day": "2020-11-18",
@@ -4811,13 +4833,13 @@
     },
     {
      "day": "2024-05-07",
-     "runup": 0.0285,
+     "runup": 0.0284,
      "post": -0.0243
     },
     {
      "day": "2024-08-15",
      "runup": -0.0066,
-     "post": -0.066
+     "post": -0.0661
     },
     {
      "day": "2024-11-19",
@@ -4895,6 +4917,12 @@
   }
  },
  "schedule": [
+  {
+   "date": "2026-12-14",
+   "type": "macro",
+   "label": "2027 Budget final vote in Parliament",
+   "week": 1
+  },
   {
    "date": "2027-01-22",
    "type": "macro",
@@ -5023,15 +5051,15 @@
  "sector_coe": {
   "members": {
    "HAYL.N0000": {
-    "implied": 0.1294,
+    "implied": 0.1297,
     "used": true
    },
    "VONE.N0000": {
-    "implied": 0.1516,
+    "implied": 0.1515,
     "used": true
    },
    "JKH.N0000": {
-    "implied": 0.09,
+    "implied": 0.0904,
     "used": false
    },
    "CARS.N0000": {
@@ -5043,7 +5071,7 @@
     "used": false
    },
    "MELS.N0000": {
-    "implied": 0.0965,
+    "implied": 0.0964,
     "used": true
    },
    "CTHR.N0000": {
@@ -5051,19 +5079,19 @@
     "used": true
    },
    "CIC.N0000": {
-    "implied": 0.1573,
+    "implied": 0.16,
     "used": true
    },
    "AEL.N0000": {
-    "implied": 0.1624,
+    "implied": 0.1658,
     "used": true
    },
    "SPEN.N0000": {
-    "implied": 0.1382,
+    "implied": 0.1388,
     "used": true
    }
   },
-  "median": 0.1382,
+  "median": 0.1388,
   "n": 7
  },
  "sector_pb_fit": null,
@@ -5317,7 +5345,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8142,
+  "events": 8125,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5346,12 +5374,12 @@
    },
    "results": {
     "n": 281,
-    "excess_move": 0.061,
+    "excess_move": 0.065,
     "se": 0.084,
-    "n_toned": 156,
-    "hit_rate": 0.596,
+    "n_toned": 155,
+    "hit_rate": 0.594,
     "prior": 1.5,
-    "t": 0.73,
+    "t": 0.77,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5382,12 +5410,12 @@
    },
    "expansion": {
     "n": 311,
-    "excess_move": 0.037,
+    "excess_move": 0.035,
     "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.45,
+    "t": 0.43,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5417,61 +5445,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 260,
-    "excess_move": -0.126,
-    "se": 0.071,
+    "n": 259,
+    "excess_move": -0.127,
+    "se": 0.072,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.77,
+    "t": -1.76,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5781,
-    "excess_move": -0.014,
+    "n": 5770,
+    "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 284,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.74,
+    "t": -0.68,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 173,
-    "excess_move": -0.085,
-    "se": 0.103,
+    "n": 172,
+    "excess_move": -0.075,
+    "se": 0.104,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.83,
+    "t": -0.72,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 419,
-    "excess_move": -0.137,
+    "n": 417,
+    "excess_move": -0.142,
     "se": 0.059,
-    "n_toned": 14,
-    "hit_rate": 0.714,
+    "n_toned": 13,
+    "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.32,
+    "t": -2.41,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 647,
-    "excess_move": -0.13,
-    "se": 0.045,
+    "n": 645,
+    "excess_move": -0.129,
+    "se": 0.046,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.89,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5490,252 +5518,416 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.92,
+  "usd_lkr": 332.97,
   "usd_lkr_date": "2026-12-14",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.1,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 184.451385810521,
-   "p25": 187.70650637968248,
-   "p50": 191.41985761947086,
-   "p75": 195.3621116304851,
-   "p90": 198.76210207705424,
-   "fair_value": 101.40776651776352
+   "p10": 185.5555138624991,
+   "p25": 188.86433802001628,
+   "p50": 192.6396780655529,
+   "p75": 196.64857204758954,
+   "p90": 200.10670970578784,
+   "fair_value": 179.09162696202895
   },
   {
    "week": 2,
-   "p10": 180.88814301934673,
-   "p25": 185.65657785083013,
-   "p50": 191.26753034970244,
-   "p75": 196.54884156956913,
-   "p90": 201.50156736505357,
-   "fair_value": 101.62329171400755
+   "p10": 182.61909169135157,
+   "p25": 187.48367799826303,
+   "p50": 193.2094259057331,
+   "p75": 198.60037918065925,
+   "p90": 203.65728984042107,
+   "fair_value": 179.47225617192183
   },
   {
    "week": 3,
-   "p10": 178.68807493871228,
-   "p25": 184.35980323770926,
-   "p50": 190.76700047257174,
-   "p75": 197.3043645854897,
-   "p90": 203.18283852524553,
-   "fair_value": 101.83927497290114
+   "p10": 181.04960577208843,
+   "p25": 186.85675900417863,
+   "p50": 193.41916588092678,
+   "p75": 200.11724615093527,
+   "p90": 206.14220361878608,
+   "fair_value": 179.8536943453485
   },
   {
    "week": 4,
-   "p10": 176.73289872040303,
-   "p25": 182.9974367383396,
-   "p50": 190.13895795196947,
-   "p75": 197.67879806796287,
-   "p90": 204.5959762466658,
-   "fair_value": 102.05571726797959
+   "p10": 179.7132399426442,
+   "p25": 186.15056929226043,
+   "p50": 193.49185210958092,
+   "p75": 201.24569416851455,
+   "p90": 208.36189960251164,
+   "fair_value": 180.23594320162525
   },
   {
    "week": 5,
-   "p10": 174.88396282619573,
-   "p25": 181.6431223239755,
-   "p50": 189.84770976055083,
-   "p75": 198.33829565189302,
-   "p90": 205.7886877199675,
-   "fair_value": 102.27261957484731
+   "p10": 178.46980225904156,
+   "p25": 185.4403754200502,
+   "p50": 193.90518888495097,
+   "p75": 202.66906157880607,
+   "p90": 210.36246780572662,
+   "fair_value": 180.6190044637225
   },
   {
    "week": 6,
-   "p10": 173.28218613057342,
-   "p25": 180.45744316414445,
-   "p50": 189.58329316722674,
-   "p75": 198.72570804165443,
-   "p90": 207.03333601016908,
-   "fair_value": 102.4899828711822
+   "p10": 177.46633842244518,
+   "p25": 184.8925379878981,
+   "p50": 194.3419544980506,
+   "p75": 203.8132502669165,
+   "p90": 212.42365075466114,
+   "fair_value": 181.00287985827254
   },
   {
    "week": 7,
-   "p10": 171.64098168925358,
-   "p25": 179.70260864014512,
-   "p50": 189.13823458785487,
-   "p75": 199.17466059629618,
-   "p90": 208.21633000470266,
-   "fair_value": 102.70780813674004
+   "p10": 176.4072034829352,
+   "p25": 184.78051512688057,
+   "p50": 194.58588094078738,
+   "p75": 205.02114840000536,
+   "p90": 214.42680244494835,
+   "fair_value": 181.38757111557732
   },
   {
    "week": 8,
-   "p10": 170.00698077378237,
-   "p25": 179.1251847278624,
-   "p50": 188.7728420067138,
-   "p75": 199.1695012828835,
-   "p90": 209.08261776121935,
-   "fair_value": 102.9260963533589
+   "p10": 175.341439769464,
+   "p25": 184.84575557474827,
+   "p50": 194.90739920729374,
+   "p75": 205.7561440231551,
+   "p90": 216.10579083300675,
+   "fair_value": 181.77307996961625
   },
   {
    "week": 9,
-   "p10": 170.32425870139417,
-   "p25": 179.81300456427738,
-   "p50": 190.60291071113983,
-   "p75": 201.60305110039533,
-   "p90": 212.83074846644817,
-   "fair_value": 103.1448485049636
+   "p10": 175.3769652952963,
+   "p25": 185.25119227725577,
+   "p50": 196.48598685082476,
+   "p75": 207.94646851305055,
+   "p90": 219.650712220807,
+   "fair_value": 182.15940815805405
   },
   {
    "week": 10,
-   "p10": 171.4689807287912,
-   "p25": 181.4046148560248,
-   "p50": 192.49634386178695,
-   "p75": 204.26641101281353,
-   "p90": 216.2092420030308,
-   "fair_value": 103.36406557757016
+   "p10": 176.27086524751908,
+   "p25": 186.59357344188868,
+   "p50": 198.12432501306336,
+   "p75": 210.36778795824915,
+   "p90": 222.7984366238793,
+   "fair_value": 182.54655742224858
   },
   {
    "week": 11,
-   "p10": 172.04822300776902,
-   "p25": 182.6089569260527,
-   "p50": 194.541789721059,
-   "p75": 206.80393973427422,
-   "p90": 219.2503961160039,
-   "fair_value": 103.58374855929016
+   "p10": 176.57459529554038,
+   "p25": 187.5288455701628,
+   "p50": 199.91420592526703,
+   "p75": 212.6495729606678,
+   "p90": 225.5843625770461,
+   "fair_value": 182.9345295072586
   },
   {
    "week": 12,
-   "p10": 163.32493711739266,
-   "p25": 173.43403626113192,
-   "p50": 185.45724525629123,
-   "p75": 198.02444319293073,
-   "p90": 209.98414322079313,
-   "fair_value": 101.79596193239874
+   "p10": 170.11148626614815,
+   "p25": 180.75304471531422,
+   "p50": 193.41787398941568,
+   "p75": 206.66481341609227,
+   "p90": 219.27949877571356,
+   "fair_value": 179.77720116185165
   },
   {
    "week": 13,
-   "p10": 162.0145523832519,
-   "p25": 172.60752944043077,
-   "p50": 185.4375620980426,
-   "p75": 198.53815918797577,
-   "p90": 210.03445737264948,
-   "fair_value": 102.01231217287551
+   "p10": 169.32735382481275,
+   "p25": 180.516843857967,
+   "p50": 194.07885696727033,
+   "p75": 207.93690629969083,
+   "p90": 220.105730388578,
+   "fair_value": 180.1592874446989
   },
   {
    "week": 14,
-   "p10": 161.45416796538603,
-   "p25": 171.94927825596253,
-   "p50": 185.04848147606742,
-   "p75": 198.58821933746586,
-   "p90": 211.08583235819313,
-   "fair_value": 102.22912222949495
+   "p10": 169.3263959665364,
+   "p25": 180.45090259248997,
+   "p50": 194.3454993593081,
+   "p75": 208.71809240427194,
+   "p90": 221.99349091632578,
+   "fair_value": 180.54218578784406
   },
   {
    "week": 15,
-   "p10": 160.35719233497613,
-   "p25": 171.14122740522993,
-   "p50": 184.69464932814344,
-   "p75": 198.7038969512287,
-   "p90": 211.96721970342603,
-   "fair_value": 102.44639307951911
+   "p10": 168.74886763253403,
+   "p25": 180.21869560778794,
+   "p50": 194.64459741682242,
+   "p75": 209.56719790074007,
+   "p90": 223.70530836146418,
+   "fair_value": 180.9258979171851
   },
   {
    "week": 16,
-   "p10": 159.77011938338762,
-   "p25": 170.50215687396388,
-   "p50": 184.33767455729435,
-   "p75": 198.73927717066388,
-   "p90": 212.0439708852625,
-   "fair_value": 102.66412570228711
+   "p10": 168.70542598743762,
+   "p25": 180.15893845340082,
+   "p50": 194.93553217688526,
+   "p75": 210.32892162371388,
+   "p90": 224.56016033953028,
+   "fair_value": 181.3104255622881
   },
   {
    "week": 17,
-   "p10": 158.20734830811094,
-   "p25": 170.08141455058578,
-   "p50": 184.00636306595516,
-   "p75": 198.60274012834265,
-   "p90": 212.65434296065655,
-   "fair_value": 102.88232107921942
+   "p10": 167.61136038572897,
+   "p25": 180.32635614465076,
+   "p50": 195.24916164524177,
+   "p75": 210.90406908032818,
+   "p90": 225.98597792251175,
+   "fair_value": 181.69577045639497
   },
   {
    "week": 18,
-   "p10": 157.3855628850079,
-   "p25": 169.5183919697212,
-   "p50": 183.59431668089914,
-   "p75": 198.5180758187368,
-   "p90": 212.7756015436068,
-   "fair_value": 103.10098019382241
+   "p10": 167.2999547354624,
+   "p25": 180.3357437675282,
+   "p50": 195.47131927018847,
+   "p75": 211.53168107951856,
+   "p90": 226.88677733432496,
+   "fair_value": 182.08193433643137
   },
   {
    "week": 19,
-   "p10": 156.77864460144838,
-   "p25": 169.1474471369804,
-   "p50": 183.4809991254303,
-   "p75": 198.5036462961601,
-   "p90": 213.12484401016232,
-   "fair_value": 103.3201040316927
+   "p10": 167.21226228435276,
+   "p25": 180.54615769256546,
+   "p50": 196.01070725474506,
+   "p75": 212.23215854501464,
+   "p90": 228.0323595038322,
+   "fair_value": 182.46891894301453
   },
   {
    "week": 20,
-   "p10": 156.00103555310002,
-   "p25": 168.51600728923495,
-   "p50": 182.91478741444797,
-   "p75": 198.67586019786594,
-   "p90": 213.89838963139985,
-   "fair_value": 103.53969358052163
+   "p10": 166.93375939863373,
+   "p25": 180.4699848056461,
+   "p50": 196.05659475725275,
+   "p75": 213.13243550625913,
+   "p90": 229.63815936800114,
+   "fair_value": 182.85672602046102
   },
   {
    "week": 21,
-   "p10": 155.31148643859902,
-   "p25": 168.07416209896698,
-   "p50": 182.72376236879822,
-   "p75": 198.77008830163348,
-   "p90": 213.5782313434599,
-   "fair_value": 103.75974983009971
+   "p10": 166.74331396623316,
+   "p25": 180.59305851074038,
+   "p50": 196.50384592839336,
+   "p75": 213.94675150418274,
+   "p90": 230.05669548988936,
+   "fair_value": 183.24535731679472
   },
   {
    "week": 22,
-   "p10": 154.32823713599657,
-   "p25": 167.5873587254281,
-   "p50": 182.54598721584222,
-   "p75": 198.32621915544047,
-   "p90": 214.5888550791561,
-   "fair_value": 103.98027377232111
+   "p10": 166.225655499005,
+   "p25": 180.66111326676696,
+   "p50": 196.96103275904449,
+   "p75": 214.17122339569968,
+   "p90": 231.922382971627,
+   "fair_value": 183.63481458375458
   },
   {
    "week": 23,
-   "p10": 153.34696556889278,
-   "p25": 167.00312006075652,
-   "p50": 182.2293935671213,
-   "p75": 198.83992276469746,
-   "p90": 215.11302926283003,
-   "fair_value": 104.20126640118808
+   "p10": 165.70129601720276,
+   "p25": 180.61717882499212,
+   "p50": 197.26289245959396,
+   "p75": 215.43832317301622,
+   "p90": 233.25982525049494,
+   "fair_value": 184.02509957680257
   },
   {
    "week": 24,
-   "p10": 152.99945542879104,
-   "p25": 166.4043900844532,
-   "p50": 181.79277242144954,
-   "p75": 198.85261918695232,
-   "p90": 215.52903331235535,
-   "fair_value": 104.42272871281544
+   "p10": 165.8634918528709,
+   "p25": 180.5524970121245,
+   "p50": 197.43002246504327,
+   "p75": 216.15803480461926,
+   "p90": 234.48124305500238,
+   "fair_value": 184.41621405513172
   },
   {
    "week": 25,
-   "p10": 152.10000091915086,
-   "p25": 165.7148306884659,
-   "p50": 181.7484144017011,
-   "p75": 199.0853789089502,
-   "p90": 215.75603222848991,
-   "fair_value": 104.64466170543514
+   "p10": 165.41472940310828,
+   "p25": 180.38149558340535,
+   "p50": 198.02347660018435,
+   "p75": 217.1177161129249,
+   "p90": 235.49439486727252,
+   "fair_value": 184.80815978167377
   },
   {
    "week": 26,
-   "p10": 151.49363578415867,
-   "p25": 165.0435628716599,
-   "p50": 181.4136861047137,
-   "p75": 199.57777682405157,
-   "p90": 217.1228111633102,
-   "fair_value": 104.86706637940065
+   "p10": 165.28074924038722,
+   "p25": 180.2236698745765,
+   "p50": 198.2935997529831,
+   "p75": 218.3635165547251,
+   "p90": 237.76743832045108,
+   "fair_value": 185.20093852310742
   }
  ],
+ "checks": {
+  "symbol": "MELS.N0000",
+  "label": "Melstacorp PLC",
+  "group": "Diversified",
+  "worst": "ok",
+  "n": {
+   "ok": 9,
+   "warn": 0,
+   "fail": 0
+  },
+  "checks": [
+   {
+    "id": "price",
+    "label": "Last close (2026-12-11)",
+    "ours": 192.5,
+    "ref": 192.5,
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Matches the exchange.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=MELS.N0000"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "fresh",
+    "label": "Days since last trade",
+    "ours": 1,
+    "ref": null,
+    "diff": null,
+    "status": "ok",
+    "note": "Trades regularly.",
+    "source": null,
+    "fmt": "int"
+   },
+   {
+    "id": "shares",
+    "label": "Shares in issue, mn (equity \u00f7 book value per share)",
+    "ours": 1165.42,
+    "ref": 1165.4,
+    "diff": 1.622037590309766e-05,
+    "status": "ok",
+    "note": "Matches the exchange.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=MELS.N0000"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "range",
+    "label": "52-week high / low",
+    "ours": "196.00 / 158.50",
+    "ref": "196.00 / 158.50",
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Price history matches the exchange's 52-week range.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=MELS.N0000"
+    },
+    "fmt": "text"
+   },
+   {
+    "id": "eps",
+    "label": "EPS, last 12 months (Rs)",
+    "ours": 16.18,
+    "ref": 16.18,
+    "diff": 0.00021878978145561945,
+    "status": "ok",
+    "note": "Consistent with reported profit and shares.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/MELS.N0000/statistics/"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "bvps",
+    "label": "Book value per share (Rs, 2026-09-30)",
+    "ours": 138.59,
+    "ref": 138.59,
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Research file and statements agree.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/MELS.N0000/statistics/"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "roe",
+    "label": "Return on equity",
+    "ours": 0.1104,
+    "ref": "11.7% \u2013 12.8%",
+    "diff": -0.006319809305637247,
+    "status": "ok",
+    "note": "Consistent with last-12-month profit \u00f7 equity (closing or average).",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/MELS.N0000/statistics/"
+    },
+    "fmt": "pct"
+   },
+   {
+    "id": "dps",
+    "label": "Dividend per share, Rs (assumed vs paid in 12 months)",
+    "ours": 8.75,
+    "ref": 8.75,
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Assumed dividend is in line with recent payments.",
+    "source": {
+     "name": "Yahoo/CSE dividend feed",
+     "url": null
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "stale",
+    "label": "Latest financials (period end)",
+    "ours": "2026-09-30",
+    "ref": null,
+    "diff": null,
+    "status": "ok",
+    "note": "75 days old. Current.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/quote/cose/MELS.N0000/statistics/"
+    },
+    "fmt": "text"
+   },
+   {
+    "id": "mcap",
+    "label": "Market value, Rs bn (price \u00d7 CSE shares)",
+    "ours": 224.3,
+    "ref": 223.8,
+    "diff": null,
+    "status": "info",
+    "note": "For reference: CSE values the listed (N) shares at its latest price.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=MELS.N0000"
+    },
+    "fmt": "num"
+   },
+   {
+    "id": "beta",
+    "label": "Beta vs S&P SL20 (CSE)",
+    "ours": null,
+    "ref": 0.96,
+    "diff": null,
+    "status": "info",
+    "note": "How much the stock has moved with the market: 1 = in line, below 1 = calmer.",
+    "source": {
+     "name": "CSE",
+     "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=MELS.N0000"
+    },
+    "fmt": "num"
+   }
+  ]
+ },
  "data_status": {
-  "rows": 2344,
+  "rows": 2343,
   "first": "2016-12-14",
-  "last": "2026-12-14",
+  "last": "2026-12-11",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
@@ -5745,6 +5937,7 @@
    "first": "2016-12-14",
    "overlap_days": 0,
    "median_abs_diff_pct": null
-  }
+  },
+  "intraday_skipped": true
  }
 }

@@ -5,6 +5,7 @@
   "VONE",
   "LOLC",
   "CTHR",
+  "MELS",
   "CARS",
   "BUKI",
   "BREW"
@@ -21,26 +22,27 @@
    "HAYL",
    "JKH",
    "LOLC",
+   "MELS",
    "VONE"
   ],
   "by_horizon": [
    {
     "months_ahead": 3,
     "n_months": 39,
-    "cheap": 0.0961,
-    "dear": 0.0328,
-    "spread": 0.0633,
-    "hit_rate": 0.795,
+    "cheap": 0.1051,
+    "dear": 0.0345,
+    "spread": 0.0707,
+    "hit_rate": 0.769,
     "t_stat": 4.43
    },
    {
     "months_ahead": 6,
     "n_months": 36,
-    "cheap": 0.1962,
-    "dear": 0.0991,
-    "spread": 0.0971,
+    "cheap": 0.205,
+    "dear": 0.1047,
+    "spread": 0.1003,
     "hit_rate": 0.75,
-    "t_stat": 3.54
+    "t_stat": 3.84
    }
   ]
  },
@@ -63,47 +65,47 @@
    {
     "months_ahead": 3,
     "n_months": 39,
-    "cheap": 0.078,
-    "dear": 0.0432,
-    "spread": 0.0348,
-    "hit_rate": 0.692,
-    "t_stat": 2.75
+    "cheap": 0.0853,
+    "dear": 0.036,
+    "spread": 0.0493,
+    "hit_rate": 0.744,
+    "t_stat": 3.9
    },
    {
     "months_ahead": 6,
     "n_months": 36,
-    "cheap": 0.1614,
-    "dear": 0.1169,
-    "spread": 0.0445,
-    "hit_rate": 0.667,
-    "t_stat": 1.93
+    "cheap": 0.1683,
+    "dear": 0.1104,
+    "spread": 0.0579,
+    "hit_rate": 0.75,
+    "t_stat": 3.17
    }
   ]
  },
  "values": {
   "JKH": {
-   "navps": 28.29,
-   "price": 18.9,
-   "discount": 0.3318,
+   "navps": 28.28,
+   "price": 18.7,
+   "discount": 0.3387,
    "normal_discount": 0.2443,
    "discount_range": [
     0.1725,
     0.3087
    ],
-   "fair_value": 21.38,
+   "fair_value": 21.37,
    "listed_share": 0.403,
-   "listed_mn": 202459,
+   "listed_mn": 202282,
    "rest_mn": 299348,
    "group_book_mn": 418664,
    "parts": [
     {
      "symbol": "CCS",
      "stake": 0.814,
-     "price": 122.75,
-     "value_mn": 94963,
+     "price": 123.0,
+     "value_mn": 95156,
      "book_mn": 18644,
-     "per_share": 5.35,
-     "share_of_value": 0.189
+     "per_share": 5.36,
+     "share_of_value": 0.19
     },
     {
      "symbol": "KHL",
@@ -126,8 +128,8 @@
     {
      "symbol": "AHPL",
      "stake": 0.786,
-     "price": 48.8,
-     "value_mn": 16984,
+     "price": 48.9,
+     "value_mn": 17018,
      "book_mn": 24142,
      "per_share": 0.96,
      "share_of_value": 0.034
@@ -135,10 +137,10 @@
     {
      "symbol": "TRAN",
      "stake": 0.921,
-     "price": 44.9,
-     "value_mn": 8271,
+     "price": 42.7,
+     "value_mn": 7865,
      "book_mn": 6690,
-     "per_share": 0.47,
+     "per_share": 0.44,
      "share_of_value": 0.016
     },
     {
@@ -164,18 +166,18 @@
    "used": true
   },
   "HAYL": {
-   "navps": 256.71,
-   "price": 231.0,
-   "discount": 0.1001,
-   "normal_discount": 0.1196,
+   "navps": 257.01,
+   "price": 230.0,
+   "discount": 0.1051,
+   "normal_discount": 0.1319,
    "discount_range": [
-    0.0067,
-    0.2279
+    0.015,
+    0.2462
    ],
-   "fair_value": 226.02,
-   "listed_share": 0.704,
-   "listed_mn": 143745,
-   "rest_mn": 60338,
+   "fair_value": 223.12,
+   "listed_share": 0.746,
+   "listed_mn": 152351,
+   "rest_mn": 51974,
    "group_book_mn": 121722,
    "parts": [
     {
@@ -190,20 +192,20 @@
     {
      "symbol": "DIPD",
      "stake": 0.421,
-     "price": 68.4,
-     "value_mn": 17238,
+     "price": 68.0,
+     "value_mn": 17137,
      "book_mn": 15555,
-     "per_share": 21.68,
+     "per_share": 21.56,
      "share_of_value": 0.084
     },
     {
      "symbol": "SINS",
      "stake": 0.873,
-     "price": 72.0,
-     "value_mn": 73542,
+     "price": 71.9,
+     "value_mn": 73439,
      "book_mn": 19642,
-     "per_share": 92.51,
-     "share_of_value": 0.36
+     "per_share": 92.38,
+     "share_of_value": 0.359
     },
     {
      "symbol": "ALUM",
@@ -231,23 +233,32 @@
      "book_mn": 645,
      "per_share": 1.69,
      "share_of_value": 0.007
+    },
+    {
+     "symbol": "MGT",
+     "stake": 0.631,
+     "price": 33.6,
+     "value_mn": 8809,
+     "book_mn": 8363,
+     "per_share": 11.08,
+     "share_of_value": 0.043
     }
    ],
-   "notes": "Hayleys Fabric (MGT) is not tracked by this model, so it sits in the book-value remainder. Plantations are held via Dipped Products.",
+   "notes": "Plantations are held via Dipped Products. Hayleys Fabric's book value history is missing, so its current book value is used for every past date.",
    "used": true
   },
   "VONE": {
-   "navps": 108.68,
-   "price": 86.8,
-   "discount": 0.2013,
+   "navps": 108.59,
+   "price": 86.9,
+   "discount": 0.1997,
    "normal_discount": 0.1679,
    "discount_range": [
     0.0867,
     0.2746
    ],
-   "fair_value": 90.43,
+   "fair_value": 90.36,
    "listed_share": 0.786,
-   "listed_mn": 97375,
+   "listed_mn": 97269,
    "rest_mn": 26519,
    "group_book_mn": 125833,
    "parts": [
@@ -263,19 +274,19 @@
     {
      "symbol": "RCL",
      "stake": 0.5596,
-     "price": 43.0,
-     "value_mn": 26710,
+     "price": 42.9,
+     "value_mn": 26648,
      "book_mn": 32244,
-     "per_share": 23.43,
-     "share_of_value": 0.216
+     "per_share": 23.38,
+     "share_of_value": 0.215
     },
     {
      "symbol": "SAMP",
      "stake": 0.1495,
-     "price": 149.75,
-     "value_mn": 26261,
+     "price": 149.5,
+     "value_mn": 26217,
      "book_mn": 30369,
-     "per_share": 23.04,
+     "per_share": 23.0,
      "share_of_value": 0.212
     },
     {
@@ -292,17 +303,17 @@
    "used": true
   },
   "LOLC": {
-   "navps": 710.16,
+   "navps": 709.91,
    "price": 414.25,
-   "discount": 0.4167,
+   "discount": 0.4165,
    "normal_discount": 0.2443,
    "discount_range": [
     0.1376,
     0.3654
    ],
-   "fair_value": 536.69,
+   "fair_value": 536.5,
    "listed_share": 0.499,
-   "listed_mn": 168315,
+   "listed_mn": 168198,
    "rest_mn": 169151,
    "group_book_mn": 421322,
    "parts": [
@@ -322,24 +333,24 @@
      "value_mn": 17378,
      "book_mn": 76623,
      "per_share": 36.57,
-     "share_of_value": 0.051
+     "share_of_value": 0.052
     },
     {
      "symbol": "SEYB",
      "stake": 0.273,
-     "price": 91.9,
-     "value_mn": 15948,
+     "price": 91.8,
+     "value_mn": 15930,
      "book_mn": 24310,
-     "per_share": 33.56,
+     "per_share": 33.52,
      "share_of_value": 0.047
     },
     {
      "symbol": "LGIL",
      "stake": 0.828,
-     "price": 6.4,
-     "value_mn": 6359,
+     "price": 6.3,
+     "value_mn": 6260,
      "book_mn": 5743,
-     "per_share": 13.38,
+     "per_share": 13.17,
      "share_of_value": 0.019
     }
    ],
@@ -375,60 +386,87 @@
    "used": true
   },
   "SPEN": {
-   "navps": 219.02,
-   "price": 152.0,
-   "discount": 0.306,
+   "navps": 218.54,
+   "price": 151.0,
+   "discount": 0.3091,
    "normal_discount": 0.3115,
    "discount_range": [
     0.264,
     0.3608
    ],
-   "fair_value": 150.8,
-   "listed_share": 0.229,
-   "listed_mn": 20351,
+   "fair_value": 150.47,
+   "listed_share": 0.227,
+   "listed_mn": 20155,
    "rest_mn": 68573,
    "group_book_mn": 89840,
    "parts": [
     {
      "symbol": "AHUN",
      "stake": 0.73,
-     "price": 82.9,
-     "value_mn": 20351,
+     "price": 82.1,
+     "value_mn": 20155,
      "book_mn": 21267,
-     "per_share": 50.13,
-     "share_of_value": 0.229
+     "per_share": 49.64,
+     "share_of_value": 0.227
     }
    ],
    "notes": null,
    "used": false
   },
   "MELS": {
-   "navps": 126.25,
-   "price": 192.0,
-   "discount": -0.5208,
-   "normal_discount": -0.4853,
+   "navps": 308.07,
+   "price": 192.5,
+   "discount": 0.3752,
+   "normal_discount": 0.4199,
    "discount_range": [
-    -0.7064,
-    -0.1059
+    0.3791,
+    0.4964
    ],
-   "fair_value": 187.52,
-   "listed_share": 0.214,
-   "listed_mn": 31677,
-   "rest_mn": 116036,
+   "fair_value": 178.71,
+   "listed_share": 0.744,
+   "listed_mn": 268252,
+   "rest_mn": 92195,
    "group_book_mn": 162150,
    "parts": [
     {
+     "symbol": "DIST",
+     "stake": 0.924,
+     "price": 55.0,
+     "value_mn": 233772,
+     "book_mn": 20104,
+     "per_share": 199.81,
+     "share_of_value": 0.649
+    },
+    {
      "symbol": "SPEN",
      "stake": 0.5133,
-     "price": 152.0,
-     "value_mn": 31677,
+     "price": 151.0,
+     "value_mn": 31468,
      "book_mn": 46115,
-     "per_share": 27.07,
-     "share_of_value": 0.214
+     "per_share": 26.9,
+     "share_of_value": 0.087
+    },
+    {
+     "symbol": "BALA",
+     "stake": 0.746,
+     "price": 58.0,
+     "value_mn": 2045,
+     "book_mn": 3517,
+     "per_share": 1.75,
+     "share_of_value": 0.006
+    },
+    {
+     "symbol": "MADU",
+     "stake": 0.559,
+     "price": 10.2,
+     "value_mn": 966,
+     "book_mn": 220,
+     "per_share": 0.83,
+     "share_of_value": 0.003
     }
    ],
-   "notes": "Distilleries, Melstacorp's largest business, is not tracked by this model and sits at book value, so the look-through value understates it; the stock's own normal discount absorbs this.",
-   "used": false
+   "notes": "Distilleries is the largest part. Lanka Bell, Continental Insurance and the other unlisted businesses sit at book value.",
+   "used": true
   },
   "CARS": {
    "navps": 684.55,
