@@ -1,10 +1,8 @@
 /* Shared look for the screener, compare and My stocks pages (the dashboard keeps its own copy of these rules). */
-:root { --bg: #f6f7f9; --card: #fff; --ink: #1b1f24; --muted: #5f6b7a; --line: #e3e7ec; --accent: #1f5fbf;
-  --pos: #1a7f4b; --neg: #b3261e; --warn: #9a6700; --chip: #eef2f7; --band80: rgba(31,95,191,.12); }
-@media (prefers-color-scheme: dark) { :root { --bg: #0f1216; --card: #171b21; --ink: #e8ebef; --muted: #9aa5b1;
-  --line: #2a3038; --accent: #6aa3ff; --pos: #4cc38a; --neg: #ff7b72; --warn: #e3b341; --chip: #222831; --band80: rgba(106,163,255,.14); } }
+:root { --bg: #0b1220; --card: #111a2e; --ink: #e2e8f0; --muted: #94a3b8; --line: rgba(148,163,184,.16); --accent: #38bdf8;
+  --pos: #34d399; --neg: #f87171; --warn: #fbbf24; --chip: rgba(148,163,184,.10); --band80: rgba(56,189,248,.13); --code: #0f172a; }
 * { box-sizing: border-box; }
-body { margin: 0; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
+body { margin: 0; background-image: radial-gradient(900px 400px at 10% -10%, rgba(56,189,248,.08), transparent 60%), radial-gradient(800px 400px at 110% 10%, rgba(167,139,250,.07), transparent 60%); background-attachment: fixed; font: 14px/1.5 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
 header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px 20px; border-bottom: 1px solid var(--line); background: var(--card); position: sticky; top: 0; z-index: 5; }
 header h1 { font-size: 16px; margin: 0; font-weight: 650; } header .sp { flex: 1; }
 #nav { display: flex; gap: 6px; flex-wrap: wrap; }
@@ -40,3 +38,12 @@ tbody tr:hover td { background: color-mix(in srgb, var(--accent) 5%, transparent
 .st { font-weight: 650; } .st.ok { color: var(--pos); } .st.warn { color: var(--warn); } .st.fail { color: var(--neg); }
 .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: 0; }
 button:disabled { opacity: .45; cursor: default; }
+
+.card { background: linear-gradient(160deg, rgba(30,41,59,.72), rgba(15,23,42,.82)); border-radius: 18px; }
+header { background: rgba(11,18,32,.82); backdrop-filter: blur(10px); }
+header h1 { background: linear-gradient(90deg, #7dd3fc, #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 800; }
+.btn.on, button.on { background: linear-gradient(135deg, #0ea5e9, #6366f1); border-color: transparent; }
+.btn, select, input, button { background: #0f172a; border-radius: 10px; }
+.kpi { background: linear-gradient(160deg, rgba(30,41,59,.85), rgba(15,23,42,.85)); border-radius: 16px; transition: transform .18s, border-color .18s; }
+.kpi:hover { transform: translateY(-3px); border-color: rgba(56,189,248,.55); }
+.chip.on { background: rgba(56,189,248,.12); border-color: rgba(56,189,248,.6); color: #7dd3fc; }

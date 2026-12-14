@@ -5,10 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data quality · CSE Price Path Model</title>
 <style>
-  :root { --bg: #f6f7f9; --card: #fff; --ink: #1b1f24; --muted: #5f6b7a; --line: #e3e7ec; --accent: #1f5fbf;
-    --pos: #1a7f4b; --neg: #b3261e; --warn: #9a6700; --chip: #eef2f7; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #0f1216; --card: #171b21; --ink: #e8ebef; --muted: #9aa5b1;
-    --line: #2a3038; --accent: #6aa3ff; --pos: #4cc38a; --neg: #ff7b72; --warn: #e3b341; --chip: #222831; } }
+  :root { --bg: #0b1220; --card: #111a2e; --ink: #e2e8f0; --muted: #94a3b8; --line: rgba(148,163,184,.16); --accent: #38bdf8;
+  --pos: #34d399; --neg: #f87171; --warn: #fbbf24; --chip: rgba(148,163,184,.10); --band80: rgba(56,189,248,.13); --code: #0f172a; }
   * { box-sizing: border-box; }
   body { margin: 0; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
   header { display: flex; align-items: center; gap: 12px; padding: 12px 20px; border-bottom: 1px solid var(--line); background: var(--card); position: sticky; top: 0; z-index: 2; flex-wrap: wrap; }
@@ -33,6 +31,8 @@
 </style>
 <script src="common.js"></script>
 <style>#nav{display:flex;gap:6px;flex-wrap:wrap} #nav .btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>body{font-family:Inter,system-ui,sans-serif} header{background:rgba(11,18,32,.82)!important;backdrop-filter:blur(10px)} .card,.box,table{background:linear-gradient(160deg,rgba(30,41,59,.72),rgba(15,23,42,.82))!important} #nav .btn{background:#0f172a;color:#e2e8f0} #nav .btn.on{background:linear-gradient(135deg,#0ea5e9,#6366f1)!important;border-color:transparent}</style>
 </head>
 <body>
 <header><h1>Data quality</h1><span class="meta" id="gen"></span><span class="sp"></span>

@@ -135,6 +135,24 @@ def weekly(px: pd.DataFrame) -> list[dict]:
     return [{"date": str(d.date()), "close": round(float(v), 2)} for d, v in w.items()]
 
 
+def news_weekly(items: list[dict], weeks: int = 52) -> list[dict]:
+    """Headlines per week with their average tone and importance-weighted tone, for the news timeline chart."""
+    if not items:
+        return []
+    df = pd.DataFrame([{"date": i.get("date"), "tone": i.get("tone") or 0.0, "w": i.get("weight") or 0.0} for i in items if i.get("date")])
+    if df.empty:
+        return []
+    df["wk"] = pd.to_datetime(df["date"]).dt.to_period("W").dt.start_time
+    cut = pd.Timestamp.today().normalize() - pd.Timedelta(weeks=weeks)
+    df = df[df["wk"] >= cut]
+    out = []
+    for wk, g in df.groupby("wk"):
+        wsum = g["w"].sum()
+        out.append({"week": str(wk.date()), "n": int(len(g)), "pos": int((g["tone"] > 0).sum()), "neg": int((g["tone"] < 0).sum()),
+                    "tone": round(float((g["tone"] * g["w"]).sum() / wsum), 3) if wsum else 0.0})
+    return out
+
+
 def run(offline: bool = False) -> None:
     site = load_yaml(ROOT / "config" / "site.yaml")
     macro = macro_mod.load(load_yaml(ROOT / "config" / "macro.yaml"), offline=offline)
@@ -158,6 +176,8 @@ def run(offline: bool = False) -> None:
     band_cal = json.loads(bcf.read_text()) if bcf.exists() else {}
     ehf = ROOT / "data" / "earnings_history.json"
     eh = json.loads(ehf.read_text()).get("data", {}) if ehf.exists() else {}
+    fhf = ROOT / "data" / "fundamentals_history.json"
+    fh_all = json.loads(fhf.read_text()).get("data", {}) if fhf.exists() else {}
     try:                                    # ASPI (spliced onto a tracked-stock index before CSE's 1-year history)
         mkt = market.write(stocks, OUT)
     except Exception as e:
@@ -324,6 +344,9 @@ def run(offline: bool = False) -> None:
             "sources": cfg.get("sources"),
             "dossier": cfg.get("dossier", []), "debt_verdict": cfg.get("debt_verdict"),
             "news": news_out["items"][:40], "sentiment": news_out["sentiment"], "news_calibration": calib,
+            "news_weekly": news_weekly(news_out["items"]),
+            "fund_hist": fh_all.get(name), "earnings_hist": eh.get(name),
+            "dividends": [{"xd": d["xd"], "cash": round(float(d.get("cash") or 0), 4)} for d in divs if d.get("xd")],
             "macro": macro,
             "baseline": base,
             "checks": dq.get(name),

@@ -9,170 +9,256 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-zoom/2.0.1/chartjs-plugin-zoom.min.js"></script>
 <script src="model.js"></script>
 <script src="common.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #f6f7f9; --card: #ffffff; --ink: #1b1f24; --muted: #5f6b7a; --line: #e3e7ec;
-    --accent: #1f5fbf; --band80: rgba(31,95,191,.12); --band50: rgba(31,95,191,.24);
-    --pos: #1a7f4b; --neg: #b3261e; --warn: #9a6700; --chip: #eef2f7;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0f1216; --card: #171b21; --ink: #e8ebef; --muted: #9aa5b1; --line: #2a3038;
-      --accent: #6aa3ff; --band80: rgba(106,163,255,.14); --band50: rgba(106,163,255,.28);
-      --pos: #4cc38a; --neg: #ff7b72; --warn: #e3b341; --chip: #222831; }
+    --bg: #0b1220; --card: #111a2e; --card2: #0f172a; --ink: #e2e8f0; --ink2: #f8fafc; --muted: #94a3b8; --line: rgba(148,163,184,.16);
+    --accent: #38bdf8; --accent2: #6366f1; --violet: #a78bfa; --band80: rgba(56,189,248,.13); --band50: rgba(56,189,248,.28);
+    --pos: #34d399; --neg: #f87171; --warn: #fbbf24; --chip: rgba(148,163,184,.10); --glow: rgba(56,189,248,.45);
   }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
-  header { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--line); background: var(--card); position: sticky; top: 0; z-index: 5; }
-  header h1 { font-size: 16px; margin: 0; font-weight: 650; }
+  body { margin: 0; font: 14px/1.5 Inter, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink);
+    background-image: radial-gradient(900px 400px at 10% -10%, rgba(56,189,248,.08), transparent 60%), radial-gradient(800px 400px at 110% 10%, rgba(167,139,250,.07), transparent 60%); background-attachment: fixed; }
+  a { color: var(--accent); }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 10px 20px; border-bottom: 1px solid var(--line); background: rgba(11,18,32,.82); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 20; }
+  header h1 { font-size: 15px; margin: 0; font-weight: 800; letter-spacing: .01em; background: linear-gradient(90deg, #7dd3fc, #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
   header .sp { flex: 1; }
-  select, button, .btn { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; text-decoration: none; }
-  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-  main { max-width: 1240px; margin: 0 auto; padding: 18px; display: grid; gap: 16px; grid-template-columns: minmax(0, 2.2fr) minmax(280px, 1fr); }
-  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
-  .card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0 0 12px; font-weight: 600; }
+  select, button, .btn, input { font: inherit; padding: 6px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--card2); color: var(--ink); cursor: pointer; text-decoration: none; }
+  select:hover, button:hover, .btn:hover { border-color: rgba(56,189,248,.5); }
+  .btn.primary, #nav .btn.on { background: linear-gradient(135deg, #0ea5e9, #6366f1); color: #fff; border-color: transparent; }
+  #nav { display: flex; gap: 6px; flex-wrap: wrap; }
+  main { max-width: 1400px; margin: 0 auto; padding: 18px 20px 60px; display: grid; gap: 16px; grid-template-columns: minmax(0, 2.1fr) minmax(300px, 1fr); }
+  @media (max-width: 960px) { main { grid-template-columns: 1fr; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .card { background: linear-gradient(160deg, rgba(30,41,59,.72), rgba(15,23,42,.82)); border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; animation: rise .45s ease both; min-width: 0; }
+  .card h2 { font-size: 16px; font-weight: 750; color: var(--ink2); margin: 0 0 2px; letter-spacing: 0; text-transform: none; }
+  .card h2 + .sub, .sub { color: var(--muted); font-size: 12.5px; margin: 0 0 12px; }
   .full { grid-column: 1 / -1; }
-  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
-  .kpi { padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
-  .kpi .l { color: var(--muted); font-size: 12px; }
-  .kpi .v { font-size: 20px; font-weight: 650; font-variant-numeric: tabular-nums; }
-  .kpi .s { font-size: 12px; color: var(--muted); }
+  .meta { font-size: 12px; color: var(--muted); }
+  .note { font-size: 12px; color: var(--muted); margin-top: 10px; }
   .pos { color: var(--pos); } .neg { color: var(--neg); } .warn { color: var(--warn); }
-  .dq { display: inline-flex; gap: 6px; align-items: center; font-size: 12px; padding: 3px 8px; border-radius: 999px; border: 1px solid var(--line); cursor: pointer; background: var(--card); color: var(--ink); }
-  .st { font-weight: 650; white-space: nowrap; } .st.ok { color: var(--pos); } .st.warn { color: var(--warn); } .st.fail { color: var(--neg); } .st.info { color: var(--muted); }
-  tr.fail td { background: color-mix(in srgb, var(--neg) 7%, transparent); } tr.warn td { background: color-mix(in srgb, var(--warn) 7%, transparent); }
+  /* hero */
+  .hero { grid-column: 1 / -1; position: relative; overflow: hidden; border-radius: 22px; padding: 24px 28px; display: flex; justify-content: space-between; gap: 22px; flex-wrap: wrap; align-items: center;
+    background: radial-gradient(1100px 300px at 0% 0%, rgba(56,189,248,.28), transparent 60%), radial-gradient(800px 260px at 100% 100%, rgba(167,139,250,.24), transparent 60%), linear-gradient(135deg, #0f1b33 0%, #0b1220 100%);
+    border: 1px solid rgba(148,163,184,.2); animation: rise .45s ease both; }
+  .hero .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: 12px; color: #7dd3fc; font-weight: 600; }
+  .hero h2 { font-size: 30px; line-height: 1.15; margin: 6px 0 6px; font-weight: 800; color: var(--ink2); display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .hero h2 .sym { font-size: 14px; font-weight: 700; color: #7dd3fc; background: rgba(56,189,248,.12); border: 1px solid rgba(56,189,248,.35); padding: 3px 10px; border-radius: 999px; }
+  .hero p { color: var(--muted); margin: 0; font-size: 14px; max-width: 560px; }
+  .hero .chips { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hchip { background: rgba(15,23,42,.65); border: 1px solid rgba(148,163,184,.22); border-radius: 14px; padding: 10px 16px; min-width: 140px; backdrop-filter: blur(6px); cursor: default; transition: transform .18s ease, border-color .18s; }
+  .hchip:hover { transform: translateY(-2px); border-color: rgba(56,189,248,.5); }
+  .hchip .k { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+  .hchip .v { font-size: 19px; font-weight: 750; color: var(--ink2); font-variant-numeric: tabular-nums; }
+  .hchip .s { font-size: 12px; color: #7dd3fc; font-weight: 600; }
+  .hchip.live .s::before { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #34d399; margin-right: 6px; animation: pulse 1.8s infinite; }
+  .hchip.warn { border-color: rgba(251,191,36,.6); } .hchip.warn .s { color: var(--warn); }
+  .hchip.bad { border-color: rgba(248,113,113,.6); } .hchip.bad .s { color: var(--neg); }
+  .hchip.click { cursor: pointer; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(52,211,153,.7);} 70% { box-shadow: 0 0 0 8px rgba(52,211,153,0);} 100% { box-shadow: 0 0 0 0 rgba(52,211,153,0);} }
+  /* KPI cards with sparklines */
+  .kpis { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; }
+  .kpi { background: linear-gradient(160deg, rgba(30,41,59,.85), rgba(15,23,42,.85)); border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px 8px;
+    transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; animation: rise .45s ease both; display: flex; flex-direction: column; }
+  .kpi:hover { transform: translateY(-3px); border-color: rgba(56,189,248,.55); box-shadow: 0 10px 30px -12px var(--glow); }
+  .kpi .l { color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: .02em; }
+  .kpi .v { font-size: 22px; font-weight: 750; color: var(--ink2); font-variant-numeric: tabular-nums; line-height: 1.25; }
+  .kpi .s { font-size: 11.5px; color: var(--muted); }
+  .kpi .spark { height: 46px; margin-top: auto; padding-top: 6px; position: relative; }
+  /* pill tabs */
+  .ptabs { grid-column: 1 / -1; display: flex; gap: 4px; flex-wrap: wrap; background: rgba(15,23,42,.6); padding: 6px; border-radius: 14px; border: 1px solid var(--line); position: sticky; top: 54px; z-index: 10; backdrop-filter: blur(8px); }
+  .ptabs button { border: 0; background: none; color: var(--muted); font-weight: 600; border-radius: 10px; padding: 7px 13px; transition: all .15s ease; }
+  .ptabs button:hover { color: var(--ink); background: rgba(148,163,184,.08); }
+  .ptabs button.on { background: linear-gradient(135deg, #0ea5e9, #6366f1); color: #fff; box-shadow: 0 6px 20px -8px rgba(56,189,248,.8); }
+  .panel[hidden] { display: none !important; }
+  .grid3 { grid-column: 1 / -1; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .grid2 { grid-column: 1 / -1; display: grid; gap: 16px; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+  @media (max-width: 960px) { .grid2 { grid-template-columns: 1fr; } }
   .chartbox { position: relative; height: 380px; }
   .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--muted); margin-top: 8px; }
   .legend i { display: inline-block; width: 14px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
   .slider { margin: 12px 0 16px; }
   .slider .top { display: flex; justify-content: space-between; }
-  .slider .top b { font-variant-numeric: tabular-nums; }
-  .slider input { width: 100%; accent-color: var(--accent); }
+  .slider .top b { font-variant-numeric: tabular-nums; color: #7dd3fc; }
+  .slider input { width: 100%; accent-color: var(--accent); padding: 0; border: 0; background: none; }
   .slider .hint { font-size: 12px; color: var(--muted); }
   table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-  th, td { text-align: left; padding: 7px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
   th { color: var(--muted); font-weight: 600; font-size: 12px; }
   td.n, th.n { text-align: right; white-space: nowrap; }
+  tbody tr:hover td, table tr:hover td { background: rgba(56,189,248,.04); }
   .chip { display: inline-block; padding: 1px 8px; border-radius: 999px; background: var(--chip); font-size: 11px; margin: 0 4px 2px 0; color: var(--muted); }
-  .news a { color: var(--ink); text-decoration: none; } .news a:hover { text-decoration: underline; }
-  .news li { padding: 8px 0; border-bottom: 1px solid var(--line); list-style: none; }
-  .news ul { margin: 0; padding: 0; max-height: 420px; overflow: auto; }
-  .meta { font-size: 12px; color: var(--muted); }
-  .note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+  .news a { color: var(--ink); text-decoration: none; } .news a:hover { color: #7dd3fc; }
+  .news li { padding: 9px 0; border-bottom: 1px solid var(--line); list-style: none; }
+  .news ul { margin: 0; padding: 0; max-height: 520px; overflow: auto; }
   .tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
-  .tabs button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
-  #nav { display: flex; gap: 6px; flex-wrap: wrap; } #nav .btn.on { background: var(--accent); color: #fff; border-color: var(--accent); }
-  .star { cursor: pointer; font-size: 18px; color: var(--muted); background: none; border: 0; padding: 0 2px; } .star.on { color: #d4a017; }
+  .tabs button.on { background: linear-gradient(135deg, #0ea5e9, #6366f1); color: #fff; border-color: transparent; }
+  .dq { display: inline-flex; gap: 6px; align-items: center; font-size: 12px; padding: 3px 9px; border-radius: 999px; }
+  .st { font-weight: 650; white-space: nowrap; } .st.ok { color: var(--pos); } .st.warn { color: var(--warn); } .st.fail { color: var(--neg); } .st.info { color: var(--muted); }
+  tr.fail td { background: rgba(248,113,113,.07); } tr.warn td { background: rgba(251,191,36,.06); }
+  .star { cursor: pointer; font-size: 18px; color: var(--muted); background: none; border: 0; padding: 0 4px; } .star.on { color: #fbbf24; }
   .chips { display: flex; gap: 6px; flex-wrap: wrap; }
-  .rchip { padding: 3px 10px; border-radius: 999px; background: var(--chip); font-size: 12px; border: 1px solid transparent; cursor: pointer; }
-  .rchip.on { border-color: var(--accent); color: var(--accent); font-weight: 600; }
-  .calc { display: grid; grid-template-columns: 1fr 96px; gap: 6px 10px; align-items: center; }
-  .calc input { width: 96px; font: inherit; padding: 5px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); text-align: right; }
-  .calc .out { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
+  .rchip { padding: 4px 11px; border-radius: 999px; background: var(--chip); font-size: 12px; border: 1px solid transparent; cursor: pointer; color: var(--muted); font-weight: 600; }
+  .rchip.on { border-color: rgba(56,189,248,.6); color: #7dd3fc; background: rgba(56,189,248,.12); }
+  .calc { display: grid; grid-template-columns: 1fr 104px; gap: 6px 10px; align-items: center; }
+  .calc input { width: 104px; text-align: right; cursor: text; }
+  .calc .out { grid-column: 1 / -1; border-top: 1px dashed var(--line); padding-top: 10px; margin-top: 6px; }
+  /* gauge + chance ladder */
+  .gauge { position: relative; height: 150px; overflow: hidden; }
+  .gauge > div { position: absolute; left: 0; right: 0; top: 0; height: 290px; }
+  .gv { text-align: center; margin-top: 8px; }
+  .gauge .gv b { font-size: 30px; font-weight: 800; color: var(--ink2); display: block; line-height: 1; }
+  .zone { display: inline-block; margin-top: 6px; padding: 4px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 700; }
+  .lvl { display: grid; grid-template-columns: 1fr 76px 1.1fr 42px; align-items: center; gap: 8px; margin: 9px 0; font-size: 13px; }
+  .lvl .n { color: var(--ink); font-weight: 600; } .lvl .y { color: var(--ink2); font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+  .lvl .bar { height: 8px; background: rgba(148,163,184,.14); border-radius: 99px; overflow: hidden; }
+  .lvl .bar > div { height: 100%; border-radius: 99px; transition: width .5s ease; }
+  .lvl .p { color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+  .mini { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 4px 0 12px; }
+  .mini > div { background: rgba(15,23,42,.6); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; }
+  .mini .k { font-size: 11.5px; color: var(--muted); font-weight: 600; } .mini .v { font-size: 20px; font-weight: 800; color: var(--ink2); font-variant-numeric: tabular-nums; } .mini .s { font-size: 11.5px; color: #7dd3fc; }
+  details summary { cursor: pointer; color: #7dd3fc; }
 </style>
 </head>
 <body>
 <header>
-  <h1>CSE Price Path Model</h1>
+  <h1>CSE Equity Desk</h1>
   <select id="pick" aria-label="Stock"></select>
   <button class="star" id="star" title="Add to my watchlist">☆</button>
-  <span class="meta" id="gen"></span>
-  <button class="dq" id="dqbadge" hidden title="Data checks for this stock: click to see them"></button>
   <span class="sp"></span>
   <nav id="nav"></nav>
   <a class="btn primary" id="runnow" hidden target="_blank" rel="noopener" title="Opens GitHub Actions: press 'Run workflow' there">▶ Run now</a>
 </header>
 <main>
-  <section class="card full">
-    <div class="kpis" id="kpis"></div>
-  </section>
+  <section class="hero" id="hero"></section>
+  <div class="kpis" id="kpis"></div>
 
-  <section class="card full" id="sotpcard" hidden></section>
+  <nav class="ptabs" id="ptabs"></nav>
 
-  <section class="card full" id="peercard">
-    <h2><span id="peertitle">Peer comparison</span> <span class="meta">click a row to open it · click a heading to sort</span></h2>
-    <div id="sectortabs" class="tabs" style="margin-bottom:8px"></div>
-    <p class="note" id="peerbt" style="margin:0 0 8px"></p>
-    <div style="overflow-x:auto"><table id="peers"></table></div>
-    <p class="note">Valuation from CSE closing prices and StockAnalysis (S&P Global) TTM to Sep 2026. Bank ratios from each bank's 9M 2026 results release, bank-level; definitions differ (net Stage 3 vs gross impaired) — hover the Stage 3 cell. Fair value is n/m where ROE is below long-run growth.</p>
-  </section>
-
-  <section class="card">
-    <h2>6-month price path (weekly)</h2>
+  <!-- OVERVIEW -->
+  <section class="card panel" data-panel="overview">
+    <h2>6-month price path</h2><div class="sub">Weekly closes, then the model's simulated paths: the median, the 50% and 80% bands, and fair value. Dashed lines are scheduled events.</div>
     <div class="chartbox"><canvas id="chart"></canvas></div>
     <div class="legend">
-      <span><i style="background:var(--ink)"></i>Price history</span>
-      <span><i style="background:var(--accent)"></i>Median path</span>
-      <span><i style="background:var(--band50)"></i>50% band</span>
-      <span><i style="background:var(--band80)"></i>80% band</span>
+      <span><i style="background:var(--ink)"></i>Price</span><span><i style="background:var(--accent)"></i>Median path</span>
+      <span><i style="background:var(--band50)"></i>50% band</span><span><i style="background:var(--band80)"></i>80% band</span>
       <span><i style="background:var(--warn)"></i>Fair value</span>
-      <span>│ dashed lines = scheduled events</span>
     </div>
     <p class="note" id="pathnote"></p>
   </section>
-
-  <section class="card">
-    <h2>Scenario</h2>
+  <section class="card panel" data-panel="overview">
+    <h2>Scenario</h2><div class="sub">Move a slider and the price path re-simulates in your browser.</div>
     <div class="slider"><div class="top"><span>Volatility regime</span><b id="v_reg"></b></div>
       <select id="regime" style="width:100%"></select>
-      <div class="hint">Replay how much this stock swung in a past period (bands only; the median stays put)</div></div>
+      <div class="hint">Replay how much this stock swung in a past period (bands only)</div></div>
     <div id="sliders"></div>
     <button id="reset">Reset to today</button>
-    <p class="note">Sliders change the fair-value inputs (required return and ROE) using this stock's sensitivities, then the paths are re-simulated in your browser. Sensitivities are starting estimates until enough price history is stored to calibrate them.</p>
+  </section>
+  <div class="grid3 panel" data-panel="overview">
+    <section class="card"><h2>Price vs fair value</h2><div class="sub" id="gaugesub"></div>
+      <div class="gauge"><div><canvas id="gauge"></canvas></div></div><div class="gv" id="gaugev"></div><div style="text-align:center" id="gaugezone"></div></section>
+    <section class="card"><h2>Chances in 6 months</h2><div class="sub">From the model's simulated paths (price only).</div><div id="ladder"></div></section>
+    <section class="card" id="calccard"><h2>Your own fair value</h2><div class="sub" id="calcnote"></div>
+      <div class="calc" id="calc"></div>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;align-items:center">
+        <label><input type="checkbox" id="calcuse" style="padding:0"> Use it in the price path</label>
+        <button id="calcreset">Model's inputs</button>
+      </div></section>
+  </div>
+  <section class="card full panel" data-panel="overview" id="sotpcard" hidden></section>
+
+  <!-- VALUATION -->
+  <section class="card panel" data-panel="valuation" hidden>
+    <h2>Price-to-book over time</h2><div class="sub" id="pbsub">Weekly price ÷ the book value per share reported at the time, with its average and ±1 standard deviation band.</div>
+    <div class="chartbox" style="height:330px"><canvas id="pbchart"></canvas></div>
+  </section>
+  <section class="card panel" data-panel="valuation" hidden>
+    <h2>Valuation inputs</h2><div class="sub">What the fair value is built from.</div>
+    <div id="valtable"></div>
   </section>
 
-  <section class="card" id="calccard">
-    <h2>Your own fair value</h2>
-    <div class="calc" id="calc"></div>
-    <div class="bar" style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
-      <label><input type="checkbox" id="calcuse"> Use it in the price path</label>
-      <button id="calcreset">Back to the model's inputs</button>
-    </div>
-    <p class="note" id="calcnote"></p>
+  <!-- FUNDAMENTALS -->
+  <section class="card panel" data-panel="fundamentals" hidden>
+    <h2>Profit and book value</h2><div class="sub">Net profit by financial year (latest 12 months highlighted) and book value per share.</div>
+    <div class="chartbox" style="height:330px"><canvas id="fundchart"></canvas></div>
+  </section>
+  <section class="card panel" data-panel="fundamentals" hidden>
+    <h2>Return on equity</h2><div class="sub">Profit ÷ book value, year by year.</div>
+    <div class="chartbox" style="height:200px"><canvas id="roechart"></canvas></div>
+    <div id="fundmini" style="margin-top:12px"></div>
   </section>
 
-  <section class="card">
-    <div class="tabs" id="tabs"></div>
-    <div id="tabbody"></div>
+  <!-- PEERS -->
+  <section class="card full panel" data-panel="peers" hidden>
+    <h2 id="scattitle">Where it sits among peers</h2><div class="sub">Each dot is a stock in the sector: return on equity across, price-to-book up. Above the line looks dear for its ROE, below looks cheap. Click a dot to open it.</div>
+    <div class="chartbox" style="height:380px"><canvas id="scatter"></canvas></div>
+  </section>
+  <section class="card full panel" data-panel="peers" id="peercard" hidden>
+    <h2><span id="peertitle">Peer comparison</span></h2><div class="sub">Click a row to open it · click a heading to sort</div>
+    <div id="sectortabs" class="tabs" style="margin-bottom:8px"></div>
+    <p class="note" id="peerbt" style="margin:0 0 8px"></p>
+    <div style="overflow-x:auto"><table id="peers"></table></div>
+    <p class="note">Valuation from CSE closing prices and StockAnalysis (S&P Global) TTM to Sep 2026. Bank ratios from each bank's 9M 2026 results release. Fair value is n/m where the model makes no value call.</p>
   </section>
 
-  <section class="card news">
-    <h2>News <span class="meta" id="sent"></span></h2>
+  <!-- DIVIDENDS -->
+  <section class="card panel" data-panel="dividends" hidden>
+    <h2>Dividends per share</h2><div class="sub">Cash dividends by calendar year (split-adjusted), with the yield on that year's average price.</div>
+    <div class="chartbox" style="height:330px"><canvas id="divchart"></canvas></div>
+  </section>
+  <section class="card panel" data-panel="dividends" hidden>
+    <h2>Dividend summary</h2><div class="sub">Recent payments and what the model assumes.</div><div id="divsum"></div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="card full panel" data-panel="news" hidden>
+    <h2>News flow</h2><div class="sub" id="sent"></div>
+    <div class="chartbox" style="height:240px"><canvas id="newschart"></canvas></div>
+  </section>
+  <section class="card full panel news" data-panel="news" hidden>
+    <h2>Headlines</h2><div class="sub">Newest first, with the tone and weight the model gave each.</div>
     <ul id="news"></ul>
     <details class="note"><summary>How the news score works</summary>
-      <p><b>1. Collect.</b> Google News headlines for the company's name and aliases, every run. Junk pages (quote and chart sites) are dropped, and the same story from several outlets is counted once.</p>
-      <p><b>2. Tone (−1 to +1) per headline.</b> Clear finance words count (upgrade, record, oversubscribed / fraud, downgrade, loss, probe). Phrases are read by what moves: "profit up", "lower impairment" are positive; "profit falls", "impairment charges rise" are negative. Tone = (positive − negative) ÷ (positive + negative); a headline with no clear signal scores 0. Optional: FinBERT, a finance language model, when the run is started with that box ticked.</p>
-      <p><b>3. Importance weight by type.</b> Starting values (judgement, from how strongly each kind of news usually moves bank shares): results, ratings, legal 1.5 · dividend 1.2 · capital raise, expansion, regulatory 1.0 · management, index 0.8 · product 0.4 · award, CSR 0.2 · market recaps ("shares close lower, dragged by …") 0, because they only repeat the price move.</p>
-      <p><b>4. Index.</b> Weighted average of tone over the last 30 days, each headline's weight halving every 7 days, plus a neutral "anchor" worth one important headline, so one stray item cannot swing the score to ±1. In the forecast, +1 adds up to the stock's sentiment drift (e.g. +4% for COMB) over about a month, then fades; −1 does the reverse.</p>
+      <p><b>1. Collect.</b> Google News headlines for the company's name and aliases, every run. Junk pages are dropped, and the same story from several outlets is counted once.</p>
+      <p><b>2. Tone (−1 to +1) per headline.</b> Clear finance words count (upgrade, record, oversubscribed / fraud, downgrade, loss, probe), and phrases are read by what moves ("profit up" is positive, "profit falls" negative).</p>
+      <p><b>3. Importance weight by type.</b> Results, ratings, legal 1.5 · dividend 1.2 · capital raise, expansion, regulatory 1.0 · management, index 0.8 · product 0.4 · award, CSR 0.2 · market recaps 0, because they only repeat the price move.</p>
+      <p><b>4. Index.</b> Weighted average of tone over the last 30 days, each headline's weight halving every 7 days, plus a neutral anchor so one stray item cannot swing the score to ±1.</p>
       <p>Headlines only, not the full article, so read the items behind any big score before acting on it.</p>
       <div id="calib"></div>
     </details>
   </section>
 
-  <section class="card full">
-    <h2>Price history & market regimes <span class="meta" id="histnote"></span></h2>
+  <!-- HISTORY -->
+  <section class="card full panel" data-panel="history" hidden>
+    <h2>Price history & market regimes</h2><div class="sub" id="histnote"></div>
     <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px">
       <span class="chips" id="hranges"></span>
-      <label><input type="checkbox" id="hmkt"> Compare with ASPI (as % change)</label>
+      <label><input type="checkbox" id="hmkt" style="padding:0"> Compare with ASPI (as % change)</label>
       <span style="flex:1"></span><span class="meta">drag to zoom · scroll or pinch</span><button id="hzoom">Reset zoom</button>
     </div>
-    <div class="chartbox" style="height:300px"><canvas id="longchart"></canvas></div>
+    <div class="chartbox" style="height:340px"><canvas id="longchart"></canvas></div>
     <p class="note" id="mktnote"></p>
     <div id="regimetable" style="margin-top:12px"></div>
   </section>
 
-  <section class="card full">
-    <h2>Track record <span class="meta">backtest since 2017/2022 · live forecasts scored as they mature</span></h2>
+  <!-- DETAILS -->
+  <section class="card full panel" data-panel="details" hidden>
+    <div class="tabs" id="tabs"></div>
+    <div id="tabbody"></div>
+  </section>
+  <section class="card full panel" data-panel="details" hidden>
+    <h2>Track record</h2><div class="sub">Backtest since 2017/2022 · live forecasts scored as they mature</div>
     <div id="backtest"></div>
     <h3 style="margin:16px 0 6px;font-size:14px">Live forecasts</h3>
     <div id="track"></div>
   </section>
-
-  <section class="card full">
-    <h2>Model & data</h2>
+  <section class="card full panel" data-panel="details" hidden>
+    <h2>Model & data</h2><div class="sub" id="gen"></div>
     <div id="modelinfo"></div>
   </section>
 </main>
+
 
 <script>
 const $ = s => document.querySelector(s);
@@ -182,7 +268,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;',
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 let MKT = null;
 function renderStar() { const on = UI.Store.isWatched(D.symbol.split('.')[0]); $('#star').textContent = on ? '★' : '☆'; $('#star').classList.toggle('on', on); $('#star').title = on ? 'Remove from my watchlist' : 'Add to my watchlist'; }
-let D = null, chart = null, longChart = null, tab = 'valuation', histLen = 0;
+let D = null, chart = null, longChart = null, tab = 'health', histLen = 0;
 
 function regimeSigma() {
   const sel = $('#regime').value;
@@ -197,7 +283,7 @@ function buildRegimes() {
   $('#regime').onchange = redraw;
 }
 
-const REG_COLORS = ['rgba(26,127,75,.07)', 'rgba(179,38,30,.08)', 'rgba(179,38,30,.14)', 'rgba(31,95,191,.07)', 'rgba(154,103,0,.07)'];
+const REG_COLORS = ['rgba(52,211,153,.07)', 'rgba(248,113,113,.08)', 'rgba(248,113,113,.14)', 'rgba(56,189,248,.08)', 'rgba(251,191,36,.07)'];
 const regimeShade = {
   id: 'regimeShade',
   beforeDraw(c) {
@@ -310,35 +396,270 @@ function redraw() {
   kpis(sim, sc);
 }
 
+const SPARKS = {};
+function spark(id, labels, data, color, kind = 'line', fmtv = v => fmt(v)) {
+  const el = document.getElementById(id); if (!el) return;
+  if (SPARKS[id]) SPARKS[id].destroy();
+  const ctx = el.getContext('2d'), g = ctx.createLinearGradient(0, 0, 0, 46);
+  g.addColorStop(0, color + '55'); g.addColorStop(1, color + '00');
+  SPARKS[id] = new Chart(el, {type: kind === 'bar' ? 'bar' : 'line',
+    data: {labels, datasets: [{data, borderColor: color, backgroundColor: kind === 'bar' ? color + 'bb' : g, fill: kind === 'area', borderWidth: 2, pointRadius: 0, tension: .3, borderRadius: 3}]},
+    options: {responsive: true, maintainAspectRatio: false, animation: false, interaction: {mode: 'index', intersect: false},
+      plugins: {legend: {display: false}, tooltip: {displayColors: false, padding: 6, callbacks: {title: i => i[0].label, label: i => fmtv(i.raw)}}},
+      scales: {x: {display: false}, y: {display: false, grace: '8%'}}}});
+}
 function kpis(sim, sc) {
   const last = D.price.last, end = sim.bands[sim.bands.length - 1], fv = sim.fairPB * D.fundamentals.nav_per_share;
-  const ret = end.p50 / last - 1;
+  const ret = end.p50 / last - 1, neutral = D.valuation.mode === 'neutral' && !(USER.on && USER.pb);
+  const wk = sim.bands.map(b => 'Week ' + b.week);
+  const h = (D.history || []).slice(-60);
   const items = [
-    ['Last close', 'Rs ' + fmt(last), D.price.date],
-    D.valuation.mode === 'neutral'
-      ? ['Fair value today', D.valuation.reference_fair_value ? `<span class="meta">ref.</span> Rs ${fmt(D.valuation.reference_fair_value)}` : 'n/m',
-         D.valuation.neutral_reason || `ROE ${pctf(D.fundamentals.roe)} is below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B`]
-      : ['Fair value today', 'Rs ' + fmt(fv), `fair P/B ${sim.fairPB.toFixed(2)}× · ${fv > last ? 'upside' : 'downside'} ${pctf(fv / last - 1)}`],
-    ['Median in 6 months', 'Rs ' + fmt(end.p50), `<span class="${ret >= 0 ? 'pos' : 'neg'}">${ret >= 0 ? '+' : ''}${pctf(ret)}</span> price only`],
-    ['80% range in 6 months', `${fmt(end.p10, 0)} – ${fmt(end.p90, 0)}`, '1 in 10 chance below / above'],
-    ['P/E · P/B', `${D.valuation.pe}× · ${D.valuation.pb}×`, D.valuation.implied_coe != null ? `market-implied required return ${pctf(D.valuation.implied_coe)}` : `dividend yield ${pctf(D.valuation.dividend_yield)}`],
-    D.valuation.mode === 'sotp'
-      ? ['Sum of the parts', 'Rs ' + fmt(D.valuation.sotp.navps), `look-through value a share · trades at a ${pctf(D.valuation.sotp.discount, 0)} discount vs its normal ${pctf(D.valuation.sotp.normal_discount, 0)}`]
-      : D.valuation.mode === 'pb_roe_fit'
-      ? ['Valuation basis', 'Peer P/B vs ROE', `${esc(D.valuation.coe_basis || '')} · ROE ${pctf(sc.roe)}`]
-      : ['Required return used', pctf(sc.coe), `ROE ${pctf(sc.roe)} · growth ${pctf(D.fundamentals.long_run_growth)}${D.valuation.coe_basis && D.valuation.coe_basis !== 'prior' ? ' · ' + esc(D.valuation.coe_basis) : ''}`],
+    ['k_px', 'Last close', 'Rs ' + fmt(last), `${D.price.date}`],
+    neutral
+      ? ['k_fv', 'Fair value today', D.valuation.reference_fair_value ? `<span class="meta">ref.</span> Rs ${fmt(D.valuation.reference_fair_value)}` : 'No call', esc(D.valuation.neutral_reason || '').slice(0, 140)]
+      : ['k_fv', 'Fair value today', 'Rs ' + fmt(fv), `fair P/B ${sim.fairPB.toFixed(2)}× · <span class="${fv >= last ? 'pos' : 'neg'}">${UI.pct(fv / last - 1, 1, true)}</span>`],
+    ['k_med', 'Median in 6 months', 'Rs ' + fmt(end.p50), `<span class="${ret >= 0 ? 'pos' : 'neg'}">${UI.pct(ret, 1, true)}</span> price only`],
+    ['k_rng', '80% range, 6 months', `${fmt(end.p10, 0)} – ${fmt(end.p90, 0)}`, '1 in 10 chance below / above'],
+    ['k_pb', 'P/E · P/B', `${D.valuation.pe == null || D.valuation.pe < 0 ? 'loss' : D.valuation.pe + '×'} · ${D.valuation.pb}×`, D.valuation.implied_coe != null ? `implied required return ${pctf(D.valuation.implied_coe)}` : `ROE ${pctf(D.fundamentals.roe)}`],
+    ['k_dy', 'Dividend yield', pctf(D.valuation.dividend_yield), `Rs ${fmt(D.valuation.dividend_yield * last)} a share a year`],
   ];
   const ec = D.valuation.earnings_check;
   if (ec && ec.flag && D.valuation.mode !== 'sotp') {
     const alt = ec.fair_value_avg_profit ? ` On the 3-year average profit, fair value would be Rs ${fmt(ec.fair_value_avg_profit)}.` : '';
-    items.splice(2, 0, [{spike: '⚠ Profit jump', elevated: 'Profit well above history', slump: 'Profit below history', turnaround: 'Recent turnaround'}[ec.flag] || 'Profit check',
-      ec.ratio ? `${ec.ratio.toFixed(1)}× 3-yr avg` : 'after losses', `<span class="${ec.flag === 'spike' ? 'warn' : ''}">${esc(ec.text)}${alt}</span>`]);
+    items.push(['k_ec', {spike: '⚠ Profit jump', elevated: 'Profit well above history', slump: 'Profit below history', turnaround: 'Recent turnaround'}[ec.flag] || 'Profit check',
+      ec.ratio ? `${ec.ratio.toFixed(1)}× 3-yr avg` : 'after losses', `<span class="${ec.flag === 'spike' ? 'warn' : ''}">${esc(ec.text).slice(0, 150)}${alt}</span>`]);
   }
-  $('#kpis').innerHTML = items.map(([l, v, s]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
+  $('#kpis').innerHTML = items.map(([id, l, v, s2], i) => `<div class="kpi" style="animation-delay:${i * 40}ms"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s2}</div><div class="spark"><canvas id="${id}"></canvas></div></div>`).join('');
+  const up = h.length > 1 && h[h.length - 1].close >= h[0].close;
+  spark('k_px', h.map(p => p.date), h.map(p => p.close), up ? '#34d399' : '#f87171', 'area', v => 'Rs ' + fmt(v));
+  spark('k_fv', wk, sim.bands.map(b => b.fair_value), '#fbbf24', 'line', v => 'Rs ' + fmt(v));
+  spark('k_med', wk, sim.bands.map(b => b.p50), '#38bdf8', 'area', v => 'Rs ' + fmt(v));
+  spark('k_rng', wk, sim.bands.map(b => b.p90 - b.p10), '#a78bfa', 'bar', v => 'width Rs ' + fmt(v, 1));
+  const pbs = pbSeries().slice(-156);
+  spark('k_pb', pbs.map(p => p.date), pbs.map(p => p.pb), '#7dd3fc', 'line', v => v.toFixed(2) + '× book');
+  const dv = divByYear().slice(-8);
+  spark('k_dy', dv.map(d => d.year), dv.map(d => d.cash), '#34d399', 'bar', v => 'Rs ' + fmt(v));
+  if (ec && ec.flag && D.valuation.mode !== 'sotp' && D.earnings_hist) {
+    const e = D.earnings_hist; spark('k_ec', ['FY-2', 'FY-1', 'FY', 'TTM'], [...(e.fy || []).slice().reverse(), e.ttm], '#fbbf24', 'bar', v => 'Rs ' + fmt(v, 0) + ' mn');
+  }
   const xd = D.schedule.find(e => e.type === 'xd');
   $('#pathnote').textContent = xd
-    ? `Dividend run-up before ${xd.date}: ${(D.model.runup_share * 100).toFixed(0)}% of the yield (${D.model.event_study.method}). On XD the price drops by ${((D.model.xd_drop_ratio ?? 1) * 100).toFixed(0)}% of the Rs ${fmt((xd.dps_cash || 0) + (xd.dps_scrip || 0))} dividend at first, then drifts toward the lower fair value.`
+    ? `Dividend run-up before ${xd.date}: ${(D.model.runup_share * 100).toFixed(0)}% of the yield (${D.model.event_study.method}). On XD the price drops by about the dividend, then drifts toward fair value.`
     : 'No XD date inside the 6-month window.';
+  renderGauge(neutral ? null : fv); renderLadder(sim, neutral ? null : fv);
+}
+
+// ---------------- hero
+function renderHero() {
+  const h = D.history || [], last = D.price.last, prev = h.length > 1 ? h[h.length - 2].close : null, chg = prev ? last / prev - 1 : null;
+  const v = D.valuation, up = v.mode === 'neutral' ? null : v.fair_value / last - 1;
+  const b = D.baseline[D.baseline.length - 1], med = b.p50 / last - 1;
+  const C = D.checks, dqs = C ? (C.n.fail ? 'bad' : C.n.warn ? 'warn' : '') : '';
+  const method = {sotp: 'Valued on the sum of its parts', pb_roe_fit: 'Valued against peers\' P/B for their ROE', justified_pb: 'Valued on ROE vs required return', neutral: 'No value call: forecast anchored to today\'s P/B'}[v.mode] || '';
+  const days = Math.round((Date.now() - new Date(D.price.date + 'T14:30:00+05:30')) / 864e5);
+  const chips = [
+    ['Last close', 'Rs ' + fmt(last), chg == null ? D.price.date : `${UI.pct(chg, 2, true)} on the day · ${D.price.date}`, days <= 3 ? 'live' : '', ''],
+    ['Fair value', up == null ? 'No call' : 'Rs ' + fmt(v.fair_value), up == null ? 'see why below' : `${UI.pct(up, 1, true)} ${up >= 0 ? 'upside' : 'downside'}`, up != null && up < -0.1 ? 'warn' : '', ''],
+    ['6-month median', 'Rs ' + fmt(b.p50), `${UI.pct(med, 1, true)} · range ${fmt(b.p10, 0)}–${fmt(b.p90, 0)}`, '', ''],
+    ['Data checks', C ? `✓${C.n.ok}${C.n.warn ? ' ⚠' + C.n.warn : ''}${C.n.fail ? ' ✗' + C.n.fail : ''}` : '–', C ? (C.n.fail ? 'some inputs look wrong' : C.n.warn ? 'worth a look' : 'all clear') : '', dqs, 'click'],
+    ['News, 30 days', (D.sentiment >= 0 ? '+' : '') + D.sentiment.toFixed(2), D.sentiment > 0.15 ? 'positive tone' : D.sentiment < -0.15 ? 'negative tone' : 'neutral tone', D.sentiment < -0.15 ? 'warn' : '', 'news'],
+  ];
+  $('#hero').innerHTML = `<div><div class="eyebrow">CSE · ${esc(D.sector_group || '')}${D.sector && D.sector !== D.sector_group ? ' · ' + esc(D.sector) : ''}</div>
+    <h2>${esc(D.name)} <span class="sym">${esc(D.symbol)}</span></h2>
+    <p>${method}. Data as of ${esc(D.as_of)}; prices to ${esc(D.price.date)}.</p></div>
+    <div class="chips">${chips.map(([k, val, sub, cls, act]) => `<div class="hchip ${cls} ${act ? 'click' : ''}" ${act ? `data-act="${act}"` : ''}><div class="k">${k}</div><div class="v">${val}</div><div class="s">${sub}</div></div>`).join('')}</div>`;
+  $('#hero').querySelectorAll('[data-act]').forEach(c => c.onclick = () => {
+    if (c.dataset.act === 'click') { tab = 'checks'; showPanel('details'); renderTab(); } else showPanel(c.dataset.act);
+  });
+}
+
+// ---------------- gauge: price as % of fair value (or position in the 52-week range when there is no value call)
+let gaugeChart = null;
+const needle = {id: 'needle', afterDatasetDraw(c) {
+  const v = c.config.options.plugins.needle.value; if (v == null) return;
+  const m = c.getDatasetMeta(0).data[0]; if (!m) return;
+  const {x, y, outerRadius} = m, ang = Math.PI + Math.PI * Math.max(0, Math.min(1, v));
+  const ctx = c.ctx; ctx.save(); ctx.translate(x, y); ctx.rotate(ang);
+  ctx.beginPath(); ctx.moveTo(0, -3); ctx.lineTo(outerRadius - 6, 0); ctx.lineTo(0, 3); ctx.fillStyle = '#f1f5f9'; ctx.fill();
+  ctx.rotate(-ang); ctx.beginPath(); ctx.arc(0, 0, 6, 0, 2 * Math.PI); ctx.fill(); ctx.restore();
+}};
+function renderGauge(fv) {
+  const last = D.price.last;
+  let pos, label, zone, col, sub, segs, cols;
+  if (fv) {
+    const r = last / fv;                                      // 0.5 .. 1.5 mapped onto the dial
+    pos = (r - 0.5) / 1.0; segs = [20, 15, 10, 15, 40]; cols = ['#34d399', '#6ee7b7', '#94a3b8', '#fbbf24', '#f87171'];
+    [zone, col] = r < 0.7 ? ['Cheap', '#34d399'] : r < 0.85 ? ['Below fair value', '#6ee7b7'] : r <= 1.05 ? ['Around fair value', '#94a3b8'] : r <= 1.2 ? ['Above fair value', '#fbbf24'] : ['Expensive', '#f87171'];
+    label = `${Math.round(r * 100)}%`; sub = 'Price as a % of the model\'s fair value (100% = fair).';
+  } else {
+    const yr = (D.history || []).slice(-250).map(p => p.close), lo = Math.min(...yr), hi = Math.max(...yr);
+    pos = hi > lo ? (last - lo) / (hi - lo) : 0.5; segs = [20, 20, 20, 20, 20]; cols = ['#34d399', '#6ee7b7', '#94a3b8', '#fbbf24', '#f87171'];
+    [zone, col] = pos < 0.2 ? ['Near 52-week low', '#34d399'] : pos < 0.4 ? ['Lower part of range', '#6ee7b7'] : pos <= 0.6 ? ['Mid-range', '#94a3b8'] : pos <= 0.8 ? ['Upper part of range', '#fbbf24'] : ['Near 52-week high', '#f87171'];
+    label = `${Math.round(pos * 100)}%`; sub = `No value call, so this shows where the price sits in its 52-week range (Rs ${fmt(lo)} – ${fmt(hi)}).`;
+  }
+  $('#gaugesub').textContent = sub;
+  $('#gaugev').innerHTML = `<b>${label}</b>`;
+  $('#gaugezone').innerHTML = `<span class="zone" style="background:${col}22;color:${col};border:1px solid ${col}66">${zone}</span>`;
+  if (gaugeChart) gaugeChart.destroy();
+  gaugeChart = new Chart($('#gauge'), {type: 'doughnut', plugins: [needle],
+    data: {datasets: [{data: segs, backgroundColor: cols.map(c => c + '55'), borderColor: cols, borderWidth: 1, circumference: 180, rotation: -90, cutout: '72%'}]},
+    options: {responsive: true, maintainAspectRatio: false, animation: {duration: 600}, events: [], layout: {padding: {bottom: 4}},
+      plugins: {legend: {display: false}, tooltip: {enabled: false}, needle: {value: pos}}}});
+}
+
+// ---------------- chance ladder from the simulated 6-month distribution (lognormal fitted to p10 / p50 / p90)
+function normCdf(z) { const t = 1 / (1 + 0.2316419 * Math.abs(z)), d = 0.3989423 * Math.exp(-z * z / 2);
+  const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z > 0 ? 1 - p : p; }
+function renderLadder(sim, fv) {
+  const b = sim.bands[sim.bands.length - 1], last = D.price.last;
+  const mu = Math.log(b.p50), sd = (Math.log(b.p90) - Math.log(b.p10)) / (2 * 1.2816);
+  const above = x => 1 - normCdf((Math.log(x) - mu) / sd);
+  const lv = [['Up 20% or more', last * 1.2], ['Up 10% or more', last * 1.1]];
+  if (fv) lv.push(['At or above fair value', fv]);
+  lv.push(['Above today\'s price', last], ['Down 10% or less', last * 0.9, true], ['Down 20% or less', last * 0.8, true]);
+  const pcol = p => p >= .65 ? '#34d399' : p >= .4 ? '#38bdf8' : p >= .2 ? '#fbbf24' : '#f87171';
+  lv.sort((a, c) => c[1] - a[1]);
+  $('#ladder').innerHTML = lv.map(([n, x, below]) => {
+    const p = below ? 1 - above(x) : above(x);
+    return `<div class="lvl"><span class="n">${n}</span><span class="y">Rs ${fmt(x, x < 50 ? 2 : 1)}</span><div class="bar"><div style="width:${(p * 100).toFixed(0)}%;background:${below ? '#f87171' : pcol(p)}"></div></div><span class="p">${Math.round(p * 100)}%</span></div>`;
+  }).join('') + `<p class="note">"Down" rows are the chance of ending at or below that price. Median Rs ${fmt(b.p50)}.</p>`;
+}
+
+// ---------------- data helpers for the new charts
+function bvpsAt(date) {
+  const rows = D.fund_hist || [];
+  for (const r of rows) { const pub = new Date(r[0] + 'T00:00:00'); pub.setDate(pub.getDate() + 75); if (pub.toISOString().slice(0, 10) <= date && r[2]) return r[2]; }
+  return null;
+}
+function pbSeries() {
+  return (D.history_weekly || []).map(p => { const b = bvpsAt(p.date); return b ? {date: p.date, pb: p.close / b} : null; }).filter(Boolean);
+}
+function divByYear() {
+  const by = {};
+  (D.dividends || []).forEach(d => { const y = d.xd.slice(0, 4); by[y] = (by[y] || 0) + d.cash; });
+  const px = {}; (D.history_weekly || []).forEach(p => { const y = p.date.slice(0, 4); (px[y] = px[y] || []).push(p.close); });
+  return Object.keys(by).sort().map(y => ({year: y, cash: by[y], yield: px[y] ? by[y] / (px[y].reduce((a, c) => a + c, 0) / px[y].length) : null}));
+}
+const CH = {};
+function mk(id, cfg) { if (CH[id]) CH[id].destroy(); CH[id] = new Chart(document.getElementById(id), cfg); return CH[id]; }
+const AX = (extra = {}) => ({ticks: {color: '#94a3b8'}, grid: {color: 'rgba(148,163,184,.12)'}, border: {color: 'rgba(148,163,184,.2)'}, ...extra});
+
+function renderPB() {
+  const s = pbSeries().slice(-312);
+  if (s.length < 10) { $('#pbsub').textContent = 'Not enough book-value history yet.'; return; }
+  const vals = s.map(p => p.pb), mean = vals.reduce((a, c) => a + c, 0) / vals.length;
+  const sd = Math.sqrt(vals.reduce((a, c) => a + (c - mean) ** 2, 0) / vals.length);
+  const fair = D.valuation.mode === 'neutral' ? null : D.valuation.fair_pb;
+  const L = s.map(p => p.date), line = v => L.map(() => v);
+  mk('pbchart', {type: 'line', data: {labels: L, datasets: [
+      {label: '+1 sd', data: line(mean + sd), borderWidth: 0, pointRadius: 0},
+      {label: '−1 sd', data: line(Math.max(0, mean - sd)), borderWidth: 0, pointRadius: 0, fill: '-1', backgroundColor: 'rgba(56,189,248,.10)'},
+      {label: 'Average', data: line(mean), borderColor: '#94a3b8', borderDash: [5, 4], borderWidth: 1.2, pointRadius: 0},
+      ...(fair ? [{label: 'Model fair P/B', data: line(fair), borderColor: '#fbbf24', borderDash: [7, 4], borderWidth: 1.6, pointRadius: 0}] : []),
+      {label: 'P/B', data: vals, borderColor: '#38bdf8', borderWidth: 2, pointRadius: 0, tension: .2}]},
+    options: {responsive: true, maintainAspectRatio: false, animation: false, interaction: {mode: 'index', intersect: false},
+      plugins: {legend: {labels: {color: '#cbd5e1', boxWidth: 12, filter: i => !i.text.includes('sd')}}, tooltip: {callbacks: {label: i => `${i.dataset.label}: ${i.raw.toFixed(2)}×`}}},
+      scales: {x: AX({ticks: {color: '#94a3b8', maxTicksLimit: 8}, grid: {display: false}}), y: AX({ticks: {color: '#94a3b8', callback: v => v + '×'}})}}});
+  const now = vals[vals.length - 1], z = sd ? (now - mean) / sd : 0;
+  $('#pbsub').innerHTML = `Today ${now.toFixed(2)}× book vs a ${(L.length / 52).toFixed(0)}-year average of ${mean.toFixed(2)}× (${z >= 0 ? '+' : ''}${z.toFixed(1)} standard deviations)${fair ? `; the model's fair P/B is ${fair.toFixed(2)}×` : ''}. Book value per share is taken as reported about 75 days after each period end.`;
+}
+
+function renderFund() {
+  const rows = (D.fund_hist || []).slice().reverse();
+  if (!rows.length) return;
+  const last = rows.length - 1, f = D.fundamentals;
+  const shares = rows[last][1] && rows[last][2] ? rows[last][1] / rows[last][2] : (f.eps_ttm ? rows[last][3] / f.eps_ttm : null);
+  const lab = rows.map((r, i) => i === last ? 'Last 12m' : 'FY ' + r[0].slice(0, 7));
+  const big = Math.max(...rows.map(r => Math.abs(r[3] || 0))) > 5000, k = big ? 1000 : 1, unit = big ? 'Rs bn' : 'Rs mn';
+  mk('fundchart', {data: {labels: lab, datasets: [
+      {type: 'bar', label: `Net profit (${unit})`, data: rows.map(r => r[3] == null ? null : r[3] / k), yAxisID: 'y', borderRadius: 6,
+       backgroundColor: rows.map((r, i) => (r[3] || 0) < 0 ? 'rgba(248,113,113,.75)' : i === last ? 'rgba(167,139,250,.85)' : 'rgba(56,189,248,.7)')},
+      {type: 'line', label: 'Book value a share (Rs)', data: rows.map(r => r[2]), yAxisID: 'y2', borderColor: '#fbbf24', backgroundColor: '#fbbf24', pointRadius: 4, tension: .3}]},
+    options: {responsive: true, maintainAspectRatio: false, animation: {duration: 500}, interaction: {mode: 'index', intersect: false},
+      plugins: {legend: {labels: {color: '#cbd5e1', boxWidth: 12}}},
+      scales: {x: AX({grid: {display: false}}), y: AX({title: {display: true, text: unit, color: '#94a3b8'}}), y2: AX({position: 'right', grid: {display: false}, title: {display: true, text: 'Rs a share', color: '#94a3b8'}})}}});
+  const roe = rows.map(r => { const eq = r[1] || (shares && r[2] ? r[2] * shares : null); return eq && r[3] != null ? r[3] / eq : null; });
+  const coe = f.cost_of_equity;
+  mk('roechart', {type: 'bar', data: {labels: lab, datasets: [
+      {label: 'ROE', data: roe, borderRadius: 6, backgroundColor: roe.map(x => x == null ? 'transparent' : x >= coe ? 'rgba(52,211,153,.75)' : x >= 0 ? 'rgba(251,191,36,.7)' : 'rgba(248,113,113,.75)')},
+      {type: 'line', label: 'Required return', data: lab.map(() => coe), borderColor: '#94a3b8', borderDash: [5, 4], pointRadius: 0, borderWidth: 1.2}]},
+    options: {responsive: true, maintainAspectRatio: false, animation: {duration: 500},
+      plugins: {legend: {labels: {color: '#cbd5e1', boxWidth: 12}}, tooltip: {callbacks: {label: i => `${i.dataset.label}: ${pctf(i.raw)}`}}},
+      scales: {x: AX({grid: {display: false}}), y: AX({ticks: {color: '#94a3b8', callback: v => (v * 100).toFixed(0) + '%'}})}}});
+  const e = D.earnings_hist, avg = e && e.fy && e.fy.length ? e.fy.reduce((a, c) => a + c, 0) / e.fy.length : null;
+  $('#fundmini').innerHTML = `<div class="mini">${[
+    ['EPS, 12 months', 'Rs ' + fmt(f.eps_ttm), 'per share'], ['Book value', 'Rs ' + fmt(f.nav_per_share), 'per share'],
+    ['ROE used', pctf(f.roe), `required ${pctf(coe)}`], ['Cash payout', pctf(f.payout_cash, 0), 'of profit'],
+    ...(avg ? [['Profit vs 3-yr avg', (e.ttm / avg).toFixed(1) + '×', avg > 0 ? 'last 12m ÷ average' : 'average was a loss']] : []),
+  ].map(([kk, v, s2]) => `<div><div class="k">${kk}</div><div class="v">${v}</div><div class="s">${s2}</div></div>`).join('')}</div>`;
+}
+
+function renderScatter() {
+  const g = D.sector_group, peers = IDX.stocks.filter(s => s.sector_group === g && s.pb > 0 && s.pb < 12 && s.roe > -0.5 && s.roe < 1.5);
+  const me = D.symbol.split('.')[0];
+  $('#scattitle').textContent = `Where ${me} sits among ${g.toLowerCase()} peers`;
+  const xs = peers.map(s => s.roe), lo = Math.min(0, ...xs), hi = Math.max(0.3, ...xs);
+  const f = D.fundamentals, fit = D.sector_pb_fit;
+  const curve = [];
+  for (let i = 0; i <= 40; i++) {
+    const r = lo + (hi - lo) * i / 40;
+    const y = fit ? Math.exp(fit.a + fit.b * r) : (f.cost_of_equity > f.long_run_growth && r > 0 ? CSEModel.fairPB(r, f.cost_of_equity, f.long_run_growth, f.roe_incremental) : null);
+    if (y != null && y < 12) curve.push({x: r, y});
+  }
+  const ch = mk('scatter', {type: 'scatter', data: {datasets: [
+      {label: fit ? 'Peer fit: P/B for a given ROE' : 'Fair P/B for a given ROE (this stock\'s required return)', data: curve, showLine: true, borderColor: '#fbbf24', borderDash: [6, 4], borderWidth: 1.5, pointRadius: 0},
+      {label: 'Peers', data: peers.filter(s => s.name !== me).map(s => ({x: s.roe, y: s.pb, n: s.name, l: s.label})), backgroundColor: 'rgba(56,189,248,.55)', borderColor: '#38bdf8', pointRadius: 6, pointHoverRadius: 9},
+      {label: me, data: peers.filter(s => s.name === me).map(s => ({x: s.roe, y: s.pb, n: s.name, l: s.label})), backgroundColor: '#a78bfa', borderColor: '#f8fafc', borderWidth: 2, pointRadius: 10, pointHoverRadius: 12}]},
+    options: {responsive: true, maintainAspectRatio: false, animation: {duration: 500},
+      onClick: (e, els) => { const el = els.find(x => x.datasetIndex > 0); if (el) { const p = ch.data.datasets[el.datasetIndex].data[el.index]; if (p.n && p.n !== me) { $('#pick').value = p.n; load(p.n); window.scrollTo({top: 0, behavior: 'smooth'}); } } },
+      plugins: {legend: {labels: {color: '#cbd5e1', boxWidth: 12}}, tooltip: {callbacks: {label: i => i.raw.n ? `${i.raw.n} · ${i.raw.l}: ROE ${pctf(i.raw.x)}, P/B ${i.raw.y.toFixed(2)}×` : `ROE ${pctf(i.raw.x)} → P/B ${i.raw.y.toFixed(2)}×`}}},
+      scales: {x: AX({title: {display: true, text: 'Return on equity', color: '#94a3b8'}, ticks: {color: '#94a3b8', callback: v => (v * 100).toFixed(0) + '%'}}),
+               y: AX({title: {display: true, text: 'Price ÷ book value', color: '#94a3b8'}, ticks: {color: '#94a3b8', callback: v => v + '×'}, min: 0})}}});
+}
+
+function renderDivs() {
+  const d = divByYear().slice(-12);
+  mk('divchart', {data: {labels: d.map(x => x.year), datasets: [
+      {type: 'bar', label: 'Cash dividend (Rs a share)', data: d.map(x => x.cash), backgroundColor: 'rgba(52,211,153,.7)', borderRadius: 6, yAxisID: 'y'},
+      {type: 'line', label: 'Yield on average price', data: d.map(x => x.yield), borderColor: '#38bdf8', backgroundColor: '#38bdf8', pointRadius: 4, tension: .3, yAxisID: 'y2'}]},
+    options: {responsive: true, maintainAspectRatio: false, animation: {duration: 500}, interaction: {mode: 'index', intersect: false},
+      plugins: {legend: {labels: {color: '#cbd5e1', boxWidth: 12}}, tooltip: {callbacks: {label: i => i.datasetIndex ? `Yield ${pctf(i.raw)}` : `Rs ${fmt(i.raw)}`}}},
+      scales: {x: AX({grid: {display: false}}), y: AX({title: {display: true, text: 'Rs a share', color: '#94a3b8'}}),
+               y2: AX({position: 'right', grid: {display: false}, ticks: {color: '#94a3b8', callback: v => (v * 100).toFixed(0) + '%'}})}}});
+  const recent = (D.dividends || []).slice(-6).reverse(), xd = D.schedule.find(e => e.type === 'xd');
+  $('#divsum').innerHTML = `<div class="mini">${[
+    ['Yield today', pctf(D.valuation.dividend_yield), 'on the last close'], ['Assumed, 12 months', 'Rs ' + fmt(D.valuation.dividend_yield * D.price.last), 'per share'],
+    ['Payout', pctf(D.fundamentals.payout_cash, 0), 'of profit'], ['Next XD', xd ? xd.date : '–', xd ? 'Rs ' + fmt((xd.dps_cash || 0) + (xd.dps_scrip || 0)) + ' expected' : 'none in 6 months']]
+    .map(([kk, v, s2]) => `<div><div class="k">${kk}</div><div class="v" style="font-size:18px">${v}</div><div class="s">${s2}</div></div>`).join('')}</div>
+    <table><tr><th>XD date</th><th class="n">Cash (Rs)</th></tr>${recent.map(r => `<tr><td>${r.xd}</td><td class="n">${fmt(r.cash)}</td></tr>`).join('') || '<tr><td class="meta" colspan="2">No dividends on record.</td></tr>'}</table>`;
+}
+
+function renderNewsChart() {
+  const w = D.news_weekly || [];
+  mk('newschart', {data: {labels: w.map(x => x.week), datasets: [
+      {type: 'bar', label: 'Weighted tone', data: w.map(x => x.tone), yAxisID: 'y', borderRadius: 4,
+       backgroundColor: w.map(x => x.tone > 0.05 ? 'rgba(52,211,153,.75)' : x.tone < -0.05 ? 'rgba(248,113,113,.75)' : 'rgba(148,163,184,.4)')},
+      {type: 'line', label: 'Headlines', data: w.map(x => x.n), yAxisID: 'y2', borderColor: '#a78bfa', backgroundColor: '#a78bfa', pointRadius: 2, tension: 0}]},
+    options: {responsive: true, maintainAspectRatio: false, animation: {duration: 500}, interaction: {mode: 'index', intersect: false},
+      plugins: {legend: {labels: {color: '#cbd5e1', boxWidth: 12}}, tooltip: {callbacks: {title: i => 'Week of ' + i[0].label, label: i => i.datasetIndex ? `${i.raw} headlines` : `tone ${i.raw >= 0 ? '+' : ''}${i.raw.toFixed(2)}`}}},
+      scales: {x: AX({grid: {display: false}, ticks: {color: '#94a3b8', maxTicksLimit: 10}}), y: AX({min: -1, max: 1}), y2: AX({position: 'right', grid: {display: false}, min: 0})}}});
+}
+
+// ---------------- top-level panels
+const PANELS = [['overview', 'Overview'], ['valuation', 'Valuation'], ['fundamentals', 'Fundamentals'], ['peers', 'Peers'], ['dividends', 'Dividends'], ['news', 'News'], ['history', 'History'], ['details', 'Details & data checks']];
+let panel = 'overview';
+function showPanel(p) {
+  panel = p;
+  $('#ptabs').innerHTML = PANELS.map(([k, l]) => `<button class="${k === p ? 'on' : ''}" data-p="${k}">${l}</button>`).join('');
+  $('#ptabs').querySelectorAll('button').forEach(b => b.onclick = () => showPanel(b.dataset.p));
+  document.querySelectorAll('.panel').forEach(el => el.hidden = el.dataset.panel !== p);
+  if (D) renderPanel();
+}
+function renderPanel() {
+  ({overview: () => { if (chart) chart.resize(); if (gaugeChart) gaugeChart.resize(); },
+    valuation: () => { renderPB(); $('#valtable').innerHTML = VALTABLE(); },
+    fundamentals: renderFund, peers: () => { renderScatter(); renderPeers(); }, dividends: renderDivs,
+    news: () => { renderNewsChart(); renderNews(); }, history: renderHistory, details: () => { renderTab(); renderModel(); }})[panel]();
 }
 
 const eventLines = {
@@ -372,9 +693,9 @@ function drawChart(bands) {
     {label: 'p10', data: series('p10'), borderWidth: 0, pointRadius: 0, fill: '-1', backgroundColor: css('--band80')},
     {label: 'p75', data: series('p75'), borderWidth: 0, pointRadius: 0, fill: false},
     {label: 'p25', data: series('p25'), borderWidth: 0, pointRadius: 0, fill: '-1', backgroundColor: css('--band50')},
-    {label: 'Median', data: series('p50'), borderColor: css('--accent'), borderWidth: 2, pointRadius: 0},
+    {label: 'Median', data: series('p50'), borderColor: '#38bdf8', borderWidth: 2.5, pointRadius: 0, tension: .25},
     {label: 'Fair value', data: [...pad, null, ...bands.map(b => b.fair_value)], borderColor: css('--warn'), borderWidth: 1.5, borderDash: [6, 4], pointRadius: 0},
-    {label: 'Price', data: [...hist.map(h => h.close), ...Array(bands.length).fill(null)], borderColor: css('--ink'), borderWidth: 1.5, pointRadius: 0},
+    {label: 'Price', data: [...hist.map(h => h.close), ...Array(bands.length).fill(null)], borderColor: '#f1f5f9', borderWidth: 2, pointRadius: 0, tension: .2},
   ];
   if (chart) { chart.data.labels = labels; chart.data.datasets = ds; chart.update('none'); return; }
   chart = new Chart($('#chart'), {
@@ -390,16 +711,17 @@ function drawChart(bands) {
   });
 }
 
-function renderTab() {
-  const T = {
-    valuation: () => {
+function VALTABLE() {
       const f = D.fundamentals, v = D.valuation;
       const rows = [['EPS (trailing)', 'Rs ' + fmt(f.eps_ttm)], ['NAV per share', 'Rs ' + fmt(f.nav_per_share)], ['ROE', pctf(f.roe)],
         ['Cash payout', pctf(f.payout_cash, 0)], ['P/E', v.pe + '×'], ['P/B', v.pb + '×'], ['Fair P/B (base)', v.fair_pb + '×'],
         ['Fair value (base)', 'Rs ' + fmt(v.fair_value)], ['Market-implied required return', pctf(v.implied_coe)]];
       return `<table>${rows.map(r => `<tr><td>${r[0]}</td><td class="n">${r[1]}</td></tr>`).join('')}</table>
+        ${v.coe_basis && v.coe_basis !== 'prior' ? `<p class="note">${esc(v.coe_basis)}</p>` : ''}
         <p class="note">Fair P/B = (ROE − g) ÷ (required return − g) when ROE ≥ required return, otherwise ROE ÷ required return (growth below the cost of equity adds no value). Data as of ${D.as_of}.</p>`;
-    },
+}
+function renderTab() {
+  const T = {
     health: () => (D.sector_metrics || D.bank_metrics) ? `<table><tr><th>${esc(D.sector_group || 'Bank')} metric (Sep 2026 unless noted)</th><th class="n">Latest</th><th class="n">Prior</th><th>Note</th></tr>
       ${(D.sector_metrics || D.bank_metrics).map(m => `<tr><td>${esc(m[0])}</td><td class="n">${m[1] ?? '–'}</td><td class="n">${m[2] ?? '–'}</td><td class="meta">${esc(m[3] || '')}</td></tr>`).join('')}</table>
       <p class="note">Sources: ${esc(D.sources || '')}</p>
@@ -411,7 +733,7 @@ function renderTab() {
       <p class="note"><b>Debt purpose:</b> ${D.debt_verdict || '–'}</p>`,
     checks: () => renderChecks(),
   };
-  $('#tabs').innerHTML = [['valuation', 'Valuation'], ['health', 'Sector health'], ['events', 'Events'], ['dossier', 'Dossier'], ['checks', 'Data check']]
+  $('#tabs').innerHTML = [['health', 'Sector health'], ['checks', 'Data check'], ['events', 'Events'], ['dossier', 'Dossier']]
     .map(([k, l]) => `<button class="${k === tab ? 'on' : ''}" data-t="${k}">${l}</button>`).join('');
   $('#tabs').querySelectorAll('button').forEach(b => b.onclick = () => { tab = b.dataset.t; renderTab(); });
   $('#tabbody').innerHTML = T[tab]();
@@ -451,7 +773,7 @@ function renderChecks() {
 }
 function renderDqBadge() {
   const C = D.checks, b = $('#dqbadge');
-  if (!C) { b.hidden = true; return; }
+  if (!b || !C) return;
   b.hidden = false;
   b.innerHTML = `Data: <span class="st ok">✓${C.n.ok}</span>${C.n.warn ? `<span class="st warn">⚠${C.n.warn}</span>` : ''}${C.n.fail ? `<span class="st fail">✗${C.n.fail}</span>` : ''}`;
   b.onclick = () => { tab = 'checks'; renderTab(); $('#tabs').scrollIntoView({behavior: 'smooth', block: 'start'}); };
@@ -612,7 +934,7 @@ function renderPeers() {
   $('#peers').innerHTML = `<tr>${cols.map(([k, l]) => `<th class="${k === 'label' ? '' : 'n'}" data-k="${k}" style="cursor:pointer">${l}${peerSort.key === k ? (peerSort.dir > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}</tr>` +
     rows.map(r => `<tr data-n="${esc(r.name)}" style="cursor:pointer${D && D.symbol === r.symbol ? ';background:var(--chip)' : ''}">${cols.map(([k, , f]) => `<td class="${k === 'label' ? '' : 'n'}">${f(r)}</td>`).join('')}</tr>`).join('');
   $('#peers').querySelectorAll('th').forEach(th => th.onclick = () => { const k = th.dataset.k; peerSort = {key: k, dir: peerSort.key === k ? -peerSort.dir : -1}; renderPeers(); });
-  $('#peers').querySelectorAll('tr[data-n]').forEach(tr => tr.onclick = () => { $('#pick').value = tr.dataset.n; load(tr.dataset.n); window.scrollTo({top: $('#peercard').offsetTop + $('#peercard').offsetHeight - 40, behavior: 'smooth'}); });
+  $('#peers').querySelectorAll('tr[data-n]').forEach(tr => tr.onclick = () => { $('#pick').value = tr.dataset.n; load(tr.dataset.n); window.scrollTo({top: 0, behavior: 'smooth'}); });
 }
 
 let BT = null, SOTP = null;
@@ -687,8 +1009,10 @@ async function load(name) {
   D = await (await fetch(`data/${name}.json?ts=${Date.now()}`)).json();
   $('#pick').value = name;
   try { history.replaceState(null, '', `?s=${encodeURIComponent(D.symbol.split('.')[0])}`); } catch (e) {}
-  $('#gen').textContent = `${D.name} · updated ${D.generated}`;
-  buildRegimes(); renderTab(); renderNews(); renderModel(); renderHistory(); buildSliders(); buildCalc(); resetSliders(); renderSotp(); renderDqBadge(); renderStar(); peerGroup = D.sector_group || 'Banks'; renderPeers();
+  $('#gen').textContent = `${D.name} · model updated ${D.generated}`;
+  document.title = `${D.symbol.split('.')[0]} · CSE Equity Desk`;
+  peerGroup = D.sector_group || 'Banks';
+  renderHero(); buildRegimes(); buildSliders(); buildCalc(); resetSliders(); renderSotp(); renderStar(); renderPanel();
 }
 
 (async () => {
@@ -707,8 +1031,11 @@ async function load(name) {
     $('#runnow').hidden = localStorage.getItem('cse_owner') !== '1';
   } catch (e) {}
   $('#reset').onclick = resetSliders;
+  Chart.defaults.font.family = 'Inter, -apple-system, Segoe UI, sans-serif'; Chart.defaults.color = '#94a3b8';
+  Chart.defaults.plugins.tooltip.backgroundColor = '#0f172a'; Chart.defaults.plugins.tooltip.borderColor = '#334155'; Chart.defaults.plugins.tooltip.borderWidth = 1;
+  Chart.defaults.plugins.tooltip.padding = 10; Chart.defaults.plugins.tooltip.titleColor = '#f1f5f9'; Chart.defaults.plugins.tooltip.bodyColor = '#e2e8f0';
   UI.nav('Dashboard');
-  UI.market().then(m => { MKT = m; if (D) renderHistory(); });
+  UI.market().then(m => { MKT = m; if (D && panel === 'history') renderHistory(); });
   $('#hranges').innerHTML = ['1M', '6M', '1Y', '3Y', '5Y', 'All'].map(r => `<span class="rchip ${r === hRange ? 'on' : ''}" data-r="${r}">${r}</span>`).join('');
   $('#hranges').querySelectorAll('.rchip').forEach(c => c.onclick = () => { hRange = c.dataset.r; $('#hranges').querySelectorAll('.rchip').forEach(x => x.classList.toggle('on', x === c)); renderHistory(); });
   $('#hmkt').onchange = renderHistory;
@@ -718,7 +1045,11 @@ async function load(name) {
   $('#calcreset').onclick = () => { buildCalc(); redraw(); };
   const want = (new URLSearchParams(location.search).get('s') || '').toUpperCase().split('.')[0];
   const wantTab = new URLSearchParams(location.search).get('tab');
-  if (['valuation', 'health', 'events', 'dossier', 'checks'].includes(wantTab)) tab = wantTab;
+  const wantPanel = new URLSearchParams(location.search).get('view');
+  if (['health', 'events', 'dossier', 'checks'].includes(wantTab)) { tab = wantTab; panel = 'details'; }
+  if (wantTab === 'valuation') panel = 'valuation';
+  if (PANELS.some(([k]) => k === wantPanel)) panel = wantPanel;
+  showPanel(panel);
   const hit = idx.stocks.find(s => s.symbol.split('.')[0] === want || s.name.toUpperCase() === want);
   if (idx.stocks.length) load((hit || idx.stocks[0]).name);
   renderTrack();
