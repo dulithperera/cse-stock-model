@@ -31,10 +31,12 @@
   tr.fail td { background: color-mix(in srgb, var(--neg) 7%, transparent); } tr.warn td { background: color-mix(in srgb, var(--warn) 7%, transparent); }
   .lead { color: var(--muted); max-width: 900px; }
 </style>
+<script src="common.js"></script>
+<style>#nav{display:flex;gap:6px;flex-wrap:wrap} #nav .btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}</style>
 </head>
 <body>
 <header><h1>Data quality</h1><span class="meta" id="gen"></span><span class="sp"></span>
-  <a class="btn" href="./">← Dashboard</a><a class="btn" href="methods.html">How it works</a></header>
+  <nav id="nav"></nav></header>
 <main>
 <p class="lead">Every day each stock's inputs are checked against the Colombo Stock Exchange's own data (shares in issue,
 last close, 52-week high and low) and against each other (EPS vs profit ÷ shares, ROE vs profit ÷ equity, the research file vs
@@ -52,6 +54,7 @@ the latest statements, assumed vs actually paid dividends, how old the financial
 with care until fixed · ℹ Info: reference only. Found something? Open the stock and use "Report a problem" in its Data check tab.</p>
 </main>
 <script>
+UI.nav('Data quality');
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const ST = {ok: '✓ OK', warn: '⚠ Check', fail: '✗ Likely wrong', info: 'ℹ Info'}, RANK = {fail: 0, warn: 1, ok: 2, info: 3};

@@ -51,6 +51,16 @@ dashboard's Data check tab and the [Data quality page](https://dulithperera.gith
 **3. Live track record.** Since 10 Dec 2026 every forecast is logged and scored when its horizon passes
 ([`src/track.py`](src/track.py)), so the out-of-sample record builds up on the dashboard.
 
+## Pages
+
+| Page | What it does |
+|---|---|
+| [Dashboard](https://dulithperera.github.io/cse-stock-model/) | One stock: fair value, 6-month price path, scenario sliders, your own fair value calculator, price history vs ASPI with zoom, data checks |
+| [Screener](https://dulithperera.github.io/cse-stock-model/screener.html) | Filter and sort all stocks (sector, upside, P/E, P/B, ROE, yield, volatility, backtest-proven sectors, data quality); shareable links; CSV |
+| [Compare](https://dulithperera.github.io/cse-stock-model/compare.html) | Up to 4 stocks: rebased performance vs ASPI, 6-month ranges, side-by-side table |
+| [My stocks](https://dulithperera.github.io/cse-stock-model/portfolio.html) | Watchlist and holdings kept in your browser only (export/import to move devices) |
+| [Data quality](https://dulithperera.github.io/cse-stock-model/checks.html) | Every input checked against CSE and against each other |
+
 ## How the forecast works
 
 Price is modelled as **fair value × a gap that closes over time**:

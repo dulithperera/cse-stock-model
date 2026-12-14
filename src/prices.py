@@ -134,6 +134,10 @@ def update(symbols: list[str], log=print) -> dict:
             y = ipx[["date", "close"]].rename(columns={"close": "aspi"})
             m = pd.concat([y[~y["date"].isin(set(m["date"]))], m])
         state["^CSE"] = {"tried": today, "rows": int(len(ipx))}
+    # ~1 year of daily ASPI from CSE's chart endpoint, refreshed every run (its closes replace any value stored earlier for the same day)
+    ih = cse_api.index_history("ASPI")
+    if ih:
+        m = pd.concat([m, pd.DataFrame([{"date": r["date"], "aspi": r["close"]} for r in ih if r["date"] < today])])
     aspi = cse_api.post("aspiData")
     n = colombo_now()
     if isinstance(aspi, dict) and aspi.get("value") and n.weekday() < 5 and n.hour * 60 + n.minute >= 14 * 60 + 45:

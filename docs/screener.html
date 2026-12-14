@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screener · CSE Price Path Model</title>
+<link rel="stylesheet" href="app.css">
+<script src="common.js"></script>
+</head>
+<body>
+<header><h1>Screener</h1><span class="meta" id="gen"></span><span class="sp"></span><nav id="nav"></nav></header>
+<main>
+  <section class="card">
+    <div class="bar" style="margin-bottom:10px"><b>Quick screens:</b><span class="chips" id="presets"></span></div>
+    <div class="chips" id="sectors" style="margin-bottom:12px"></div>
+    <div class="bar" id="filters">
+      <label class="field">Upside to fair value ≥<input type="number" id="f_up" step="5" placeholder="%"></label>
+      <label class="field">6-month median ≥<input type="number" id="f_med" step="1" placeholder="%"></label>
+      <label class="field">P/E ≤<input type="number" id="f_pe" step="1"></label>
+      <label class="field">P/B ≤<input type="number" id="f_pb" step="0.1"></label>
+      <label class="field">ROE ≥<input type="number" id="f_roe" step="1" placeholder="%"></label>
+      <label class="field">Dividend yield ≥<input type="number" id="f_dy" step="0.5" placeholder="%"></label>
+      <label class="field">Volatility ≤<input type="number" id="f_vol" step="5" placeholder="%"></label>
+      <label class="field">Search<input id="f_q" placeholder="name or symbol" size="14"></label>
+    </div>
+    <div class="bar" style="margin-top:10px">
+      <label><input type="checkbox" id="f_fv"> Has a fair value</label>
+      <label title="Banks, hotels, finance companies, insurance, manufacturing and power (book-value method), plus holding companies on sum of the parts"><input type="checkbox" id="f_proven"> Only where the value signal worked in the backtest</label>
+      <label><input type="checkbox" id="f_dq"> Hide stocks with likely-wrong data (✗)</label>
+      <label><input type="checkbox" id="f_watch"> ★ My watchlist only</label>
+      <span class="sp" style="flex:1"></span>
+      <button id="reset">Clear filters</button>
+      <button id="share" title="Copy a link to this screen">Copy link</button>
+      <button id="csv">Download CSV</button>
+    </div>
+  </section>
+  <section class="card">
+    <div class="bar" style="margin-bottom:8px"><b id="count"></b><span class="meta">Tick up to 4 rows, then</span><button id="cmp" class="on" disabled>Compare selected</button><span class="meta" id="hint"></span></div>
+    <div style="overflow-x:auto"><table id="t"></table></div>
+    <p class="note">Upside = fair value ÷ price − 1 (blank where the model makes no value call). 6-month median = the middle of the model's simulated
+      price paths, price only. Volatility is annualised. ✓/⚠/✗ = the stock's data checks. Not investment advice.</p>
+  </section>
+</main>
+<script>
+const {$, esc, fmt, pct, Store, nav, index, upside} = UI;
+nav('Screener');
+let ROWS = [], PROVEN = new Set(), SOTP = new Set(), sort = {k: 'up', d: -1}, sectors = new Set(), picked = new Set();
+const F = ['f_up', 'f_med', 'f_pe', 'f_pb', 'f_roe', 'f_dy', 'f_vol', 'f_q'], B = ['f_fv', 'f_proven', 'f_dq', 'f_watch'];
+const PRESETS = {
+  'Cheap, where it has worked': {f_proven: 1, f_fv: 1, f_up: 15, f_dq: 1},
+  'High dividend': {f_dy: 6, f_dq: 1},
+  'Cheap banks': {sectors: ['Banks'], f_pb: 1, f_up: 10},
+  'Quality at fair price': {f_roe: 18, f_pe: 10, f_dq: 1},
+  'Low volatility': {f_vol: 25, f_fv: 1},
+  'My watchlist': {f_watch: 1},
+};
+const COLS = [
+  ['star', '', r => `<button class="star ${Store.isWatched(r.name) ? 'on' : ''}" data-star="${r.name}" title="Add to / remove from watchlist">${Store.isWatched(r.name) ? '★' : '☆'}</button>`],
+  ['pick', '', r => `<input type="checkbox" data-pick="${r.name}" ${picked.has(r.name) ? 'checked' : ''} title="Select to compare">`],
+  ['name', 'Stock', r => `<a href="./?s=${r.name}"><b>${esc(r.name)}</b></a> <span class="meta">${esc(r.label)}</span>`],
+  ['group', 'Sector', r => `<span class="meta">${esc(r.group)}</span>`],
+  ['last', 'Price', r => fmt(r.last, r.last < 50 ? 2 : 1), 1],
+  ['up', 'Upside', r => r.up == null ? `<span class="meta" title="${esc(r.neutral_reason || '')}">n/m</span>` : `<span class="${r.up >= 0 ? 'pos' : 'neg'}">${pct(r.up, 0, true)}</span>${r.sotp ? ' <span class="meta" title="Sum of the parts">SOTP</span>' : ''}`, 1],
+  ['med', '6m median', r => `<span class="${r.med >= 0 ? 'pos' : 'neg'}">${pct(r.med, 1, true)}</span>`, 1],
+  ['pe', 'P/E', r => r.pe == null || r.pe < 0 ? '<span class="meta">loss</span>' : r.pe.toFixed(1) + '×', 1],
+  ['pb', 'P/B', r => r.pb.toFixed(2) + '×', 1],
+  ['roe', 'ROE', r => pct(r.roe, 1), 1],
+  ['dy', 'Div. yield', r => pct(r.dy, 1), 1],
+  ['vol', 'Volatility', r => pct(r.vol, 0), 1],
+  ['dq', 'Data', r => r.dq ? (r.dq.fail ? `<span class="st fail">✗${r.dq.fail}</span>` : r.dq.warn ? `<span class="st warn">⚠${r.dq.warn}</span>` : '<span class="st ok">✓</span>') : '', 0],
+];
+const val = id => { const v = $('#' + id).value; return v === '' ? null : +v; };
+
+function keep(r) {
+  if (sectors.size && !sectors.has(r.group)) return false;
+  const q = $('#f_q').value.trim().toUpperCase();
+  if (q && !(r.name.includes(q) || r.label.toUpperCase().includes(q))) return false;
+  const up = val('f_up'), med = val('f_med'), pe = val('f_pe'), pb = val('f_pb'), roe = val('f_roe'), dy = val('f_dy'), vol = val('f_vol');
+  if (up != null && !(r.up != null && r.up * 100 >= up)) return false;
+  if (med != null && !(r.med * 100 >= med)) return false;
+  if (pe != null && !(r.pe != null && r.pe > 0 && r.pe <= pe)) return false;
+  if (pb != null && !(r.pb <= pb)) return false;
+  if (roe != null && !(r.roe * 100 >= roe)) return false;
+  if (dy != null && !(r.dy * 100 >= dy)) return false;
+  if (vol != null && !(r.vol * 100 <= vol)) return false;
+  if ($('#f_fv').checked && r.up == null) return false;
+  if ($('#f_proven').checked && !(PROVEN.has(r.group) || r.sotp)) return false;
+  if ($('#f_dq').checked && r.dq && r.dq.fail) return false;
+  if ($('#f_watch').checked && !Store.isWatched(r.name)) return false;
+  return true;
+}
+function state() {
+  const s = {}; F.forEach(id => { if ($('#' + id).value !== '') s[id] = $('#' + id).value; }); B.forEach(id => { if ($('#' + id).checked) s[id] = 1; });
+  if (sectors.size) s.sectors = [...sectors]; if (sort.k !== 'up' || sort.d !== -1) s.sort = sort.k + (sort.d < 0 ? '-' : '+');
+  return s;
+}
+function apply(s) {
+  F.forEach(id => $('#' + id).value = s[id] ?? ''); B.forEach(id => $('#' + id).checked = !!s[id]);
+  sectors = new Set(s.sectors || []);
+  if (s.sort) sort = {k: s.sort.slice(0, -1), d: s.sort.endsWith('-') ? -1 : 1};
+}
+function save() { const s = state(); try { localStorage.setItem('cse_screen', JSON.stringify(s)); } catch (e) {} history.replaceState(null, '', '#' + new URLSearchParams(Object.entries(s).map(([k, v]) => [k, Array.isArray(v) ? v.join(',') : v])).toString()); }
+function drawSectors() {
+  const groups = [...new Set(ROWS.map(r => r.group))];
+  $('#sectors').innerHTML = `<span class="chip ${sectors.size ? '' : 'on'}" data-g="">All sectors</span>` +
+    groups.map(g => `<span class="chip ${sectors.has(g) ? 'on' : ''}" data-g="${esc(g)}">${esc(g)} <span class="meta">${ROWS.filter(r => r.group === g).length}</span></span>`).join('');
+  $('#sectors').querySelectorAll('.chip').forEach(c => c.onclick = () => { const g = c.dataset.g; if (!g) sectors.clear(); else sectors.has(g) ? sectors.delete(g) : sectors.add(g); drawSectors(); draw(); });
+}
+function draw() {
+  const list = ROWS.filter(keep).sort((a, b) => {
+    const va = a[sort.k], vb = b[sort.k];
+    if (va == null && vb == null) return 0; if (va == null) return 1; if (vb == null) return -1;
+    return (va > vb ? 1 : va < vb ? -1 : 0) * sort.d;
+  });
+  $('#count').textContent = `${list.length} of ${ROWS.length} stocks`;
+  const t = $('#t');
+  t.innerHTML = `<thead><tr>${COLS.map(([k, l, , n]) => `<th ${['star', 'pick'].includes(k) ? '' : `data-k="${k}"`} class="${n ? 'n' : ''}">${l}${sort.k === k ? (sort.d < 0 ? ' ▼' : ' ▲') : ''}</th>`).join('')}</tr></thead>
+    <tbody>${list.map(r => `<tr>${COLS.map(([k, , f, n]) => `<td class="${n ? 'n' : ''}">${f(r)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  t.querySelectorAll('th[data-k]').forEach(h => h.onclick = () => { const k = h.dataset.k; sort = {k, d: sort.k === k ? -sort.d : (['name', 'group', 'pe', 'pb', 'vol'].includes(k) ? 1 : -1)}; draw(); });
+  t.querySelectorAll('[data-star]').forEach(b => b.onclick = () => { Store.toggle(b.dataset.star); draw(); });
+  t.querySelectorAll('[data-pick]').forEach(c => c.onchange = () => {
+    if (c.checked) { if (picked.size >= 4) { c.checked = false; $('#hint').textContent = 'Up to 4 stocks at a time.'; return; } picked.add(c.dataset.pick); } else picked.delete(c.dataset.pick);
+    $('#hint').textContent = picked.size ? [...picked].join(', ') : ''; $('#cmp').disabled = picked.size < 2;
+  });
+  $('#cmp').disabled = picked.size < 2;
+  save();
+  window._list = list;
+}
+(async () => {
+  const idx = await index();
+  $('#gen').textContent = `prices to ${idx.stocks.reduce((m, s) => s.date > m ? s.date : m, '')}`;
+  try {
+    const bt = await (await fetch('data/backtest.json')).json();
+    (bt.value.by_group || []).filter(g => g.spread > 0.03 && g.spread_positive_share >= 0.7).forEach(g => PROVEN.add(g.group));
+  } catch (e) {}
+  try { const so = await (await fetch('data/sotp.json')).json(); (so.used || []).forEach(s => SOTP.add(s)); } catch (e) {}
+  ROWS = idx.stocks.map(s => ({name: s.name, label: s.label, group: s.sector_group, last: s.last, up: upside(s), med: s.median_6m / s.last - 1,
+    pe: s.pe, pb: s.pb, roe: s.roe, dy: s.dividend_yield, vol: s.sigma, dq: s.dq, neutral_reason: s.neutral_reason, sotp: SOTP.has(s.name) && s.mode !== 'neutral', p10: s.p10_6m, p90: s.p90_6m, fv: s.fair_value}));
+  $('#presets').innerHTML = Object.keys(PRESETS).map(k => `<span class="chip" data-p="${esc(k)}">${esc(k)}</span>`).join('');
+  $('#presets').querySelectorAll('.chip').forEach(c => c.onclick = () => { apply({...PRESETS[c.dataset.p]}); $('#presets').querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === c)); drawSectors(); draw(); });
+  const h = new URLSearchParams(location.hash.slice(1));
+  let s = {};
+  if ([...h.keys()].length) { for (const [k, v] of h) s[k] = k === 'sectors' ? v.split(',') : v; }
+  else { try { s = JSON.parse(localStorage.getItem('cse_screen')) || {}; } catch (e) {} }
+  apply(s);
+  [...F, ...B].forEach(id => $('#' + id).addEventListener('input', draw));
+  $('#reset').onclick = () => { apply({}); sort = {k: 'up', d: -1}; $('#presets').querySelectorAll('.chip').forEach(x => x.classList.remove('on')); drawSectors(); draw(); };
+  $('#share').onclick = async () => { try { await navigator.clipboard.writeText(location.href); $('#share').textContent = 'Link copied'; } catch (e) { prompt('Copy this link', location.href); } setTimeout(() => $('#share').textContent = 'Copy link', 1500); };
+  $('#cmp').onclick = () => location.href = 'compare.html?s=' + [...picked].join(',');
+  $('#csv').onclick = () => {
+    const head = ['symbol', 'name', 'sector', 'price', 'fair_value', 'upside', 'median_6m_return', 'pe', 'pb', 'roe', 'dividend_yield', 'volatility', 'data_fail', 'data_warn'];
+    const rows = window._list.map(r => [r.name, r.label, r.group, r.last, r.up == null ? '' : r.fv, r.up ?? '', r.med.toFixed(4), r.pe ?? '', r.pb, r.roe, r.dy, r.vol, r.dq ? r.dq.fail : '', r.dq ? r.dq.warn : '']);
+    const csv = [head, ...rows].map(r => r.map(x => /[",]/.test(String(x)) ? `"${String(x).replace(/"/g, '""')}"` : x).join(',')).join('\n');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], {type: 'text/csv'})); a.download = 'cse-screen.csv'; a.click();
+  };
+  drawSectors(); draw();
+})();
+</script>
+</body>
+</html>

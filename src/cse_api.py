@@ -122,3 +122,14 @@ def price_history(symbol: str, log=print) -> list[dict]:
 
     by_date = {row["date"]: row for row in sorted(best, key=lambda r: r["date"])}
     return [by_date[d] for d in sorted(by_date)]
+
+
+def index_history(symbol: str = "ASPI") -> list[dict]:
+    """About one year of daily index closes from the chart endpoint (period 5): [{date, close}]."""
+    js = post("chartData", {"symbol": symbol, "chartId": 1, "period": 5})
+    out = {}
+    for x in js if isinstance(js, list) else []:
+        d, v = _to_date(x.get("d")), x.get("v")
+        if d and v:
+            out[d] = float(v)
+    return [{"date": d, "close": out[d]} for d in sorted(out)]

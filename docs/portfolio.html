@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My stocks · CSE Price Path Model</title>
+<link rel="stylesheet" href="app.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="common.js"></script>
+</head>
+<body>
+<header><h1>My stocks</h1><span class="meta">saved only in this browser</span><span class="sp"></span><nav id="nav"></nav></header>
+<main>
+  <section class="card">
+    <h2>Holdings</h2>
+    <div class="kpis" id="kpis" style="margin-bottom:14px"></div>
+    <div class="grid2">
+      <div style="overflow-x:auto"><table id="hold"></table></div>
+      <div><div class="chartbox" style="height:240px"><canvas id="alloc"></canvas></div><p class="note" style="text-align:center">Split by sector, at today's prices</p></div>
+    </div>
+    <div class="bar" style="margin-top:12px">
+      <select id="h_stock"><option value="">Stock…</option></select>
+      <label class="field">Shares<input type="number" id="h_qty" min="0" step="1"></label>
+      <label class="field">Average cost (Rs)<input type="number" id="h_cost" min="0" step="0.01"></label>
+      <button id="h_add" class="on">Add / update</button>
+      <span class="sp" style="flex:1"></span>
+      <button id="exp">Export</button><label class="btn" style="cursor:pointer">Import<input type="file" id="imp" accept=".json" hidden></label>
+    </div>
+    <p class="note">Your holdings and watchlist stay in this browser only (nothing is uploaded). Use Export to back them up or move them to another device,
+      then Import there. "6m median" values the holding at the model's median price in 6 months; the 80% range is per stock, so the portfolio's
+      real range is narrower than the sum. Dividends are the model's assumed 12-month dividend × shares. Not investment advice.</p>
+  </section>
+  <section class="card">
+    <h2>Watchlist <span class="meta">add stocks with ☆ on the dashboard or the screener</span></h2>
+    <div style="overflow-x:auto"><table id="watch"></table></div>
+    <div class="bar" style="margin-top:10px"><select id="w_add"><option value="">+ Add to watchlist…</option></select><button id="w_cmp">Compare first 4</button></div>
+  </section>
+</main>
+<script>
+const {$, esc, fmt, pct, css, PALETTE, Store, nav, index, upside} = UI;
+nav('My stocks');
+let IDX, chart = null;
+const by = n => IDX.stocks.find(s => s.name === n);
+const cell = v => `<span class="${v >= 0 ? 'pos' : 'neg'}">${pct(v, 1, true)}</span>`;
+const dqCell = s => s.dq ? (s.dq.fail ? `<span class="st fail" title="Some inputs look wrong">✗${s.dq.fail}</span>` : s.dq.warn ? `<span class="st warn">⚠${s.dq.warn}</span>` : '<span class="st ok">✓</span>') : '';
+
+function drawHoldings() {
+  const H = Store.holdings(), rows = Object.entries(H).map(([n, h]) => ({n, ...h, s: by(n)})).filter(r => r.s);
+  let val = 0, cost = 0, med = 0, lo = 0, hi = 0, fvv = 0, fvc = 0, div = 0;
+  rows.forEach(r => {
+    r.val = r.qty * r.s.last; r.cost_t = r.qty * r.cost; r.gain = r.cost ? r.val / r.cost_t - 1 : null; r.up = upside(r.s);
+    val += r.val; cost += r.cost_t; med += r.qty * r.s.median_6m; lo += r.qty * r.s.p10_6m; hi += r.qty * r.s.p90_6m;
+    if (r.up != null) { fvv += r.qty * r.s.fair_value; fvc += r.val; }
+    div += r.qty * r.s.dividend_yield * r.s.last;
+  });
+  $('#kpis').innerHTML = [
+    ['Value today', 'Rs ' + fmt(val, 0), `${rows.length} holding${rows.length === 1 ? '' : 's'}`],
+    ['Gain / loss', cost ? `<span class="${val >= cost ? 'pos' : 'neg'}">Rs ${fmt(val - cost, 0)}</span>` : '–', cost ? pct(val / cost - 1, 1, true) + ' on cost' : 'enter average costs'],
+    ['Model median in 6 months', 'Rs ' + fmt(med, 0), val ? cell(med / val - 1) + ' price only' : ''],
+    ['Fair value of holdings', fvc ? 'Rs ' + fmt(fvv + (val - fvc), 0) : '–', fvc ? `${cell(fvv / fvc - 1)} on the ${pct(fvc / val, 0)} that has a value call` : 'no value calls'],
+    ['Dividends, next 12 months', 'Rs ' + fmt(div, 0), val ? pct(div / val, 1) + ' yield' : ''],
+  ].map(([l, v, s]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
+  $('#hold').innerHTML = rows.length ? `<thead><tr><th>Stock</th><th class="n">Shares</th><th class="n">Avg cost</th><th class="n">Price</th><th class="n">Value</th><th class="n">Gain</th><th class="n">Weight</th><th class="n">Upside</th><th class="n">6m median</th><th>Data</th><th></th></tr></thead><tbody>` +
+    rows.sort((a, b) => b.val - a.val).map(r => `<tr><td><a href="./?s=${r.n}"><b>${r.n}</b></a> <span class="meta">${esc(r.s.label)}</span></td>
+      <td class="n">${fmt(r.qty, 0)}</td><td class="n">${r.cost ? fmt(r.cost) : '–'}</td><td class="n">${fmt(r.s.last)}</td><td class="n">${fmt(r.val, 0)}</td>
+      <td class="n">${r.gain == null ? '–' : cell(r.gain)}</td><td class="n">${pct(r.val / val, 0)}</td>
+      <td class="n">${r.up == null ? '<span class="meta">n/m</span>' : cell(r.up)}</td><td class="n">${cell(r.s.median_6m / r.s.last - 1)}</td><td>${dqCell(r.s)}</td>
+      <td><button data-edit="${r.n}" title="Edit">✎</button> <button data-del="${r.n}" title="Remove">×</button></td></tr>`).join('') + '</tbody>'
+    : '<tr><td class="meta">No holdings yet. Add one below.</td></tr>';
+  $('#hold').querySelectorAll('[data-del]').forEach(b => b.onclick = () => { Store.setHolding(b.dataset.del, 0); drawHoldings(); });
+  $('#hold').querySelectorAll('[data-edit]').forEach(b => b.onclick = () => { const h = Store.holdings()[b.dataset.edit]; $('#h_stock').value = b.dataset.edit; $('#h_qty').value = h.qty; $('#h_cost').value = h.cost || ''; $('#h_qty').focus(); });
+  const sec = {}; rows.forEach(r => sec[r.s.sector_group] = (sec[r.s.sector_group] || 0) + r.val);
+  if (chart) chart.destroy();
+  chart = rows.length ? new Chart($('#alloc'), {type: 'doughnut', data: {labels: Object.keys(sec), datasets: [{data: Object.values(sec), backgroundColor: Object.keys(sec).map((_, i) => PALETTE[i % PALETTE.length]), borderColor: css('--card')}]},
+    options: {responsive: true, maintainAspectRatio: false, plugins: {legend: {position: 'bottom', labels: {color: css('--ink'), boxWidth: 10}}, tooltip: {callbacks: {label: c => `${c.label}: ${pct(c.raw / val, 0)}`}}}}}) : null;
+}
+function drawWatch() {
+  const W = Store.watch().map(by).filter(Boolean);
+  $('#watch').innerHTML = W.length ? `<thead><tr><th></th><th>Stock</th><th>Sector</th><th class="n">Price</th><th class="n">Fair value</th><th class="n">Upside</th><th class="n">6m median</th><th class="n">80% range, 6m</th><th class="n">P/E</th><th class="n">Div. yield</th><th>Data</th></tr></thead><tbody>` +
+    W.map(s => { const u = upside(s); return `<tr><td><button class="star on" data-star="${s.name}" title="Remove from watchlist">★</button></td>
+      <td><a href="./?s=${s.name}"><b>${s.name}</b></a> <span class="meta">${esc(s.label)}</span></td><td class="meta">${esc(s.sector_group)}</td>
+      <td class="n">${fmt(s.last)}</td><td class="n">${u == null ? '<span class="meta">n/m</span>' : fmt(s.fair_value)}</td><td class="n">${u == null ? '' : cell(u)}</td>
+      <td class="n">${cell(s.median_6m / s.last - 1)}</td><td class="n">${fmt(s.p10_6m, 1)} – ${fmt(s.p90_6m, 1)}</td>
+      <td class="n">${s.pe == null || s.pe < 0 ? 'loss' : s.pe.toFixed(1) + '×'}</td><td class="n">${pct(s.dividend_yield)}</td><td>${dqCell(s)}</td></tr>`; }).join('') + '</tbody>'
+    : '<tr><td class="meta">Your watchlist is empty.</td></tr>';
+  $('#watch').querySelectorAll('[data-star]').forEach(b => b.onclick = () => { Store.toggle(b.dataset.star); drawWatch(); });
+}
+(async () => {
+  IDX = await index();
+  const opts = [...new Set(IDX.stocks.map(s => s.sector_group))].map(g => `<optgroup label="${esc(g)}">${IDX.stocks.filter(s => s.sector_group === g).map(s => `<option value="${s.name}">${s.name} · ${esc(s.label)}</option>`).join('')}</optgroup>`).join('');
+  $('#h_stock').innerHTML += opts; $('#w_add').innerHTML += opts;
+  $('#h_stock').onchange = () => { const h = Store.holdings()[$('#h_stock').value]; $('#h_qty').value = h ? h.qty : ''; $('#h_cost').value = h ? h.cost || '' : ''; };
+  $('#h_add').onclick = () => { const n = $('#h_stock').value, q = +$('#h_qty').value; if (!n || !(q >= 0)) return; Store.setHolding(n, q, +$('#h_cost').value); $('#h_qty').value = $('#h_cost').value = ''; $('#h_stock').value = ''; drawHoldings(); };
+  $('#w_add').onchange = e => { const n = e.target.value; e.target.value = ''; if (n && !Store.isWatched(n)) { Store.toggle(n); drawWatch(); } };
+  $('#w_cmp').onclick = () => { const w = Store.watch().slice(0, 4); if (w.length) location.href = 'compare.html?s=' + w.join(','); };
+  $('#exp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([Store.exportAll()], {type: 'application/json'})); a.download = 'my-cse-stocks.json'; a.click(); };
+  $('#imp').onchange = async e => { const f = e.target.files[0]; if (!f) return; try { Store.importAll(await f.text()); drawHoldings(); drawWatch(); } catch (err) { alert('That file could not be read.'); } };
+  drawHoldings(); drawWatch();
+})();
+</script>
+</body>
+</html>

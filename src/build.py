@@ -14,7 +14,7 @@ import yaml
 
 import pandas as pd
 
-from . import calibrate, history, macro as macro_mod, model, news, prices, sotp, track, verify
+from . import calibrate, history, macro as macro_mod, model, news, market, prices, sotp, track, verify
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "data"
@@ -158,6 +158,12 @@ def run(offline: bool = False) -> None:
     band_cal = json.loads(bcf.read_text()) if bcf.exists() else {}
     ehf = ROOT / "data" / "earnings_history.json"
     eh = json.loads(ehf.read_text()).get("data", {}) if ehf.exists() else {}
+    try:                                    # ASPI (spliced onto a tracked-stock index before CSE's 1-year history)
+        mkt = market.write(stocks, OUT)
+    except Exception as e:
+        print(f"market series failed: {e}")
+        mkt = pd.DataFrame()
+    mkt_regimes = history.regime_stats(mkt) if len(mkt) else []
     sector_coe = sector_required_returns(stocks)
     pb_fits = sector_pb_fits(stocks)
     try:
@@ -236,9 +242,6 @@ def run(offline: bool = False) -> None:
         study = model.event_study(px, divs, mcfg["dividend_runup_share"])
         rstudy = model.results_study(px, mcfg["results_week_vol_multiplier"])
         regimes = history.regime_stats(px)
-        mkt_file = ROOT / "data" / "market.csv"
-        mkt = pd.read_csv(mkt_file).rename(columns={"aspi": "close"}) if mkt_file.exists() else pd.DataFrame()
-        mkt_regimes = history.regime_stats(mkt) if len(mkt) else []
         schedule = model.build_schedule(cfg, start)
         roe, coe = f["roe"], f["cost_of_equity"]
         pb = model.fair_pb(roe, coe, f["long_run_growth"], roe_inc)

@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CSE Stock Price Path Model</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/hammer.js/2.0.8/hammer.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-zoom/2.0.1/chartjs-plugin-zoom.min.js"></script>
 <script src="model.js"></script>
+<script src="common.js"></script>
 <style>
   :root {
     --bg: #f6f7f9; --card: #ffffff; --ink: #1b1f24; --muted: #5f6b7a; --line: #e3e7ec;
@@ -58,17 +61,25 @@
   .note { font-size: 12px; color: var(--muted); margin-top: 10px; }
   .tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
   .tabs button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  #nav { display: flex; gap: 6px; flex-wrap: wrap; } #nav .btn.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .star { cursor: pointer; font-size: 18px; color: var(--muted); background: none; border: 0; padding: 0 2px; } .star.on { color: #d4a017; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .rchip { padding: 3px 10px; border-radius: 999px; background: var(--chip); font-size: 12px; border: 1px solid transparent; cursor: pointer; }
+  .rchip.on { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+  .calc { display: grid; grid-template-columns: 1fr 96px; gap: 6px 10px; align-items: center; }
+  .calc input { width: 96px; font: inherit; padding: 5px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); text-align: right; }
+  .calc .out { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
 </style>
 </head>
 <body>
 <header>
   <h1>CSE Price Path Model</h1>
   <select id="pick" aria-label="Stock"></select>
+  <button class="star" id="star" title="Add to my watchlist">☆</button>
   <span class="meta" id="gen"></span>
   <button class="dq" id="dqbadge" hidden title="Data checks for this stock: click to see them"></button>
   <span class="sp"></span>
-  <a class="btn" href="checks.html">Data quality</a>
-  <a class="btn" href="methods.html">How it works</a>
+  <nav id="nav"></nav>
   <a class="btn primary" id="runnow" hidden target="_blank" rel="noopener" title="Opens GitHub Actions: press 'Run workflow' there">▶ Run now</a>
 </header>
 <main>
@@ -110,6 +121,16 @@
     <p class="note">Sliders change the fair-value inputs (required return and ROE) using this stock's sensitivities, then the paths are re-simulated in your browser. Sensitivities are starting estimates until enough price history is stored to calibrate them.</p>
   </section>
 
+  <section class="card" id="calccard">
+    <h2>Your own fair value</h2>
+    <div class="calc" id="calc"></div>
+    <div class="bar" style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+      <label><input type="checkbox" id="calcuse"> Use it in the price path</label>
+      <button id="calcreset">Back to the model's inputs</button>
+    </div>
+    <p class="note" id="calcnote"></p>
+  </section>
+
   <section class="card">
     <div class="tabs" id="tabs"></div>
     <div id="tabbody"></div>
@@ -129,8 +150,14 @@
   </section>
 
   <section class="card full">
-    <h2>10-year history & market regimes</h2>
+    <h2>Price history & market regimes <span class="meta" id="histnote"></span></h2>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px">
+      <span class="chips" id="hranges"></span>
+      <label><input type="checkbox" id="hmkt"> Compare with ASPI (as % change)</label>
+      <span style="flex:1"></span><span class="meta">drag to zoom · scroll or pinch</span><button id="hzoom">Reset zoom</button>
+    </div>
     <div class="chartbox" style="height:300px"><canvas id="longchart"></canvas></div>
+    <p class="note" id="mktnote"></p>
     <div id="regimetable" style="margin-top:12px"></div>
   </section>
 
@@ -153,6 +180,8 @@ const fmt = (v, d = 2) => v == null || isNaN(v) ? '–' : Number(v).toLocaleStri
 const pctf = (v, d = 1) => v == null ? '–' : (v * 100).toFixed(d) + '%';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+let MKT = null;
+function renderStar() { const on = UI.Store.isWatched(D.symbol.split('.')[0]); $('#star').textContent = on ? '★' : '☆'; $('#star').classList.toggle('on', on); $('#star').title = on ? 'Remove from my watchlist' : 'Add to my watchlist'; }
 let D = null, chart = null, longChart = null, tab = 'valuation', histLen = 0;
 
 function regimeSigma() {
@@ -175,7 +204,9 @@ const regimeShade = {
     const {ctx, chartArea: a, scales: {x}} = c, labels = c.data.labels;
     const idx = d => { let i = labels.findIndex(l => l >= d); return i < 0 ? labels.length - 1 : i; };
     ctx.save(); ctx.font = '11px system-ui';
+    ctx.beginPath(); ctx.rect(a.left, a.top, a.right - a.left, a.bottom - a.top); ctx.clip();
     (D.regimes || []).forEach((r, i) => {
+      if (!labels.length || r.to < labels[0] || r.from > labels[labels.length - 1]) return;
       const x0 = x.getPixelForValue(idx(r.from)), x1 = x.getPixelForValue(idx(r.to));
       ctx.fillStyle = REG_COLORS[i % REG_COLORS.length]; ctx.fillRect(x0, a.top, x1 - x0, a.bottom - a.top);
       ctx.fillStyle = css('--muted'); ctx.fillText(r.regime, x0 + 4, a.top + 12 + (i % 2) * 13);
@@ -184,23 +215,41 @@ const regimeShade = {
   }
 };
 
+let hRange = '5Y';
 function renderHistory() {
-  const w = D.history_weekly || [];
-  const labels = w.map(p => p.date), data = w.map(p => p.close);
+  const M = MKT || {daily: [], weekly: []};
+  const pts = UI.slice(D.history || [], D.history_weekly || [], hRange);
+  const labels = pts.map(p => p.date), cmp = $('#hmkt').checked && (M.daily.length || M.weekly.length);
+  let datasets;
+  if (cmp) {
+    const ms = UI.align(labels, UI.slice(M.daily, M.weekly, hRange, labels[labels.length - 1]));
+    const m0 = ms.find(x => x != null), p0 = pts[0].close;
+    datasets = [{label: D.symbol.split('.')[0], data: pts.map(p => p.close / p0 - 1), borderColor: css('--ink'), borderWidth: 1.4, pointRadius: 0},
+                {label: 'ASPI', data: ms.map(x => x == null ? null : x / m0 - 1), borderColor: css('--accent'), borderDash: [5, 4], borderWidth: 1.2, pointRadius: 0, spanGaps: true}];
+  } else {
+    datasets = [{label: 'Close', data: pts.map(p => p.close), borderColor: css('--ink'), borderWidth: 1.2, pointRadius: 0}];
+  }
   if (longChart) longChart.destroy();
   longChart = new Chart($('#longchart'), {
-    type: 'line', data: {labels, datasets: [{label: 'Weekly close', data, borderColor: css('--ink'), borderWidth: 1.2, pointRadius: 0}]},
+    type: 'line', data: {labels, datasets},
     plugins: [regimeShade],
     options: {responsive: true, maintainAspectRatio: false, animation: false, interaction: {mode: 'index', intersect: false},
-      plugins: {legend: {display: false}, tooltip: {callbacks: {label: i => `Rs ${fmt(i.raw)}`}}},
+      plugins: {legend: {display: !!cmp, labels: {color: css('--ink'), boxWidth: 12}},
+        tooltip: {callbacks: {label: i => cmp ? `${i.dataset.label}: ${UI.pct(i.raw, 1, true)}` : `Rs ${fmt(i.raw)}`}},
+        zoom: {zoom: {drag: {enabled: true, backgroundColor: 'rgba(31,95,191,.12)'}, wheel: {enabled: true}, pinch: {enabled: true}, mode: 'x'}}},
       scales: {x: {ticks: {maxTicksLimit: 10, color: css('--muted')}, grid: {display: false}},
-               y: {ticks: {color: css('--muted')}, grid: {color: css('--line')}}}}
+               y: {ticks: {color: css('--muted'), callback: v => cmp ? UI.pct(v, 0, true) : v}, grid: {color: css('--line')}}}}
   });
+  const chg = pts.length ? pts[pts.length - 1].close / pts[0].close - 1 : null;
+  const ms = UI.slice(M.daily, M.weekly, hRange, labels[labels.length - 1]);
+  const mchg = ms.length > 1 ? ms[ms.length - 1].close / ms[0].close - 1 : null;
+  $('#histnote').innerHTML = chg == null ? '' : `${hRange}: <span class="${chg >= 0 ? 'pos' : 'neg'}">${UI.pct(chg, 1, true)}</span>${mchg != null ? ` · ASPI ${UI.pct(mchg, 1, true)}` : ''}`;
+  $('#mktnote').textContent = M.note ? 'Market line: ' + M.note : '';
   const mk = Object.fromEntries((D.market_regimes || []).map(r => [r.regime, r]));
   const cell = (v, f = pctf) => `<td class="n ${v < 0 ? 'neg' : v > 0 ? 'pos' : ''}">${f(v)}</td>`;
   $('#regimetable').innerHTML = (D.regimes || []).length ? `<table>
-    <tr><th>Period</th><th class="n">Price</th><th class="n">Return / yr</th><th class="n">ASPI return / yr</th>
-        <th class="n">Volatility</th><th class="n">ASPI vol</th><th class="n">Worst fall</th></tr>
+    <tr><th>Period</th><th class="n">Price</th><th class="n">Return / yr</th><th class="n">Market return / yr</th>
+        <th class="n">Volatility</th><th class="n">Market vol</th><th class="n">Worst fall</th></tr>
     ${D.regimes.map(r => { const m = mk[r.regime] || {}; return `<tr><td>${esc(r.regime)}<div class="meta">${r.from} → ${r.to}</div></td>
       <td class="n">${fmt(r.start)} → ${fmt(r.end)}</td>${cell(r.ann_return)}${m.ann_return != null ? cell(m.ann_return) : '<td class="n">–</td>'}
       <td class="n">${pctf(r.ann_vol)}</td><td class="n">${m.ann_vol != null ? pctf(m.ann_vol) : '–'}</td>${cell(r.max_drawdown)}</tr>`; }).join('')}
@@ -248,8 +297,9 @@ function redraw() {
   const f = D.fundamentals, ri = f.roe_incremental;
   const sc = CSEModel.scenario(f, D.sensitivities, {opr: v('opr'), ccpi: v('ccpi'), lkr: v('lkr'), sector: $('#s_sector') ? v('sector') : 0});
   // neutral mode: anchor to today's P/B, scaled by how the scenario moves the formula P/B
-  const pbOverride = D.valuation.pb_override
-    ? D.valuation.pb_override * CSEModel.fairPB(sc.roe, sc.coe, f.long_run_growth, ri) / CSEModel.fairPB(f.roe, f.cost_of_equity, f.long_run_growth, ri)
+  const basePB = USER.on && USER.pb ? USER.pb : D.valuation.pb_override;
+  const pbOverride = basePB
+    ? basePB * CSEModel.fairPB(sc.roe, sc.coe, f.long_run_growth, ri) / CSEModel.fairPB(f.roe, f.cost_of_equity, f.long_run_growth, ri)
     : null;
   const sim = CSEModel.simulate({
     s0: D.price.last, nav0: f.nav_per_share, roe: sc.roe, coe: sc.coe, g: f.long_run_growth,
@@ -279,7 +329,7 @@ function kpis(sim, sc) {
       : ['Required return used', pctf(sc.coe), `ROE ${pctf(sc.roe)} · growth ${pctf(D.fundamentals.long_run_growth)}${D.valuation.coe_basis && D.valuation.coe_basis !== 'prior' ? ' · ' + esc(D.valuation.coe_basis) : ''}`],
   ];
   const ec = D.valuation.earnings_check;
-  if (ec && ec.flag) {
+  if (ec && ec.flag && D.valuation.mode !== 'sotp') {
     const alt = ec.fair_value_avg_profit ? ` On the 3-year average profit, fair value would be Rs ${fmt(ec.fair_value_avg_profit)}.` : '';
     items.splice(2, 0, [{spike: '⚠ Profit jump', elevated: 'Profit well above history', slump: 'Profit below history', turnaround: 'Recent turnaround'}[ec.flag] || 'Profit check',
       ec.ratio ? `${ec.ratio.toFixed(1)}× 3-yr avg` : 'after losses', `<span class="${ec.flag === 'spike' ? 'warn' : ''}">${esc(ec.text)}${alt}</span>`]);
@@ -405,6 +455,50 @@ function renderDqBadge() {
   b.hidden = false;
   b.innerHTML = `Data: <span class="st ok">✓${C.n.ok}</span>${C.n.warn ? `<span class="st warn">⚠${C.n.warn}</span>` : ''}${C.n.fail ? `<span class="st fail">✗${C.n.fail}</span>` : ''}`;
   b.onclick = () => { tab = 'checks'; renderTab(); $('#tabs').scrollIntoView({behavior: 'smooth', block: 'start'}); };
+}
+
+// ---------------- your own fair value
+let USER = {on: false, pb: null};
+function buildCalc() {
+  const f = D.fundamentals, v = D.valuation, so = v.mode === 'sotp' && v.sotp;
+  const F = so
+    ? [['lt', 'Look-through value a share (Rs)', so.navps, 0.01], ['disc', 'Holding-company discount (%)', +(so.normal_discount * 100).toFixed(1), 0.5]]
+    : [['roe', 'Return on equity (%)', +(f.roe * 100).toFixed(2), 0.1], ['coe', 'Required return (%)', +(f.cost_of_equity * 100).toFixed(2), 0.1],
+       ['g', 'Long-run growth (%)', +(f.long_run_growth * 100).toFixed(2), 0.1],
+       ...(f.roe_incremental ? [['ri', 'Return on new investment (%)', +(f.roe_incremental * 100).toFixed(1), 0.5]] : []),
+       ['bv', 'Book value a share (Rs)', f.nav_per_share, 0.01]];
+  $('#calc').innerHTML = F.map(([k, l, d, st]) => `<label for="c_${k}">${l}</label><input type="number" id="c_${k}" step="${st}" value="${d}" data-def="${d}">`).join('') + '<div class="out" id="calcout"></div>';
+  F.forEach(([k]) => $('#c_' + k).addEventListener('input', calcOut));
+  USER = {on: false, pb: null}; $('#calcuse').checked = false;
+  $('#calcnote').textContent = so
+    ? 'Fair value = look-through value × (1 − discount). Try the discount the stock had at its widest or narrowest (see the Sum of the parts card).'
+    : 'Fair P/B from the same formula the model uses. Change ROE if you expect profits to rise or fall, or the required return to set the return you want.';
+  calcOut();
+}
+function calcOut() {
+  const g = id => { const e = $('#c_' + id); return e ? +e.value : null; };
+  const f = D.fundamentals, p = D.price.last;
+  let fv, pb, extra = '';
+  if (D.valuation.mode === 'sotp' && D.valuation.sotp) {
+    fv = g('lt') * (1 - g('disc') / 100); pb = fv / f.nav_per_share;
+    extra = `Today's price implies a ${UI.pct(1 - p / g('lt'), 0)} discount.`;
+  } else {
+    const roe = g('roe') / 100, coe = g('coe') / 100, gr = g('g') / 100, ri = $('#c_ri') ? g('ri') / 100 : null, bv = g('bv');
+    if (!(coe > gr)) { $('#calcout').innerHTML = '<span class="neg">Required return must be above growth.</span>'; return; }
+    pb = CSEModel.fairPB(roe, coe, gr, ri); fv = pb * bv;
+    // what required return does today's price imply? (fair P/B falls as the required return rises)
+    let lo = gr + 0.0005, hi = 0.8;
+    if (CSEModel.fairPB(roe, lo, gr, ri) > p / bv && CSEModel.fairPB(roe, hi, gr, ri) < p / bv) {
+      for (let i = 0; i < 60; i++) { const m = (lo + hi) / 2; CSEModel.fairPB(roe, m, gr, ri) > p / bv ? lo = m : hi = m; }
+      extra = `Today's price implies a required return of ${UI.pct((lo + hi) / 2, 1)} with this ROE.`;
+    }
+    pb = fv / f.nav_per_share;
+  }
+  const up = fv / p - 1, model = D.valuation.mode === 'neutral' ? null : D.valuation.fair_value;
+  $('#calcout').innerHTML = `<div style="font-size:20px;font-weight:650">Rs ${fmt(fv)} <span class="${up >= 0 ? 'pos' : 'neg'}" style="font-size:14px">${UI.pct(up, 1, true)}</span></div>
+    <div class="meta">fair P/B ${(fv / f.nav_per_share).toFixed(2)}× · model: ${model ? 'Rs ' + fmt(model) : 'no value call'}</div><div class="meta">${extra}</div>`;
+  USER.pb = pb > 0 ? pb : null;
+  if (USER.on) redraw();
 }
 
 function renderNews() {
@@ -594,7 +688,7 @@ async function load(name) {
   $('#pick').value = name;
   try { history.replaceState(null, '', `?s=${encodeURIComponent(D.symbol.split('.')[0])}`); } catch (e) {}
   $('#gen').textContent = `${D.name} · updated ${D.generated}`;
-  buildRegimes(); renderTab(); renderNews(); renderModel(); renderHistory(); buildSliders(); resetSliders(); renderSotp(); renderDqBadge(); peerGroup = D.sector_group || 'Banks'; renderPeers();
+  buildRegimes(); renderTab(); renderNews(); renderModel(); renderHistory(); buildSliders(); buildCalc(); resetSliders(); renderSotp(); renderDqBadge(); renderStar(); peerGroup = D.sector_group || 'Banks'; renderPeers();
 }
 
 (async () => {
@@ -613,6 +707,15 @@ async function load(name) {
     $('#runnow').hidden = localStorage.getItem('cse_owner') !== '1';
   } catch (e) {}
   $('#reset').onclick = resetSliders;
+  UI.nav('Dashboard');
+  UI.market().then(m => { MKT = m; if (D) renderHistory(); });
+  $('#hranges').innerHTML = ['1M', '6M', '1Y', '3Y', '5Y', 'All'].map(r => `<span class="rchip ${r === hRange ? 'on' : ''}" data-r="${r}">${r}</span>`).join('');
+  $('#hranges').querySelectorAll('.rchip').forEach(c => c.onclick = () => { hRange = c.dataset.r; $('#hranges').querySelectorAll('.rchip').forEach(x => x.classList.toggle('on', x === c)); renderHistory(); });
+  $('#hmkt').onchange = renderHistory;
+  $('#hzoom').onclick = () => longChart && longChart.resetZoom();
+  $('#star').onclick = () => { UI.Store.toggle(D.symbol.split('.')[0]); renderStar(); };
+  $('#calcuse').onchange = e => { USER.on = e.target.checked; redraw(); };
+  $('#calcreset').onclick = () => { buildCalc(); redraw(); };
   const want = (new URLSearchParams(location.search).get('s') || '').toUpperCase().split('.')[0];
   const wantTab = new URLSearchParams(location.search).get('tab');
   if (['valuation', 'health', 'events', 'dossier', 'checks'].includes(wantTab)) tab = wantTab;

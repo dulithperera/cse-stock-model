@@ -27,9 +27,11 @@
   .meta { color: var(--muted); font-size: 13px; }
   ol li, ul li { margin: 4px 0; }
 </style>
+<script src="common.js"></script>
+<style>#nav{display:flex;gap:6px;flex-wrap:wrap} #nav .btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}</style>
 </head>
 <body>
-<header><h1>How the model works</h1><span class="sp"></span><a class="btn" href="./">← Dashboard</a></header>
+<header><h1>How the model works</h1><span class="sp"></span><nav id="nav" style="display:flex;gap:6px;flex-wrap:wrap"></nav></header>
 <main>
 <p class="lead">For every stock the model asks two questions: <b>what is it worth</b>, given its sector's economics,
 and <b>how far could the price plausibly move</b> in the next six months? It then checks itself against history.</p>
@@ -121,6 +123,7 @@ Data check tab.</p>
 <p class="meta">Research and learning project, not investment advice. Code: <a href="https://github.com/dulithperera/cse-stock-model">github.com/dulithperera/cse-stock-model</a>.</p>
 </main>
 <script>
+UI.nav('How it works');
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 const pc = x => x == null ? '–' : (x * 100).toFixed(0) + '%', ps = x => x == null ? '–' : (x >= 0 ? '+' : '') + (x * 100).toFixed(1) + '%';
 (async () => {

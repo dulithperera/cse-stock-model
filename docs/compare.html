@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare · CSE Price Path Model</title>
+<link rel="stylesheet" href="app.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/hammer.js/2.0.8/hammer.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-zoom/2.0.1/chartjs-plugin-zoom.min.js"></script>
+<script src="common.js"></script>
+</head>
+<body>
+<header><h1>Compare</h1><span class="sp"></span><nav id="nav"></nav></header>
+<main>
+  <section class="card">
+    <div class="bar"><span id="picked" class="chips"></span>
+      <select id="add"><option value="">+ Add a stock (up to 4)</option></select>
+      <span class="sp" style="flex:1"></span><button id="share">Copy link</button></div>
+  </section>
+  <section class="card">
+    <h2>Price performance <span class="meta" id="perfnote"></span></h2>
+    <div class="bar" style="margin-bottom:8px"><span class="chips" id="ranges"></span>
+      <label><input type="checkbox" id="mkt" checked> Show ASPI</label>
+      <span class="sp" style="flex:1"></span><button id="zoomreset">Reset zoom</button></div>
+    <div class="chartbox"><canvas id="perf"></canvas></div>
+    <p class="note">Each line starts at 0% at the beginning of the range, so the stocks can be compared directly (price only, dividends excluded).
+      Drag across the chart to zoom in, scroll or pinch to zoom, then "Reset zoom". <span id="mktnote"></span></p>
+  </section>
+  <section class="card">
+    <h2>Next 6 months: model's range</h2>
+    <div class="chartbox" style="height:240px"><canvas id="outlook"></canvas></div>
+    <p class="note">Bars span the model's 80% range for the price in 6 months (1 in 10 chance below, 1 in 10 above); the dot is the median;
+      the diamond is the fair value today, where the model makes one. All as % from today's price.</p>
+  </section>
+  <section class="card"><h2>Side by side</h2><div style="overflow-x:auto"><table id="t"></table></div></section>
+</main>
+<script>
+const {$, esc, fmt, pct, css, PALETTE, nav, index, stock, market, upside, slice, align} = UI;
+nav('Compare');
+let IDX, picked = [], range = '1Y', perf = null, outl = null;
+const params = new URLSearchParams(location.search);
+picked = (params.get('s') || '').toUpperCase().split(',').filter(Boolean).slice(0, 4);
+
+function save() { history.replaceState(null, '', '?s=' + picked.join(',')); }
+function drawPicker() {
+  $('#picked').innerHTML = picked.map((n, i) => `<span class="chip on" style="border-color:${PALETTE[i]};color:${PALETTE[i]}">${esc(n)} <span data-rm="${n}" title="Remove" style="cursor:pointer">×</span></span>`).join('') || '<span class="meta">Pick stocks to compare.</span>';
+  $('#picked').querySelectorAll('[data-rm]').forEach(x => x.onclick = () => { picked = picked.filter(p => p !== x.dataset.rm); save(); render(); });
+  $('#add').disabled = picked.length >= 4;
+}
+async function render() {
+  drawPicker();
+  const S = await Promise.all(picked.map(stock));
+  const M = await market();
+  $('#mktnote').textContent = M.note || '';
+  // ---- performance chart
+  const lines = S.map((d, i) => {
+    const s = slice(d.history || [], d.history_weekly || [], range);
+    return {name: picked[i], pts: s, color: PALETTE[i]};
+  });
+  const dates = [...new Set(lines.flatMap(l => l.pts.map(p => p.date)))].sort();
+  const ds = lines.map(l => {
+    const v = align(dates, l.pts), first = v.find(x => x != null);
+    return {label: l.name, data: v.map(x => x == null ? null : x / first - 1), borderColor: l.color, borderWidth: 1.8, pointRadius: 0, spanGaps: true};
+  });
+  if ($('#mkt').checked && (M.daily.length || M.weekly.length)) {
+    const ms = slice(M.daily, M.weekly, range, dates[dates.length - 1]);
+    const v = align(dates, ms), first = v.find(x => x != null);
+    ds.push({label: 'ASPI', data: v.map(x => x == null ? null : x / first - 1), borderColor: css('--muted'), borderDash: [5, 4], borderWidth: 1.4, pointRadius: 0, spanGaps: true});
+  }
+  if (perf) perf.destroy();
+  perf = new Chart($('#perf'), {type: 'line', data: {labels: dates, datasets: ds},
+    options: {responsive: true, maintainAspectRatio: false, animation: false, interaction: {mode: 'index', intersect: false},
+      plugins: {legend: {labels: {color: css('--ink'), boxWidth: 12}}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${pct(c.raw, 1, true)}`}},
+        zoom: {zoom: {drag: {enabled: true, backgroundColor: 'rgba(31,95,191,.12)'}, wheel: {enabled: true}, pinch: {enabled: true}, mode: 'x'}, pan: {enabled: true, mode: 'x', modifierKey: 'shift'}}},
+      scales: {x: {ticks: {maxTicksLimit: 8, color: css('--muted')}, grid: {display: false}},
+               y: {ticks: {color: css('--muted'), callback: v => pct(v, 0, true)}, grid: {color: css('--line')}}}}});
+  $('#perfnote').textContent = lines.map(l => { const v = l.pts; return v.length ? `${l.name} ${pct(v[v.length - 1].close / v[0].close - 1, 1, true)}` : ''; }).join(' · ');
+  // ---- outlook chart
+  const ol = S.map((d, i) => {
+    const b = d.baseline[d.baseline.length - 1], p = d.price.last;
+    return {n: picked[i], lo: b.p10 / p - 1, hi: b.p90 / p - 1, med: b.p50 / p - 1, fv: d.valuation.mode === 'neutral' ? null : d.valuation.fair_value / p - 1, c: PALETTE[i]};
+  });
+  if (outl) outl.destroy();
+  outl = new Chart($('#outlook'), {type: 'bar', data: {labels: ol.map(o => o.n), datasets: [
+      {label: '80% range', data: ol.map(o => [o.lo, o.hi]), backgroundColor: ol.map(o => o.c + '33'), borderColor: ol.map(o => o.c), borderWidth: 1, barPercentage: 0.5},
+      {type: 'scatter', label: 'Median', data: ol.map(o => ({x: o.med, y: o.n})), backgroundColor: ol.map(o => o.c), pointRadius: 6},
+      {type: 'scatter', label: 'Fair value', data: ol.filter(o => o.fv != null).map(o => ({x: o.fv, y: o.n})), backgroundColor: css('--warn'), pointStyle: 'rectRot', pointRadius: 7}]},
+    options: {indexAxis: 'y', responsive: true, maintainAspectRatio: false, animation: false,
+      plugins: {legend: {labels: {color: css('--ink'), boxWidth: 12}}, tooltip: {callbacks: {label: c => Array.isArray(c.raw) ? `80% range ${pct(c.raw[0], 0, true)} to ${pct(c.raw[1], 0, true)}` : `${c.dataset.label}: ${pct(c.raw.x, 1, true)}`}}},
+      scales: {x: {ticks: {color: css('--muted'), callback: v => pct(v, 0, true)}, grid: {color: css('--line')}}, y: {ticks: {color: css('--ink')}, grid: {display: false}}}}});
+  // ---- table
+  const row = (l, f) => `<tr><td>${l}</td>${S.map((d, i) => `<td class="n">${f(d, IDX.stocks.find(s => s.name === picked[i]) || {})}</td>`).join('')}</tr>`;
+  const up = (d, s) => { const u = upside(s); return u == null ? '<span class="meta">n/m</span>' : `<span class="${u >= 0 ? 'pos' : 'neg'}">${pct(u, 0, true)}</span>`; };
+  $('#t').innerHTML = `<tr><th></th>${S.map((d, i) => `<th class="n" style="color:${PALETTE[i]}"><a href="./?s=${picked[i]}" style="color:inherit">${esc(picked[i])}</a><div class="meta">${esc(d.name)}</div></th>`).join('')}</tr>` +
+    [['Sector', d => esc(d.sector_group)], ['Price', d => `${fmt(d.price.last)}<div class="meta">${d.price.date}</div>`],
+     ['Fair value', d => d.valuation.mode === 'neutral' ? '<span class="meta">no call</span>' : fmt(d.valuation.fair_value)], ['Upside', up],
+     ['Valuation method', d => ({sotp: 'Sum of the parts', pb_roe_fit: 'Peer P/B vs ROE', justified_pb: 'Justified P/B', neutral: 'No call'})[d.valuation.mode] || d.valuation.mode],
+     ['6-month median', d => { const b = d.baseline[d.baseline.length - 1]; const r = b.p50 / d.price.last - 1; return `${fmt(b.p50)} <span class="${r >= 0 ? 'pos' : 'neg'}">${pct(r, 1, true)}</span>`; }],
+     ['80% range, 6 months', d => { const b = d.baseline[d.baseline.length - 1]; return `${fmt(b.p10, 1)} – ${fmt(b.p90, 1)}`; }],
+     ['P/E', d => d.valuation.pe == null || d.valuation.pe < 0 ? 'loss' : d.valuation.pe + '×'], ['P/B', d => d.valuation.pb + '×'],
+     ['ROE', d => pct(d.fundamentals.roe)], ['Dividend yield', d => pct(d.valuation.dividend_yield)], ['Volatility (annual)', d => pct(d.model.sigma, 0)],
+     ['News tone (30 days)', d => `${d.sentiment >= 0 ? '+' : ''}${d.sentiment.toFixed(2)}`],
+     ['Data checks', d => d.checks ? `<span class="st ok">✓${d.checks.n.ok}</span> ${d.checks.n.warn ? `<span class="st warn">⚠${d.checks.n.warn}</span>` : ''} ${d.checks.n.fail ? `<span class="st fail">✗${d.checks.n.fail}</span>` : ''}` : '–'],
+     ['Next event', d => { const e = (d.schedule || []).find(x => x.type !== 'macro'); return e ? `${esc(e.label)}<div class="meta">${e.date}</div>` : '–'; }],
+    ].map(([l, f]) => row(l, f)).join('');
+}
+(async () => {
+  IDX = await index();
+  if (!picked.length) {
+    const w = UI.Store.watch().slice(0, 4);
+    picked = w.length >= 2 ? w : ['COMB', 'HNB', 'SAMP'].filter(n => IDX.stocks.some(s => s.name === n));
+  }
+  picked = picked.filter(n => IDX.stocks.some(s => s.name === n));
+  const grp = [...new Set(IDX.stocks.map(s => s.sector_group))];
+  $('#add').innerHTML += grp.map(g => `<optgroup label="${esc(g)}">${IDX.stocks.filter(s => s.sector_group === g).map(s => `<option value="${s.name}">${s.name} · ${esc(s.label)}</option>`).join('')}</optgroup>`).join('');
+  $('#add').onchange = e => { const n = e.target.value; e.target.value = ''; if (n && !picked.includes(n) && picked.length < 4) { picked.push(n); save(); render(); } };
+  $('#ranges').innerHTML = ['1M', '6M', '1Y', '3Y', '5Y', 'All'].map(r => `<span class="chip ${r === range ? 'on' : ''}" data-r="${r}">${r}</span>`).join('');
+  $('#ranges').querySelectorAll('.chip').forEach(c => c.onclick = () => { range = c.dataset.r; $('#ranges').querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === c)); render(); });
+  $('#mkt').onchange = render;
+  $('#zoomreset').onclick = () => perf && perf.resetZoom();
+  $('#share').onclick = async () => { try { await navigator.clipboard.writeText(location.href); $('#share').textContent = 'Link copied'; } catch (e) { prompt('Copy this link', location.href); } setTimeout(() => $('#share').textContent = 'Copy link', 1500); };
+  save(); render();
+})();
+</script>
+</body>
+</html>
