@@ -35,6 +35,9 @@
   .kpi .v { font-size: 20px; font-weight: 650; font-variant-numeric: tabular-nums; }
   .kpi .s { font-size: 12px; color: var(--muted); }
   .pos { color: var(--pos); } .neg { color: var(--neg); } .warn { color: var(--warn); }
+  .dq { display: inline-flex; gap: 6px; align-items: center; font-size: 12px; padding: 3px 8px; border-radius: 999px; border: 1px solid var(--line); cursor: pointer; background: var(--card); color: var(--ink); }
+  .st { font-weight: 650; white-space: nowrap; } .st.ok { color: var(--pos); } .st.warn { color: var(--warn); } .st.fail { color: var(--neg); } .st.info { color: var(--muted); }
+  tr.fail td { background: color-mix(in srgb, var(--neg) 7%, transparent); } tr.warn td { background: color-mix(in srgb, var(--warn) 7%, transparent); }
   .chartbox { position: relative; height: 380px; }
   .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--muted); margin-top: 8px; }
   .legend i { display: inline-block; width: 14px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
@@ -62,7 +65,9 @@
   <h1>CSE Price Path Model</h1>
   <select id="pick" aria-label="Stock"></select>
   <span class="meta" id="gen"></span>
+  <button class="dq" id="dqbadge" hidden title="Data checks for this stock: click to see them"></button>
   <span class="sp"></span>
+  <a class="btn" href="checks.html">Data quality</a>
   <a class="btn" href="methods.html">How it works</a>
   <a class="btn primary" id="runnow" hidden target="_blank" rel="noopener" title="Opens GitHub Actions: press 'Run workflow' there">▶ Run now</a>
 </header>
@@ -354,11 +359,52 @@ function renderTab() {
     dossier: () => `<table><tr><th>When</th><th>Plan / action</th><th>Status</th></tr>
       ${D.dossier.map(e => `<tr><td>${e.date}</td><td>${e.item} <span class="chip">${e.type}</span></td><td>${e.status}</td></tr>`).join('')}</table>
       <p class="note"><b>Debt purpose:</b> ${D.debt_verdict || '–'}</p>`,
+    checks: () => renderChecks(),
   };
-  $('#tabs').innerHTML = [['valuation', 'Valuation'], ['health', 'Sector health'], ['events', 'Events'], ['dossier', 'Dossier']]
+  $('#tabs').innerHTML = [['valuation', 'Valuation'], ['health', 'Sector health'], ['events', 'Events'], ['dossier', 'Dossier'], ['checks', 'Data check']]
     .map(([k, l]) => `<button class="${k === tab ? 'on' : ''}" data-t="${k}">${l}</button>`).join('');
   $('#tabs').querySelectorAll('button').forEach(b => b.onclick = () => { tab = b.dataset.t; renderTab(); });
   $('#tabbody').innerHTML = T[tab]();
+  const dqo = $('#dqonly');
+  if (dqo) dqo.onchange = e => { dqProblemsOnly = e.target.checked; renderTab(); };
+}
+
+const ST = {ok: '✓ OK', warn: '⚠ Check', fail: '✗ Likely wrong', info: 'ℹ Info'};
+let dqProblemsOnly = false;
+function fmtCheck(v, kind) {
+  if (v == null || v === '') return '–';
+  if (typeof v === 'string') return esc(v);
+  if (kind === 'pct') return pctf(v);
+  if (kind === 'int') return String(v);
+  return Math.abs(v) >= 1000 ? v.toLocaleString(undefined, {maximumFractionDigits: 0}) : fmt(v);
+}
+function renderChecks() {
+  const C = D.checks;
+  if (!C) return '<p class="meta">Data checks not run yet for this stock.</p>';
+  const rows = C.checks.filter(c => !dqProblemsOnly || c.status === 'warn' || c.status === 'fail');
+  const diff = c => c.diff == null ? '' : (c.fmt === 'pct' ? `${c.diff >= 0 ? '+' : ''}${(c.diff * 100).toFixed(1)} pts` : `${c.diff >= 0 ? '+' : ''}${(c.diff * 100).toFixed(1)}%`);
+  const bad = C.checks.filter(c => c.status === 'warn' || c.status === 'fail');
+  const sym = D.symbol.split('.')[0];
+  const body = encodeURIComponent(`Stock: ${D.symbol} (${D.name})\nPage: ${location.href}\n\nWhat looks wrong:\n\n\nFlagged checks:\n` +
+    bad.map(c => `- ${c.label}: we use ${c.ours ?? '–'}, other source ${c.ref ?? '–'} (${c.status})`).join('\n'));
+  const issue = IDX && IDX.repo ? `https://github.com/${IDX.repo}/issues/new?title=${encodeURIComponent(`[${sym}] data issue`)}&body=${body}` : null;
+  return `<p>Every figure the model relies on, checked against the Colombo Stock Exchange's own data or against the other figures it should agree with.
+      <b>${C.n.ok}</b> OK · <b class="warn">${C.n.warn}</b> to check · <b class="neg">${C.n.fail}</b> likely wrong.</p>
+    <p><label><input type="checkbox" id="dqonly" ${dqProblemsOnly ? 'checked' : ''}> Show only problems</label>
+      ${issue ? ` · <a href="${issue}" target="_blank" rel="noopener">Report a problem</a> <span class="meta">(opens a GitHub issue, needs a GitHub account)</span>` : ''}</p>
+    <div style="overflow-x:auto"><table><tr><th>Check</th><th class="n">Model uses</th><th class="n">Other source</th><th class="n">Difference</th><th>Result</th></tr>
+    ${rows.map(c => `<tr class="${c.status}"><td>${esc(c.label)}<div class="meta">${esc(c.note || '')}${c.source && c.source.url ? ` · <a href="${c.source.url}" target="_blank" rel="noopener">${esc(c.source.name)}</a>` : (c.source ? ' · ' + esc(c.source.name) : '')}</div></td>
+      <td class="n">${fmtCheck(c.ours, c.fmt)}</td><td class="n">${fmtCheck(c.ref, c.fmt)}</td><td class="n">${diff(c)}</td><td><span class="st ${c.status}">${ST[c.status]}</span></td></tr>`).join('') || '<tr><td colspan="5" class="meta">No problems found.</td></tr>'}</table></div>
+    <p class="note">"Other source" is CSE (shares in issue, prices, 52-week range, beta) or the company's own statements as collected for the model.
+      ✓ within tolerance · ⚠ worth a look, often with a known reason · ✗ probably wrong, so treat this stock's fair value with care until it's fixed.
+      Results for every stock: <a href="checks.html">Data quality page</a>.</p>`;
+}
+function renderDqBadge() {
+  const C = D.checks, b = $('#dqbadge');
+  if (!C) { b.hidden = true; return; }
+  b.hidden = false;
+  b.innerHTML = `Data: <span class="st ok">✓${C.n.ok}</span>${C.n.warn ? `<span class="st warn">⚠${C.n.warn}</span>` : ''}${C.n.fail ? `<span class="st fail">✗${C.n.fail}</span>` : ''}`;
+  b.onclick = () => { tab = 'checks'; renderTab(); $('#tabs').scrollIntoView({behavior: 'smooth', block: 'start'}); };
 }
 
 function renderNews() {
@@ -548,7 +594,7 @@ async function load(name) {
   $('#pick').value = name;
   try { history.replaceState(null, '', `?s=${encodeURIComponent(D.symbol.split('.')[0])}`); } catch (e) {}
   $('#gen').textContent = `${D.name} · updated ${D.generated}`;
-  buildRegimes(); renderTab(); renderNews(); renderModel(); renderHistory(); buildSliders(); resetSliders(); renderSotp(); peerGroup = D.sector_group || 'Banks'; renderPeers();
+  buildRegimes(); renderTab(); renderNews(); renderModel(); renderHistory(); buildSliders(); resetSliders(); renderSotp(); renderDqBadge(); peerGroup = D.sector_group || 'Banks'; renderPeers();
 }
 
 (async () => {
@@ -568,6 +614,8 @@ async function load(name) {
   } catch (e) {}
   $('#reset').onclick = resetSliders;
   const want = (new URLSearchParams(location.search).get('s') || '').toUpperCase().split('.')[0];
+  const wantTab = new URLSearchParams(location.search).get('tab');
+  if (['valuation', 'health', 'events', 'dossier', 'checks'].includes(wantTab)) tab = wantTab;
   const hit = idx.stocks.find(s => s.symbol.split('.')[0] === want || s.name.toUpperCase() === want);
   if (idx.stocks.length) load((hit || idx.stocks[0]).name);
   renderTrack();

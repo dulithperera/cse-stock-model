@@ -14,7 +14,7 @@ import yaml
 
 import pandas as pd
 
-from . import calibrate, history, macro as macro_mod, model, news, prices, sotp, track
+from . import calibrate, history, macro as macro_mod, model, news, prices, sotp, track, verify
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "data"
@@ -146,6 +146,11 @@ def run(offline: bool = False) -> None:
     status = {} if offline else prices.update(symbols)
     if not offline:
         news.backfill(stocks)               # one-off history pull for calibration; resumes until done
+    try:                                    # data checks against the exchange's own figures (docs/data/checks.json)
+        dq = verify.run(stocks, fetch=not offline)["stocks"]
+    except Exception as e:
+        print(f"data checks failed: {e}")
+        dq = {}
     calib = calibrate.run(stocks)           # news-type weights from past price reactions
     news.CALIBRATED = calibrate.load_weights()
 
@@ -318,6 +323,7 @@ def run(offline: bool = False) -> None:
             "news": news_out["items"][:40], "sentiment": news_out["sentiment"], "news_calibration": calib,
             "macro": macro,
             "baseline": base,
+            "checks": dq.get(name),
             "data_status": status.get(sym, {"rows": int(len(px)), "first": px["date"].iloc[0], "last": last["date"]}),
         }
         (OUT / f"{name}.json").write_text(json.dumps(payload, indent=1, default=str))
@@ -331,6 +337,7 @@ def run(offline: bool = False) -> None:
             "sigma": vol["sigma"], "sentiment": news_out["sentiment"], "peer": cfg.get("peer_metrics") or {},
             "eflag": echeck.get("flag") if echeck else None, "etext": echeck.get("text") if echeck else None,
             "fv_avg_profit": echeck.get("fair_value_avg_profit") if echeck else None,
+            "dq": {"worst": dq[name]["worst"], **dq[name]["n"]} if name in dq else None,
         })
         track_rows.append({"symbol": sym, "group": group, "price_date": last["date"], "s0": s0, "base": base,
                            "fair_value": round(pb * f["nav_per_share"], 2), "mode": payload["valuation"]["mode"]})

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data quality · CSE Price Path Model</title>
+<style>
+  :root { --bg: #f6f7f9; --card: #fff; --ink: #1b1f24; --muted: #5f6b7a; --line: #e3e7ec; --accent: #1f5fbf;
+    --pos: #1a7f4b; --neg: #b3261e; --warn: #9a6700; --chip: #eef2f7; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0f1216; --card: #171b21; --ink: #e8ebef; --muted: #9aa5b1;
+    --line: #2a3038; --accent: #6aa3ff; --pos: #4cc38a; --neg: #ff7b72; --warn: #e3b341; --chip: #222831; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
+  header { display: flex; align-items: center; gap: 12px; padding: 12px 20px; border-bottom: 1px solid var(--line); background: var(--card); position: sticky; top: 0; z-index: 2; flex-wrap: wrap; }
+  header h1 { font-size: 16px; margin: 0; font-weight: 650; } header .sp { flex: 1; }
+  a { color: var(--accent); }
+  .btn, select, input, button { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); text-decoration: none; }
+  button { cursor: pointer; } button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  main { max-width: 1200px; margin: 0 auto; padding: 18px 20px 60px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 12px 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; cursor: pointer; }
+  .card .v { font-size: 24px; font-weight: 700; } .card .l { color: var(--muted); font-size: 12px; }
+  .card.sel { outline: 2px solid var(--accent); }
+  .bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 10px 0; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 7px 9px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; cursor: pointer; user-select: none; white-space: nowrap; }
+  td.n, th.n { text-align: right; white-space: nowrap; }
+  .meta { color: var(--muted); font-size: 12px; }
+  .st { font-weight: 650; white-space: nowrap; } .ok { color: var(--pos); } .warn { color: var(--warn); } .fail { color: var(--neg); } .info { color: var(--muted); }
+  tr.fail td { background: color-mix(in srgb, var(--neg) 7%, transparent); } tr.warn td { background: color-mix(in srgb, var(--warn) 7%, transparent); }
+  .lead { color: var(--muted); max-width: 900px; }
+</style>
+</head>
+<body>
+<header><h1>Data quality</h1><span class="meta" id="gen"></span><span class="sp"></span>
+  <a class="btn" href="./">← Dashboard</a><a class="btn" href="methods.html">How it works</a></header>
+<main>
+<p class="lead">Every day each stock's inputs are checked against the Colombo Stock Exchange's own data (shares in issue,
+last close, 52-week high and low) and against each other (EPS vs profit ÷ shares, ROE vs profit ÷ equity, the research file vs
+the latest statements, assumed vs actually paid dividends, how old the financials are). Click a number below to filter.</p>
+<div class="cards" id="cards"></div>
+<div class="bar">
+  <span class="meta">View</span><button id="v_rows" class="on">Checks</button><button id="v_stocks">By stock</button>
+  <select id="f_check"><option value="">All checks</option></select>
+  <select id="f_group"><option value="">All sectors</option></select>
+  <input id="f_q" placeholder="Search stock…" size="16">
+  <span class="meta" id="count"></span>
+</div>
+<div style="overflow-x:auto"><table id="t"></table></div>
+<p class="meta">✓ OK: within tolerance · ⚠ Check: worth a look, often with a known reason (e.g. a recent rights issue) · ✗ Likely wrong: treat that stock's fair value
+with care until fixed · ℹ Info: reference only. Found something? Open the stock and use "Report a problem" in its Data check tab.</p>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const ST = {ok: '✓ OK', warn: '⚠ Check', fail: '✗ Likely wrong', info: 'ℹ Info'}, RANK = {fail: 0, warn: 1, ok: 2, info: 3};
+const fmt = (v, k) => v == null || v === '' ? '–' : typeof v === 'string' ? esc(v) : k === 'pct' ? (v * 100).toFixed(1) + '%' :
+  Math.abs(v) >= 1000 ? v.toLocaleString(undefined, {maximumFractionDigits: 0}) : v.toLocaleString(undefined, {maximumFractionDigits: 2});
+const diff = c => c.diff == null ? '' : c.fmt === 'pct' ? `${c.diff >= 0 ? '+' : ''}${(c.diff * 100).toFixed(1)} pts` : `${c.diff >= 0 ? '+' : ''}${(c.diff * 100).toFixed(1)}%`;
+let R, rows = [], view = 'rows', status = 'problems', sort = {k: 'status', d: 1};
+const P = new URLSearchParams(location.search);
+if (P.get('status')) status = P.get('status');
+
+function cards() {
+  const c = R.counts, problems = c.warn + c.fail;
+  const items = [['problems', problems, 'to look at (✗ + ⚠)'], ['fail', c.fail, '✗ likely wrong'], ['warn', c.warn, '⚠ worth a check'], ['ok', c.ok, '✓ OK'], ['all', c.ok + c.warn + c.fail + c.info, 'all checks']];
+  $('#cards').innerHTML = items.map(([k, v, l]) => `<div class="card ${k === status ? 'sel' : ''}" data-k="${k}"><div class="v ${k === 'fail' ? 'fail' : k === 'warn' ? 'warn' : k === 'ok' ? 'ok' : ''}">${v.toLocaleString()}</div><div class="l">${l}</div></div>`).join('');
+  document.querySelectorAll('.card').forEach(e => e.onclick = () => { status = e.dataset.k; cards(); draw(); });
+}
+function keep(c) {
+  if (status === 'problems' && !(c.status === 'warn' || c.status === 'fail')) return false;
+  if (!['problems', 'all'].includes(status) && c.status !== status) return false;
+  if ($('#f_check').value && c.id !== $('#f_check').value) return false;
+  if ($('#f_group').value && c.group !== $('#f_group').value) return false;
+  const q = $('#f_q').value.trim().toUpperCase();
+  return !q || c.name.toUpperCase().includes(q) || c.stock.toUpperCase().includes(q);
+}
+function draw() {
+  const t = $('#t');
+  if (view === 'rows') {
+    const list = rows.filter(keep).sort((a, b) => {
+      const k = sort.k, va = k === 'status' ? RANK[a.status] : k === 'diff' ? -Math.abs(a.diff ?? 0) : (a[k] ?? ''), vb = k === 'status' ? RANK[b.status] : k === 'diff' ? -Math.abs(b.diff ?? 0) : (b[k] ?? '');
+      return (va > vb ? 1 : va < vb ? -1 : (a.name > b.name ? 1 : -1)) * sort.d;
+    });
+    $('#count').textContent = `${list.length.toLocaleString()} rows`;
+    t.innerHTML = `<tr><th data-k="name">Stock</th><th data-k="group">Sector</th><th data-k="label">Check</th><th class="n">Model uses</th><th class="n">Other source</th><th class="n" data-k="diff">Difference</th><th data-k="status">Result</th></tr>` +
+      list.slice(0, 800).map(c => `<tr class="${c.status}"><td><a href="./?s=${c.name}&tab=checks">${esc(c.name)}</a><div class="meta">${esc(c.stock)}</div></td><td class="meta">${esc(c.group)}</td>
+        <td>${esc(c.label)}<div class="meta">${esc(c.note)}${c.source && c.source.url ? ` · <a href="${c.source.url}" target="_blank" rel="noopener">${esc(c.source.name)}</a>` : ''}</div></td>
+        <td class="n">${fmt(c.ours, c.fmt)}</td><td class="n">${fmt(c.ref, c.fmt)}</td><td class="n">${diff(c)}</td><td><span class="st ${c.status}">${ST[c.status]}</span></td></tr>`).join('');
+  } else {
+    const st = Object.entries(R.stocks).map(([name, s]) => ({name, ...s})).filter(s => {
+      const c = s.checks.filter(x => keep({...x, name: s.name, stock: s.label, group: s.group}));
+      return c.length > 0;
+    }).sort((a, b) => (RANK[a.worst] - RANK[b.worst]) || (b.n.fail - a.n.fail) || (b.n.warn - a.n.warn) || (a.name > b.name ? 1 : -1));
+    $('#count').textContent = `${st.length} stocks`;
+    t.innerHTML = `<tr><th>Stock</th><th>Sector</th><th class="n">✓ OK</th><th class="n">⚠ Check</th><th class="n">✗ Likely wrong</th><th>Problems</th></tr>` +
+      st.map(s => `<tr class="${s.worst}"><td><a href="./?s=${s.name}&tab=checks">${esc(s.name)}</a><div class="meta">${esc(s.label)}</div></td><td class="meta">${esc(s.group)}</td>
+        <td class="n ok">${s.n.ok}</td><td class="n warn">${s.n.warn || ''}</td><td class="n fail">${s.n.fail || ''}</td>
+        <td class="meta">${s.checks.filter(c => c.status === 'fail' || c.status === 'warn').map(c => `<span class="${c.status}">${esc(c.label.split(' (')[0])}</span>`).join(' · ')}</td></tr>`).join('');
+  }
+  t.querySelectorAll('th[data-k]').forEach(h => h.onclick = () => { sort = {k: h.dataset.k, d: sort.k === h.dataset.k ? -sort.d : 1}; draw(); });
+}
+(async () => {
+  R = await (await fetch('data/checks.json?ts=' + Date.now())).json();
+  $('#gen').textContent = `checked ${R.generated} · CSE data ${R.cse_info_date || '–'}`;
+  for (const [name, s] of Object.entries(R.stocks)) for (const c of s.checks) rows.push({...c, name, stock: s.label, group: s.group});
+  const labels = {}; rows.forEach(c => labels[c.id] = labels[c.id] || c.label.replace(/ \(.*\)/, ''));
+  $('#f_check').innerHTML += Object.entries(labels).map(([k, l]) => `<option value="${k}">${esc(l)}</option>`).join('');
+  $('#f_group').innerHTML += [...new Set(rows.map(c => c.group))].map(g => `<option>${esc(g)}</option>`).join('');
+  if (P.get('check')) $('#f_check').value = P.get('check');
+  ['#f_check', '#f_group'].forEach(s => $(s).onchange = draw); $('#f_q').oninput = draw;
+  $('#v_rows').onclick = () => { view = 'rows'; $('#v_rows').classList.add('on'); $('#v_stocks').classList.remove('on'); draw(); };
+  $('#v_stocks').onclick = () => { view = 'stocks'; $('#v_stocks').classList.add('on'); $('#v_rows').classList.remove('on'); draw(); };
+  cards(); draw();
+})();
+</script>
+</body>
+</html>

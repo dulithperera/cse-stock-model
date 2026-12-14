@@ -39,8 +39,13 @@ public at the time (90-day lag) and stocks ranked within their sector:
 
 The signal works in asset- and balance-sheet-driven sectors and does not in consumer, diversified holding companies
 or plantations; the dashboard says so under each sector's peer table. For the holding companies the model therefore
-switched to a **sum-of-the-parts** value (below): since mid-2023, the 8 holding companies trading at an unusually wide
-discount to their parts beat the rest by about +10% over 6 months, in 75% of months (small sample). Limits: today's listed companies only
+switched to a **sum-of-the-parts** value (below): since mid-2023, the 9 holding companies trading at an unusually wide
+discount to their parts beat the rest by about +10% over 6 months, in 75% of months (small sample).
+
+**4. Data checks.** Every run compares each stock's inputs with the Colombo Stock Exchange's own figures (shares in
+issue incl. non-voting shares, last close, 52-week range) and checks them against each other (EPS vs profit ÷ shares,
+ROE vs profit ÷ equity, assumed vs paid dividends, age of financials): [`src/verify.py`](src/verify.py), shown on the
+dashboard's Data check tab and the [Data quality page](https://dulithperera.github.io/cse-stock-model/checks.html). Limits: today's listed companies only
 (survivorship), ~4 years of fundamentals, price returns only.
 
 **3. Live track record.** Since 10 Dec 2026 every forecast is logged and scored when its horizon passes
@@ -72,7 +77,7 @@ S_t = FV_t × exp(x_t + bump_t)
 | Power, Consumer, Manufacturing, Insurance, Healthcare, Diversified, Telecom | Value-driver P/B = ROE × (1 − g / ROE on new investment) / (COE − g), COE peer-relative |
 | Hotels, Plantations | Peer fit of log(P/B) on ROE (asset-heavy, revalued books) |
 | Real estate | Value-driver with a fixed 14% COE (too few profitable peers) |
-| Holding companies (JKH, Hayleys, Vallibel One, LOLC, C T Holdings, Carsons, Bukit Darah, Ceylon Beverage) | Sum of the parts: stakes in listed subsidiaries at market prices + everything else at book, less the stock's own 3-year median discount ([`src/sotp.py`](src/sotp.py), stakes in [`config/sotp.yaml`](config/sotp.yaml)) |
+| Holding companies (JKH, Hayleys, Vallibel One, LOLC, C T Holdings, Melstacorp, Carsons, Bukit Darah, Ceylon Beverage) | Sum of the parts: stakes in listed subsidiaries at market prices + everything else at book, less the stock's own 3-year median discount ([`src/sotp.py`](src/sotp.py), stakes in [`config/sotp.yaml`](config/sotp.yaml)) |
 
 **No call when it would mislead.** A stock gets no fair value (the forecast is anchored to today's P/B) when ROE is at
 or barely above long-run growth, the free float is too thin, profits come from bond trading or property revaluation,
@@ -100,6 +105,7 @@ config/macro.yaml           macro baseline     data/                 prices, new
 src/build.py                daily build        src/model.py          valuation + Monte Carlo (mirrored in docs/model.js)
 src/news.py, calibrate.py   news scoring       src/backtest.py       point-in-time backtest
 src/track.py                live track record  src/sotp.py           holding-company sum of the parts
+src/verify.py               data checks        data/cse_info.json    CSE shares, prices, 52-week range
 docs/                       dashboard (index.html, methods.html)
 ```
 

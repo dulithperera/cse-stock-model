@@ -56,11 +56,17 @@ def _price_at(s: pd.Series, t: pd.Timestamp | None):
     return float(v.iloc[-1]) if len(v) and (t - v.index[-1]).days <= 10 else None
 
 
-def look_through(parent: str, cfg: dict, fh: dict, px: dict, t: pd.Timestamp | None = None) -> dict | None:
+def _book(sym, fh, t, navs):
+    """Point-in-time book value per share; falls back to the research file's current value when the history is missing."""
+    b = bvps_at(fh.get(sym), t)
+    return b if b else (navs or {}).get(sym)
+
+
+def look_through(parent: str, cfg: dict, fh: dict, px: dict, t: pd.Timestamp | None = None, navs: dict | None = None) -> dict | None:
     """Look-through value per share of `parent` at t (None = latest)."""
     pc = cfg["parents"][parent]
     sh = cfg["shares_mn"]
-    pb = bvps_at(fh.get(parent), t)
+    pb = _book(parent, fh, t, navs)
     pp = _price_at(px[parent], t) if parent in px else None
     if not pb or not pp or parent not in sh:
         return None
@@ -69,7 +75,7 @@ def look_through(parent: str, cfg: dict, fh: dict, px: dict, t: pd.Timestamp | N
     for sub, w in pc["stakes"].items():
         if sub not in px or sub not in sh:
             continue
-        sp, sb = _price_at(px[sub], t), bvps_at(fh.get(sub), t)
+        sp, sb = _price_at(px[sub], t), _book(sub, fh, t, navs)
         if sp is None or not sb:
             continue                            # not listed / no data yet on this date: it stays in the book remainder
         mv, bk = w * sp * sh[sub], w * sb * sh[sub]
@@ -88,11 +94,11 @@ def look_through(parent: str, cfg: dict, fh: dict, px: dict, t: pd.Timestamp | N
             "group_book_mn": group_book, "listed_share": listed_mv / total, "parts": parts}
 
 
-def discount_history(parent, cfg, fh, px, start="2022-06-30", end=None) -> pd.Series:
+def discount_history(parent, cfg, fh, px, start="2022-06-30", end=None, navs=None) -> pd.Series:
     end = end or pd.Timestamp.today()
     out = {}
     for t in pd.date_range(start, end, freq="BME"):
-        r = look_through(parent, cfg, fh, px, t)
+        r = look_through(parent, cfg, fh, px, t, navs)
         if r:
             out[t] = r["discount"]
     return pd.Series(out, dtype=float)
@@ -104,11 +110,11 @@ def normal_discount(hist: pd.Series, t: pd.Timestamp | None = None):
     return float(h.median()) if len(h) >= MIN_MONTHS else None
 
 
-def value(parent, cfg, fh, px) -> dict | None:
-    now = look_through(parent, cfg, fh, px, None)
+def value(parent, cfg, fh, px, navs=None) -> dict | None:
+    now = look_through(parent, cfg, fh, px, None, navs)
     if not now:
         return None
-    hist = discount_history(parent, cfg, fh, px)
+    hist = discount_history(parent, cfg, fh, px, navs=navs)
     nd = normal_discount(hist)
     fv = now["navps"] * (1 - nd) if nd is not None else None
     return {
@@ -123,11 +129,11 @@ def value(parent, cfg, fh, px) -> dict | None:
     }
 
 
-def backtest(cfg, fh, px, start="2023-06-30", horizons=(3, 6), only=None) -> dict:
+def backtest(cfg, fh, px, start="2023-06-30", horizons=(3, 6), only=None, navs=None) -> dict:
     """Each month: signal = today's discount minus the stock's trailing normal discount (only past data).
     Holding companies trading at an unusually WIDE discount (signal high) are 'cheap'. Compare the cheaper half
     with the dearer half over the next 3 and 6 months."""
-    hists = {p: discount_history(p, cfg, fh, px) for p in cfg["parents"] if p in px and (only is None or p in only)}
+    hists = {p: discount_history(p, cfg, fh, px, navs=navs) for p in cfg["parents"] if p in px and (only is None or p in only)}
     end = pd.Timestamp.today() - pd.Timedelta(days=95)
     recs = []
     for t in pd.date_range(start, end, freq="BME"):
@@ -176,14 +182,15 @@ def run(px: dict | None = None) -> dict:
     from . import backtest as bt
     cfg = load_cfg()
     fh = json.loads((ROOT / "data" / "fundamentals_history.json").read_text())["data"]
-    if px is None:
-        _, px = bt.load_universe()
-    vals = {p: v for p in cfg["parents"] if p in px and (v := value(p, cfg, fh, px))}
+    cfgs, upx = bt.load_universe()
+    px = px or upx
+    navs = {s: c["fundamentals"]["nav_per_share"] for s, c in cfgs.items()}
+    vals = {p: v for p in cfg["parents"] if p in px and (v := value(p, cfg, fh, px, navs))}
     for v in vals.values():
         v["used"] = v["fair_value"] is not None and v["listed_share"] >= MIN_LISTED_SHARE
     used = [p for p, v in vals.items() if v["used"]]
     return {"values": vals, "used": used, "min_listed_share": MIN_LISTED_SHARE,
-            "backtest": backtest(cfg, fh, px, only=used), "backtest_all": backtest(cfg, fh, px)}
+            "backtest": backtest(cfg, fh, px, only=used, navs=navs), "backtest_all": backtest(cfg, fh, px, navs=navs)}
 
 
 if __name__ == "__main__":

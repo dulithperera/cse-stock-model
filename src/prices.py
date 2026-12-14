@@ -101,6 +101,13 @@ def update(symbols: list[str], log=print) -> dict:
         # Date the row by CSE's trade time, so a weekend/holiday manual run
         # doesn't stamp Friday's close with Saturday's date.
         trade_date = row and cse_api._to_date(row.get("lastTradedTime"))
+        # A manual run during trading hours would store an intraday price as today's close; skip it (the
+        # after-close run stores the real close). Market closes 14:30 Colombo; allow 15 minutes to settle.
+        n = colombo_now()
+        intraday = (trade_date or today) == today and n.weekday() < 5 and n.hour * 60 + n.minute < 14 * 60 + 45
+        if close and intraday:
+            close = None
+            info["intraday_skipped"] = True
         if close:
             df = pd.concat([df, pd.DataFrame([{
                 "date": trade_date or today, "open": row.get("open"), "high": row.get("high"),
@@ -128,7 +135,8 @@ def update(symbols: list[str], log=print) -> dict:
             m = pd.concat([y[~y["date"].isin(set(m["date"]))], m])
         state["^CSE"] = {"tried": today, "rows": int(len(ipx))}
     aspi = cse_api.post("aspiData")
-    if isinstance(aspi, dict) and aspi.get("value") and colombo_now().weekday() < 5:
+    n = colombo_now()
+    if isinstance(aspi, dict) and aspi.get("value") and n.weekday() < 5 and n.hour * 60 + n.minute >= 14 * 60 + 45:
         m = pd.concat([m, pd.DataFrame([{"date": today, "aspi": float(aspi["value"])}])])
     if len(m):
         MARKET_FILE.parent.mkdir(parents=True, exist_ok=True)

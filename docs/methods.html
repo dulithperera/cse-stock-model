@@ -107,6 +107,10 @@ weight because they only repeat the price move.</p>
 </ul>
 
 <h2>4. Data</h2>
+<p>Every daily run also checks each stock's inputs against the Colombo Stock Exchange's own figures (shares in issue,
+last close, 52-week range) and against each other (EPS vs profit ÷ shares, ROE vs profit ÷ equity, assumed vs paid
+dividends, age of the financials). Results are on the <a href="checks.html">Data quality page</a> and in each stock's
+Data check tab.</p>
 <table>
   <tr><th>What</th><th>Source</th><th>Refresh</th></tr>
   <tr><td>Daily prices</td><td>CSE trade summary and charts; Yahoo Finance for older history (split-adjusted, bad prints removed)</td><td>Every trading day</td></tr>
@@ -130,7 +134,7 @@ const pc = x => x == null ? '–' : (x * 100).toFixed(0) + '%', ps = x => x == n
     const so = await (await fetch('data/sotp.json')).json(), vals = so.values;
     document.getElementById('sotp').innerHTML = `<table><tr><th>Holding company</th><th class="n">Listed share of value</th><th class="n">Discount now</th><th class="n">Normal discount</th><th class="n">Price</th><th class="n">Fair value</th></tr>
       ${Object.entries(vals).map(([k, v]) => `<tr><td><a href="./?s=${k}">${k}</a>${v.used ? '' : ' <span class="meta">(not used)</span>'}</td><td class="n">${pc(v.listed_share)}</td><td class="n">${pc(v.discount)}</td><td class="n">${pc(v.normal_discount)}</td><td class="n">${v.price.toLocaleString()}</td><td class="n">${v.used ? v.fair_value.toLocaleString() : '–'}</td></tr>`).join('')}</table>
-      <p class="meta">A negative discount is a premium. Melstacorp shows one because its main business, Distilleries, isn't tracked here and so sits at book value.</p>`;
+      <p class="meta">A negative discount would mean the holding company trades above its parts.</p>`;
     const sb = so.backtest, sa = so.backtest_all;
     const row = (n, h) => h ? `<tr><td>${n}</td><td class="n">${h.n_months}</td><td class="n">${ps(h.cheap)}</td><td class="n">${ps(h.dear)}</td><td class="n ${h.spread > 0 ? 'pos' : 'neg'}">${ps(h.spread)}</td><td class="n">${pc(h.hit_rate)}</td></tr>` : '';
     document.getElementById('sotpbt').innerHTML = `<h3>Holding companies: did a wide discount pay off?</h3>

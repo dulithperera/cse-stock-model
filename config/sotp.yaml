@@ -1,4 +1,4 @@
-# Sum-of-the-parts inputs for holding companies (researched 2026-12-14).
+# Sum-of-the-parts inputs for holding companies (researched 2026-12-14; Melstacorp and Hayleys Fabric added the same day).
 #
 # stakes: the parent's DIRECT holding in listed subsidiaries that this model also tracks (so their prices are
 #   available every day). Stakes held through another listed company are not repeated (e.g. Hayleys' plantation
@@ -16,8 +16,8 @@ parents:
     stakes: {CCS: 0.814, KHL: 0.801, KFP: 0.90, AHPL: 0.786, TRAN: 0.921, UAL: 0.90, NTB: 0.226}
     notes: "NTB stake is economic interest across voting and non-voting shares; TRAN is the John Keells group's combined holding."
   HAYL:
-    stakes: {HAYC: 0.677, DIPD: 0.421, SINS: 0.873, ALUM: 0.526, HEXP: 0.65, CONN: 0.463}
-    notes: "Hayleys Fabric (MGT) is not tracked by this model, so it sits in the book-value remainder. Plantations are held via Dipped Products."
+    stakes: {HAYC: 0.677, DIPD: 0.421, SINS: 0.873, ALUM: 0.526, HEXP: 0.65, CONN: 0.463, MGT: 0.631}
+    notes: "Plantations are held via Dipped Products. Hayleys Fabric's book value history is missing, so its current book value is used for every past date."
   VONE:
     stakes: {LFIN: 0.5175, RCL: 0.5596, SAMP: 0.1495, RHTL: 0.1859}
     notes: "Royal Ceramics also owns ~26% of LB Finance and the tile companies; those come through RCL's price. Delmege is unlisted."
@@ -29,8 +29,8 @@ parents:
   SPEN:
     stakes: {AHUN: 0.73}
   MELS:
-    stakes: {SPEN: 0.5133}
-    notes: "Distilleries, Melstacorp's largest business, is not tracked by this model and sits at book value, so the look-through value understates it; the stock's own normal discount absorbs this."
+    stakes: {DIST: 0.924, SPEN: 0.5133, BALA: 0.746, MADU: 0.559}
+    notes: "Distilleries is the largest part. Lanka Bell, Continental Insurance and the other unlisted businesses sit at book value."
   CARS:
     stakes: {BREW: 0.756, BUKI: 0.0615}
     notes: "Cross-holding: Bukit Darah owns ~46% of Carson Cumberbatch."
@@ -74,3 +74,7 @@ shares_mn:
   BUKI: 102
   BREW: 20.99
   LION: 80
+  MGT: 415.48
+  DIST: 4600
+  BALA: 47.27
+  MADU: 169.5
