@@ -1,0 +1,527 @@
+{
+ "used": [
+  "JKH",
+  "HAYL",
+  "VONE",
+  "LOLC",
+  "CTHR",
+  "CARS",
+  "BUKI",
+  "BREW"
+ ],
+ "min_listed_share": 0.3,
+ "backtest": {
+  "start": "2023-06-30",
+  "months": 39,
+  "stocks": [
+   "BREW",
+   "BUKI",
+   "CARS",
+   "CTHR",
+   "HAYL",
+   "JKH",
+   "LOLC",
+   "VONE"
+  ],
+  "by_horizon": [
+   {
+    "months_ahead": 3,
+    "n_months": 39,
+    "cheap": 0.0961,
+    "dear": 0.0328,
+    "spread": 0.0633,
+    "hit_rate": 0.795,
+    "t_stat": 4.43
+   },
+   {
+    "months_ahead": 6,
+    "n_months": 36,
+    "cheap": 0.1962,
+    "dear": 0.0991,
+    "spread": 0.0971,
+    "hit_rate": 0.75,
+    "t_stat": 3.54
+   }
+  ]
+ },
+ "backtest_all": {
+  "start": "2023-06-30",
+  "months": 39,
+  "stocks": [
+   "BREW",
+   "BUKI",
+   "CARS",
+   "CTHR",
+   "HAYL",
+   "JKH",
+   "LOLC",
+   "MELS",
+   "SPEN",
+   "VONE"
+  ],
+  "by_horizon": [
+   {
+    "months_ahead": 3,
+    "n_months": 39,
+    "cheap": 0.078,
+    "dear": 0.0432,
+    "spread": 0.0348,
+    "hit_rate": 0.692,
+    "t_stat": 2.75
+   },
+   {
+    "months_ahead": 6,
+    "n_months": 36,
+    "cheap": 0.1614,
+    "dear": 0.1169,
+    "spread": 0.0445,
+    "hit_rate": 0.667,
+    "t_stat": 1.93
+   }
+  ]
+ },
+ "values": {
+  "JKH": {
+   "navps": 28.28,
+   "price": 18.7,
+   "discount": 0.3387,
+   "normal_discount": 0.2443,
+   "discount_range": [
+    0.1725,
+    0.3087
+   ],
+   "fair_value": 21.37,
+   "listed_share": 0.403,
+   "listed_mn": 202282,
+   "rest_mn": 299348,
+   "group_book_mn": 418664,
+   "parts": [
+    {
+     "symbol": "CCS",
+     "stake": 0.814,
+     "price": 123.0,
+     "value_mn": 95156,
+     "book_mn": 18644,
+     "per_share": 5.36,
+     "share_of_value": 0.19
+    },
+    {
+     "symbol": "KHL",
+     "stake": 0.801,
+     "price": 16.0,
+     "value_mn": 18711,
+     "book_mn": 26395,
+     "per_share": 1.05,
+     "share_of_value": 0.037
+    },
+    {
+     "symbol": "KFP",
+     "stake": 0.9,
+     "price": 160.0,
+     "value_mn": 3672,
+     "book_mn": 1929,
+     "per_share": 0.21,
+     "share_of_value": 0.007
+    },
+    {
+     "symbol": "AHPL",
+     "stake": 0.786,
+     "price": 48.9,
+     "value_mn": 17018,
+     "book_mn": 24142,
+     "per_share": 0.96,
+     "share_of_value": 0.034
+    },
+    {
+     "symbol": "TRAN",
+     "stake": 0.921,
+     "price": 42.7,
+     "value_mn": 7865,
+     "book_mn": 6690,
+     "per_share": 0.44,
+     "share_of_value": 0.016
+    },
+    {
+     "symbol": "UAL",
+     "stake": 0.9,
+     "price": 69.6,
+     "value_mn": 36913,
+     "book_mn": 16913,
+     "per_share": 2.08,
+     "share_of_value": 0.074
+    },
+    {
+     "symbol": "NTB",
+     "stake": 0.226,
+     "price": 304.5,
+     "value_mn": 22946,
+     "book_mn": 24602,
+     "per_share": 1.29,
+     "share_of_value": 0.046
+    }
+   ],
+   "notes": "NTB stake is economic interest across voting and non-voting shares; TRAN is the John Keells group's combined holding.",
+   "used": true
+  },
+  "HAYL": {
+   "navps": 256.45,
+   "price": 230.0,
+   "discount": 0.1031,
+   "normal_discount": 0.1196,
+   "discount_range": [
+    0.0067,
+    0.2279
+   ],
+   "fair_value": 225.79,
+   "listed_share": 0.704,
+   "listed_mn": 143542,
+   "rest_mn": 60338,
+   "group_book_mn": 121722,
+   "parts": [
+    {
+     "symbol": "HAYC",
+     "stake": 0.677,
+     "price": 220.0,
+     "value_mn": 44253,
+     "book_mn": 21658,
+     "per_share": 55.66,
+     "share_of_value": 0.217
+    },
+    {
+     "symbol": "DIPD",
+     "stake": 0.421,
+     "price": 68.0,
+     "value_mn": 17137,
+     "book_mn": 15555,
+     "per_share": 21.56,
+     "share_of_value": 0.084
+    },
+    {
+     "symbol": "SINS",
+     "stake": 0.873,
+     "price": 71.9,
+     "value_mn": 73439,
+     "book_mn": 19642,
+     "per_share": 92.38,
+     "share_of_value": 0.36
+    },
+    {
+     "symbol": "ALUM",
+     "stake": 0.526,
+     "price": 16.5,
+     "value_mn": 5195,
+     "book_mn": 2828,
+     "per_share": 6.53,
+     "share_of_value": 0.025
+    },
+    {
+     "symbol": "HEXP",
+     "stake": 0.65,
+     "price": 139.25,
+     "value_mn": 2172,
+     "book_mn": 1058,
+     "per_share": 2.73,
+     "share_of_value": 0.011
+    },
+    {
+     "symbol": "CONN",
+     "stake": 0.463,
+     "price": 26.9,
+     "value_mn": 1345,
+     "book_mn": 645,
+     "per_share": 1.69,
+     "share_of_value": 0.007
+    }
+   ],
+   "notes": "Hayleys Fabric (MGT) is not tracked by this model, so it sits in the book-value remainder. Plantations are held via Dipped Products.",
+   "used": true
+  },
+  "VONE": {
+   "navps": 108.59,
+   "price": 86.9,
+   "discount": 0.1997,
+   "normal_discount": 0.1679,
+   "discount_range": [
+    0.0867,
+    0.2746
+   ],
+   "fair_value": 90.36,
+   "listed_share": 0.786,
+   "listed_mn": 97269,
+   "rest_mn": 26519,
+   "group_book_mn": 125833,
+   "parts": [
+    {
+     "symbol": "LFIN",
+     "stake": 0.5175,
+     "price": 153.0,
+     "value_mn": 43869,
+     "book_mn": 36291,
+     "per_share": 38.48,
+     "share_of_value": 0.354
+    },
+    {
+     "symbol": "RCL",
+     "stake": 0.5596,
+     "price": 42.9,
+     "value_mn": 26648,
+     "book_mn": 32244,
+     "per_share": 23.38,
+     "share_of_value": 0.215
+    },
+    {
+     "symbol": "SAMP",
+     "stake": 0.1495,
+     "price": 149.5,
+     "value_mn": 26217,
+     "book_mn": 30369,
+     "per_share": 23.0,
+     "share_of_value": 0.212
+    },
+    {
+     "symbol": "RHTL",
+     "stake": 0.1859,
+     "price": 26.0,
+     "value_mn": 536,
+     "book_mn": 409,
+     "per_share": 0.47,
+     "share_of_value": 0.004
+    }
+   ],
+   "notes": "Royal Ceramics also owns ~26% of LB Finance and the tile companies; those come through RCL's price. Delmege is unlisted.",
+   "used": true
+  },
+  "LOLC": {
+   "navps": 709.91,
+   "price": 414.25,
+   "discount": 0.4165,
+   "normal_discount": 0.2443,
+   "discount_range": [
+    0.1376,
+    0.3654
+   ],
+   "fair_value": 536.5,
+   "listed_share": 0.499,
+   "listed_mn": 168198,
+   "rest_mn": 169151,
+   "group_book_mn": 421322,
+   "parts": [
+    {
+     "symbol": "LOFC",
+     "stake": 0.967,
+     "price": 4.5,
+     "value_mn": 128630,
+     "book_mn": 145495,
+     "per_share": 270.69,
+     "share_of_value": 0.381
+    },
+    {
+     "symbol": "BRWN",
+     "stake": 0.733,
+     "price": 111.5,
+     "value_mn": 17378,
+     "book_mn": 76623,
+     "per_share": 36.57,
+     "share_of_value": 0.052
+    },
+    {
+     "symbol": "SEYB",
+     "stake": 0.273,
+     "price": 91.8,
+     "value_mn": 15930,
+     "book_mn": 24310,
+     "per_share": 33.52,
+     "share_of_value": 0.047
+    },
+    {
+     "symbol": "LGIL",
+     "stake": 0.828,
+     "price": 6.3,
+     "value_mn": 6260,
+     "book_mn": 5743,
+     "per_share": 13.17,
+     "share_of_value": 0.019
+    }
+   ],
+   "notes": "Seylan: direct voting stake only (more is held via LOLC Investments and Browns). Overseas microfinance is in the book-value remainder.",
+   "used": true
+  },
+  "CTHR": {
+   "navps": 633.58,
+   "price": 530.25,
+   "discount": 0.1631,
+   "normal_discount": 0.1584,
+   "discount_range": [
+    0.0911,
+    0.2602
+   ],
+   "fair_value": 533.23,
+   "listed_share": 0.934,
+   "listed_mn": 119221,
+   "rest_mn": 8388,
+   "group_book_mn": 39380,
+   "parts": [
+    {
+     "symbol": "CARG",
+     "stake": 0.7118,
+     "price": 650.0,
+     "value_mn": 119221,
+     "book_mn": 30992,
+     "per_share": 591.93,
+     "share_of_value": 0.934
+    }
+   ],
+   "notes": null,
+   "used": true
+  },
+  "SPEN": {
+   "navps": 218.54,
+   "price": 151.0,
+   "discount": 0.3091,
+   "normal_discount": 0.3115,
+   "discount_range": [
+    0.264,
+    0.3608
+   ],
+   "fair_value": 150.47,
+   "listed_share": 0.227,
+   "listed_mn": 20155,
+   "rest_mn": 68573,
+   "group_book_mn": 89840,
+   "parts": [
+    {
+     "symbol": "AHUN",
+     "stake": 0.73,
+     "price": 82.1,
+     "value_mn": 20155,
+     "book_mn": 21267,
+     "per_share": 49.64,
+     "share_of_value": 0.227
+    }
+   ],
+   "notes": null,
+   "used": false
+  },
+  "MELS": {
+   "navps": 126.07,
+   "price": 192.5,
+   "discount": -0.5269,
+   "normal_discount": -0.4853,
+   "discount_range": [
+    -0.7064,
+    -0.1059
+   ],
+   "fair_value": 187.25,
+   "listed_share": 0.213,
+   "listed_mn": 31468,
+   "rest_mn": 116036,
+   "group_book_mn": 162150,
+   "parts": [
+    {
+     "symbol": "SPEN",
+     "stake": 0.5133,
+     "price": 151.0,
+     "value_mn": 31468,
+     "book_mn": 46115,
+     "per_share": 26.9,
+     "share_of_value": 0.213
+    }
+   ],
+   "notes": "Distilleries, Melstacorp's largest business, is not tracked by this model and sits at book value, so the look-through value understates it; the stock's own normal discount absorbs this.",
+   "used": false
+  },
+  "CARS": {
+   "navps": 684.55,
+   "price": 675.75,
+   "discount": 0.0129,
+   "normal_discount": 0.1276,
+   "discount_range": [
+    -0.3096,
+    0.3799
+   ],
+   "fair_value": 597.21,
+   "listed_share": 0.335,
+   "listed_mn": 44982,
+   "rest_mn": 89458,
+   "group_book_mn": 113869,
+   "parts": [
+    {
+     "symbol": "BREW",
+     "stake": 0.756,
+     "price": 2503.0,
+     "value_mn": 39719,
+     "book_mn": 19306,
+     "per_share": 202.25,
+     "share_of_value": 0.295
+    },
+    {
+     "symbol": "BUKI",
+     "stake": 0.0615,
+     "price": 839.0,
+     "value_mn": 5263,
+     "book_mn": 5105,
+     "per_share": 26.8,
+     "share_of_value": 0.039
+    }
+   ],
+   "notes": "Cross-holding: Bukit Darah owns ~46% of Carson Cumberbatch.",
+   "used": true
+  },
+  "BUKI": {
+   "navps": 898.26,
+   "price": 839.0,
+   "discount": 0.066,
+   "normal_discount": 0.0363,
+   "discount_range": [
+    -0.1425,
+    0.1369
+   ],
+   "fair_value": 865.65,
+   "listed_share": 0.662,
+   "listed_mn": 60649,
+   "rest_mn": 30974,
+   "group_book_mn": 83012,
+   "parts": [
+    {
+     "symbol": "CARS",
+     "stake": 0.457,
+     "price": 675.75,
+     "value_mn": 60649,
+     "book_mn": 52038,
+     "per_share": 594.6,
+     "share_of_value": 0.662
+    }
+   ],
+   "notes": null,
+   "used": true
+  },
+  "BREW": {
+   "navps": 3886.85,
+   "price": 2503.0,
+   "discount": 0.356,
+   "normal_discount": 0.1694,
+   "discount_range": [
+    -0.0418,
+    0.324
+   ],
+   "fair_value": 3228.45,
+   "listed_share": 0.984,
+   "listed_mn": 80308,
+   "rest_mn": 1277,
+   "group_book_mn": 25537,
+   "parts": [
+    {
+     "symbol": "LION",
+     "stake": 0.5225,
+     "price": 1921.25,
+     "value_mn": 80308,
+     "book_mn": 24260,
+     "per_share": 3826.01,
+     "share_of_value": 0.984
+    }
+   ],
+   "notes": null,
+   "used": true
+  }
+ }
+}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 10:01 (Colombo)",
+ "generated": "2026-12-14 08:58 (Colombo)",
  "symbol": "CBNK.N0000",
  "name": "Cargills Bank PLC",
  "sector": "banks",
@@ -2738,6 +2738,7 @@
   "fair_value": 7.1,
   "implied_coe": null,
   "mode": "neutral",
+  "sotp": null,
   "pb_override": 0.5976,
   "neutral_reason": "ROE 3.1% is at or below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B",
   "reference_fair_value": null,
@@ -3027,7 +3028,8 @@
    "tone": 0.0,
    "also_in": [
     "Daily FT",
-    "Daily Mirror - Sri Lanka"
+    "Daily Mirror - Sri Lanka",
+    "dailynews.lk"
    ]
   },
   {
@@ -3050,7 +3052,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-23",
@@ -3063,8 +3066,8 @@
    "weight": 0.01,
    "tone": 1.0,
    "also_in": [
-    "Ceylon Daily News",
-    "Island.lk"
+    "Island.lk",
+    "dailynews.lk"
    ]
   },
   {
@@ -3118,8 +3121,7 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-08-17",
@@ -3168,8 +3170,7 @@
    "weight": 0.01,
    "tone": 0.0,
    "also_in": [
-    "The Morning",
-    "dailynews.lk"
+    "The Morning"
    ]
   },
   {
@@ -3252,6 +3253,18 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2025-07-01",
+   "title": "Cargills Bank marks 11 years of purpose-driven banking",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUVJ1aGdFTWk0ampsbHlYMllBd1gxenpzNjNtbTJiX3BUNVAxOWsyay1CcHphM3doQlI2VF9qX3Zrd0x0T2Z4cnlnUnlRcldKaG1YWG5DQVQtWVdzVlpXZjV6ZmVsUjdqcEduLXlILTkwbHNUZGFlMVRUalBOcjczSUlZakU3MURJdVNxb2pvY3ZEb3FWQUdxNVZ0OUZPVFdxc3pB?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
    "tone": 0.0
   },
   {
@@ -3287,8 +3300,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2025-04-02",
@@ -3438,36 +3450,25 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2024-10-22",
-   "title": "Cargills Bank expands supermarket banking convenience to 51 new Cargills supermarkets",
-   "source": "Ceylon Daily News",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOemJsRE9xMlFkMmd6and4eEd1REVHckVMY2RNZ2pXNFVEb1ZmNWJDOVJ5TnI2M3FjbUxidlBWQk96Ym9PU1l3MVlidU0teGF1UEdhZENqNFYwUU1wUy15RTJkVHY0b245eGxoMEs5Yi1RYWNQcThVSnlJZ1VnZHlKRU41OXJ3QXcxSXpnM0hjVFNQY2pHX256c2pJLURDUHJfQmJDQlJzMGM3aV9sUHZsajhpS2poVl9BWHQteUNQd0h4Ml9fd1NFNGkxcUpYMlZEUzRScW9sai1LYms?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-12",
+  "generated": "2026-12-14",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 7983,
+  "events": 8017,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 112,
-    "excess_move": -0.085,
+    "n": 113,
+    "excess_move": -0.091,
     "se": 0.09,
-    "n_toned": 77,
-    "hit_rate": 0.558,
+    "n_toned": 78,
+    "hit_rate": 0.551,
     "prior": 1.5,
-    "t": -0.94,
+    "t": -1.01,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -3485,13 +3486,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 268,
-    "excess_move": 0.055,
-    "se": 0.086,
-    "n_toned": 150,
-    "hit_rate": 0.593,
+    "n": 273,
+    "excess_move": 0.065,
+    "se": 0.085,
+    "n_toned": 151,
+    "hit_rate": 0.596,
     "prior": 1.5,
-    "t": 0.64,
+    "t": 0.76,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -3521,13 +3522,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 305,
-    "excess_move": 0.016,
-    "se": 0.08,
+    "n": 307,
+    "excess_move": 0.032,
+    "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.2,
+    "t": 0.39,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -3557,25 +3558,25 @@
     "weight": 0.8
    },
    "management": {
-    "n": 253,
-    "excess_move": -0.111,
-    "se": 0.073,
+    "n": 256,
+    "excess_move": -0.125,
+    "se": 0.072,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.52,
+    "t": -1.74,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5681,
-    "excess_move": -0.009,
+    "n": 5700,
+    "excess_move": -0.01,
     "se": 0.019,
-    "n_toned": 280,
-    "hit_rate": 0.489,
+    "n_toned": 282,
+    "hit_rate": 0.493,
     "prior": 0.5,
-    "t": -0.47,
+    "t": -0.53,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -3593,19 +3594,19 @@
     "weight": 0.2
    },
    "award": {
-    "n": 413,
-    "excess_move": -0.153,
+    "n": 415,
+    "excess_move": -0.15,
     "se": 0.058,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.64,
+    "t": -2.59,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 636,
+    "n": 638,
     "excess_move": -0.125,
     "se": 0.046,
     "n_toned": 25,
@@ -3631,9 +3632,9 @@
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
   "usd_lkr": 332.92,
-  "usd_lkr_date": "2026-12-12",
+  "usd_lkr_date": "2026-12-13",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 2.0,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -3876,7 +3877,7 @@
   "rows": 689,
   "first": "2024-01-22",
   "last": "2026-12-11",
-  "traded_today": true,
+  "traded_today": false,
   "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-07",

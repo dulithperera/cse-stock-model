@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 10:01 (Colombo)",
+ "generated": "2026-12-14 08:58 (Colombo)",
  "symbol": "SDF.N0000",
  "name": "Sarvodaya Development Finance PLC",
  "sector": "Licensed finance company",
@@ -3192,6 +3192,7 @@
   "fair_value": 32.76,
   "implied_coe": 0.1817,
   "mode": "justified_pb",
+  "sotp": null,
   "pb_override": null,
   "neutral_reason": null,
   "reference_fair_value": null,
@@ -3856,6 +3857,17 @@
   },
   {
    "date": "2025-06-24",
+   "title": "Sarvodaya Development Finance records LKR 1,139 mn profit",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcVlFV0J3V0o1MnBxOGpseWNTcVU4QVF5YTBSX2VGajMxYVB1YWJoQVZiWl9GbzNqN1ZFZEZpUjMwZnp0dnRCXzI2N3doekdDT2otUVJBbE5ncWpDUm9OTVNGcVI4ek1hNXpwNmk0VFV4Z1pxeG9FTzNleEt6ek83Wg?oc=5",
+   "tags": [
+    "results"
+   ],
+   "weight": 1.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2025-06-24",
    "title": "Sarvodaya Development Finance records Rs 1.14 Bn profit",
    "source": "dailynews.lk",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYjhobU42b1Q2d1ViTGEwbk1OQlhVU3U3Y3JEM2VhTFpubGY3bElqLTN4cHo2ZG5vdXNRcXVLMnR4SUtEbm5LWWw0czlva1FmZ203QXB4ZGtKOUdBNkpGa0ZabXFIZzYtWXE0U21WTkRsTXVFazJuWHk1XzlmQmZoVW9SLVRQZ2pXeUxUeE41MDVYX0I0MDhsUXpxNXVDUTNHczNzU25Ldw?oc=5",
@@ -3875,7 +3887,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-01-16",
@@ -3886,7 +3899,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2024-08-05",
@@ -3933,8 +3947,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2024-03-19",
@@ -3945,7 +3958,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-11-28",
@@ -3969,7 +3983,9 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2022-12-30",
@@ -3992,7 +4008,8 @@
     "rating"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2022-10-13",
@@ -4117,36 +4134,25 @@
    "also_in": [
     "Daily FT"
    ]
-  },
-  {
-   "date": "2019-10-22",
-   "title": "COEXIST Foundation and Sarvodaya Development Finance empower social entrepreneurs",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSVFnM1lVUDJtZldGZHZTR0t4Y05hQjBGeXRlYzFJX0IwZy1GSVpHMEdkUGlqS2pxN1NldDhGXzVrVFRyR1VuaWh5NWpWdDM4YWZMVmpNUTBKSXh4dzdDQThRdHNDWGczMWk4bXNOZk5lZHE3LUV4a1FiOWhneHdrSkZUaFBGNEdtcmZIYlI2SDFkaEhMc3BvX0Y2eWRwS2pzS2U2N0RMWHJUb1Rsdlc0MjNiZU9DbGZYbUwzN2hCR3BSOGZB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-12",
+  "generated": "2026-12-14",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 7983,
+  "events": 8017,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 112,
-    "excess_move": -0.085,
+    "n": 113,
+    "excess_move": -0.091,
     "se": 0.09,
-    "n_toned": 77,
-    "hit_rate": 0.558,
+    "n_toned": 78,
+    "hit_rate": 0.551,
     "prior": 1.5,
-    "t": -0.94,
+    "t": -1.01,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4164,13 +4170,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 268,
-    "excess_move": 0.055,
-    "se": 0.086,
-    "n_toned": 150,
-    "hit_rate": 0.593,
+    "n": 273,
+    "excess_move": 0.065,
+    "se": 0.085,
+    "n_toned": 151,
+    "hit_rate": 0.596,
     "prior": 1.5,
-    "t": 0.64,
+    "t": 0.76,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4200,13 +4206,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 305,
-    "excess_move": 0.016,
-    "se": 0.08,
+    "n": 307,
+    "excess_move": 0.032,
+    "se": 0.082,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.2,
+    "t": 0.39,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4236,25 +4242,25 @@
     "weight": 0.8
    },
    "management": {
-    "n": 253,
-    "excess_move": -0.111,
-    "se": 0.073,
+    "n": 256,
+    "excess_move": -0.125,
+    "se": 0.072,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.52,
+    "t": -1.74,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5681,
-    "excess_move": -0.009,
+    "n": 5700,
+    "excess_move": -0.01,
     "se": 0.019,
-    "n_toned": 280,
-    "hit_rate": 0.489,
+    "n_toned": 282,
+    "hit_rate": 0.493,
     "prior": 0.5,
-    "t": -0.47,
+    "t": -0.53,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -4272,19 +4278,19 @@
     "weight": 0.2
    },
    "award": {
-    "n": 413,
-    "excess_move": -0.153,
+    "n": 415,
+    "excess_move": -0.15,
     "se": 0.058,
     "n_toned": 13,
     "hit_rate": 0.692,
     "prior": 0.2,
-    "t": -2.64,
+    "t": -2.59,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 636,
+    "n": 638,
     "excess_move": -0.125,
     "se": 0.046,
     "n_toned": 25,
@@ -4310,9 +4316,9 @@
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
   "usd_lkr": 332.92,
-  "usd_lkr_date": "2026-12-12",
+  "usd_lkr_date": "2026-12-13",
   "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 2.0,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -4555,7 +4561,7 @@
   "rows": 1171,
   "first": "2021-12-14",
   "last": "2026-12-11",
-  "traded_today": true,
+  "traded_today": false,
   "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-10",

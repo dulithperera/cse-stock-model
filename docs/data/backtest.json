@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-14",
  "bands": {
-  "n": 52053,
+  "n": 52071,
   "start": "2017-01-31",
-  "end": "2026-06-03",
+  "end": "2026-06-07",
   "by_horizon": [
    {
     "weeks": 4,
-    "n": 17351,
+    "n": 17357,
     "in80": 0.867,
-    "in50": 0.658,
-    "below10": 0.048,
+    "in50": 0.657,
+    "below10": 0.049,
     "above90": 0.085
    },
    {
     "weeks": 13,
-    "n": 17351,
+    "n": 17357,
     "in80": 0.815,
     "in50": 0.573,
     "below10": 0.063,
@@ -23,7 +23,7 @@
    },
    {
     "weeks": 26,
-    "n": 17351,
+    "n": 17357,
     "in80": 0.791,
     "in50": 0.563,
     "below10": 0.096,
@@ -98,18 +98,18 @@
    {
     "year": 2025,
     "n": 2224,
-    "in80": 0.74,
+    "in80": 0.741,
     "in50": 0.474,
     "below10": 0.047,
-    "above90": 0.213
+    "above90": 0.212
    },
    {
     "year": 2026,
-    "n": 924,
+    "n": 930,
     "in80": 0.813,
-    "in50": 0.497,
-    "below10": 0.18,
-    "above90": 0.008
+    "in50": 0.496,
+    "below10": 0.178,
+    "above90": 0.009
    }
   ],
   "by_group": [
@@ -163,9 +163,9 @@
    },
    {
     "group": "Insurance",
-    "n": 687,
-    "in80": 0.876,
-    "in50": 0.636,
+    "n": 690,
+    "in80": 0.877,
+    "in50": 0.632,
     "below10": 0.055,
     "above90": 0.068
    },
@@ -203,47 +203,47 @@
    },
    {
     "group": "Telecom, energy & motors",
-    "n": 668,
-    "in80": 0.72,
-    "in50": 0.449,
-    "below10": 0.138,
-    "above90": 0.142
+    "n": 671,
+    "in80": 0.724,
+    "in50": 0.45,
+    "below10": 0.137,
+    "above90": 0.139
    }
   ]
  },
  "value": {
   "start": "2022-06-30",
-  "end": "2026-06-08",
-  "n": 5290,
+  "end": "2026-06-12",
+  "n": 5293,
   "overall": {
    "1m": {
     "months": 48,
-    "cheap": 0.0326,
-    "dear": 0.0195,
-    "all": 0.0288,
-    "spread": 0.0131,
+    "cheap": 0.0325,
+    "dear": 0.0197,
+    "all": 0.0289,
+    "spread": 0.0128,
     "spread_positive_share": 0.729,
-    "ic": 0.045,
-    "t_stat_nonoverlap": 2.64
+    "ic": 0.044,
+    "t_stat_nonoverlap": 2.59
    },
    "3m": {
     "months": 48,
-    "cheap": 0.095,
-    "dear": 0.0528,
-    "all": 0.0796,
-    "spread": 0.0422,
-    "spread_positive_share": 0.833,
-    "ic": 0.102,
-    "t_stat_nonoverlap": 2.75
+    "cheap": 0.0949,
+    "dear": 0.0534,
+    "all": 0.0799,
+    "spread": 0.0415,
+    "spread_positive_share": 0.812,
+    "ic": 0.099,
+    "t_stat_nonoverlap": 2.7
    },
    "6m": {
     "months": 48,
     "cheap": 0.1657,
-    "dear": 0.1018,
-    "all": 0.1405,
-    "spread": 0.0638,
+    "dear": 0.1031,
+    "all": 0.1411,
+    "spread": 0.0626,
     "spread_positive_share": 0.896,
-    "ic": 0.13,
+    "ic": 0.128,
     "t_stat_nonoverlap": 3.85
    }
   },
@@ -355,6 +355,18 @@
     "spread_positive_share": 1.0,
     "ic": 0.438,
     "t_stat_nonoverlap": null
+   },
+   {
+    "group": "Telecom, energy & motors",
+    "stocks_per_month": 6.0,
+    "months": 3,
+    "cheap": -0.0777,
+    "dear": 0.2417,
+    "all": 0.1003,
+    "spread": -0.3193,
+    "spread_positive_share": 0.0,
+    "ic": -0.695,
+    "t_stat_nonoverlap": null
    }
   ],
   "by_year": [
@@ -405,12 +417,12 @@
    {
     "year": 2026,
     "months": 5,
-    "cheap": -0.0854,
-    "dear": -0.1463,
-    "all": -0.1062,
-    "spread": 0.0609,
+    "cheap": -0.0853,
+    "dear": -0.1341,
+    "all": -0.1003,
+    "spread": 0.0488,
     "spread_positive_share": 1.0,
-    "ic": 0.13,
+    "ic": 0.111,
     "t_stat_nonoverlap": null
    }
   ],
@@ -597,15 +609,15 @@
    },
    {
     "t": "2026-03-31",
-    "spread_6m": 0.0632
+    "spread_6m": 0.0396
    },
    {
     "t": "2026-04-30",
-    "spread_6m": 0.0697
+    "spread_6m": 0.0542
    },
    {
     "t": "2026-05-29",
-    "spread_6m": 0.0394
+    "spread_6m": 0.0181
    }
   ]
  },
@@ -641,9 +653,9 @@
    "n": 2977
   },
   "Insurance": {
-   "scale": 0.833,
-   "in80_before": 0.876,
-   "n": 687
+   "scale": 0.831,
+   "in80_before": 0.877,
+   "n": 690
   },
   "Manufacturing": {
    "scale": 1.179,
@@ -666,9 +678,9 @@
    "n": 1007
   },
   "Telecom, energy & motors": {
-   "scale": 1.186,
-   "in80_before": 0.72,
-   "n": 668
+   "scale": 1.176,
+   "in80_before": 0.724,
+   "n": 671
   }
  }
 }
