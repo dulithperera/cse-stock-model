@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 11:18 (Colombo)",
+ "generated": "2026-12-15 12:24 (Colombo)",
  "symbol": "LPL.N0000",
  "name": "LAUGFS Power PLC",
  "sector": "Power - solar, mini-hydro",
@@ -1278,12 +1278,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-11",
-   "days": 469,
+   "to": "2026-12-14",
+   "days": 470,
    "start": 16626.48,
-   "end": 20967.19,
+   "end": 20986.5,
    "ann_return": 0.1271,
-   "ann_vol": 0.1593,
+   "ann_vol": 0.1592,
    "max_drawdown": -0.1825
   }
  ],
@@ -1293,7 +1293,7 @@
   "roe": 0.035,
   "payout_cash": 0.0,
   "long_run_growth": 0.03,
-  "cost_of_equity": 0.1131,
+  "cost_of_equity": 0.112,
   "coe_fallback": 0.15,
   "coe_premium": 0.01,
   "roe_incremental": 0.16,
@@ -1310,8 +1310,8 @@
   "sotp": null,
   "pb_override": 1.4784,
   "neutral_reason": "Reported TTM profit (Rs 525 mn) is mostly one quarter (Jan-Mar 2026, Rs 444 mn) driven by non-operating income: operating profit is only Rs 116 mn. Normalised EPS ~Rs 0.25 (ROE ~3.5%), so no reliable value call.",
-  "reference_fair_value": 2.45,
-  "coe_basis": "sector-relative: Power median implied 10.3% + premium +1.0%",
+  "reference_fair_value": 2.49,
+  "coe_basis": "sector-relative: Power median implied 10.2% + premium +1.0%",
   "earnings_check": {
    "ttm": 525.04,
    "fy": [
@@ -1462,15 +1462,15 @@
  "sector_coe": {
   "members": {
    "VLL.N0000": {
-    "implied": 0.1053,
+    "implied": 0.1057,
     "used": true
    },
    "VPEL.N0000": {
-    "implied": 0.0893,
+    "implied": 0.0897,
     "used": true
    },
    "PAP.N0000": {
-    "implied": 0.1031,
+    "implied": 0.102,
     "used": true
    },
    "LPL.N0000": {
@@ -1478,7 +1478,7 @@
     "used": false
    }
   },
-  "median": 0.1031,
+  "median": 0.102,
   "n": 3
  },
  "sector_pb_fit": null,
@@ -1608,11 +1608,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8143,
+  "events": 8172,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -1640,13 +1640,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 284,
-    "excess_move": 0.062,
+    "n": 285,
+    "excess_move": 0.06,
     "se": 0.083,
-    "n_toned": 158,
-    "hit_rate": 0.582,
+    "n_toned": 159,
+    "hit_rate": 0.585,
     "prior": 1.5,
-    "t": 0.75,
+    "t": 0.72,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -1676,13 +1676,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 312,
-    "excess_move": 0.031,
-    "se": 0.082,
+    "n": 314,
+    "excess_move": 0.029,
+    "se": 0.081,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.38,
+    "t": 0.36,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -1712,61 +1712,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 260,
-    "excess_move": -0.131,
+    "n": 261,
+    "excess_move": -0.129,
     "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.85,
+    "t": -1.82,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5784,
-    "excess_move": -0.013,
+    "n": 5801,
+    "excess_move": -0.015,
     "se": 0.019,
     "n_toned": 285,
     "hit_rate": 0.502,
     "prior": 0.5,
-    "t": -0.68,
+    "t": -0.79,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 172,
-    "excess_move": -0.075,
-    "se": 0.104,
+    "n": 175,
+    "excess_move": -0.089,
+    "se": 0.102,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.72,
+    "t": -0.87,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 416,
-    "excess_move": -0.14,
+    "n": 419,
+    "excess_move": -0.137,
     "se": 0.059,
-    "n_toned": 13,
-    "hit_rate": 0.692,
+    "n_toned": 14,
+    "hit_rate": 0.714,
     "prior": 0.2,
-    "t": -2.37,
+    "t": -2.32,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 645,
-    "excess_move": -0.129,
-    "se": 0.046,
+    "n": 647,
+    "excess_move": -0.131,
+    "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.8,
+    "t": -2.91,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -1842,10 +1842,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.92,
-  "usd_lkr_date": "2026-12-14",
-  "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.1,
+  "usd_lkr": 333.04,
+  "usd_lkr_date": "2026-12-15",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -2112,7 +2112,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 1,
+    "ours": 2,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -2197,7 +2197,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "75 days old. Current.",
+    "note": "76 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/LPL.N0000/statistics/"
@@ -2208,7 +2208,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 3.6,
-    "ref": 3.7,
+    "ref": 3.6,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
@@ -2238,7 +2238,7 @@
   "rows": 248,
   "first": "2025-12-08",
   "last": "2026-12-11",
-  "traded_today": true,
+  "traded_today": false,
   "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-14",
@@ -2247,7 +2247,6 @@
    "first": null,
    "overlap_days": 0,
    "median_abs_diff_pct": null
-  },
-  "intraday_skipped": true
+  }
  }
 }

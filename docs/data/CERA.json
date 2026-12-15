@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 11:18 (Colombo)",
+ "generated": "2026-12-15 12:24 (Colombo)",
  "symbol": "CERA.N0000",
  "name": "Lanka Ceramic PLC",
  "sector": "Investment holding (tiles)",
@@ -4118,12 +4118,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-11",
-   "days": 469,
+   "to": "2026-12-14",
+   "days": 470,
    "start": 16626.48,
-   "end": 20967.19,
+   "end": 20986.5,
    "ann_return": 0.1271,
-   "ann_vol": 0.1593,
+   "ann_vol": 0.1592,
    "max_drawdown": -0.1825
   }
  ],
@@ -4133,7 +4133,7 @@
   "roe": 0.0749,
   "payout_cash": 0.44,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1428,
+  "cost_of_equity": 0.1424,
   "coe_fallback": 0.14,
   "coe_premium": 0.02,
   "roe_incremental": 0.12,
@@ -4150,8 +4150,8 @@
   "sotp": null,
   "pb_override": 0.8438,
   "neutral_reason": "Mostly an investment holding company (pre-tax profit far exceeds operating EBITDA); 0.46 mn shares float; no value call.",
-  "reference_fair_value": 93.33,
-  "coe_basis": "sector-relative: Manufacturing median implied 12.3% + premium +2.0%",
+  "reference_fair_value": 93.73,
+  "coe_basis": "sector-relative: Manufacturing median implied 12.2% + premium +2.0%",
   "earnings_check": {
    "ttm": 87.34,
    "fy": [
@@ -4558,15 +4558,15 @@
  "sector_coe": {
   "members": {
    "RCL.N0000": {
-    "implied": 0.1429,
+    "implied": 0.1435,
     "used": true
    },
    "TILE.N0000": {
-    "implied": 0.1184,
+    "implied": 0.1169,
     "used": false
    },
    "LWL.N0000": {
-    "implied": 0.1362,
+    "implied": 0.136,
     "used": false
    },
    "CERA.N0000": {
@@ -4574,19 +4574,19 @@
     "used": false
    },
    "DIPD.N0000": {
-    "implied": 0.1197,
+    "implied": 0.119,
     "used": true
    },
    "HAYC.N0000": {
-    "implied": 0.1062,
+    "implied": 0.1065,
     "used": true
    },
    "ACL.N0000": {
-    "implied": 0.1228,
+    "implied": 0.1224,
     "used": true
    },
    "KCAB.N0000": {
-    "implied": 0.1279,
+    "implied": 0.1275,
     "used": true
    },
    "TKYO.N0000": {
@@ -4594,7 +4594,7 @@
     "used": false
    },
    "ALUM.N0000": {
-    "implied": 0.1372,
+    "implied": 0.1357,
     "used": true
    },
    "CIND.N0000": {
@@ -4602,23 +4602,23 @@
     "used": true
    },
    "GLAS.N0000": {
-    "implied": 0.1189,
+    "implied": 0.1207,
     "used": true
    },
    "LALU.N0000": {
-    "implied": 0.1156,
+    "implied": 0.1164,
     "used": false
    },
    "PARQ.N0000": {
-    "implied": 0.1301,
+    "implied": 0.1305,
     "used": true
    },
    "APLA.N0000": {
-    "implied": 0.1669,
+    "implied": 0.1681,
     "used": true
    },
    "BOGA.N0000": {
-    "implied": 0.0823,
+    "implied": 0.0819,
     "used": true
    },
    "CSLK.N0000": {
@@ -4626,15 +4626,15 @@
     "used": true
    },
    "SIRA.N0000": {
-    "implied": 0.1934,
+    "implied": 0.191,
     "used": true
    },
    "JAT.N0000": {
-    "implied": 0.1053,
+    "implied": 0.1057,
     "used": true
    },
    "HEXP.N0000": {
-    "implied": 0.1167,
+    "implied": 0.117,
     "used": true
    },
    "PACK.N0000": {
@@ -4642,7 +4642,7 @@
     "used": false
    }
   },
-  "median": 0.1228,
+  "median": 0.1224,
   "n": 15
  },
  "sector_pb_fit": null,
@@ -4686,11 +4686,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8143,
+  "events": 8172,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4718,13 +4718,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 284,
-    "excess_move": 0.062,
+    "n": 285,
+    "excess_move": 0.06,
     "se": 0.083,
-    "n_toned": 158,
-    "hit_rate": 0.582,
+    "n_toned": 159,
+    "hit_rate": 0.585,
     "prior": 1.5,
-    "t": 0.75,
+    "t": 0.72,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4754,13 +4754,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 312,
-    "excess_move": 0.031,
-    "se": 0.082,
+    "n": 314,
+    "excess_move": 0.029,
+    "se": 0.081,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.38,
+    "t": 0.36,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4790,61 +4790,61 @@
     "weight": 0.8
    },
    "management": {
-    "n": 260,
-    "excess_move": -0.131,
+    "n": 261,
+    "excess_move": -0.129,
     "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.85,
+    "t": -1.82,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5784,
-    "excess_move": -0.013,
+    "n": 5801,
+    "excess_move": -0.015,
     "se": 0.019,
     "n_toned": 285,
     "hit_rate": 0.502,
     "prior": 0.5,
-    "t": -0.68,
+    "t": -0.79,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 172,
-    "excess_move": -0.075,
-    "se": 0.104,
+    "n": 175,
+    "excess_move": -0.089,
+    "se": 0.102,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.72,
+    "t": -0.87,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 416,
-    "excess_move": -0.14,
+    "n": 419,
+    "excess_move": -0.137,
     "se": 0.059,
-    "n_toned": 13,
-    "hit_rate": 0.692,
+    "n_toned": 14,
+    "hit_rate": 0.714,
     "prior": 0.2,
-    "t": -2.37,
+    "t": -2.32,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 645,
-    "excess_move": -0.129,
-    "se": 0.046,
+    "n": 647,
+    "excess_move": -0.131,
+    "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.8,
+    "t": -2.91,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -4945,10 +4945,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 332.92,
-  "usd_lkr_date": "2026-12-14",
-  "usd_lkr_ytd_pct": 8.4,
-  "usd_lkr_1m_pct": 3.1,
+  "usd_lkr": 333.04,
+  "usd_lkr_date": "2026-12-15",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5202,8 +5202,8 @@
     "id": "price",
     "label": "Last close (2026-12-11)",
     "ours": 167.25,
-    "ref": 167.25,
-    "diff": 0.0,
+    "ref": 166.5,
+    "diff": 0.0045045045045044585,
     "status": "ok",
     "note": "Matches the exchange.",
     "source": {
@@ -5215,7 +5215,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 1,
+    "ours": 2,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5314,7 +5314,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "75 days old. Current.",
+    "note": "76 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/CERA.N0000/statistics/"
