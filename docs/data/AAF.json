@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 12:24 (Colombo)",
+ "generated": "2026-12-15 14:27 (Colombo)",
  "symbol": "AAF.N0000",
  "name": "Asia Asset Finance PLC",
  "sector": "Licensed finance company",
@@ -4873,7 +4873,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-03",
@@ -4930,7 +4931,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-11-06",
@@ -4997,6 +4999,17 @@
   },
   {
    "date": "2026-10-22",
+   "title": "Asia Asset Finance celebrates 56 years of trust, growth and empowerment",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOblRZYTVCdWlWckhuY1lfVDYxSUN2cW1UMjBCc045UTQwM0dQNkxyWldnd2tWZ2NBSS1haGRnZmsxUlNNbVRRUDh0c291WGZfU21KWlFBTHRoYzgxU2s4Q3hjZ01YaUpnZFZvVjRTeGZVWHhyVEwwencwLUVOTUlZalRpNXlmblVVRE1FTE13b1UyVWtfQkc2bks2TkVFOGxnamRQRy02bDZuVWg3M0JaVmRFdlluMDVsWkVMQQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 1.0
+  },
+  {
+   "date": "2026-10-22",
    "title": "Sri Lanka\u2019s Asia Asset Finance to raise Rs2bn in debenture sale",
    "source": "EconomyNext",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMm0yZmk0QTZFamZSQVZKOU5lOGR3Z3dmN29BZWtOZmpFb0ZhMzV1ZHZ1RDNoUlFKZV9mUTJXQ3BBeHVmUkdkeDF1bm5MdVpGV0wxclZrUnhvYy11U0FTS1lmVG94Y2N5NEMwbHdVYVN2UldKT0pydWhSU3NXTVpRdktmM0VOX1pxdWNERS1OYVFCandPYXlQX2hR?oc=5",
@@ -5053,9 +5066,7 @@
    ],
    "weight": 1.0,
    "tone": 1.0,
-   "also_in": [
-    "Daily FT"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-09-16",
@@ -5066,7 +5077,8 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-14",
@@ -5126,7 +5138,9 @@
    ],
    "weight": 1.5,
    "tone": 1.0,
-   "also_in": []
+   "also_in": [
+    "The Morning"
+   ]
   },
   {
    "date": "2026-08-06",
@@ -5268,7 +5282,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-02-06",
@@ -5281,17 +5296,6 @@
    "weight": 0.8,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2026-01-27",
-   "title": "Asia Asset Finance Leads Three-Day Coastal Restoration of Beaches Heavily Affected by Cyclone Ditwah Under \u2018Clean Sri Lanka \u2013 Hetata Atak",
-   "source": "The Morning",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CeEZCb3ppWElJX0ZqQko1OFJBejV5ekwtV3NkLVlOa0xNcWw3WjlTYnEzd1FDZFYtTklEQm9sTG8zOWFjTjVfZ25nMy1KbmlZd3hVQXlYc1RBV1gzREtUdUktbTZHUQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   }
  ],
  "sentiment": 0.419,
@@ -5300,17 +5304,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8172,
+  "events": 8199,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 113,
-    "excess_move": -0.091,
-    "se": 0.09,
-    "n_toned": 78,
-    "hit_rate": 0.551,
+    "n": 114,
+    "excess_move": -0.074,
+    "se": 0.091,
+    "n_toned": 79,
+    "hit_rate": 0.557,
     "prior": 1.5,
-    "t": -1.01,
+    "t": -0.81,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5328,13 +5332,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 285,
-    "excess_move": 0.06,
-    "se": 0.083,
-    "n_toned": 159,
-    "hit_rate": 0.585,
+    "n": 289,
+    "excess_move": 0.053,
+    "se": 0.082,
+    "n_toned": 162,
+    "hit_rate": 0.574,
     "prior": 1.5,
-    "t": 0.72,
+    "t": 0.65,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5400,23 +5404,23 @@
     "weight": 0.8
    },
    "management": {
-    "n": 261,
-    "excess_move": -0.129,
+    "n": 263,
+    "excess_move": -0.135,
     "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.82,
+    "t": -1.9,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5801,
+    "n": 5819,
     "excess_move": -0.015,
     "se": 0.019,
-    "n_toned": 285,
-    "hit_rate": 0.502,
+    "n_toned": 286,
+    "hit_rate": 0.5,
     "prior": 0.5,
     "t": -0.79,
     "significant": false,
@@ -5436,25 +5440,25 @@
     "weight": 0.2
    },
    "award": {
-    "n": 419,
-    "excess_move": -0.137,
-    "se": 0.059,
+    "n": 422,
+    "excess_move": -0.135,
+    "se": 0.058,
     "n_toned": 14,
     "hit_rate": 0.714,
     "prior": 0.2,
-    "t": -2.32,
+    "t": -2.33,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 647,
-    "excess_move": -0.131,
+    "n": 646,
+    "excess_move": -0.13,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.91,
+    "t": -2.89,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5583,10 +5587,10 @@
   },
   {
    "week": "2026-10-19",
-   "n": 2,
-   "pos": 0,
+   "n": 3,
+   "pos": 1,
    "neg": 0,
-   "tone": 0.0
+   "tone": 0.25
   },
   {
    "week": "2026-10-26",
@@ -5707,7 +5711,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.04,
+  "usd_lkr": 333.05,
   "usd_lkr_date": "2026-12-15",
   "usd_lkr_ytd_pct": 8.5,
   "usd_lkr_1m_pct": 3.2,
@@ -6087,7 +6091,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 9.6,
-    "ref": 9.7,
+    "ref": 9.6,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
@@ -6127,7 +6131,6 @@
    "overlap_days": 0,
    "median_abs_diff_pct": null
   },
-  "intraday_skipped": true,
-  "filled_previous_close": "2026-12-14"
+  "intraday_skipped": true
  }
 }
