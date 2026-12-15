@@ -5,6 +5,10 @@ on:
     # 11:45 UTC = 5:15 PM Colombo, Mon-Fri (CSE closes 2:30 PM). Holidays: CSE returns
     # the last session's prices, which are dated by trade time, so a holiday run is harmless.
     - cron: "45 11 * * 1-5"
+    # Back-up slots: GitHub often starts scheduled runs hours late or drops them. A back-up run exits
+    # straight away if today's session is already in (see "Already updated?" below).
+    - cron: "15 14 * * 1-5"
+    - cron: "30 17 * * 1-5"
   workflow_dispatch:        # "Run workflow" button (Actions tab / GitHub mobile app)
     inputs:
       finbert:
@@ -31,38 +35,57 @@ jobs:
     # access; this also blocks any collaborator added later.) Scheduled runs always go ahead.
     if: github.event_name == 'schedule' || github.actor == github.repository_owner
     runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.done.outputs.skip }}
     steps:
       - uses: actions/checkout@v4
 
+      - name: Already updated?
+        id: done
+        run: |
+          # Scheduled runs only: skip if a run after today's close (14:45 Colombo) already finished.
+          last=$(cat data/last_run.txt 2>/dev/null || echo "")
+          today_close=$(TZ=Asia/Colombo date +%Y-%m-%dT14:45)
+          if [ "${{ github.event_name }}" = "schedule" ] && [[ "$last" > "$today_close" ]] && [ "$(TZ=Asia/Colombo date +%u)" -le 5 ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"; echo "Already updated at $last"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.done.outputs.skip != '1'
         with:
           python-version: "3.12"
           cache: pip
 
       - run: pip install -r requirements.txt
+        if: steps.done.outputs.skip != '1'
 
       - name: Install FinBERT (optional)
-        if: ${{ inputs.finbert }}
+        if: ${{ inputs.finbert && steps.done.outputs.skip != '1' }}
         run: pip install transformers torch --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
 
       - name: Update prices, news and forecasts
+        if: steps.done.outputs.skip != '1'
         env:
           USE_FINBERT: ${{ inputs.finbert && '1' || '0' }}
-        run: python -m src.build
+        run: |
+          python -m src.build
+          TZ=Asia/Colombo date +%Y-%m-%dT%H:%M > data/last_run.txt
 
       - name: Backtest (Mondays, or when asked)
-        if: ${{ always() }}
+        if: ${{ always() && steps.done.outputs.skip != '1' }}
         run: |
           if [ "$(date -u +%u)" = "1" ] || [ ! -f docs/data/backtest.json ] || [ "${{ inputs.backtest }}" = "true" ]; then
             python -m src.backtest
           fi
 
       - name: Run tests
+        if: steps.done.outputs.skip != '1'
         run: |
           python -m pytest -q tests
           node tests/parity.js
 
       - name: Commit data
+        if: steps.done.outputs.skip != '1'
         run: |
           git config user.name "model-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -71,11 +94,13 @@ jobs:
           git push
 
       - uses: actions/upload-pages-artifact@v3
+        if: steps.done.outputs.skip != '1'
         with:
           path: docs
 
   deploy:
     needs: run
+    if: needs.run.outputs.skip != '1'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

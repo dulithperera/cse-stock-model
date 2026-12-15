@@ -71,6 +71,11 @@ def update(symbols: list[str], log=print) -> dict:
     today = colombo_today()
     summary = {row.get("symbol"): row for row in cse_api.trade_summary()}
     log(f"trade summary rows: {len(summary)}")
+    # Last completed session before today, from the ASPI's daily history. Used when a run lands during trading
+    # hours: today's price is still moving, but CSE's previousClose is that session's official close.
+    # (GitHub often starts the scheduled run hours late, sometimes the next morning.)
+    ih = cse_api.index_history("ASPI")
+    prev_session = max((r["date"] for r in ih if r["date"] < today), default=None)
 
     for sym in symbols:
         df = load(sym)
@@ -108,6 +113,12 @@ def update(symbols: list[str], log=print) -> dict:
         if close and intraday:
             close = None
             info["intraday_skipped"] = True
+            pc = row.get("previousClose")
+            last_stored = df["date"].max() if len(df) else ""
+            if pc and prev_session and last_stored < prev_session:
+                df = pd.concat([df, pd.DataFrame([{"date": prev_session, "open": None, "high": None, "low": None,
+                                                    "close": float(pc), "volume": None}])], ignore_index=True)
+                info["filled_previous_close"] = prev_session
         if close:
             df = pd.concat([df, pd.DataFrame([{
                 "date": trade_date or today, "open": row.get("open"), "high": row.get("high"),
@@ -135,7 +146,6 @@ def update(symbols: list[str], log=print) -> dict:
             m = pd.concat([y[~y["date"].isin(set(m["date"]))], m])
         state["^CSE"] = {"tried": today, "rows": int(len(ipx))}
     # ~1 year of daily ASPI from CSE's chart endpoint, refreshed every run (its closes replace any value stored earlier for the same day)
-    ih = cse_api.index_history("ASPI")
     if ih:
         m = pd.concat([m, pd.DataFrame([{"date": r["date"], "aspi": r["close"]} for r in ih if r["date"] < today])])
     aspi = cse_api.post("aspiData")
