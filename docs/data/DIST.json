@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 14:27 (Colombo)",
+ "generated": "2026-12-16 10:43 (Colombo)",
  "symbol": "DIST.N0000",
  "name": "Distilleries Company of Sri Lanka PLC",
  "sector": "Spirits",
@@ -7,13 +7,9 @@
  "as_of": "2026-12-08",
  "price": {
   "last": 55.0,
-  "date": "2026-12-14"
+  "date": "2026-12-15"
  },
  "history": [
-  {
-   "date": "2024-10-18",
-   "close": 27.600000381469727
-  },
   {
    "date": "2024-10-21",
    "close": 27.5
@@ -2089,6 +2085,10 @@
   {
    "date": "2026-12-14",
    "close": 55.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 55.0
   }
  ],
  "history_weekly": [
@@ -3961,12 +3961,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-14",
-   "days": 470,
+   "to": "2026-12-15",
+   "days": 471,
    "start": 40.0,
    "end": 55.0,
-   "ann_return": 0.1777,
-   "ann_vol": 0.2796,
+   "ann_return": 0.1775,
+   "ann_vol": 0.2793,
    "max_drawdown": -0.2508
   }
  ],
@@ -3976,8 +3976,8 @@
    "from": "2016-12-05",
    "to": "2020-02-28",
    "days": 774,
-   "start": 8523.24,
-   "end": 7586.09,
+   "start": 8523.25,
+   "end": 7586.1,
    "ann_return": -0.0354,
    "ann_vol": 0.0903,
    "max_drawdown": -0.2819
@@ -3988,7 +3988,7 @@
    "to": "2021-12-31",
    "days": 441,
    "start": 7645.36,
-   "end": 14295.25,
+   "end": 14295.23,
    "ann_return": 0.4073,
    "ann_vol": 0.242,
    "max_drawdown": -0.2884
@@ -3998,8 +3998,8 @@
    "from": "2022-01-03",
    "to": "2022-12-30",
    "days": 237,
-   "start": 15072.6,
-   "end": 9642.58,
+   "start": 15072.58,
+   "end": 9642.57,
    "ann_return": -0.3636,
    "ann_vol": 0.3733,
    "max_drawdown": -0.5502
@@ -4009,8 +4009,8 @@
    "from": "2023-01-02",
    "to": "2024-12-31",
    "days": 479,
-   "start": 9641.89,
-   "end": 16191.58,
+   "start": 9641.88,
+   "end": 16191.59,
    "ann_return": 0.2966,
    "ann_vol": 0.1248,
    "max_drawdown": -0.1716
@@ -4018,12 +4018,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-14",
-   "days": 470,
+   "to": "2026-12-15",
+   "days": 471,
    "start": 16626.48,
-   "end": 20986.5,
-   "ann_return": 0.1271,
-   "ann_vol": 0.1592,
+   "end": 20999.16,
+   "ann_return": 0.1272,
+   "ann_vol": 0.159,
    "max_drawdown": -0.1825
   }
  ],
@@ -4069,7 +4069,7 @@
   "dividend_yield": 0.0545
  },
  "model": {
-  "sigma": 0.26,
+  "sigma": 0.2565,
   "vol_method": "50% EWMA + 50% last 756 days x 1.13 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.777,
@@ -4295,7 +4295,7 @@
     },
     {
      "day": "2021-11-02",
-     "runup": -0.0157,
+     "runup": -0.0156,
      "post": -0.0219
     },
     {
@@ -4331,7 +4331,7 @@
     {
      "day": "2023-08-03",
      "runup": 0.0087,
-     "post": 0.0744
+     "post": 0.0745
     },
     {
      "day": "2023-11-17",
@@ -4551,7 +4551,7 @@
  "sector_coe": {
   "members": {
    "CTC.N0000": {
-    "implied": 0.1208,
+    "implied": 0.1207,
     "used": true
    },
    "DIST.N0000": {
@@ -4563,11 +4563,11 @@
     "used": true
    },
    "CCS.N0000": {
-    "implied": 0.1128,
+    "implied": 0.1124,
     "used": true
    },
    "CARG.N0000": {
-    "implied": 0.1108,
+    "implied": 0.1107,
     "used": true
    },
    "KFP.N0000": {
@@ -4583,15 +4583,15 @@
     "used": false
    },
    "LLUB.N0000": {
-    "implied": 0.1234,
+    "implied": 0.1235,
     "used": true
    },
    "RICH.N0000": {
-    "implied": 0.0816,
+    "implied": 0.0814,
     "used": false
    },
    "SUN.N0000": {
-    "implied": 0.1173,
+    "implied": 0.1165,
     "used": true
    },
    "HHL.N0000": {
@@ -4603,11 +4603,11 @@
     "used": true
    },
    "RAL.N0000": {
-    "implied": 0.0889,
+    "implied": 0.0895,
     "used": false
    },
    "LMF.N0000": {
-    "implied": 0.1041,
+    "implied": 0.1038,
     "used": false
    },
    "LAMB.N0000": {
@@ -4619,11 +4619,11 @@
     "used": true
    },
    "GRAN.N0000": {
-    "implied": 0.1694,
+    "implied": 0.1697,
     "used": true
    },
    "TAFL.N0000": {
-    "implied": 0.172,
+    "implied": 0.1729,
     "used": true
    },
    "SOY.N0000": {
@@ -4665,6 +4665,28 @@
  ],
  "debt_verdict": "Near-zero net debt.",
  "news": [
+  {
+   "date": "2026-12-15",
+   "title": "Jagannath Chatterjee Appointed Head of Supply Chain Management at Som Distilleries & Breweries",
+   "source": "https://hrtoday.in/",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbXI4NmlUMUg0SWhaUHRzZWIxVXZBVENZQi1Hd3BXckwtZ1lzWXptVkI2WVlrUmJfM2lUNzl2ZVBjT1VKU3hialBSX3JGMnBVeU9sY1ZJMk1zeXk4ZzBjTjJ5aXNLY0hQajFSeEYzWmN2X25COEVlcjIwYVc0SGtjM2tKYndYR21YY3VzRUp1amJwQlhRdXZOeWRYUG80T1YxQmliVVVDZFVSVjF2TElRU1dR?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Som Distilleries appoints Jagannath Chatterjee as head of supply chain",
+   "source": "scanx.trade",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUg1VWJ2R3lKLVE0c29xRFQ3dHNiNXBQdkpGcHcwdEZCZEZrSklWQW5ybzZ1X3AtM2x0clZxa0JIWXVtN3FYMGRnV2tRLW84OVN4SWl3RG1NZFdNRVB0R2NZYm0zcmJjdGVtZTAzWDdEUUV5bWxiOVV3bEUzWnkxN25PUnIwZElmbVpnRjB6YVM3ZUJsdlE5ZzRabTNTWF9Ia1huc3FMMGd3WGZ1OElCVUZFSElMV0NYcV9PQUF3?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
   {
    "date": "2026-12-13",
    "title": "What Is A Bourbon Tater? The Story Behind This Slang And Why Distilleries Are Responding",
@@ -4709,8 +4731,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-09",
@@ -4812,8 +4833,7 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-27",
@@ -4848,8 +4868,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-25",
@@ -4968,8 +4987,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-10-19",
@@ -4980,8 +4998,7 @@
     "legal"
    ],
    "weight": 1.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-10-11",
@@ -5067,27 +5084,25 @@
   },
   {
    "date": "2026-09-15",
-   "title": "Bakir's Distilleries: Coercion and Duress Walkthrough - The Blood of Dawnwalker Guide",
+   "title": "Bakir's Distilleries: Coercion and Duress Walkthrough",
    "source": "IGN",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQVpTLXVXX3gtcVhwZi1Pc3ZDbDFkQjg5WHRaZEFiMUhZdDVOdWd0SURVZkRVamdBMWJXeTFXb0t1bEw4ZUMwUFhGRE9GN0d3bWhMWE5mNGpuaWcyRGxrcEVfVG9pRm5zYmpvWXBhaEM2djVkQ0xiQl9KM2tNOWtuUERqWVg4dC1JQjgzeTNENXdBM3EtZGZHQTF5WUdKWXNJM3B5elVtUnY?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-09-15",
-   "title": "Bakir's Distilleries: Ends and Means Walkthrough - The Blood of Dawnwalker Guide",
+   "title": "Bakir's Distilleries: Ends and Means Walkthrough",
    "source": "IGN",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEY5dHJuaGM3ZHl4WEFhY3lRSVFiTlZXVmJ0MTZUMGo2Z0xJNGxWczRweGF6MEQtRnNGRjZjX1RmZTJYbjNSZ1I0TGplMjZvY1pZUW5rb2NkOFV5N2p4M2JtcTBtVDl4eWlyRHBFcFlEeVhiLVhfaHFCQmZPN2FWRjJZTFZHNVRqbWcyei1qbWlqZC1ZS0t3TUlLak1ZYk1QZEE?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-09-11",
@@ -5098,8 +5113,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-09-10",
@@ -5111,61 +5125,37 @@
    ],
    "weight": 0.5,
    "tone": 0.0
-  },
-  {
-   "date": "2026-09-03",
-   "title": "Tilaknagar Industries invests \u00a31.72m in Black Tiger Distilleries",
-   "source": "Drinks International",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDE5enJtalRFbVVBQmJwN0wxMlYzTW5LenhsQUxUa21BbktkNGthTGNqakRZaGU1bnNYRHpaZHdjcmlNUm5fMVF6Mjg1YVJtTWFqSVVxSm1xZUprUWQ4Zmt2SFFaVEMzbGRnXzczZ2RLN3ZYZ1A5aFVBTmdwMnhaaEZWWHpEbWxXRTRCVTN5aw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-09-02",
-   "title": "Tilaknagar Industries dips toe into tequila with Black Tiger Distilleries stake purchase",
-   "source": "Global Drinks Intel",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT25sRWFacEF1c05SdW51QnZKck1fNEg5V2dmMVJBdDdidzNTTTF3QWkwb244NVdFckFTWW1zemdaSThoR3drOVZVVlF5ZTNDZ2tBZ09MNUNVNHBUZzROTGw5S3M1UEM5X1NYYkFtaWpuN3U5REY5WUdmeEsxTTluVlp0WnhwYkVMS1dLTnpQc09ybnZlaEZNYjdYLWpQNDhwRzE5TVdlUE5yNk1jTzl0b1djYmJTSlRvaWlz?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8199,
+  "events": 8218,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 114,
-    "excess_move": -0.074,
-    "se": 0.091,
-    "n_toned": 79,
-    "hit_rate": 0.557,
+    "n": 116,
+    "excess_move": -0.087,
+    "se": 0.09,
+    "n_toned": 81,
+    "hit_rate": 0.543,
     "prior": 1.5,
-    "t": -0.81,
+    "t": -0.97,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
-    "n": 54,
-    "excess_move": -0.025,
-    "se": 0.215,
-    "n_toned": 26,
-    "hit_rate": 0.308,
+    "n": 55,
+    "excess_move": -0.039,
+    "se": 0.211,
+    "n_toned": 27,
+    "hit_rate": 0.333,
     "prior": 1.5,
-    "t": -0.12,
+    "t": -0.18,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5184,7 +5174,7 @@
    },
    "dividend": {
     "n": 10,
-    "excess_move": 1.404,
+    "excess_move": 1.405,
     "se": 0.862,
     "n_toned": 1,
     "hit_rate": 1.0,
@@ -5196,7 +5186,7 @@
    },
    "capital_raise": {
     "n": 63,
-    "excess_move": -0.007,
+    "excess_move": -0.006,
     "se": 0.158,
     "n_toned": 16,
     "hit_rate": 0.5,
@@ -5208,12 +5198,12 @@
    },
    "expansion": {
     "n": 314,
-    "excess_move": 0.029,
+    "excess_move": 0.03,
     "se": 0.081,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.36,
+    "t": 0.37,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5232,7 +5222,7 @@
    },
    "index": {
     "n": 11,
-    "excess_move": -0.573,
+    "excess_move": -0.572,
     "se": 0.194,
     "n_toned": 2,
     "hit_rate": 0.0,
@@ -5244,60 +5234,60 @@
    },
    "management": {
     "n": 263,
-    "excess_move": -0.135,
+    "excess_move": -0.134,
     "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.9,
+    "t": -1.89,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5819,
-    "excess_move": -0.015,
+    "n": 5829,
+    "excess_move": -0.014,
     "se": 0.019,
     "n_toned": 286,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.79,
+    "t": -0.74,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 175,
-    "excess_move": -0.089,
+    "n": 176,
+    "excess_move": -0.096,
     "se": 0.102,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.87,
+    "t": -0.94,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 422,
-    "excess_move": -0.135,
+    "n": 423,
+    "excess_move": -0.137,
     "se": 0.058,
-    "n_toned": 14,
-    "hit_rate": 0.714,
+    "n_toned": 12,
+    "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.33,
+    "t": -2.36,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 646,
-    "excess_move": -0.13,
+    "n": 650,
+    "excess_move": -0.134,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.89,
+    "t": -2.98,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5591,6 +5581,13 @@
    "pos": 0,
    "neg": 1,
    "tone": 0.0
+  },
+  {
+   "week": "2026-12-14",
+   "n": 2,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
   }
  ],
  "fund_hist": [
@@ -5742,245 +5739,245 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.05,
-  "usd_lkr_date": "2026-12-15",
+  "usd_lkr": 333.14,
+  "usd_lkr_date": "2026-12-16",
   "usd_lkr_ytd_pct": 8.5,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.0,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 53.238581730941185,
-   "p25": 54.39093208738093,
-   "p50": 55.71097730531551,
-   "p75": 57.11868673147252,
-   "p90": 58.33789171184526,
+   "p10": 53.2719096873374,
+   "p25": 54.40929478033026,
+   "p50": 55.711798735941315,
+   "p75": 57.100344500004866,
+   "p90": 58.30257934289646,
    "fair_value": 45.58235194299177
   },
   {
    "week": 2,
-   "p10": 52.848394387951615,
-   "p25": 54.55875905278713,
-   "p50": 56.5839524737426,
-   "p75": 58.50237743492325,
-   "p90": 60.31197829240118,
+   "p10": 52.89664606819357,
+   "p25": 54.5851632351761,
+   "p50": 56.58356809155555,
+   "p75": 58.47572821941591,
+   "p90": 60.25978815618793,
    "fair_value": 46.284590371901785
   },
   {
    "week": 3,
-   "p10": 52.92866222421932,
-   "p25": 54.99242149665896,
-   "p50": 57.34095408764061,
-   "p75": 59.75548700790915,
-   "p90": 61.94204506767631,
+   "p10": 52.98585918736272,
+   "p25": 55.023509257045326,
+   "p50": 57.34107980641971,
+   "p75": 59.72244890640037,
+   "p90": 61.877855342586166,
    "fair_value": 46.99764743543721
   },
   {
    "week": 4,
-   "p10": 53.08790838724544,
-   "p25": 55.400463711848964,
-   "p50": 58.05845882623497,
-   "p75": 60.88907811808843,
-   "p90": 63.50733058896453,
+   "p10": 53.153120312870094,
+   "p25": 55.43668744694622,
+   "p50": 58.059782470902235,
+   "p75": 60.851459268933645,
+   "p90": 63.43213367568658,
    "fair_value": 47.72168980470338
   },
   {
    "week": 5,
-   "p10": 53.277935335691296,
-   "p25": 55.809373325453386,
-   "p50": 58.91058394430502,
-   "p75": 62.15167224648984,
-   "p90": 65.02146797995509,
+   "p10": 53.35085052100436,
+   "p25": 55.85084208086905,
+   "p50": 58.911454725808404,
+   "p75": 62.1077976132956,
+   "p90": 64.93609701879265,
    "fair_value": 48.45688671852867
   },
   {
    "week": 6,
-   "p10": 53.55348136243541,
-   "p25": 56.28044535716077,
-   "p50": 59.783908856360945,
-   "p75": 63.33184618039602,
-   "p90": 66.58775391767317,
+   "p10": 53.633144795259874,
+   "p25": 56.32649362326788,
+   "p50": 59.7842032492818,
+   "p75": 63.28302620133782,
+   "p90": 66.49153653464474,
    "fair_value": 49.20341002302266
   },
   {
    "week": 7,
-   "p10": 53.50515156257873,
-   "p25": 56.59735983710563,
-   "p50": 60.2562159063456,
-   "p75": 64.19317292602113,
-   "p90": 67.77826609191831,
+   "p10": 53.59180907776985,
+   "p25": 56.64616621122057,
+   "p50": 60.257342441320716,
+   "p75": 64.13970301104055,
+   "p90": 67.67228527300036,
    "fair_value": 49.961434211743686
   },
   {
    "week": 8,
-   "p10": 53.45233870821787,
-   "p25": 56.98250510599509,
-   "p50": 60.76173482915852,
-   "p75": 64.88307232143143,
-   "p90": 68.85793982834961,
+   "p10": 53.54603786486596,
+   "p25": 57.03327035505388,
+   "p50": 60.76331768904133,
+   "p75": 64.82746644389587,
+   "p90": 68.74388233889174,
    "fair_value": 50.731136466485296
   },
   {
    "week": 9,
-   "p10": 54.12171966042524,
-   "p25": 57.83525423676036,
-   "p50": 62.11161721502397,
-   "p75": 66.52751708370658,
-   "p90": 71.09080274208391,
+   "p10": 54.223584206912335,
+   "p25": 57.892367067622644,
+   "p50": 62.11327867883844,
+   "p75": 66.46781386908849,
+   "p90": 70.96360058870108,
    "fair_value": 51.512696698690945
   },
   {
    "week": 10,
-   "p10": 55.06493283285326,
-   "p25": 58.995667131588135,
-   "p50": 63.44105543139516,
-   "p75": 68.22146992675732,
-   "p90": 73.13557594896412,
+   "p10": 55.17134143188172,
+   "p25": 59.05483229398523,
+   "p50": 63.44260513942329,
+   "p75": 68.15644984395396,
+   "p90": 72.99749094222422,
    "fair_value": 52.30629759150685
   },
   {
    "week": 11,
-   "p10": 55.75248061846284,
-   "p25": 59.97000849400088,
-   "p50": 64.80160863410458,
-   "p75": 69.83622724372975,
-   "p90": 75.01541193510069,
+   "p10": 55.86611166833664,
+   "p25": 60.033274750858936,
+   "p50": 64.80234284874011,
+   "p75": 69.76671229183745,
+   "p90": 74.8686048486738,
    "fair_value": 53.11212464248259
   },
   {
    "week": 12,
-   "p10": 45.914109266482505,
-   "p25": 49.41662442071318,
-   "p50": 53.642145668073766,
-   "p75": 58.124942943614656,
-   "p90": 62.45075465762621,
+   "p10": 46.01112665615546,
+   "p25": 49.47206004920236,
+   "p50": 53.643040315299885,
+   "p75": 58.063145829371095,
+   "p90": 62.32410457382689,
    "fair_value": 44.43971757979077
   },
   {
    "week": 13,
-   "p10": 46.248890860072436,
-   "p25": 49.9771185352309,
-   "p50": 54.561634920640294,
-   "p75": 59.31677772610704,
-   "p90": 63.54812142928629,
+   "p10": 46.35129197755545,
+   "p25": 50.03552793806277,
+   "p50": 54.56090265532352,
+   "p75": 59.24929682959002,
+   "p90": 63.4169757895322,
    "fair_value": 45.12435266605107
   },
   {
    "week": 14,
-   "p10": 46.8361636705473,
-   "p25": 50.58968104674943,
-   "p50": 55.346829796115586,
-   "p75": 60.343926061132926,
-   "p90": 65.02482873118424,
+   "p10": 46.941085629039286,
+   "p25": 50.65042048682518,
+   "p50": 55.34628168406178,
+   "p75": 60.27315213030702,
+   "p90": 64.88327912807485,
    "fair_value": 45.81953519110858
   },
   {
    "week": 15,
-   "p10": 47.227414488129256,
-   "p25": 51.1440338056388,
-   "p50": 56.14517854203379,
-   "p75": 61.401693611502445,
-   "p90": 66.45560069884714,
+   "p10": 47.337090018458774,
+   "p25": 51.20785504313491,
+   "p50": 56.14468451543996,
+   "p75": 61.327224096547454,
+   "p90": 66.30436567332286,
    "fair_value": 46.52542764804527
   },
   {
    "week": 16,
-   "p10": 47.79897839328724,
-   "p25": 51.758346876485035,
-   "p50": 56.94534973053953,
-   "p75": 62.43804586932744,
-   "p90": 67.59247524610298,
+   "p10": 47.9114470437772,
+   "p25": 51.824582888709884,
+   "p50": 56.94496457574999,
+   "p75": 62.36027534721969,
+   "p90": 67.43623806763588,
    "fair_value": 47.2421950332998
   },
   {
    "week": 17,
-   "p10": 48.0086950331867,
-   "p25": 52.455833256032626,
-   "p50": 57.760214409299195,
-   "p75": 63.4177492006855,
-   "p90": 68.9530238474376,
+   "p10": 48.12804188252068,
+   "p25": 52.523561115970665,
+   "p50": 57.75984335190478,
+   "p75": 63.33761964146313,
+   "p90": 68.7883676903381,
    "fair_value": 47.970004885234076
   },
   {
    "week": 18,
-   "p10": 48.48882921470844,
-   "p25": 53.10329416408844,
-   "p50": 58.55007081724871,
-   "p75": 64.42798851990673,
-   "p90": 70.13693702606642,
+   "p10": 48.61214133858765,
+   "p25": 53.17323196027344,
+   "p50": 58.55017142040715,
+   "p75": 64.34518151156823,
+   "p90": 69.96678148858922,
    "fair_value": 48.709027323293945
   },
   {
    "week": 19,
-   "p10": 49.05117478564306,
-   "p25": 53.8292869806373,
-   "p50": 59.46493469892369,
-   "p75": 65.47834274687875,
-   "p90": 71.42996147839902,
+   "p10": 49.177655287410886,
+   "p25": 53.900600122804356,
+   "p50": 59.46395779879217,
+   "p75": 65.39241211829533,
+   "p90": 71.25272539638641,
    "fair_value": 49.45943508777316
   },
   {
    "week": 20,
-   "p10": 49.55011211039625,
-   "p25": 54.45890654408322,
-   "p50": 60.208310798001946,
-   "p75": 66.6188730660676,
-   "p90": 72.91973077052401,
+   "p10": 49.680565447461625,
+   "p25": 54.53289529574778,
+   "p50": 60.20871061214309,
+   "p75": 66.5286413661758,
+   "p90": 72.73242934211245,
    "fair_value": 50.221403580189985
   },
   {
    "week": 21,
-   "p10": 50.08514368044736,
-   "p25": 55.16867232583222,
-   "p50": 61.11112895344526,
-   "p75": 67.74366802679005,
-   "p90": 73.97212391515889,
+   "p10": 50.219294707973255,
+   "p25": 55.24450080640629,
+   "p50": 61.110911543530186,
+   "p75": 67.6495295457259,
+   "p90": 73.78191764734393,
    "fair_value": 50.99511090428586
   },
   {
    "week": 22,
-   "p10": 50.220540972715,
-   "p25": 55.551948407176944,
-   "p50": 61.681027167408686,
-   "p75": 68.26985709445431,
-   "p90": 75.18418354974295,
+   "p10": 50.35933935723111,
+   "p25": 55.629874076291195,
+   "p50": 61.680590180391896,
+   "p75": 68.17616490885817,
+   "p90": 74.98356020739897,
    "fair_value": 51.780737907655606
   },
   {
    "week": 23,
-   "p10": 50.35292096707318,
-   "p25": 55.89552503937706,
-   "p50": 62.196092909190824,
-   "p75": 69.20516824136465,
-   "p90": 76.20049694756796,
+   "p10": 50.49642610636778,
+   "p25": 55.97608239763317,
+   "p50": 62.19624075982843,
+   "p75": 69.10592375689765,
+   "p90": 75.99265180664749,
    "fair_value": 52.57846822401906
   },
   {
    "week": 24,
-   "p10": 51.19547373282309,
-   "p25": 56.73887022230044,
-   "p50": 63.22674427651124,
-   "p75": 70.56437235708295,
-   "p90": 77.8749745386478,
+   "p10": 51.34173455044314,
+   "p25": 56.822273871371955,
+   "p50": 63.22746662614276,
+   "p75": 70.46095672972481,
+   "p90": 77.6577224156747,
    "fair_value": 53.388488316143935
   },
   {
    "week": 25,
-   "p10": 51.76985930050909,
-   "p25": 57.49804467882667,
-   "p50": 64.38000883840118,
-   "p75": 71.97593864641321,
-   "p90": 79.4213898848159,
+   "p10": 51.92131041040193,
+   "p25": 57.58484628127532,
+   "p50": 64.37914932113631,
+   "p75": 71.86699929729772,
+   "p90": 79.19616921598376,
    "fair_value": 54.21098751942987
   },
   {
    "week": 26,
-   "p10": 52.435368873305876,
-   "p25": 58.23260174314173,
-   "p50": 65.37955937817449,
-   "p75": 73.48040315309025,
-   "p90": 81.46396714092879,
+   "p10": 52.59078294444602,
+   "p25": 58.322809901364515,
+   "p50": 65.37887528019516,
+   "p75": 73.36418350452428,
+   "p90": 81.22226891015293,
    "fair_value": 55.04615808616404
   }
  ],
@@ -5997,7 +5994,7 @@
   "checks": [
    {
     "id": "price",
-    "label": "Last close (2026-12-14)",
+    "label": "Last close (2026-12-15)",
     "ours": 55.0,
     "ref": 55.0,
     "diff": 0.0,
@@ -6111,7 +6108,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "76 days old. Current.",
+    "note": "77 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/DIST.N0000/statistics/"
@@ -6122,7 +6119,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 253.0,
-    "ref": 253.0,
+    "ref": 257.6,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
@@ -6149,9 +6146,9 @@
   ]
  },
  "data_status": {
-  "rows": 2068,
+  "rows": 2069,
   "first": "2018-04-05",
-  "last": "2026-12-14",
+  "last": "2026-12-15",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
@@ -6162,6 +6159,7 @@
    "overlap_days": 0,
    "median_abs_diff_pct": null
   },
-  "intraday_skipped": true
+  "intraday_skipped": true,
+  "filled_previous_close": "2026-12-15"
  }
 }

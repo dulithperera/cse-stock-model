@@ -1,19 +1,15 @@
 {
- "generated": "2026-12-15 14:27 (Colombo)",
+ "generated": "2026-12-16 10:43 (Colombo)",
  "symbol": "ALLI.N0000",
  "name": "Alliance Finance Company PLC",
  "sector": "Licensed finance company",
  "sector_group": "Finance companies",
  "as_of": "2026-12-10",
  "price": {
-  "last": 288.0,
-  "date": "2026-12-14"
+  "last": 289.75,
+  "date": "2026-12-15"
  },
  "history": [
-  {
-   "date": "2024-10-16",
-   "close": 106.0
-  },
   {
    "date": "2024-10-18",
    "close": 111.25
@@ -2089,6 +2085,10 @@
   {
    "date": "2026-12-14",
    "close": 288.0
+  },
+  {
+   "date": "2026-12-15",
+   "close": 289.75
   }
  ],
  "history_weekly": [
@@ -4182,7 +4182,7 @@
   },
   {
    "date": "2026-12-18",
-   "close": 288.0
+   "close": 289.75
   }
  ],
  "regimes": [
@@ -4233,12 +4233,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-14",
-   "days": 469,
+   "to": "2026-12-15",
+   "days": 470,
    "start": 164.25,
-   "end": 288.0,
-   "ann_return": 0.3344,
-   "ann_vol": 0.3473,
+   "end": 289.75,
+   "ann_return": 0.338,
+   "ann_vol": 0.347,
    "max_drawdown": -0.4052
   }
  ],
@@ -4248,8 +4248,8 @@
    "from": "2016-12-05",
    "to": "2020-02-28",
    "days": 774,
-   "start": 8523.24,
-   "end": 7586.09,
+   "start": 8523.25,
+   "end": 7586.1,
    "ann_return": -0.0354,
    "ann_vol": 0.0903,
    "max_drawdown": -0.2819
@@ -4260,7 +4260,7 @@
    "to": "2021-12-31",
    "days": 441,
    "start": 7645.36,
-   "end": 14295.25,
+   "end": 14295.23,
    "ann_return": 0.4073,
    "ann_vol": 0.242,
    "max_drawdown": -0.2884
@@ -4270,8 +4270,8 @@
    "from": "2022-01-03",
    "to": "2022-12-30",
    "days": 237,
-   "start": 15072.6,
-   "end": 9642.58,
+   "start": 15072.58,
+   "end": 9642.57,
    "ann_return": -0.3636,
    "ann_vol": 0.3733,
    "max_drawdown": -0.5502
@@ -4281,8 +4281,8 @@
    "from": "2023-01-02",
    "to": "2024-12-31",
    "days": 479,
-   "start": 9641.89,
-   "end": 16191.58,
+   "start": 9641.88,
+   "end": 16191.59,
    "ann_return": 0.2966,
    "ann_vol": 0.1248,
    "max_drawdown": -0.1716
@@ -4290,12 +4290,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-14",
-   "days": 470,
+   "to": "2026-12-15",
+   "days": 471,
    "start": 16626.48,
-   "end": 20986.5,
-   "ann_return": 0.1271,
-   "ann_vol": 0.1592,
+   "end": 20999.16,
+   "ann_return": 0.1272,
+   "ann_vol": 0.159,
    "max_drawdown": -0.1825
   }
  ],
@@ -4305,24 +4305,24 @@
   "roe": 0.1866,
   "payout_cash": 0.17,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.1996,
+  "cost_of_equity": 0.1981,
   "coe_fallback": 0.15,
   "coe_premium": 0.01,
   "dps_annual": 10
  },
  "valuation": {
-  "pe": 4.79,
+  "pe": 4.82,
   "pe_basis": "reported TTM EPS",
   "pb": 0.83,
-  "fair_pb": 0.935,
-  "fair_value": 325.57,
-  "implied_coe": 0.2131,
+  "fair_pb": 0.942,
+  "fair_value": 328.03,
+  "implied_coe": 0.2122,
   "mode": "justified_pb",
   "sotp": null,
   "pb_override": null,
   "neutral_reason": null,
   "reference_fair_value": null,
-  "coe_basis": "sector-relative: Finance companies median implied 19.0% + premium +1.0%",
+  "coe_basis": "sector-relative: Finance companies median implied 18.8% + premium +1.0%",
   "earnings_check": {
    "ttm": 2026,
    "fy": [
@@ -4335,23 +4335,23 @@
    "ratio": 1.22,
    "flag": null,
    "text": null,
-   "fair_value_avg_profit": 266.86
+   "fair_value_avg_profit": 268.88
   },
-  "dividend_yield": 0.0347
+  "dividend_yield": 0.0345
  },
  "model": {
-  "sigma": 0.2863,
+  "sigma": 0.2831,
   "vol_method": "50% EWMA + 50% last 756 days x 1.03 sector band calibration (backtest)",
   "half_life_months": 24,
-  "runup_share": 0.642,
+  "runup_share": 0.641,
   "event_study": {
-   "runup_share": 0.642,
+   "runup_share": 0.641,
    "events_used": 13,
    "detail": [
     {
      "xd": "2017-03-23",
      "yield": 0.0622,
-     "runup": 0.0248,
+     "runup": 0.0247,
      "xd_return": -0.079
     },
     {
@@ -4363,43 +4363,43 @@
     {
      "xd": "2018-03-20",
      "yield": 0.0569,
-     "runup": 0.065,
+     "runup": 0.0649,
      "xd_return": -0.0439
     },
     {
      "xd": "2018-07-02",
      "yield": 0.0331,
-     "runup": -0.0454,
+     "runup": -0.0455,
      "xd_return": -0.0088
     },
     {
      "xd": "2019-08-01",
      "yield": 0.0199,
-     "runup": 0.0017,
+     "runup": 0.0016,
      "xd_return": -0.0139
     },
     {
      "xd": "2021-07-05",
      "yield": 0.0707,
-     "runup": 0.182,
+     "runup": 0.1819,
      "xd_return": -0.0681
     },
     {
      "xd": "2022-03-30",
      "yield": 0.0735,
-     "runup": -0.4116,
+     "runup": -0.4117,
      "xd_return": -0.0984
     },
     {
      "xd": "2022-09-21",
      "yield": 0.0909,
-     "runup": 0.0802,
+     "runup": 0.0801,
      "xd_return": -0.1375
     },
     {
      "xd": "2023-09-27",
      "yield": 0.0551,
-     "runup": -0.2093,
+     "runup": -0.2094,
      "xd_return": -0.0419
     },
     {
@@ -4411,7 +4411,7 @@
     {
      "xd": "2025-03-04",
      "yield": 0.042,
-     "runup": 0.0404,
+     "runup": 0.0403,
      "xd_return": -0.0499
     },
     {
@@ -4432,9 +4432,9 @@
   },
   "xd_drop_ratio": 0.924,
   "results_week_vol_multiplier": 1.0,
-  "results_runup": -0.0112,
+  "results_runup": -0.0113,
   "results_study": {
-   "runup": -0.0112,
+   "runup": -0.0113,
    "post": -0.0158,
    "vol_multiplier": 1.0,
    "events_used": 40,
@@ -4447,8 +4447,8 @@
     },
     {
      "day": "2017-05-17",
-     "runup": -0.0325,
-     "post": 0.0188
+     "runup": -0.0326,
+     "post": 0.0187
     },
     {
      "day": "2017-08-18",
@@ -4458,7 +4458,7 @@
     {
      "day": "2017-11-17",
      "runup": -0.011,
-     "post": -0.0057
+     "post": -0.0058
     },
     {
      "day": "2018-02-16",
@@ -4467,7 +4467,7 @@
     },
     {
      "day": "2018-05-11",
-     "runup": -0.0193,
+     "runup": -0.0194,
      "post": -0.0001
     },
     {
@@ -4482,7 +4482,7 @@
     },
     {
      "day": "2019-02-11",
-     "runup": -0.0048,
+     "runup": -0.0049,
      "post": -0.1107
     },
     {
@@ -4502,7 +4502,7 @@
     },
     {
      "day": "2020-02-25",
-     "runup": -0.0043,
+     "runup": -0.0044,
      "post": -0.1548
     },
     {
@@ -4513,16 +4513,16 @@
     {
      "day": "2020-08-06",
      "runup": 0.0127,
-     "post": 0.0638
+     "post": 0.0637
     },
     {
      "day": "2020-11-13",
-     "runup": -0.0241,
+     "runup": -0.0242,
      "post": 0.0404
     },
     {
      "day": "2021-02-16",
-     "runup": -0.0932,
+     "runup": -0.0933,
      "post": -0.0372
     },
     {
@@ -4542,7 +4542,7 @@
     },
     {
      "day": "2022-02-28",
-     "runup": -0.1248,
+     "runup": -0.1249,
      "post": -0.3845
     },
     {
@@ -4562,13 +4562,13 @@
     },
     {
      "day": "2023-03-03",
-     "runup": 0.0236,
+     "runup": 0.0235,
      "post": 0.1402
     },
     {
      "day": "2023-05-08",
      "runup": -0.0545,
-     "post": -0.0609
+     "post": -0.061
     },
     {
      "day": "2023-08-18",
@@ -4578,12 +4578,12 @@
     {
      "day": "2023-11-03",
      "runup": 0.0372,
-     "post": -0.047
+     "post": -0.0471
     },
     {
      "day": "2024-03-04",
      "runup": 0.0238,
-     "post": 0.0677
+     "post": 0.0676
     },
     {
      "day": "2024-05-14",
@@ -4592,12 +4592,12 @@
     },
     {
      "day": "2024-08-16",
-     "runup": 0.0007,
-     "post": 0.0051
+     "runup": 0.0006,
+     "post": 0.005
     },
     {
      "day": "2024-11-12",
-     "runup": -0.0044,
+     "runup": -0.0045,
      "post": 0.0883
     },
     {
@@ -4613,17 +4613,17 @@
     {
      "day": "2025-08-20",
      "runup": -0.0708,
-     "post": -0.0216
+     "post": -0.0217
     },
     {
      "day": "2025-11-06",
      "runup": -0.0459,
-     "post": -0.0674
+     "post": -0.0675
     },
     {
      "day": "2026-02-25",
-     "runup": -0.0231,
-     "post": -0.0914
+     "runup": -0.0232,
+     "post": -0.0915
     },
     {
      "day": "2026-05-11",
@@ -4777,15 +4777,15 @@
  "sector_coe": {
   "members": {
    "LOFC.N0000": {
-    "implied": 0.1853,
+    "implied": 0.1825,
     "used": true
    },
    "SFCL.N0000": {
-    "implied": 0.1096,
+    "implied": 0.1101,
     "used": true
    },
    "MERC.N0000": {
-    "implied": 0.1037,
+    "implied": 0.1035,
     "used": false
    },
    "CALF.N0000": {
@@ -4793,19 +4793,19 @@
     "used": false
    },
    "COCR.N0000": {
-    "implied": 0.3229,
+    "implied": 0.322,
     "used": true
    },
    "CFIN.N0000": {
-    "implied": 0.1939,
+    "implied": 0.1936,
     "used": true
    },
    "VFIN.N0000": {
-    "implied": 0.2189,
+    "implied": 0.2197,
     "used": true
    },
    "ALLI.N0000": {
-    "implied": 0.2131,
+    "implied": 0.2122,
     "used": true
    },
    "HNBF.N0000": {
@@ -4817,7 +4817,7 @@
     "used": true
    },
    "LCBF.N0000": {
-    "implied": 0.0714,
+    "implied": 0.0703,
     "used": false
    },
    "SDF.N0000": {
@@ -4825,15 +4825,15 @@
     "used": true
    },
    "SFIN.N0000": {
-    "implied": 0.2014,
+    "implied": 0.2032,
     "used": true
    },
    "PLC.N0000": {
-    "implied": 0.127,
+    "implied": 0.1273,
     "used": true
    },
    "AFSL.N0000": {
-    "implied": 0.1822,
+    "implied": 0.184,
     "used": false
    },
    "AAF.N0000": {
@@ -4841,15 +4841,15 @@
     "used": false
    },
    "CDB.N0000": {
-    "implied": 0.18,
+    "implied": 0.1819,
     "used": true
    },
    "PMB.N0000": {
-    "implied": 0.1143,
+    "implied": 0.1125,
     "used": false
    }
   },
-  "median": 0.1896,
+  "median": 0.18805,
   "n": 12
  },
  "sector_pb_fit": null,
@@ -4888,6 +4888,17 @@
  "debt_verdict": "Debt/equity 3.88x.",
  "news": [
   {
+   "date": "2026-12-14",
+   "title": "Alliance Finance-Micro Cars make vehicle ownership more accessible",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeG9zZDJzLUdWQzRaSTducTFNTzNJU0NxMXFXYnZKN214TzZDMGNlM3lTY0tRZ1JrUllKTGUtbjhFX0RHZEVMenVlbUVKV0ZLb0hGOUhQV09sRVUyZzAyQzJMUDFudTFrQjZBbE9NTUd0ZGNhY3hYN0NVQWZmYUR3LWVJckVHVDRnanA3cldoOVdodEdLb19jalBOVkI5ZkpxSTJCTmJ1akdoallaaHgzT3V5cw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-08",
    "title": "Alliance Finance and Micro Cars partner to make vehicle ownership more accessible",
    "source": "Daily FT",
@@ -4922,7 +4933,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Ceylon Daily News"
+   ]
   },
   {
    "date": "2026-11-19",
@@ -4939,15 +4953,18 @@
    ]
   },
   {
-   "date": "2026-11-11",
-   "title": "Alliance Finance and LeMS partner to make electric three-wheeler conversions more accessible",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNam1JQUJNb1p3TEhMOHgwZGhnM3htNXlxb09zNElSd0xuOVJRWFI4YkZvSG5EckVrRDBsazVqZl9oUU85ckQyZl9Xb3pPTF9jakFRZEN3SGdFbk5oaHpxQXYxWW85VTM5WUlta1I1aVZKY3hSZ3pfRFBEcmFBV3Z2aUZJUERTcmFEdlRiSm4ySEFWb3hqZGtUV0hoWF9KSmo3YjRreFd2Z2Y2TDUyZWk2ZXFpeXoteWRFbmRjU3BDR3I0S1Nid3FPRTA1Y25kT3BBMjRWeEpR?oc=5",
+   "date": "2026-11-09",
+   "title": "Alliance Finance and LeMS partners to make electric three-wheeler conversions more accessible",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMkhsZS1kanFKM2JnSnFqQzI2ZzBHRTJ6NVREVmZzem40R3JSdGw4QkpfckktWTA5djBwZXlwSnF0Ni1WV05SX3VEY3daOFVpMEtxaVJDNzVhbkhiZUhMX29BZnpva2o1ZEZYOVZuNUt0QTZwNWN4VHZSNHBLYV9fSzZFc0pMYVRFWWlOaVk4RkJVX2FNSGpxdEltM0ZGb2VaelJEbHpZbTM5TjMtazdxNUk0T0RRUFZZcXgyVVhVMVI2ZnN4d2gyb1JWUVpUY282d3p4RUVMbUpIYU0?oc=5",
    "tags": [
-    "general"
+    "product"
    ],
-   "weight": 0.5,
-   "tone": 0.0
+   "weight": 0.01,
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2026-11-04",
@@ -5072,6 +5089,17 @@
    "also_in": []
   },
   {
+   "date": "2026-07-26",
+   "title": "Alliance Finance launches SMS platform to enhance customer connectivity",
+   "source": "The Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWEVxVkVXWU05WUJZZHBWc1F2NEt6ZmZoamhVZlQ1M0JjVFc0X2Y4eEJFUzhTYzRkcHgwdTZmdHV5dkZMN2hZRzRIM3c2SzhCRHFjMVJYQm1zbFAyNkZlZmRKMDlMMEZ2MExvQ0VWMUhkYkZzRFhQYTQzQkp5RWZNdjQ4MHZCamFOczdBN2s0SjAzU0FaQVdTV05RXzFiUDQ2X3pNdDhnb1BBRW5Qb2tIRWR5Z0VhRGJoZDZR?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-06-28",
    "title": "Alliance Finance eyes greater financial access for SME entrepreneurs",
    "source": "The Financial Express",
@@ -5128,7 +5156,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-03-28",
@@ -5322,7 +5351,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-09-11",
@@ -5347,61 +5377,37 @@
    "weight": 0.01,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2024-08-07",
-   "title": "Alliance Finance announces appointment of two new Directors",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2NaZmcyS1RHVVRfM3ZrclRRNTQtNWt0c3VFcmI4TjhDVF81Q2FYak8tcVBiRFFSUnVUT2ZIeTBpamxkcFJHVndjX1hybVp2ZGdoS3hGdWZfVnpfbjJRX2JsUWZyYzVOSFZGYnRLOTlqUERJdWhCUmZhYnJDb1FwVzFaR0FoSjRybGw4U2lzWFUwNzdkY1VtUkhvYjJmbGdYSG0xcGlyaVRrZw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2024-06-28",
-   "title": "Alliance Finance Company records Rs 917 Mn PAT IN 2023/24",
-   "source": "dailynews.lk",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSU54RlJMdTE0eDQxbEdYZ1V2TUhVcm1jQXh3SG1kRV9ldXRYRGlYN2R2b3BzX1dYQWI0YXlhTUItSW9XbTlXNEsxQUdQN0phWG1hZnYyZFphQ1FWTXZqcC1PVXI3VGF2VExhdHQta1dHbWctZGMzR29qam5MV1puZzNLRlZPZ0lSdFBLU2ZZWktCZlRTa1cySTZ0Y200Rk0tTzBOZ1NuM1k1QQ?oc=5",
-   "tags": [
-    "results"
-   ],
-   "weight": 1.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8199,
+  "events": 8218,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 114,
-    "excess_move": -0.074,
-    "se": 0.091,
-    "n_toned": 79,
-    "hit_rate": 0.557,
+    "n": 116,
+    "excess_move": -0.087,
+    "se": 0.09,
+    "n_toned": 81,
+    "hit_rate": 0.543,
     "prior": 1.5,
-    "t": -0.81,
+    "t": -0.97,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
-    "n": 54,
-    "excess_move": -0.025,
-    "se": 0.215,
-    "n_toned": 26,
-    "hit_rate": 0.308,
+    "n": 55,
+    "excess_move": -0.039,
+    "se": 0.211,
+    "n_toned": 27,
+    "hit_rate": 0.333,
     "prior": 1.5,
-    "t": -0.12,
+    "t": -0.18,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5420,7 +5426,7 @@
    },
    "dividend": {
     "n": 10,
-    "excess_move": 1.404,
+    "excess_move": 1.405,
     "se": 0.862,
     "n_toned": 1,
     "hit_rate": 1.0,
@@ -5432,7 +5438,7 @@
    },
    "capital_raise": {
     "n": 63,
-    "excess_move": -0.007,
+    "excess_move": -0.006,
     "se": 0.158,
     "n_toned": 16,
     "hit_rate": 0.5,
@@ -5444,12 +5450,12 @@
    },
    "expansion": {
     "n": 314,
-    "excess_move": 0.029,
+    "excess_move": 0.03,
     "se": 0.081,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.36,
+    "t": 0.37,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5468,7 +5474,7 @@
    },
    "index": {
     "n": 11,
-    "excess_move": -0.573,
+    "excess_move": -0.572,
     "se": 0.194,
     "n_toned": 2,
     "hit_rate": 0.0,
@@ -5480,60 +5486,60 @@
    },
    "management": {
     "n": 263,
-    "excess_move": -0.135,
+    "excess_move": -0.134,
     "se": 0.071,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -1.9,
+    "t": -1.89,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5819,
-    "excess_move": -0.015,
+    "n": 5829,
+    "excess_move": -0.014,
     "se": 0.019,
     "n_toned": 286,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.79,
+    "t": -0.74,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 175,
-    "excess_move": -0.089,
+    "n": 176,
+    "excess_move": -0.096,
     "se": 0.102,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.87,
+    "t": -0.94,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 422,
-    "excess_move": -0.135,
+    "n": 423,
+    "excess_move": -0.137,
     "se": 0.058,
-    "n_toned": 14,
-    "hit_rate": 0.714,
+    "n_toned": 12,
+    "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.33,
+    "t": -2.36,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 646,
-    "excess_move": -0.13,
+    "n": 650,
+    "excess_move": -0.134,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.89,
+    "t": -2.98,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5579,6 +5585,13 @@
   {
    "week": "2026-06-22",
    "n": 2,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-07-20",
+   "n": 1,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5656,6 +5669,13 @@
   {
    "week": "2026-12-07",
    "n": 2,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-12-14",
+   "n": 1,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5774,246 +5794,246 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.05,
-  "usd_lkr_date": "2026-12-15",
+  "usd_lkr": 333.14,
+  "usd_lkr_date": "2026-12-16",
   "usd_lkr_ytd_pct": 8.5,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.0,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 274.83521831503293,
-   "p25": 281.3929037104326,
-   "p50": 288.9221652151309,
-   "p75": 296.9713448924556,
-   "p90": 303.9589232893005,
-   "fair_value": 326.73877509843794
+   "p10": 276.6662082877815,
+   "p25": 283.1929342524733,
+   "p50": 290.68455539545204,
+   "p75": 298.69108371918094,
+   "p90": 305.6396669487747,
+   "fair_value": 329.2128193318941
   },
   {
    "week": 2,
-   "p10": 269.6459828579665,
-   "p25": 279.2710194811242,
-   "p50": 290.70721507060466,
-   "p75": 301.5787781093628,
-   "p90": 311.86677349824953,
-   "fair_value": 327.91337086141766
+   "p10": 271.5162460916297,
+   "p25": 281.0978267261726,
+   "p50": 292.47760125803916,
+   "p75": 303.29088651596896,
+   "p90": 313.5197173693984,
+   "fair_value": 330.3963090557242
   },
   {
    "week": 3,
-   "p10": 267.1483896424224,
-   "p25": 278.6408889957487,
-   "p50": 291.7723153631049,
-   "p75": 305.32960327151454,
-   "p90": 317.65481804577456,
-   "fair_value": 329.0921891878382
+   "p10": 269.04513680685835,
+   "p25": 280.48715553104216,
+   "p50": 293.55445775478364,
+   "p75": 307.0386481318849,
+   "p90": 319.29159277427,
+   "fair_value": 331.5840533159641
   },
   {
    "week": 4,
-   "p10": 265.1035230435501,
-   "p25": 277.84745900266734,
-   "p50": 292.5615351993158,
-   "p75": 308.30627625399813,
-   "p90": 322.93593133603446,
-   "fair_value": 330.2752452574255
+   "p10": 267.0243571328682,
+   "p25": 279.71380244331215,
+   "p50": 294.3568905310465,
+   "p75": 310.0165637416738,
+   "p90": 324.55915357939307,
+   "fair_value": 332.77606740727987
   },
   {
    "week": 5,
-   "p10": 263.2352225018011,
-   "p25": 277.040330621369,
-   "p50": 294.0389723024622,
-   "p75": 311.9012919454232,
-   "p90": 327.7963707596041,
-   "fair_value": 331.4625543044757
+   "p10": 265.17901339032625,
+   "p25": 278.92666041844035,
+   "p50": 295.84406806292833,
+   "p75": 313.60925628969824,
+   "p90": 329.40831715931915,
+   "fair_value": 333.97236667932026
   },
   {
    "week": 6,
-   "p10": 261.8329145174846,
-   "p25": 276.55144179714694,
-   "p50": 295.5667992524649,
-   "p75": 314.9387966414453,
-   "p90": 332.81333938422443,
-   "fair_value": 332.6541316180503
+   "p10": 263.7975186972987,
+   "p25": 278.4562169248818,
+   "p50": 297.38143238249506,
+   "p75": 316.6476039459982,
+   "p90": 334.4127301061288,
+   "fair_value": 335.17296653691494
   },
   {
    "week": 7,
-   "p10": 258.7058492744935,
-   "p25": 275.2168591179926,
-   "p50": 294.8714160032172,
-   "p75": 316.1550169258797,
-   "p90": 335.6518797389982,
-   "fair_value": 333.84999254217405
+   "p10": 260.6678519641095,
+   "p25": 277.1123902926464,
+   "p50": 296.6734939902276,
+   "p75": 317.83948440890896,
+   "p90": 337.2146019513537,
+   "fair_value": 336.3778824402723
   },
   {
    "week": 8,
-   "p10": 255.58854378794948,
-   "p25": 274.23680495931535,
-   "p50": 294.3305956244272,
-   "p75": 316.3877504815867,
-   "p90": 337.795870768856,
-   "fair_value": 335.05015247603166
+   "p10": 257.5477966148977,
+   "p25": 276.1215811270039,
+   "p50": 296.11934207430454,
+   "p75": 318.0535465311232,
+   "p90": 339.3259718161407,
+   "fair_value": 337.58712990517876
   },
   {
    "week": 9,
-   "p10": 254.8464892256166,
-   "p25": 274.16693560267294,
-   "p50": 296.5712388495293,
-   "p75": 319.8709311016318,
-   "p90": 344.1132003254953,
-   "fair_value": 336.25462687416666
+   "p10": 256.84025806075874,
+   "p25": 276.08626383646504,
+   "p50": 298.38532384841653,
+   "p75": 321.5556033570587,
+   "p90": 345.64320980303285,
+   "fair_value": 338.8007245031987
   },
   {
    "week": 10,
-   "p10": 255.50224424526607,
-   "p25": 275.6568400112571,
-   "p50": 298.61422260000654,
-   "p75": 323.483872719666,
-   "p90": 349.2334735833761,
-   "fair_value": 337.4634312466803
+   "p10": 257.52068537390176,
+   "p25": 277.598822664801,
+   "p50": 300.4491807501279,
+   "p75": 325.18076859635795,
+   "p90": 350.7650362155975,
+   "fair_value": 340.0186818618747
   },
   {
    "week": 11,
-   "p10": 254.8287017871015,
-   "p25": 276.1352121220558,
-   "p50": 300.7304910915406,
-   "p75": 326.5573315072827,
-   "p90": 353.32306572475784,
-   "fair_value": 338.676581159431
+   "p10": 256.8727314285129,
+   "p25": 278.1004354309524,
+   "p50": 302.5820545693567,
+   "p75": 328.26547167823423,
+   "p90": 354.858619876131,
+   "fair_value": 341.24101766492896
   },
   {
    "week": 12,
-   "p10": 254.67388474551572,
-   "p25": 276.14733451608527,
-   "p50": 302.2583744002294,
-   "p75": 330.18747831282076,
-   "p90": 357.34625713107977,
-   "fair_value": 339.8940922342353
+   "p10": 256.7392259000083,
+   "p25": 278.1350514137421,
+   "p50": 304.1267698592388,
+   "p75": 331.90049848916556,
+   "p90": 358.88296854829974,
+   "fair_value": 342.4677476524652
   },
   {
    "week": 13,
-   "p10": 253.88747388066696,
-   "p25": 276.5139233481643,
-   "p50": 304.5711499733575,
-   "p75": 333.9256879212408,
-   "p90": 360.2483839353031,
-   "fair_value": 341.11598014906843
+   "p10": 255.97425442138504,
+   "p25": 278.52078969120424,
+   "p50": 306.45044381718117,
+   "p75": 335.6407420647905,
+   "p90": 361.79167952146474,
+   "fair_value": 343.6988876211714
   },
   {
    "week": 14,
-   "p10": 254.59637254395264,
-   "p25": 277.15296686091654,
-   "p50": 305.98381641896583,
-   "p75": 336.53998205307494,
-   "p90": 365.3964507107562,
-   "fair_value": 342.3422606382668
+   "p10": 256.69873386944454,
+   "p25": 279.17657680087177,
+   "p50": 307.8771967982177,
+   "p75": 338.26237439897216,
+   "p90": 366.9289846679885,
+   "fair_value": 344.9344534245232
   },
   {
    "week": 15,
-   "p10": 254.09795689190187,
-   "p25": 277.3971443823925,
-   "p50": 307.4099884087762,
-   "p75": 339.2481542066778,
-   "p90": 370.1207989611145,
-   "fair_value": 343.57294949273
+   "p10": 256.21862985040997,
+   "p25": 279.438126737337,
+   "p50": 309.3164185728906,
+   "p75": 340.9762404273815,
+   "p90": 371.64417571521943,
+   "fair_value": 346.1744609729879
   },
   {
    "week": 16,
-   "p10": 254.63538328509165,
-   "p25": 277.9563442684398,
-   "p50": 308.7806696167611,
-   "p75": 341.73258371905916,
-   "p90": 372.9237923207062,
-   "fair_value": 344.80806256012465
+   "p10": 256.7706809600426,
+   "p25": 280.01280788000645,
+   "p50": 310.69975678260425,
+   "p75": 343.4669877805932,
+   "p90": 374.4507587167558,
+   "fair_value": 347.4189262342296
   },
   {
    "week": 17,
-   "p10": 253.02942571989686,
-   "p25": 278.9566382375166,
-   "p50": 310.17263461662026,
-   "p75": 343.7878584186295,
-   "p90": 376.97210078003644,
-   "fair_value": 346.04761574508825
+   "p10": 255.18493808092606,
+   "p25": 281.0264408984424,
+   "p50": 312.10380917821533,
+   "p75": 345.5307109309017,
+   "p90": 378.49316106114327,
+   "fair_value": 348.6678652333146
   },
   {
    "week": 18,
-   "p10": 252.97795671534325,
-   "p25": 279.61210811086016,
-   "p50": 311.35185829452564,
-   "p75": 345.9403845736822,
-   "p90": 379.8422363115611,
-   "fair_value": 347.291625009434
+   "p10": 255.148909391728,
+   "p25": 281.696275582582,
+   "p50": 313.2958728467306,
+   "p75": 347.6907413629898,
+   "p90": 381.365413998168,
+   "fair_value": 349.9212940529178
   },
   {
    "week": 19,
-   "p10": 253.3632761936297,
-   "p25": 280.6702501286351,
-   "p50": 313.1935628645731,
-   "p75": 348.2422870581875,
-   "p90": 383.2534848661318,
-   "fair_value": 348.54010637235615
+   "p10": 255.5482644127987,
+   "p25": 282.76704888979134,
+   "p50": 315.1468944846653,
+   "p75": 349.9989949673627,
+   "p90": 384.774590918233,
+   "fair_value": 351.17922883353
   },
   {
    "week": 20,
-   "p10": 253.351962417134,
-   "p25": 281.12425017520695,
-   "p50": 313.97486433329993,
-   "p75": 350.97849334541104,
-   "p90": 387.70226958502957,
-   "fair_value": 349.7930759106368
+   "p10": 255.55187366106193,
+   "p25": 283.2358307872911,
+   "p50": 315.9426834736789,
+   "p75": 352.73870493217413,
+   "p90": 389.21350811565986,
+   "fair_value": 352.44168577366537
   },
   {
    "week": 21,
-   "p10": 253.51008166394584,
-   "p25": 281.98476638180983,
-   "p50": 315.60760658749064,
-   "p75": 353.52679489943154,
-   "p90": 389.480510649398,
-   "fair_value": 351.05054975885236
+   "p10": 255.72434848113028,
+   "p25": 284.1095102193231,
+   "p50": 317.5855856176728,
+   "p75": 355.2915734263229,
+   "p90": 391.00125907105286,
+   "fair_value": 353.7086811300703
   },
   {
    "week": 22,
-   "p10": 251.43294840904917,
-   "p25": 280.97808458540874,
-   "p50": 315.2988771022789,
-   "p75": 352.58060512920616,
-   "p90": 392.09743889188286,
-   "fair_value": 352.31254410958167
+   "p10": 253.63837975338967,
+   "p25": 283.09091514059844,
+   "p50": 317.260859089083,
+   "p75": 354.3316932316732,
+   "p90": 393.57719380949027,
+   "fair_value": 354.9802312179329
   },
   {
    "week": 23,
-   "p10": 249.3510285123048,
-   "p25": 279.73776558290365,
-   "p50": 314.6511293055662,
-   "p75": 353.912394017971,
-   "p90": 393.50044470894693,
-   "fair_value": 353.57907521361443
+   "p10": 251.54759339897984,
+   "p25": 281.8395400197579,
+   "p50": 316.59875964288005,
+   "p75": 355.63534072005416,
+   "p90": 394.9477723583398,
+   "fair_value": 356.25635241109256
   },
   {
    "week": 24,
-   "p10": 251.10789213413707,
-   "p25": 281.20685961290843,
-   "p50": 316.8125037848522,
-   "p75": 357.5283330884284,
-   "p90": 398.52313821192973,
-   "fair_value": 354.8501593801603
+   "p10": 253.33113736498717,
+   "p25": 283.3378494658384,
+   "p50": 318.7882364583709,
+   "p75": 359.27214709373936,
+   "p90": 399.98131564843214,
+   "fair_value": 357.53706114225133
   },
   {
    "week": 25,
-   "p10": 251.36489168335922,
-   "p25": 282.1570510188063,
-   "p50": 319.56213254628625,
-   "p75": 361.3192788216845,
-   "p90": 402.68515720220756,
-   "fair_value": 356.125812977059
+   "p10": 253.6136767864239,
+   "p25": 284.31385376291126,
+   "p50": 321.55712911980027,
+   "p75": 363.07623850474425,
+   "p90": 404.15332779267544,
+   "fair_value": 358.82237390318517
   },
   {
    "week": 26,
-   "p10": 252.06752789122646,
-   "p25": 282.92120800337506,
-   "p50": 321.3859515712802,
-   "p75": 365.50045185634895,
-   "p90": 409.4614606837021,
-   "fair_value": 357.40605243099145
+   "p10": 254.33738255734193,
+   "p25": 285.10070016626867,
+   "p50": 323.4006512042543,
+   "p75": 367.26331990307017,
+   "p90": 410.91439712879236,
+   "fair_value": 360.1123072449565
   }
  ],
  "checks": {
@@ -6029,9 +6049,9 @@
   "checks": [
    {
     "id": "price",
-    "label": "Last close (2026-12-14)",
-    "ours": 288.0,
-    "ref": 288.0,
+    "label": "Last close (2026-12-15)",
+    "ours": 289.75,
+    "ref": 289.75,
     "diff": 0.0,
     "status": "ok",
     "note": "Matches the exchange.",
@@ -6143,7 +6163,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "76 days old. Current.",
+    "note": "77 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/ALLI.N0000/statistics/"
@@ -6153,8 +6173,8 @@
    {
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
-    "ours": 9.7,
-    "ref": 9.8,
+    "ours": 9.8,
+    "ref": 9.7,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
@@ -6181,9 +6201,9 @@
   ]
  },
  "data_status": {
-  "rows": 2341,
+  "rows": 2342,
   "first": "2016-12-14",
-  "last": "2026-12-14",
+  "last": "2026-12-15",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
@@ -6194,6 +6214,7 @@
    "overlap_days": 0,
    "median_abs_diff_pct": null
   },
-  "intraday_skipped": true
+  "intraday_skipped": true,
+  "filled_previous_close": "2026-12-15"
  }
 }
