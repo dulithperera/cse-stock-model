@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 12:28 (Colombo)",
+ "generated": "2026-12-16 13:37 (Colombo)",
  "symbol": "CCS.N0000",
  "name": "Ceylon Cold Stores PLC",
  "sector": "Beverages, ice cream & supermarkets (Keells)",
@@ -5161,8 +5161,7 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-07-28",
@@ -5459,7 +5458,9 @@
    ],
    "weight": 0.01,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "Island.lk"
+   ]
   },
   {
    "date": "2025-12-29",
@@ -5470,7 +5471,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Larder Magazine"
+   ]
   }
  ],
  "sentiment": 0.0,
@@ -5479,7 +5483,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8234,
+  "events": 8239,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5591,13 +5595,13 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5836,
-    "excess_move": -0.014,
+    "n": 5840,
+    "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 286,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.74,
+    "t": -0.68,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -5627,13 +5631,13 @@
     "weight": 0.01
    },
    "product": {
-    "n": 653,
-    "excess_move": -0.131,
+    "n": 654,
+    "excess_move": -0.13,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.91,
+    "t": -2.89,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -6369,7 +6373,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 116.9,
-    "ref": 117.1,
+    "ref": 116.7,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 12:28 (Colombo)",
+ "generated": "2026-12-16 13:37 (Colombo)",
  "symbol": "SDB.N0000",
  "name": "SANASA Development Bank PLC",
  "sector": "banks",
@@ -4696,6 +4696,17 @@
  "debt_verdict": "Co-operative sector lender; deposits < loans (LDR ~108%); weak profitability.",
  "news": [
   {
+   "date": "2026-12-14",
+   "title": "SDB bank brings priority banking to co-operative societies and their members",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BakZqU2pRSzZBLWEtd0g0Qy1URHhHaXhvSG5LZm55WnpGYUVEMEw4WEtvWjUxT3lxSzd0V1REbWVsRDQ5SnF3b1lYU2NIVHhPS0dLeHBR?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-06",
    "title": "SDB bank partners Ideal Motors expand access for Mahindra vehicle financing",
    "source": "Ceylon Daily News",
@@ -4716,8 +4727,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-03",
@@ -4822,7 +4832,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-12",
@@ -5168,18 +5179,6 @@
    "also_in": [
     "Daily Mirror - Sri Lanka"
    ]
-  },
-  {
-   "date": "2023-10-09",
-   "title": "SDB bank unveils solar PV arrays at Horana and Karapitiya branches",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRkplVjhSdzl2b2xaY0xsd3VrV1lkY3FjenN3Y0k1ZEFBT1oxS0lmMWk3U0JQdXRWOHllTEpLT0xHYll2a1d0cE1URzgxdnQ2ZFk3MTlhbWo1NkJSVTQzeDVYZ01keGlHVjJpNHg4UVpLbC1PeWVUZlNkQU83eHR0MW5td0VIT1ZiQk5WMnVXbmJsMzFBUktneW5va2hUUnNVM0Y4cWRzc2t2OTl2MEtaWk9vYw?oc=5",
-   "tags": [
-    "product"
-   ],
-   "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5188,7 +5187,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8234,
+  "events": 8239,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5300,13 +5299,13 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5836,
-    "excess_move": -0.014,
+    "n": 5840,
+    "excess_move": -0.013,
     "se": 0.019,
     "n_toned": 286,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -0.74,
+    "t": -0.68,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -5336,13 +5335,13 @@
     "weight": 0.01
    },
    "product": {
-    "n": 653,
-    "excess_move": -0.131,
+    "n": 654,
+    "excess_move": -0.13,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.91,
+    "t": -2.89,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5479,6 +5478,13 @@
   {
    "week": "2026-11-30",
    "n": 4,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-12-14",
+   "n": 1,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5931,7 +5937,7 @@
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
     "ours": 6.6,
-    "ref": 6.9,
+    "ref": 6.6,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
