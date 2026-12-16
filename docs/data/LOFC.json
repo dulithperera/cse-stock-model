@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 10:43 (Colombo)",
+ "generated": "2026-12-16 12:28 (Colombo)",
  "symbol": "LOFC.N0000",
  "name": "LOLC Finance PLC",
  "sector": "Licensed finance company",
@@ -4741,7 +4741,7 @@
     "used": false
    },
    "SDF.N0000": {
-    "implied": 0.1817,
+    "implied": 0.181,
     "used": true
    },
    "SFIN.N0000": {
@@ -4871,14 +4871,16 @@
   {
    "date": "2026-10-08",
    "title": "iPay Business, powered by LOLC Finance launch \u2018Wyapara Balaganwayi",
-   "source": "dailynews.lk",
+   "source": "Ceylon Daily News",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHY1MXlOU29fb2RqeEJqOEE2Mk43bzdBWnpFUVd6SUYxNzVaQzJDVVlOMXIzQnI1ZVY3aU1yQVJtZFVpRTVXNHc3bWoxaUQwcDFFZmlNdzBkeEVneVN3aVlPQi1Wem5rMGw5MDVPUXR0MkN0TTlNREh5aDFXdGh2Q0ZUbWp1dThUSFVqRU00NnktdlA1VE1oLTZOMHNBLW94Qm1SQjNtX0RnZ1lwR2l3WG9CVVE?oc=5",
    "tags": [
     "product"
    ],
    "weight": 0.01,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-09-23",
@@ -5001,6 +5003,17 @@
     "Daily FT",
     "Daily Mirror - Sri Lanka"
    ]
+  },
+  {
+   "date": "2026-06-12",
+   "title": "LOLC Finance strengthens regional presence",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHFsdlA1YllfemlYdjJaNWVIYXlOQ1J3SlNSTVRoUm5NVlAtYnVFcVNVR2ptQkxLWm9HQzlILWx5SjdTa09mRU9wenR1TW1JUFJ5cnVHc3ZHTlp1RDJfaHZpb0dleWkzc3BIUDNMNW8wUUR2VUxsOFJJZkpQTmRNRTVyWDRwaVU0aU5KS0ZrZEI5N1BtY0otaFRn?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-06-05",
@@ -5295,17 +5308,6 @@
    "weight": 0.01,
    "tone": 1.0,
    "also_in": []
-  },
-  {
-   "date": "2025-10-07",
-   "title": "LOLC Finance credit rating upgraded to A+ (Stable)",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGpMU3h5R3lOOWVGMjlyd3pjNUZjLV81Q251ZUtPU2ZtUDB0TEJWbVlRU2cxOElqaEw1ZlVpNTFNTERHbnFnRjV6YzBTTjNpU2dBYzZlZi1qcEphR296aFE5X25GRC13d0RXclh2OGI4VnYzNTFXLXQ5MWhwbTVyYUdBLTVwbVpTNnlLclJSMA?oc=5",
-   "tags": [
-    "rating"
-   ],
-   "weight": 1.5,
-   "tone": 1.0
   }
  ],
  "sentiment": 0.0,
@@ -5314,7 +5316,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8218,
+  "events": 8234,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5330,25 +5332,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 55,
-    "excess_move": -0.039,
-    "se": 0.211,
-    "n_toned": 27,
-    "hit_rate": 0.333,
+    "n": 56,
+    "excess_move": -0.062,
+    "se": 0.209,
+    "n_toned": 28,
+    "hit_rate": 0.357,
     "prior": 1.5,
-    "t": -0.18,
+    "t": -0.3,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 289,
-    "excess_move": 0.053,
-    "se": 0.082,
-    "n_toned": 162,
-    "hit_rate": 0.574,
+    "n": 290,
+    "excess_move": 0.057,
+    "se": 0.081,
+    "n_toned": 163,
+    "hit_rate": 0.571,
     "prior": 1.5,
-    "t": 0.65,
+    "t": 0.7,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5414,19 +5416,19 @@
     "weight": 0.8
    },
    "management": {
-    "n": 263,
-    "excess_move": -0.134,
+    "n": 264,
+    "excess_move": -0.133,
     "se": 0.071,
-    "n_toned": 1,
-    "hit_rate": 0.0,
+    "n_toned": 2,
+    "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.89,
+    "t": -1.87,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5829,
+    "n": 5836,
     "excess_move": -0.014,
     "se": 0.019,
     "n_toned": 286,
@@ -5438,37 +5440,37 @@
     "weight": 0.5
    },
    "csr": {
-    "n": 176,
-    "excess_move": -0.096,
-    "se": 0.102,
+    "n": 177,
+    "excess_move": -0.102,
+    "se": 0.101,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -0.94,
+    "t": -1.01,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "award": {
-    "n": 423,
-    "excess_move": -0.137,
-    "se": 0.058,
+    "n": 425,
+    "excess_move": -0.123,
+    "se": 0.059,
     "n_toned": 12,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.36,
+    "t": -2.08,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 650,
-    "excess_move": -0.134,
+    "n": 653,
+    "excess_move": -0.131,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.98,
+    "t": -2.91,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5552,6 +5554,13 @@
    "pos": 1,
    "neg": 0,
    "tone": 0.6
+  },
+  {
+   "week": "2026-06-08",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
   },
   {
    "week": "2026-07-20",
@@ -5698,10 +5707,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.14,
+  "usd_lkr": 333.11,
   "usd_lkr_date": "2026-12-16",
   "usd_lkr_ytd_pct": 8.5,
-  "usd_lkr_1m_pct": 3.0,
+  "usd_lkr_1m_pct": 2.9,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -6104,7 +6113,6 @@
    "overlap_days": 0,
    "median_abs_diff_pct": null
   },
-  "intraday_skipped": true,
-  "filled_previous_close": "2026-12-15"
+  "intraday_skipped": true
  }
 }
