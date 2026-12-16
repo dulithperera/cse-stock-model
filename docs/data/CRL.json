@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 01:55 (Colombo)",
+ "generated": "2026-12-17 03:43 (Colombo)",
  "symbol": "CRL.N0000",
  "name": "Softlogic Finance PLC",
  "sector": "Licensed finance company",
@@ -4796,6 +4796,17 @@
  "debt_verdict": "Net cash.",
  "news": [
   {
+   "date": "2026-12-14",
+   "title": "Softlogic Finance Launches SF Connect, Enabling Fully Digital Financial Services",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OTG1udXQ0SFVGejZyRXhMemxOZ3lKRlB4VVFLRm96THcxZHpSUmNfTEF2VE9vSVg3Vmh1LXBGa0tDb0h0c2x1eTk1UXFVcnhHSW5kOFh3?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-04",
    "title": "Softlogic Finance marking new chapter in digital transformation journey",
    "source": "Daily Mirror - Sri Lanka",
@@ -4838,7 +4849,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-09-21",
@@ -5249,7 +5261,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8265,
+  "events": 8283,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5302,24 +5314,24 @@
    },
    "capital_raise": {
     "n": 64,
-    "excess_move": -0.019,
-    "se": 0.156,
+    "excess_move": -0.013,
+    "se": 0.155,
     "n_toned": 17,
     "hit_rate": 0.471,
     "prior": 1.0,
-    "t": -0.12,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 317,
-    "excess_move": 0.02,
+    "n": 319,
+    "excess_move": 0.013,
     "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.25,
+    "t": 0.16,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5349,23 +5361,23 @@
     "weight": 0.8
    },
    "management": {
-    "n": 264,
-    "excess_move": -0.133,
-    "se": 0.071,
+    "n": 265,
+    "excess_move": -0.129,
+    "se": 0.07,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.87,
+    "t": -1.84,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5856,
+    "n": 5868,
     "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 288,
-    "hit_rate": 0.497,
+    "n_toned": 290,
+    "hit_rate": 0.493,
     "prior": 0.5,
     "t": -0.74,
     "significant": false,
@@ -5373,13 +5385,13 @@
     "weight": 0.5
    },
    "csr": {
-    "n": 177,
-    "excess_move": -0.102,
+    "n": 178,
+    "excess_move": -0.105,
     "se": 0.101,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.01,
+    "t": -1.04,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -5397,7 +5409,7 @@
     "weight": 0.01
    },
    "product": {
-    "n": 658,
+    "n": 660,
     "excess_move": -0.133,
     "se": 0.045,
     "n_toned": 25,
@@ -5456,6 +5468,13 @@
   {
    "week": "2026-11-30",
    "n": 2,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-12-14",
+   "n": 1,
    "pos": 0,
    "neg": 0,
    "tone": 0.0

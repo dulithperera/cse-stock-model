@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 01:55 (Colombo)",
+ "generated": "2026-12-17 03:43 (Colombo)",
  "symbol": "LMF.N0000",
  "name": "Lanka Milk Foods (CWE) PLC",
  "sector": "Food & beverages",
@@ -4827,18 +4827,29 @@
  "debt_verdict": "Debt/equity 0.12x.",
  "news": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "title": "Lanka Milk Foods (CWE) Plc Recognised At CASri Lanka\u2019s 61st Tags Awards 2026 - Lanka Business News",
-   "source": "Ada Derana Biz English",
+   "source": "Howl.Link",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1IclY2ZjdjRXNqOGN1d2lURGdQRVlVZUNjb3lLdU5nMV96bXRBbVg4S0NRcG9acEdxUHhR?oc=5",
    "tags": [
     "award"
    ],
    "weight": 0.01,
    "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Lanka Milk Foods (CWE) PLC Recognized at CA Sri Lanka\u2019s 61st Tags Awards 2026",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0JybFQyLXVsNjhyRzdCZjQwMl9zN2pZWFVpOUQ0SHc5Uk5TS0NJd2R6ME9SVUh4VGJKbVJmY2lreUJEcTVlLXQtN01ZMXROSkpyQ2tUeE5kMGl3SFNmZ1Y4UWxEdXRtRERrMlZXZU43M1lreG0zQ2Z6RjltX0k0WE5iazZHbXI2cmV1M2tUOWRQLXVpTmlOVE50Q3dLb3h1aDI1QTNrSnBVVzBkbW8xcWJn?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
+   "tone": 0.0,
    "also_in": [
-    "Colombo Gazette",
-    "Howl.Link"
+    "Colombo Gazette"
    ]
   },
   {
@@ -4850,7 +4861,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-12",
@@ -4911,8 +4923,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-17",
@@ -5007,8 +5018,7 @@
     "legal"
    ],
    "weight": 1.5,
-   "tone": -1.0,
-   "also_in": []
+   "tone": -1.0
   },
   {
    "date": "2026-09-29",
@@ -5292,18 +5302,6 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2026-04-30",
-   "title": "CWE\u2019s \u201cRage in the Cage\u201d tour set to hit Estevan May 4",
-   "source": "DiscoverEstevan",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWU1iZWxMOWZaakpKZXRpZnVoRzN5cVdtWEpib284d2Uyc3NIbGJzd2hjZTRTelpmQWUyVmU0Uy1BcDBhMGpTMG9Ua3llQ3hiaG40ZTRqcU45VGFjUVMtNExJVTFER2d1UGRoWGdWMnpRWGVZcGp6dnJ5WTkxWDBYVE00MnllT29ib0N5eTlfeUdjZw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5312,7 +5310,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8265,
+  "events": 8283,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5365,24 +5363,24 @@
    },
    "capital_raise": {
     "n": 64,
-    "excess_move": -0.019,
-    "se": 0.156,
+    "excess_move": -0.013,
+    "se": 0.155,
     "n_toned": 17,
     "hit_rate": 0.471,
     "prior": 1.0,
-    "t": -0.12,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 317,
-    "excess_move": 0.02,
+    "n": 319,
+    "excess_move": 0.013,
     "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.25,
+    "t": 0.16,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5412,23 +5410,23 @@
     "weight": 0.8
    },
    "management": {
-    "n": 264,
-    "excess_move": -0.133,
-    "se": 0.071,
+    "n": 265,
+    "excess_move": -0.129,
+    "se": 0.07,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.87,
+    "t": -1.84,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5856,
+    "n": 5868,
     "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 288,
-    "hit_rate": 0.497,
+    "n_toned": 290,
+    "hit_rate": 0.493,
     "prior": 0.5,
     "t": -0.74,
     "significant": false,
@@ -5436,13 +5434,13 @@
     "weight": 0.5
    },
    "csr": {
-    "n": 177,
-    "excess_move": -0.102,
+    "n": 178,
+    "excess_move": -0.105,
     "se": 0.101,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.01,
+    "t": -1.04,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -5460,7 +5458,7 @@
     "weight": 0.01
    },
    "product": {
-    "n": 658,
+    "n": 660,
     "excess_move": -0.133,
     "se": 0.045,
     "n_toned": 25,
@@ -5686,7 +5684,7 @@
   },
   {
    "week": "2026-12-14",
-   "n": 2,
+   "n": 3,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
