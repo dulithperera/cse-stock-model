@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 13:37 (Colombo)",
+ "generated": "2026-12-17 01:55 (Colombo)",
  "symbol": "SMOT.N0000",
  "name": "Sathosa Motors PLC",
  "sector": "Vehicle distribution (Toyota)",
@@ -4134,12 +4134,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-15",
-   "days": 471,
+   "to": "2026-12-16",
+   "days": 472,
    "start": 16626.48,
-   "end": 20999.16,
-   "ann_return": 0.1272,
-   "ann_vol": 0.159,
+   "end": 20976.09,
+   "ann_return": 0.1264,
+   "ann_vol": 0.1588,
    "max_drawdown": -0.1825
   }
  ],
@@ -4149,7 +4149,7 @@
   "roe": 0.6583,
   "payout_cash": 0.1,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1241,
+  "cost_of_equity": 0.1239,
   "coe_fallback": 0.14,
   "coe_premium": 0.01,
   "dps_annual": 65,
@@ -4166,7 +4166,7 @@
   "sotp": null,
   "pb_override": 2.0079,
   "neutral_reason": "ROE 66% and P/E 3.6 come from the 2025-26 vehicle-import boom (Toyota distribution); treating peak profits as normal would overstate value.",
-  "reference_fair_value": 6360.09,
+  "reference_fair_value": 6377.3,
   "coe_basis": "sector-relative: Telecom, energy & motors median implied 11.4% + premium +1.0%",
   "earnings_check": {
    "ttm": 2826,
@@ -4547,23 +4547,23 @@
  "sector_coe": {
   "members": {
    "DIAL.N0000": {
-    "implied": 0.1203,
+    "implied": 0.1201,
     "used": true
    },
    "SLTL.N0000": {
-    "implied": 0.108,
+    "implied": 0.1076,
     "used": true
    },
    "UML.N0000": {
-    "implied": 0.1765,
+    "implied": 0.1709,
     "used": false
    },
    "LIOC.N0000": {
-    "implied": 0.1198,
+    "implied": 0.1201,
     "used": false
    },
    "ASHO.N0000": {
-    "implied": 0.4036,
+    "implied": 0.4027,
     "used": false
    },
    "SMOT.N0000": {
@@ -4575,7 +4575,7 @@
     "used": false
    }
   },
-  "median": 0.11415,
+  "median": 0.11385,
   "n": 2
  },
  "sector_pb_fit": null,
@@ -4666,9 +4666,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "Daily FT"
-   ]
+   "also_in": []
   },
   {
    "date": "2025-09-09",
@@ -4919,41 +4917,41 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8239,
+  "events": 8265,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 116,
-    "excess_move": -0.087,
+    "n": 117,
+    "excess_move": -0.098,
     "se": 0.09,
     "n_toned": 81,
     "hit_rate": 0.543,
     "prior": 1.5,
-    "t": -0.97,
+    "t": -1.09,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
     "n": 56,
-    "excess_move": -0.062,
+    "excess_move": -0.061,
     "se": 0.209,
     "n_toned": 28,
     "hit_rate": 0.357,
     "prior": 1.5,
-    "t": -0.3,
+    "t": -0.29,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 290,
-    "excess_move": 0.057,
+    "n": 291,
+    "excess_move": 0.053,
     "se": 0.081,
-    "n_toned": 163,
-    "hit_rate": 0.571,
+    "n_toned": 164,
+    "hit_rate": 0.573,
     "prior": 1.5,
-    "t": 0.7,
+    "t": 0.65,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4971,25 +4969,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 63,
-    "excess_move": -0.006,
-    "se": 0.158,
-    "n_toned": 16,
-    "hit_rate": 0.5,
+    "n": 64,
+    "excess_move": -0.019,
+    "se": 0.156,
+    "n_toned": 17,
+    "hit_rate": 0.471,
     "prior": 1.0,
-    "t": -0.04,
+    "t": -0.12,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 314,
-    "excess_move": 0.03,
-    "se": 0.081,
+    "n": 317,
+    "excess_move": 0.02,
+    "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.37,
+    "t": 0.25,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5031,13 +5029,13 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5840,
-    "excess_move": -0.013,
+    "n": 5856,
+    "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 286,
-    "hit_rate": 0.5,
+    "n_toned": 288,
+    "hit_rate": 0.497,
     "prior": 0.5,
-    "t": -0.68,
+    "t": -0.74,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -5056,24 +5054,24 @@
    },
    "award": {
     "n": 425,
-    "excess_move": -0.123,
+    "excess_move": -0.124,
     "se": 0.059,
     "n_toned": 12,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -2.08,
+    "t": -2.1,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 654,
-    "excess_move": -0.13,
+    "n": 658,
+    "excess_move": -0.133,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.89,
+    "t": -2.96,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5221,7 +5219,7 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.11,
+  "usd_lkr": 333.1,
   "usd_lkr_date": "2026-12-16",
   "usd_lkr_ytd_pct": 8.5,
   "usd_lkr_1m_pct": 2.9,
