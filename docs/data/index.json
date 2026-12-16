@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 03:43",
+ "generated": "2026-12-17 04:59",
  "stocks": [
   {
    "name": "COMB",
@@ -2623,7 +2623,7 @@
    "p10_6m": 64.72,
    "p90_6m": 118.61,
    "sigma": 0.3575,
-   "sentiment": -0.027,
+   "sentiment": -0.026,
    "peer": {
     "rev_growth_q": 0.21,
     "ebitda_margin": 11.7,
@@ -6113,7 +6113,7 @@
    "p10_6m": 6.37,
    "p90_6m": 12.72,
    "sigma": 0.3993,
-   "sentiment": 0.131,
+   "sentiment": 0.11,
    "peer": {
     "rev_growth_q": -0.121,
     "ebitda_margin": null,
@@ -7986,7 +7986,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8283,
+  "events": 8288,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -8014,9 +8014,9 @@
     "weight": 1.5
    },
    "results": {
-    "n": 291,
+    "n": 290,
     "excess_move": 0.053,
-    "se": 0.081,
+    "se": 0.082,
     "n_toned": 164,
     "hit_rate": 0.573,
     "prior": 1.5,
@@ -8050,13 +8050,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 319,
-    "excess_move": 0.013,
+    "n": 320,
+    "excess_move": 0.009,
     "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.16,
+    "t": 0.11,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -8098,11 +8098,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5868,
+    "n": 5872,
     "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 290,
-    "hit_rate": 0.493,
+    "n_toned": 291,
+    "hit_rate": 0.491,
     "prior": 0.5,
     "t": -0.74,
     "significant": false,
@@ -8110,13 +8110,13 @@
     "weight": 0.5
    },
    "csr": {
-    "n": 178,
-    "excess_move": -0.105,
-    "se": 0.101,
+    "n": 179,
+    "excess_move": -0.1,
+    "se": 0.1,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.04,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.2

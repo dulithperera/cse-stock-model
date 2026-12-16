@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 03:43 (Colombo)",
+ "generated": "2026-12-17 04:59 (Colombo)",
  "symbol": "GLAS.N0000",
  "name": "PGP Glass Ceylon PLC",
  "sector": "Glass containers",
@@ -4922,7 +4922,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-27",
@@ -5010,9 +5011,12 @@
    "tone": 0.0,
    "also_in": [
     "BeautyMatter",
+    "CNBC TV18",
     "Construction World India",
     "Global Cosmetics News",
     "PropNewsTime",
+    "Siliconindia",
+    "The Economic Times",
     "The Times of India",
     "Traders Union",
     "finchannel"
@@ -5092,7 +5096,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-23",
@@ -5154,7 +5159,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-23",
@@ -5254,8 +5260,11 @@
     "BusinessLine",
     "DealStreetAsia",
     "FlipItMoney",
+    "Livemint",
     "Rediff MoneyWiz",
     "Reuters",
+    "The Economic Times",
+    "The Financial Express",
     "The Globe and Mail",
     "jawlah.co"
    ]
@@ -5347,7 +5356,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-10",
@@ -5372,8 +5382,7 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-06-19",
@@ -5384,7 +5393,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "The Economic Times"
+   ]
   }
  ],
  "sentiment": 0.013,
@@ -5393,7 +5405,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8283,
+  "events": 8288,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5421,9 +5433,9 @@
     "weight": 1.5
    },
    "results": {
-    "n": 291,
+    "n": 290,
     "excess_move": 0.053,
-    "se": 0.081,
+    "se": 0.082,
     "n_toned": 164,
     "hit_rate": 0.573,
     "prior": 1.5,
@@ -5457,13 +5469,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 319,
-    "excess_move": 0.013,
+    "n": 320,
+    "excess_move": 0.009,
     "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.16,
+    "t": 0.11,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5505,11 +5517,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5868,
+    "n": 5872,
     "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 290,
-    "hit_rate": 0.493,
+    "n_toned": 291,
+    "hit_rate": 0.491,
     "prior": 0.5,
     "t": -0.74,
     "significant": false,
@@ -5517,13 +5529,13 @@
     "weight": 0.5
    },
    "csr": {
-    "n": 178,
-    "excess_move": -0.105,
-    "se": 0.101,
+    "n": 179,
+    "excess_move": -0.1,
+    "se": 0.1,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.04,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -5791,12 +5803,12 @@
    "p25": 56.865224206538535,
    "p50": 60.79027722893094,
    "p75": 64.94439911070998,
-   "p90": 68.66532877028763,
+   "p90": 68.66532877028764,
    "fair_value": 59.21184117926047
   },
   {
    "week": 6,
-   "p10": 53.44438664555001,
+   "p10": 53.44438664555002,
    "p25": 56.82300920561538,
    "p50": 61.22011345790161,
    "p75": 65.73499047698374,
@@ -5825,7 +5837,7 @@
    "week": 9,
    "p10": 52.06982672445026,
    "p25": 56.51425063630401,
-   "p50": 61.715560124300666,
+   "p50": 61.71556012430067,
    "p75": 67.17534416208959,
    "p90": 72.90724447259913,
    "fair_value": 60.740691825450845
@@ -5833,7 +5845,7 @@
   {
    "week": 10,
    "p10": 52.28033779699247,
-   "p25": 56.924264333363546,
+   "p25": 56.92426433336355,
    "p50": 62.26410599788326,
    "p75": 68.10493271854145,
    "p90": 74.20988093449698,
@@ -5842,7 +5854,7 @@
   {
    "week": 11,
    "p10": 52.188724184145826,
-   "p25": 57.103754516556116,
+   "p25": 57.10375451655612,
    "p50": 62.834562897816895,
    "p75": 68.91359489950305,
    "p90": 75.27523519305599,
@@ -5895,7 +5907,7 @@
   },
   {
    "week": 17,
-   "p10": 52.18110400061295,
+   "p10": 52.181104000612955,
    "p25": 58.21017713735802,
    "p50": 65.55909852451276,
    "p75": 73.57335491725976,

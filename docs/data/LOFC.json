@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 03:43 (Colombo)",
+ "generated": "2026-12-17 04:59 (Colombo)",
  "symbol": "LOFC.N0000",
  "name": "LOLC Finance PLC",
  "sector": "Licensed finance company",
@@ -4822,7 +4822,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-02",
@@ -4963,8 +4964,7 @@
    "weight": 1.5,
    "tone": 0.0,
    "also_in": [
-    "The Morning",
-    "dailynews.lk"
+    "The Morning"
    ]
   },
   {
@@ -5322,7 +5322,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8283,
+  "events": 8288,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5350,9 +5350,9 @@
     "weight": 1.5
    },
    "results": {
-    "n": 291,
+    "n": 290,
     "excess_move": 0.053,
-    "se": 0.081,
+    "se": 0.082,
     "n_toned": 164,
     "hit_rate": 0.573,
     "prior": 1.5,
@@ -5386,13 +5386,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 319,
-    "excess_move": 0.013,
+    "n": 320,
+    "excess_move": 0.009,
     "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.16,
+    "t": 0.11,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5434,11 +5434,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5868,
+    "n": 5872,
     "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 290,
-    "hit_rate": 0.493,
+    "n_toned": 291,
+    "hit_rate": 0.491,
     "prior": 0.5,
     "t": -0.74,
     "significant": false,
@@ -5446,13 +5446,13 @@
     "weight": 0.5
    },
    "csr": {
-    "n": 178,
-    "excess_move": -0.105,
-    "se": 0.101,
+    "n": 179,
+    "excess_move": -0.1,
+    "se": 0.1,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.04,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -5841,7 +5841,7 @@
    "p25": 4.051863923003554,
    "p50": 4.598026243000705,
    "p75": 5.186294972801048,
-   "p90": 5.727597277041549,
+   "p90": 5.72759727704155,
    "fair_value": 4.714825506507256
   },
   {
@@ -5850,7 +5850,7 @@
    "p25": 4.053881390966817,
    "p50": 4.614295742444453,
    "p75": 5.226284816643724,
-   "p90": 5.82022501303208,
+   "p90": 5.820225013032082,
    "fair_value": 4.7301099415872425
   },
   {
@@ -5937,7 +5937,7 @@
   {
    "week": 24,
    "p10": 3.493745932650457,
-   "p25": 4.05154246612535,
+   "p25": 4.051542466125351,
    "p50": 4.735496955552831,
    "p75": 5.547127590313422,
    "p90": 6.393681467211037,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 03:43 (Colombo)",
+ "generated": "2026-12-17 04:59 (Colombo)",
  "symbol": "DOCK.N0000",
  "name": "Colombo Dockyard PLC",
  "sector": "Shipbuilding & repair",
@@ -4780,6 +4780,17 @@
  "news": [
   {
    "date": "2026-12-16",
+   "title": "Govt pledges support to expand Colombo Dockyard\u2019s shipbuilding capacity",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTlRKMlpKVXBDZWdObXcyc0xMY2NlT2xMRGFibURWTlNtOVJQeU9SS0tBUnlOX3UteUh0SVpsMmxSeThHTVA4b1FBMnkybU1KeHNlWU1lSTA4OVoxZ2NQN3AybEh0d3dRZlNFZHVuN0dmTVdZbzhLOVJoalhVMGpCMXI1YzF5YnZjVGdXd2RJa3lkYkdHa0tmQ05NZXZfZHI2MHFRVm5lRkFoTjNkelFnZlRRZGNwNF9sbkY4dg?oc=5",
+   "tags": [
+    "expansion"
+   ],
+   "weight": 1.0,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-16",
    "title": "New Colombo Dockyard vessel to undertake deep-sea cable repairs worldwide",
    "source": "Daily Mirror - Sri Lanka",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjVsOXpQU19HUEFIRjBCLUJsQVZGRnNQTHdLdnZNVHhZellWckFWNm1ad2hNNUo1cWw1X0F0YUV5S0ZfT01NbDNaT0J4dkgzSG56Q0NnVXFtc0JnX0lWaU9vTWRhXzRvUG5lX2ZETHlwSzdZYUJZMmRONzRfaWMxbVJRYXNveGhoVzQ3eVBMWnk0YzJhQXlpdWdKM3h6VC1CNkNjZ2l4WnFxTGxSOXJGTWRncDZ2SHhCNFZVdE9YNUZTc1E?oc=5",
@@ -4787,7 +4798,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-16",
@@ -4810,7 +4822,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-14",
@@ -5067,7 +5080,8 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-22",
@@ -5248,18 +5262,6 @@
    ],
    "weight": 0.5,
    "tone": 0.0
-  },
-  {
-   "date": "2026-04-07",
-   "title": "Colombo Dockyard Secures Ship Repair Deal With DCIL",
-   "source": "Newsfirst.",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZVl4NEVsLXQtdUhTc0VBVmd3VFJtRE9peDgzUm52bWEtTjdZS0x2VExOcnRyb2ptdUQtWjRrbG5RNjh1Y1Rpa2FfcWJqaGRXdU50T1lBTWlOT3NiMXFaVmNsVTh0T2tUUzZWNUFoN0NpTVE4a01ia0s4eXJVZzNFMTE4SzNFZGF5dGJfQm9fSTM?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5268,7 +5270,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8283,
+  "events": 8288,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5296,9 +5298,9 @@
     "weight": 1.5
    },
    "results": {
-    "n": 291,
+    "n": 290,
     "excess_move": 0.053,
-    "se": 0.081,
+    "se": 0.082,
     "n_toned": 164,
     "hit_rate": 0.573,
     "prior": 1.5,
@@ -5332,13 +5334,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 319,
-    "excess_move": 0.013,
+    "n": 320,
+    "excess_move": 0.009,
     "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.16,
+    "t": 0.11,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5380,11 +5382,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5868,
+    "n": 5872,
     "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 290,
-    "hit_rate": 0.493,
+    "n_toned": 291,
+    "hit_rate": 0.491,
     "prior": 0.5,
     "t": -0.74,
     "significant": false,
@@ -5392,13 +5394,13 @@
     "weight": 0.5
    },
    "csr": {
-    "n": 178,
-    "excess_move": -0.105,
-    "se": 0.101,
+    "n": 179,
+    "excess_move": -0.1,
+    "se": 0.1,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.04,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -5621,7 +5623,7 @@
   },
   {
    "week": "2026-12-14",
-   "n": 4,
+   "n": 5,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5853,9 +5855,9 @@
   },
   {
    "week": 17,
-   "p10": 55.46045523913079,
+   "p10": 55.4604552391308,
    "p25": 74.11590724104998,
-   "p50": 101.58758181799644,
+   "p50": 101.58758181799647,
    "p75": 137.93317134361402,
    "p90": 181.39299119110782,
    "fair_value": 101.48865477272265

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 03:43 (Colombo)",
+ "generated": "2026-12-17 04:59 (Colombo)",
  "symbol": "NDB.N0000",
  "name": "National Development Bank PLC",
  "sector": "banks",
@@ -4926,9 +4926,7 @@
    ],
    "weight": 1.5,
    "tone": -1.0,
-   "also_in": [
-    "Sri Lanka Guardian"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-10-08",
@@ -5169,6 +5167,17 @@
    "also_in": []
   },
   {
+   "date": "2026-05-09",
+   "title": "Sri Lanka\u2019s NDB appoints KPMG external auditor for 2026, replacing EY",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU19ObDNrdHA1VlB0UmFzRXB3ZmlYbGNVOVdKaVdhSWZHa21KVVhPYjV4VWlFU1hNV1Yzb3hxYTlEQUlJWWRILTl2UXBJdnBqa3BMRmFLRTctaFBYRVNicDVwRm16aG5GdUhBRGNiUnpXemxpbEQxUmNLWDhaSk83U204TVROQ3lhdl9qMGlzUlhCNkpGR0JLMVN0SHRDa2xE?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-05-08",
    "title": "COPF questions Central Bank over NDB fraud, internal audit failures",
    "source": "Newswire",
@@ -5251,17 +5260,6 @@
    ],
    "weight": 1.5,
    "tone": -1.0
-  },
-  {
-   "date": "2026-04-22",
-   "title": "The financial fraud at NDB Bank",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Fc3NaZlhTUFlFM0Jod0twZ3hDd1BVN0gtYjNWaWk2dWdlZDNCOWVDX2psUjlaTlNBclNGQ2hmbEEtTHdickJ4d3laU2pPbTRiUDVLUWpVMzNEZHNBRDM4VFBaeGZCQm43UXBPUDM0bGNqY0la?oc=5",
-   "tags": [
-    "legal"
-   ],
-   "weight": 1.5,
-   "tone": -1.0
   }
  ],
  "sentiment": 0.0,
@@ -5270,7 +5268,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8283,
+  "events": 8288,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5298,9 +5296,9 @@
     "weight": 1.5
    },
    "results": {
-    "n": 291,
+    "n": 290,
     "excess_move": 0.053,
-    "se": 0.081,
+    "se": 0.082,
     "n_toned": 164,
     "hit_rate": 0.573,
     "prior": 1.5,
@@ -5334,13 +5332,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 319,
-    "excess_move": 0.013,
+    "n": 320,
+    "excess_move": 0.009,
     "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.16,
+    "t": 0.11,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5382,11 +5380,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5868,
+    "n": 5872,
     "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 290,
-    "hit_rate": 0.493,
+    "n_toned": 291,
+    "hit_rate": 0.491,
     "prior": 0.5,
     "t": -0.74,
     "significant": false,
@@ -5394,13 +5392,13 @@
     "weight": 0.5
    },
    "csr": {
-    "n": 178,
-    "excess_move": -0.105,
-    "se": 0.101,
+    "n": 179,
+    "excess_move": -0.1,
+    "se": 0.1,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.04,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -5553,10 +5551,10 @@
   },
   {
    "week": "2026-05-04",
-   "n": 4,
+   "n": 5,
    "pos": 0,
    "neg": 4,
-   "tone": -1.0
+   "tone": -0.923
   },
   {
    "week": "2026-05-11",
@@ -5792,7 +5790,7 @@
   },
   {
    "week": 3,
-   "p10": 102.27076962341059,
+   "p10": 102.2707696234106,
    "p25": 106.42822740019432,
    "p50": 111.1608188231082,
    "p75": 116.02724467540465,
@@ -5803,7 +5801,7 @@
    "week": 4,
    "p10": 101.25298108237791,
    "p25": 105.85029047925163,
-   "p50": 111.11910329683822,
+   "p50": 111.11910329683823,
    "p75": 116.75827968760177,
    "p90": 121.9836400838434,
    "fair_value": 105.02024031178317
@@ -5865,7 +5863,7 @@
   {
    "week": 11,
    "p10": 95.99038245939913,
-   "p25": 103.49282310567443,
+   "p25": 103.49282310567445,
    "p50": 112.02943208712406,
    "p75": 121.09978702755966,
    "p90": 130.40181398041534,
@@ -5919,7 +5917,7 @@
   {
    "week": 17,
    "p10": 92.92812342647491,
-   "p25": 101.77917989004756,
+   "p25": 101.77917989004754,
    "p50": 112.31155591804477,
    "p75": 123.63829584951223,
    "p90": 134.72939038687696,

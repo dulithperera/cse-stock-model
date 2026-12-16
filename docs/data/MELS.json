@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 03:43 (Colombo)",
+ "generated": "2026-12-17 04:59 (Colombo)",
  "symbol": "MELS.N0000",
  "name": "Melstacorp PLC",
  "sector": "Diversified holding company",
@@ -5165,6 +5165,17 @@
  "debt_verdict": "Debt/equity 0.47x.",
  "news": [
   {
+   "date": "2026-12-14",
+   "title": "Melstacorp and Janashakthi insurance deal SPA lapses due to missing regulator approval",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtRDlKdUFmUDREd2tWOVZFcUNnNHdkQ2JXNTM2Q21OS3dVd2k2bUFqQ1dheFc5UE40ZF96bEpUa2RvcUR4a2J2SDlrcHB5LVlUN1F5dE5B?oc=5",
+   "tags": [
+    "regulatory"
+   ],
+   "weight": 1.0,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-03",
    "title": "Regulation: Melstacorp and Janashakthi terminate insurance deal",
    "source": "The Morning",
@@ -5209,7 +5220,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-12-03",
@@ -5398,7 +5410,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8283,
+  "events": 8288,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5426,9 +5438,9 @@
     "weight": 1.5
    },
    "results": {
-    "n": 291,
+    "n": 290,
     "excess_move": 0.053,
-    "se": 0.081,
+    "se": 0.082,
     "n_toned": 164,
     "hit_rate": 0.573,
     "prior": 1.5,
@@ -5462,13 +5474,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 319,
-    "excess_move": 0.013,
+    "n": 320,
+    "excess_move": 0.009,
     "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.16,
+    "t": 0.11,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5510,11 +5522,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5868,
+    "n": 5872,
     "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 290,
-    "hit_rate": 0.493,
+    "n_toned": 291,
+    "hit_rate": 0.491,
     "prior": 0.5,
     "t": -0.74,
     "significant": false,
@@ -5522,13 +5534,13 @@
     "weight": 0.5
    },
    "csr": {
-    "n": 178,
-    "excess_move": -0.105,
-    "se": 0.101,
+    "n": 179,
+    "excess_move": -0.1,
+    "se": 0.1,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.04,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -5576,6 +5588,13 @@
   },
   {
    "week": "2026-11-30",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-12-14",
    "n": 1,
    "pos": 0,
    "neg": 0,
@@ -5752,7 +5771,7 @@
    "week": 3,
    "p10": 179.36385814994185,
    "p25": 185.03797992557614,
-   "p50": 191.44718980614073,
+   "p50": 191.44718980614076,
    "p75": 197.98587631906776,
    "p90": 203.86492894210014,
    "fair_value": 179.74211392233468
@@ -5770,8 +5789,8 @@
    "week": 5,
    "p10": 176.87276074238295,
    "p25": 183.6858283706632,
-   "p50": 191.95473213417463,
-   "p75": 200.51063660895713,
+   "p50": 191.95473213417466,
+   "p75": 200.51063660895716,
    "p90": 208.0173487130116,
    "fair_value": 180.5069492457535
   },
@@ -5779,9 +5798,9 @@
    "week": 6,
    "p10": 175.906691490092,
    "p25": 183.1661297886795,
-   "p50": 192.397675959384,
+   "p50": 192.39767595938403,
    "p75": 201.6445099495662,
-   "p90": 210.04580478595403,
+   "p90": 210.04580478595406,
    "fair_value": 180.89058648573538
   },
   {
@@ -5889,7 +5908,7 @@
    "p25": 178.85593274010733,
    "p50": 193.65628202381353,
    "p75": 209.34401820346653,
-   "p90": 224.32777791513288,
+   "p90": 224.3277779151329,
    "fair_value": 181.96897152334944
   },
   {
@@ -5924,7 +5943,7 @@
    "p10": 165.0967967438933,
    "p25": 179.232406790195,
    "p50": 195.17545451690637,
-   "p75": 211.98951027142658,
+   "p75": 211.98951027142664,
    "p90": 229.3129601535381,
    "fair_value": 183.52088837075183
   },

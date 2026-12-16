@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 03:43 (Colombo)",
+ "generated": "2026-12-17 04:59 (Colombo)",
  "symbol": "HPWR.N0000",
  "name": "Resus Energy PLC",
  "sector": "Power - mini-hydro, solar",
@@ -4765,7 +4765,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-26",
@@ -4777,9 +4778,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-10-21",
@@ -4963,7 +4962,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8283,
+  "events": 8288,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4991,9 +4990,9 @@
     "weight": 1.5
    },
    "results": {
-    "n": 291,
+    "n": 290,
     "excess_move": 0.053,
-    "se": 0.081,
+    "se": 0.082,
     "n_toned": 164,
     "hit_rate": 0.573,
     "prior": 1.5,
@@ -5027,13 +5026,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 319,
-    "excess_move": 0.013,
+    "n": 320,
+    "excess_move": 0.009,
     "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.16,
+    "t": 0.11,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5075,11 +5074,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5868,
+    "n": 5872,
     "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 290,
-    "hit_rate": 0.493,
+    "n_toned": 291,
+    "hit_rate": 0.491,
     "prior": 0.5,
     "t": -0.74,
     "significant": false,
@@ -5087,13 +5086,13 @@
     "weight": 0.5
    },
    "csr": {
-    "n": 178,
-    "excess_move": -0.105,
-    "se": 0.101,
+    "n": 179,
+    "excess_move": -0.1,
+    "se": 0.1,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.04,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -5344,10 +5343,10 @@
   },
   {
    "week": 10,
-   "p10": 7.461517706968261,
+   "p10": 7.461517706968262,
    "p25": 8.178780941646579,
    "p50": 9.009213045045549,
-   "p75": 9.923974888619533,
+   "p75": 9.923974888619535,
    "p90": 10.886709603393228,
    "fair_value": 9.048393177303463
   },
@@ -5444,7 +5443,7 @@
   {
    "week": 21,
    "p10": 6.98649589046613,
-   "p25": 7.945954060705443,
+   "p25": 7.945954060705444,
    "p50": 9.105132132948942,
    "p75": 10.443672850183187,
    "p90": 11.74093035431652,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 03:43 (Colombo)",
+ "generated": "2026-12-17 04:59 (Colombo)",
  "symbol": "AEL.N0000",
  "name": "Access Engineering PLC",
  "sector": "Diversified holding company",
@@ -4907,6 +4907,17 @@
    "tone": 0.0
   },
   {
+   "date": "2026-12-02",
+   "title": "M/s Access Engineering PLC awarded contract for rehabilitating the old Kelani Railway Bridges",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVjhXWDFnLWRfSi1jblJ5TmphTm5nSWVybnU3VEJzSGI2d3Fxbl9Dcl91ZTlneWphRzEzbG92MDhUNkRYNGlQYTlQX1R0dGRFU1l5YXllMTBmX0RIUG5xcXJUdEphZkpWX1hOZm5KQjJ3RWhHbHhQSGVJNjdlZHVHSFU5elpVZ28tRlpXLVhWNXJpZHZrV0FFRy13U2VfQnBpUHpUeWhtMnc3NnhhSTMzZmRB?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-11-23",
    "title": "Access Engineering secures Rs. 68 Bn in expressway construction contracts",
    "source": "Hiru News",
@@ -4915,8 +4926,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-13",
@@ -4951,8 +4961,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-10-05",
@@ -4975,8 +4984,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-02-13",
@@ -4987,8 +4995,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2025-12-26",
@@ -5155,9 +5162,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
+   "also_in": []
   },
   {
    "date": "2022-02-14",
@@ -5362,20 +5367,6 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2020-09-23",
-   "title": "Sumal Perera\u2019s son appointed to Access Engineering board",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNnRrbTFIS3RvQmVzajVYWWFyREdjbXA5V1dTa3g1OU9XRUx2U0VzWm4tUGtuei1kdWRKUjlNT1lHWkQtZjNYSHpkU2IzWEpud1dqNDVWUVJ5MzFOa1ZOcHFhQ2ZUeksybWVtNXdWMGxqNmJVZU12TTl1ZTQ1TzE3R296UERKNS0tQ3o3SXZVX3REb21lakhabFRHY3ZWUG0wVXlRbnY1TDE3Z1daVm1LV2VjUi0tVG1O?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "Daily FT"
-   ]
   }
  ],
  "sentiment": 0.0,
@@ -5384,7 +5375,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.368,
-  "events": 8283,
+  "events": 8288,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5412,9 +5403,9 @@
     "weight": 1.5
    },
    "results": {
-    "n": 291,
+    "n": 290,
     "excess_move": 0.053,
-    "se": 0.081,
+    "se": 0.082,
     "n_toned": 164,
     "hit_rate": 0.573,
     "prior": 1.5,
@@ -5448,13 +5439,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 319,
-    "excess_move": 0.013,
+    "n": 320,
+    "excess_move": 0.009,
     "se": 0.08,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.16,
+    "t": 0.11,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5496,11 +5487,11 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5868,
+    "n": 5872,
     "excess_move": -0.014,
     "se": 0.019,
-    "n_toned": 290,
-    "hit_rate": 0.493,
+    "n_toned": 291,
+    "hit_rate": 0.491,
     "prior": 0.5,
     "t": -0.74,
     "significant": false,
@@ -5508,13 +5499,13 @@
     "weight": 0.5
    },
    "csr": {
-    "n": 178,
-    "excess_move": -0.105,
-    "se": 0.101,
+    "n": 179,
+    "excess_move": -0.1,
+    "se": 0.1,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.04,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -5597,7 +5588,7 @@
   },
   {
    "week": "2026-11-30",
-   "n": 1,
+   "n": 2,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5752,7 +5743,7 @@
    "p10": 75.21928218266679,
    "p25": 77.1613451404512,
    "p50": 79.39566373532726,
-   "p75": 81.7894902387475,
+   "p75": 81.78949023874752,
    "p90": 83.87186954964554,
    "fair_value": 104.45358579603402
   },
@@ -5779,17 +5770,17 @@
    "p10": 72.7634773979571,
    "p25": 76.5520336259578,
    "p50": 80.94379516861176,
-   "p75": 85.66303363042186,
+   "p75": 85.66303363042188,
    "p90": 90.06560911958901,
    "fair_value": 105.99183347401403
   },
   {
    "week": 5,
-   "p10": 72.34763029543778,
+   "p10": 72.3476302954378,
    "p25": 76.4578670240926,
-   "p50": 81.54170114318244,
+   "p50": 81.54170114318245,
    "p75": 86.90955121577466,
-   "p90": 91.70726683611893,
+   "p90": 91.70726683611895,
    "fair_value": 106.50960036608562
   },
   {
@@ -5867,7 +5858,7 @@
   {
    "week": 14,
    "p10": 71.03105916135299,
-   "p25": 77.8579766037737,
+   "p25": 77.85797660377371,
    "p50": 86.64924584758664,
    "p75": 96.04014186001943,
    "p90": 104.97251464795853,
@@ -5904,7 +5895,7 @@
    "week": 18,
    "p10": 71.02591976936577,
    "p25": 79.14308376003031,
-   "p50": 88.89807834415271,
+   "p50": 88.89807834415274,
    "p75": 99.62067014511831,
    "p90": 110.21522359239381,
    "fair_value": 113.47529242848078
