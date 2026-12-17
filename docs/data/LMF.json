@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 00:30 (Colombo)",
+ "generated": "2026-12-18 02:54 (Colombo)",
  "symbol": "LMF.N0000",
  "name": "Lanka Milk Foods (CWE) PLC",
  "sector": "Food & beverages",
@@ -4827,6 +4827,17 @@
  "debt_verdict": "Debt/equity 0.12x.",
  "news": [
   {
+   "date": "2026-12-17",
+   "title": "2024 CWE Grey vs Quebec Prospects",
+   "source": "FloHockey",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kRzNfYW41eTQwV2lCd0tpTTBZMEhZRnVoLW1Cc1ROWi1LeHlFQTdDeHFhUkNFUWN0czVQcGFIbDJuaXVGU1psWWl2bmlxdGJJZVJkUzY1NDF6RTVY?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-16",
    "title": "Lanka Milk Foods (CWE) Plc Recognised At CASri Lanka\u2019s 61st Tags Awards 2026 - Lanka Business News",
    "source": "Howl.Link",
@@ -4834,7 +4845,7 @@
    "tags": [
     "award"
    ],
-   "weight": 0.01,
+   "weight": 0.2,
    "tone": 0.0
   },
   {
@@ -4845,7 +4856,7 @@
    "tags": [
     "award"
    ],
-   "weight": 0.01,
+   "weight": 0.2,
    "tone": 0.0,
    "also_in": [
     "Colombo Gazette",
@@ -4923,8 +4934,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-17",
@@ -4946,7 +4956,7 @@
    "tags": [
     "award"
    ],
-   "weight": 0.01,
+   "weight": 0.2,
    "tone": 0.0,
    "also_in": []
   },
@@ -5019,8 +5029,7 @@
     "legal"
    ],
    "weight": 1.5,
-   "tone": -1.0,
-   "also_in": []
+   "tone": -1.0
   },
   {
    "date": "2026-09-29",
@@ -5056,7 +5065,9 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "Spectrum News 13"
+   ]
   },
   {
    "date": "2026-09-02",
@@ -5160,7 +5171,7 @@
    "tags": [
     "award"
    ],
-   "weight": 0.01,
+   "weight": 0.2,
    "tone": 0.0,
    "also_in": []
   },
@@ -5294,18 +5305,6 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2026-05-09",
-   "title": "Three-time world champion part of CWE Rage in the Cage tour",
-   "source": "Prince Albert Daily Herald",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZm9pNzVCdW9sVHdRTUMzT1c0amRndWRDNE1uS2JKR1FkLUtjcVlTNjFEVDhHb3NPSkp2LXBOY3BZc2E4WnlxX3NCemtHX1Y4VEI3TUVScHJaUGFmOVN5dTVhb3dwQ2lsLWt6cktzNGlIek9wNU40dHNjSjBnX2ZWMFA4em5mYTRWVEx3?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5314,7 +5313,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8335,
+  "events": 8347,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5342,13 +5341,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 291,
-    "excess_move": 0.05,
+    "n": 292,
+    "excess_move": 0.047,
     "se": 0.081,
-    "n_toned": 165,
-    "hit_rate": 0.57,
+    "n_toned": 166,
+    "hit_rate": 0.572,
     "prior": 1.5,
-    "t": 0.62,
+    "t": 0.58,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5414,28 +5413,40 @@
     "weight": 0.8
    },
    "management": {
-    "n": 265,
-    "excess_move": -0.129,
+    "n": 266,
+    "excess_move": -0.13,
     "se": 0.07,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.84,
+    "t": -1.86,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5904,
-    "excess_move": -0.016,
+    "n": 5910,
+    "excess_move": -0.017,
     "se": 0.019,
-    "n_toned": 293,
-    "hit_rate": 0.488,
+    "n_toned": 294,
+    "hit_rate": 0.49,
     "prior": 0.5,
-    "t": -0.84,
+    "t": -0.89,
     "significant": false,
     "measured": null,
     "weight": 0.5
+   },
+   "award": {
+    "n": 432,
+    "excess_move": -0.113,
+    "se": 0.059,
+    "n_toned": 13,
+    "hit_rate": 0.615,
+    "prior": 0.2,
+    "t": -1.92,
+    "significant": false,
+    "measured": null,
+    "weight": 0.2
    },
    "csr": {
     "n": 180,
@@ -5449,26 +5460,14 @@
     "measured": null,
     "weight": 0.2
    },
-   "award": {
-    "n": 431,
-    "excess_move": -0.122,
-    "se": 0.058,
-    "n_toned": 13,
-    "hit_rate": 0.615,
-    "prior": 0.2,
-    "t": -2.1,
-    "significant": true,
-    "measured": 0.0,
-    "weight": 0.01
-   },
    "product": {
-    "n": 663,
-    "excess_move": -0.134,
-    "se": 0.045,
+    "n": 666,
+    "excess_move": -0.121,
+    "se": 0.046,
     "n_toned": 27,
     "hit_rate": 0.407,
     "prior": 0.4,
-    "t": -2.98,
+    "t": -2.63,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5688,7 +5687,7 @@
   },
   {
    "week": "2026-12-14",
-   "n": 3,
+   "n": 4,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
