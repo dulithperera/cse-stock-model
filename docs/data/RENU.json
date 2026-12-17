@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 04:59 (Colombo)",
+ "generated": "2026-12-17 22:50 (Colombo)",
  "symbol": "RENU.N0000",
  "name": "Renuka City Hotels PLC",
  "sector": "Hotels & travel",
@@ -4254,11 +4254,11 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-16",
-   "days": 472,
+   "to": "2026-12-17",
+   "days": 473,
    "start": 16626.48,
-   "end": 20976.09,
-   "ann_return": 0.1264,
+   "end": 20815.51,
+   "ann_return": 0.1218,
    "ann_vol": 0.1588,
    "max_drawdown": -0.1825
   }
@@ -4287,7 +4287,7 @@
   "pb_override": 0.3726,
   "neutral_reason": "Most profit is investment income on Rs 10.8 bn of net cash, not hotel earnings; valued on book, no earnings-based call.",
   "reference_fair_value": null,
-  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.5172 + 7.69 x ROE (R2 0.54, n 18)",
+  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.5214 + 7.721 x ROE (R2 0.53, n 18)",
   "earnings_check": {
    "ttm": 1668,
    "fy": [
@@ -4698,9 +4698,9 @@
  ],
  "sector_coe": null,
  "sector_pb_fit": {
-  "a": -0.5172,
-  "b": 7.69,
-  "r2": 0.54,
+  "a": -0.5214,
+  "b": 7.721,
+  "r2": 0.53,
   "n": 18,
   "excluded": [
    "BRR.N0000"
@@ -4741,21 +4741,21 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "window_days": 6,
   "shrink_k": 15,
-  "baseline_ratio": 1.368,
-  "events": 8288,
+  "baseline_ratio": 1.367,
+  "events": 8315,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 117,
-    "excess_move": -0.098,
-    "se": 0.09,
+    "n": 118,
+    "excess_move": -0.108,
+    "se": 0.089,
     "n_toned": 81,
     "hit_rate": 0.543,
     "prior": 1.5,
-    "t": -1.09,
+    "t": -1.21,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4773,13 +4773,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 290,
-    "excess_move": 0.053,
-    "se": 0.082,
-    "n_toned": 164,
-    "hit_rate": 0.573,
+    "n": 291,
+    "excess_move": 0.05,
+    "se": 0.081,
+    "n_toned": 165,
+    "hit_rate": 0.57,
     "prior": 1.5,
-    "t": 0.65,
+    "t": 0.62,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4797,25 +4797,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 64,
-    "excess_move": -0.013,
-    "se": 0.155,
-    "n_toned": 17,
-    "hit_rate": 0.471,
+    "n": 63,
+    "excess_move": 0.0,
+    "se": 0.157,
+    "n_toned": 16,
+    "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -0.08,
+    "t": 0.0,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 320,
-    "excess_move": 0.009,
-    "se": 0.08,
+    "n": 323,
+    "excess_move": 0.005,
+    "se": 0.079,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.11,
+    "t": 0.06,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4857,19 +4857,19 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5872,
-    "excess_move": -0.014,
+    "n": 5888,
+    "excess_move": -0.015,
     "se": 0.019,
-    "n_toned": 291,
-    "hit_rate": 0.491,
+    "n_toned": 293,
+    "hit_rate": 0.488,
     "prior": 0.5,
-    "t": -0.74,
+    "t": -0.79,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 179,
+    "n": 180,
     "excess_move": -0.1,
     "se": 0.1,
     "n_toned": 3,
@@ -4881,25 +4881,25 @@
     "weight": 0.2
    },
    "award": {
-    "n": 425,
-    "excess_move": -0.124,
+    "n": 429,
+    "excess_move": -0.122,
     "se": 0.059,
-    "n_toned": 12,
-    "hit_rate": 0.667,
+    "n_toned": 13,
+    "hit_rate": 0.615,
     "prior": 0.2,
-    "t": -2.1,
+    "t": -2.07,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 660,
-    "excess_move": -0.133,
+    "n": 662,
+    "excess_move": -0.135,
     "se": 0.045,
-    "n_toned": 25,
-    "hit_rate": 0.36,
+    "n_toned": 27,
+    "hit_rate": 0.407,
     "prior": 0.4,
-    "t": -2.96,
+    "t": -3.0,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5000,10 +5000,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.1,
-  "usd_lkr_date": "2026-12-16",
+  "usd_lkr": 333.15,
+  "usd_lkr_date": "2026-12-17",
   "usd_lkr_ytd_pct": 8.5,
-  "usd_lkr_1m_pct": 2.9,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5045,7 +5045,7 @@
   },
   {
    "week": 5,
-   "p10": 622.6147159234808,
+   "p10": 622.6147159234807,
    "p25": 661.1191654760171,
    "p50": 708.9900719437334,
    "p75": 759.8143969794817,
@@ -5208,10 +5208,10 @@
   {
    "week": 23,
    "p10": 566.0513069662842,
-   "p25": 647.8619271380325,
+   "p25": 647.8619271380323,
    "p50": 743.7814944437366,
    "p75": 853.8754394987235,
-   "p90": 967.0612413727347,
+   "p90": 967.0612413727345,
    "fair_value": 743.4127163703072
   },
   {
@@ -5237,7 +5237,7 @@
    "p10": 563.917199633711,
    "p25": 645.783525531717,
    "p50": 750.0290680406889,
-   "p75": 872.279734377025,
+   "p75": 872.2797343770249,
    "p90": 996.6913167424095,
    "fair_value": 749.1216324127598
   }
@@ -5270,7 +5270,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5369,7 +5369,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "77 days old. Current.",
+    "note": "78 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/RENU.N0000/statistics/"
@@ -5410,7 +5410,7 @@
   "rows": 1913,
   "first": "2016-12-07",
   "last": "2026-12-16",
-  "traded_today": true,
+  "traded_today": false,
   "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-07",

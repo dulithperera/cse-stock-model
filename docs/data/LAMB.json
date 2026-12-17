@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 04:59 (Colombo)",
+ "generated": "2026-12-17 22:50 (Colombo)",
  "symbol": "LAMB.N0000",
  "name": "Kotmale Holdings PLC",
  "sector": "Food & beverages",
@@ -4126,11 +4126,11 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-16",
-   "days": 472,
+   "to": "2026-12-17",
+   "days": 473,
    "start": 16626.48,
-   "end": 20976.09,
-   "ann_return": 0.1264,
+   "end": 20815.51,
+   "ann_return": 0.1218,
    "ann_vol": 0.1588,
    "max_drawdown": -0.1825
   }
@@ -4462,11 +4462,11 @@
  "sector_coe": {
   "members": {
    "CTC.N0000": {
-    "implied": 0.1208,
+    "implied": 0.1209,
     "used": true
    },
    "DIST.N0000": {
-    "implied": 0.1086,
+    "implied": 0.108,
     "used": true
    },
    "LION.N0000": {
@@ -4474,19 +4474,19 @@
     "used": true
    },
    "CCS.N0000": {
-    "implied": 0.1125,
+    "implied": 0.1124,
     "used": true
    },
    "CARG.N0000": {
-    "implied": 0.1107,
+    "implied": 0.1106,
     "used": true
    },
    "KFP.N0000": {
-    "implied": 0.0942,
+    "implied": 0.0939,
     "used": false
    },
    "BFL.N0000": {
-    "implied": 0.1555,
+    "implied": 0.1559,
     "used": true
    },
    "HARI.N0000": {
@@ -4498,11 +4498,11 @@
     "used": true
    },
    "RICH.N0000": {
-    "implied": 0.0814,
+    "implied": 0.0817,
     "used": false
    },
    "SUN.N0000": {
-    "implied": 0.1173,
+    "implied": 0.1159,
     "used": true
    },
    "HHL.N0000": {
@@ -4510,7 +4510,7 @@
     "used": true
    },
    "SINS.N0000": {
-    "implied": 0.1431,
+    "implied": 0.145,
     "used": true
    },
    "RAL.N0000": {
@@ -4518,7 +4518,7 @@
     "used": false
    },
    "LMF.N0000": {
-    "implied": 0.1039,
+    "implied": 0.1042,
     "used": false
    },
    "LAMB.N0000": {
@@ -4534,7 +4534,7 @@
     "used": true
    },
    "TAFL.N0000": {
-    "implied": 0.1716,
+    "implied": 0.1726,
     "used": true
    },
    "SOY.N0000": {
@@ -4591,21 +4591,21 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "window_days": 6,
   "shrink_k": 15,
-  "baseline_ratio": 1.368,
-  "events": 8288,
+  "baseline_ratio": 1.367,
+  "events": 8315,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 117,
-    "excess_move": -0.098,
-    "se": 0.09,
+    "n": 118,
+    "excess_move": -0.108,
+    "se": 0.089,
     "n_toned": 81,
     "hit_rate": 0.543,
     "prior": 1.5,
-    "t": -1.09,
+    "t": -1.21,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4623,13 +4623,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 290,
-    "excess_move": 0.053,
-    "se": 0.082,
-    "n_toned": 164,
-    "hit_rate": 0.573,
+    "n": 291,
+    "excess_move": 0.05,
+    "se": 0.081,
+    "n_toned": 165,
+    "hit_rate": 0.57,
     "prior": 1.5,
-    "t": 0.65,
+    "t": 0.62,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4647,25 +4647,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 64,
-    "excess_move": -0.013,
-    "se": 0.155,
-    "n_toned": 17,
-    "hit_rate": 0.471,
+    "n": 63,
+    "excess_move": 0.0,
+    "se": 0.157,
+    "n_toned": 16,
+    "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -0.08,
+    "t": 0.0,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 320,
-    "excess_move": 0.009,
-    "se": 0.08,
+    "n": 323,
+    "excess_move": 0.005,
+    "se": 0.079,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.11,
+    "t": 0.06,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4707,19 +4707,19 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5872,
-    "excess_move": -0.014,
+    "n": 5888,
+    "excess_move": -0.015,
     "se": 0.019,
-    "n_toned": 291,
-    "hit_rate": 0.491,
+    "n_toned": 293,
+    "hit_rate": 0.488,
     "prior": 0.5,
-    "t": -0.74,
+    "t": -0.79,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 179,
+    "n": 180,
     "excess_move": -0.1,
     "se": 0.1,
     "n_toned": 3,
@@ -4731,25 +4731,25 @@
     "weight": 0.2
    },
    "award": {
-    "n": 425,
-    "excess_move": -0.124,
+    "n": 429,
+    "excess_move": -0.122,
     "se": 0.059,
-    "n_toned": 12,
-    "hit_rate": 0.667,
+    "n_toned": 13,
+    "hit_rate": 0.615,
     "prior": 0.2,
-    "t": -2.1,
+    "t": -2.07,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 660,
-    "excess_move": -0.133,
+    "n": 662,
+    "excess_move": -0.135,
     "se": 0.045,
-    "n_toned": 25,
-    "hit_rate": 0.36,
+    "n_toned": 27,
+    "hit_rate": 0.407,
     "prior": 0.4,
-    "t": -2.96,
+    "t": -3.0,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -4826,10 +4826,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.1,
-  "usd_lkr_date": "2026-12-16",
+  "usd_lkr": 333.15,
+  "usd_lkr_date": "2026-12-17",
   "usd_lkr_ytd_pct": 8.5,
-  "usd_lkr_1m_pct": 2.9,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -4856,7 +4856,7 @@
    "p10": 1100.851526142976,
    "p25": 1158.968919760107,
    "p50": 1226.0262689650972,
-   "p75": 1295.9629715464591,
+   "p75": 1295.962971546459,
    "p90": 1360.1443949076024,
    "fair_value": 1226.3019041568118
   },
@@ -4907,7 +4907,7 @@
   },
   {
    "week": 9,
-   "p10": 1023.8735196749535,
+   "p10": 1023.8735196749533,
    "p25": 1119.4653059945085,
    "p50": 1232.1937225628653,
    "p75": 1351.4447473216046,
@@ -4988,7 +4988,7 @@
   },
   {
    "week": 18,
-   "p10": 1002.0755799040819,
+   "p10": 1002.0755799040818,
    "p25": 1132.4023367200152,
    "p50": 1291.3286183343334,
    "p75": 1468.6479042324017,
@@ -5024,7 +5024,7 @@
   },
   {
    "week": 22,
-   "p10": 985.0782315346295,
+   "p10": 985.0782315346294,
    "p25": 1128.2512175118159,
    "p50": 1298.7906562264334,
    "p75": 1488.7550730648286,
@@ -5044,9 +5044,9 @@
    "week": 24,
    "p10": 979.0210728818138,
    "p25": 1124.2039417996318,
-   "p50": 1300.4306215859615,
+   "p50": 1300.4306215859617,
    "p75": 1507.381073696217,
-   "p90": 1721.0987304732635,
+   "p90": 1721.0987304732632,
    "fair_value": 1319.72355854332
   },
   {
@@ -5096,7 +5096,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5181,7 +5181,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "77 days old. Current.",
+    "note": "78 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/LAMB.N0000/statistics/"
@@ -5222,7 +5222,7 @@
   "rows": 1576,
   "first": "2016-12-14",
   "last": "2026-12-16",
-  "traded_today": true,
+  "traded_today": false,
   "backfilled_cse": 197,
   "yahoo": {
    "tried": "2026-12-10",

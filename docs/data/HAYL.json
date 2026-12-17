@@ -1,19 +1,15 @@
 {
- "generated": "2026-12-17 04:59 (Colombo)",
+ "generated": "2026-12-17 22:50 (Colombo)",
  "symbol": "HAYL.N0000",
  "name": "Hayleys PLC",
  "sector": "Diversified holding company",
  "sector_group": "Diversified",
  "as_of": "2026-12-10",
  "price": {
-  "last": 229.0,
-  "date": "2026-12-16"
+  "last": 228.75,
+  "date": "2026-12-17"
  },
  "history": [
-  {
-   "date": "2024-10-22",
-   "close": 102.0
-  },
   {
    "date": "2024-10-23",
    "close": 103.0
@@ -2089,6 +2085,10 @@
   {
    "date": "2026-12-16",
    "close": 229.0
+  },
+  {
+   "date": "2026-12-17",
+   "close": 228.75
   }
  ],
  "history_weekly": [
@@ -4182,7 +4182,7 @@
   },
   {
    "date": "2026-12-18",
-   "close": 229.0
+   "close": 228.75
   }
  ],
  "regimes": [
@@ -4233,12 +4233,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-16",
-   "days": 472,
+   "to": "2026-12-17",
+   "days": 473,
    "start": 134.0,
-   "end": 229.0,
-   "ann_return": 0.3159,
-   "ann_vol": 0.265,
+   "end": 228.75,
+   "ann_return": 0.3147,
+   "ann_vol": 0.2647,
    "max_drawdown": -0.2022
   }
  ],
@@ -4290,11 +4290,11 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-16",
-   "days": 472,
+   "to": "2026-12-17",
+   "days": 473,
    "start": 16626.48,
-   "end": 20976.09,
-   "ann_return": 0.1264,
+   "end": 20815.51,
+   "ann_return": 0.1218,
    "ann_vol": 0.1588,
    "max_drawdown": -0.1825
   }
@@ -4312,71 +4312,71 @@
   "roe_incremental": 0.17
  },
  "valuation": {
-  "pe": 9.97,
+  "pe": 9.96,
   "pe_basis": "reported TTM EPS",
-  "pb": 1.5,
-  "fair_pb": 1.455,
-  "fair_value": 222.81,
+  "pb": 1.49,
+  "fair_pb": 1.441,
+  "fair_value": 220.69,
   "implied_coe": null,
   "mode": "sotp",
   "sotp": {
-   "navps": 256.66,
-   "price": 229.0,
-   "discount": 0.1078,
+   "navps": 254.21,
+   "price": 228.75,
+   "discount": 0.1002,
    "normal_discount": 0.1319,
    "discount_range": [
     0.015,
     0.2462
    ],
-   "fair_value": 222.81,
-   "listed_share": 0.745,
-   "listed_mn": 152069,
+   "fair_value": 220.69,
+   "listed_share": 0.743,
+   "listed_mn": 150125,
    "rest_mn": 51974,
    "group_book_mn": 121722,
    "parts": [
     {
      "symbol": "HAYC",
      "stake": 0.677,
-     "price": 218.0,
-     "value_mn": 43851,
+     "price": 217.5,
+     "value_mn": 43750,
      "book_mn": 21658,
-     "per_share": 55.16,
-     "share_of_value": 0.215
+     "per_share": 55.03,
+     "share_of_value": 0.216
     },
     {
      "symbol": "DIPD",
      "stake": 0.421,
-     "price": 68.6,
-     "value_mn": 17289,
+     "price": 68.3,
+     "value_mn": 17213,
      "book_mn": 15555,
-     "per_share": 21.75,
+     "per_share": 21.65,
      "share_of_value": 0.085
     },
     {
      "symbol": "SINS",
      "stake": 0.873,
-     "price": 71.7,
-     "value_mn": 73235,
+     "price": 70.1,
+     "value_mn": 71601,
      "book_mn": 19642,
-     "per_share": 92.12,
-     "share_of_value": 0.359
+     "per_share": 90.06,
+     "share_of_value": 0.354
     },
     {
      "symbol": "ALUM",
      "stake": 0.526,
-     "price": 16.5,
-     "value_mn": 5195,
+     "price": 16.6,
+     "value_mn": 5227,
      "book_mn": 2828,
-     "per_share": 6.53,
-     "share_of_value": 0.025
+     "per_share": 6.57,
+     "share_of_value": 0.026
     },
     {
      "symbol": "HEXP",
      "stake": 0.65,
-     "price": 138.25,
-     "value_mn": 2157,
+     "price": 137.75,
+     "value_mn": 2149,
      "book_mn": 1058,
-     "per_share": 2.71,
+     "per_share": 2.7,
      "share_of_value": 0.011
     },
     {
@@ -4391,10 +4391,10 @@
     {
      "symbol": "MGT",
      "stake": 0.631,
-     "price": 34.3,
-     "value_mn": 8992,
+     "price": 33.7,
+     "value_mn": 8835,
      "book_mn": 8363,
-     "per_share": 11.31,
+     "per_share": 11.11,
      "share_of_value": 0.044
     }
    ],
@@ -4619,10 +4619,10 @@
    "notes": "Plantations are held via Dipped Products. Hayleys Fabric's book value history is missing, so its current book value is used for every past date.",
    "used": true
   },
-  "pb_override": 1.4552,
+  "pb_override": 1.4414,
   "neutral_reason": null,
   "reference_fair_value": null,
-  "coe_basis": "sum of the parts: look-through value Rs 256.66 a share (74% from listed subsidiaries at market prices, rest at book) less its normal 13% holding-company discount",
+  "coe_basis": "sum of the parts: look-through value Rs 254.21 a share (74% from listed subsidiaries at market prices, rest at book) less its normal 13% holding-company discount",
   "earnings_check": {
    "ttm": 17682,
    "fy": [
@@ -4639,7 +4639,7 @@
   "dividend_yield": 0.0262
  },
  "model": {
-  "sigma": 0.2266,
+  "sigma": 0.2244,
   "vol_method": "50% EWMA + 50% last 756 days x 1.20 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.905,
@@ -4650,7 +4650,7 @@
     {
      "xd": "2018-07-02",
      "yield": 0.0232,
-     "runup": -0.0289,
+     "runup": -0.0288,
      "xd_return": -0.0407
     },
     {
@@ -4668,7 +4668,7 @@
     {
      "xd": "2021-04-08",
      "yield": 0.0135,
-     "runup": 0.1656,
+     "runup": 0.1657,
      "xd_return": 0.0096
     },
     {
@@ -4686,7 +4686,7 @@
     {
      "xd": "2024-04-09",
      "yield": 0.0598,
-     "runup": 0.0541,
+     "runup": 0.0542,
      "xd_return": 0.0079
     },
     {
@@ -4758,7 +4758,7 @@
     {
      "day": "2019-02-28",
      "runup": -0.0649,
-     "post": -0.0381
+     "post": -0.038
     },
     {
      "day": "2019-05-06",
@@ -4772,7 +4772,7 @@
     },
     {
      "day": "2019-11-19",
-     "runup": 0.0356,
+     "runup": 0.0357,
      "post": 0.0802
     },
     {
@@ -4787,12 +4787,12 @@
     },
     {
      "day": "2020-08-17",
-     "runup": 0.2399,
+     "runup": 0.24,
      "post": -0.0788
     },
     {
      "day": "2020-11-06",
-     "runup": 0.2403,
+     "runup": 0.2404,
      "post": -0.049
     },
     {
@@ -4802,7 +4802,7 @@
     },
     {
      "day": "2021-05-10",
-     "runup": 0.0343,
+     "runup": 0.0344,
      "post": -0.0698
     },
     {
@@ -4858,7 +4858,7 @@
     {
      "day": "2024-02-27",
      "runup": -0.0093,
-     "post": 0.0986
+     "post": 0.0987
     },
     {
      "day": "2024-05-02",
@@ -4867,7 +4867,7 @@
     },
     {
      "day": "2024-08-14",
-     "runup": -0.0691,
+     "runup": -0.069,
      "post": -0.0558
     },
     {
@@ -4892,7 +4892,7 @@
     },
     {
      "day": "2025-11-18",
-     "runup": -0.0055,
+     "runup": -0.0054,
      "post": -0.0415
     },
     {
@@ -4908,7 +4908,7 @@
     {
      "day": "2026-08-05",
      "runup": -0.0348,
-     "post": 0.0042
+     "post": 0.0043
     },
     {
      "day": "2026-11-09",
@@ -5074,11 +5074,11 @@
  "sector_coe": {
   "members": {
    "HAYL.N0000": {
-    "implied": 0.13,
+    "implied": 0.1301,
     "used": true
    },
    "VONE.N0000": {
-    "implied": 0.1537,
+    "implied": 0.155,
     "used": true
    },
    "JKH.N0000": {
@@ -5094,7 +5094,7 @@
     "used": false
    },
    "MELS.N0000": {
-    "implied": 0.0969,
+    "implied": 0.097,
     "used": true
    },
    "CTHR.N0000": {
@@ -5102,11 +5102,11 @@
     "used": true
    },
    "CIC.N0000": {
-    "implied": 0.1573,
+    "implied": 0.1584,
     "used": true
    },
    "AEL.N0000": {
-    "implied": 0.1682,
+    "implied": 0.1687,
     "used": true
    },
    "SPEN.N0000": {
@@ -5148,17 +5148,14 @@
  "news": [
   {
    "date": "2026-12-15",
-   "title": "Hayleys Fentons wins gold at the 2026 National Management Excellence Awards - Lanka Business News",
+   "title": "Hayleys Fentons wins gold at the 2026 National Management Excellence Awards",
    "source": "Ada Derana Biz English",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FVl93WWpYVUVPUG1WZnY4OFd2bTkwMlV2Wl9YQ2tqYzJfSW1xTVE1NEJVOXg3ZEd4bUE4?oc=5",
    "tags": [
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": [
-    "Howl.Link"
-   ]
+   "tone": 0.0
   },
   {
    "date": "2026-12-15",
@@ -5240,6 +5237,40 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Hayleys Solar Brings Sustainable Water Access to Wildlife at Yala National Park",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MX19qSGp6RXBQWlVTVVlxeEZPTTgycm9SUWg4SnlicENCQzg3OTQzNWwyNTNnTURoWUZFMnk3Qk50RG9kM0liN2Eya0xWbk5DWmpvY0J3?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Hayleys makes corporate history: First Sri Lankan Listed Company to cross US$1 Bn in revenue in six months",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtOUo1TC01UFo1aVVVWjJmQlhNVmRBY2xCTVRzWkFEbW42SXM0OTN5MG5CRGY4cHZsQTJlbHBBdXc1YWhIZEtlWWVQcGhZTjVwc0hIMkp3?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Hayleys Fentons Named Overall Winner at NIBM Best Innovative Business Model Awards 2026",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LVUwyYzUteDdwcV9YRmpLeVA4ejRUMENQM25Vdk1EbThab2t1SEJqWXBQSmxpQlI0U1pUQV9hY2N4WFdQM0VLRkRsd1g5aUM4ZXpiUFlR?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
    "tone": 0.0
   },
   {
@@ -5288,7 +5319,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-09",
@@ -5311,8 +5343,7 @@
     "award"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-06",
@@ -5442,6 +5473,17 @@
   },
   {
    "date": "2026-12-02",
+   "title": "Hayleys Group overall badminton champions",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOExEekRqdG5Qb1FzMkRsYmQ0emhod3lGTWk5UXotSG5iYkVfcWxtMEhOQURxWFRHYzlhcnNzeDlucEx0d0lzNGljNFc0dGlYcmthQ2ZiZ2tpQVlOM0FmSXVtZHhYRkR1bDJnLWZxVy1PbVZQRTg1d2Z5SG40a1ZJUFBoMlJGNHhQUmM2d0ZRTmxLa0E?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-02",
    "title": "Hayleys grab overall championship at inter-firm badminton",
    "source": "Daily Mirror - Sri Lanka",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWxkUnJvRzFoaERiUk84ZEJzVHNoWC1xMGpubDF0b2hRM3ZzSXJsS1c2V1FxdlBYcjB4bjM5X3AyWUdMemVkd3lsZS13UG5yUWZ2eTFlS3ZkWS1XenVfMW5QQlNSbGM2b09RT2pDOWlLVEp5aHJheXhOU0lfZ0M1OERibTZsWVdJaHM2RldiTDRrQkhTN1lYV2IzRFVNNGFuYUE5OWxhejk3cFBf?oc=5",
@@ -5509,8 +5551,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-27",
@@ -5568,74 +5609,26 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-23",
-   "title": "NURA and Hayleys partner to launch AI-powered health screening in Sri Lanka",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSC1kMWI4bkl0LUQyMmJiSDAwRG5sYTY3TVFYQkI3bm1mRlBjMlAwUldfbmliYm56X1p5T3pjVGtpQTNRQ2J4ZTN0QlBUa1ZvbW1qTjdCcnBQRThNeW4tTFU2YXNxZlJjMUZ6QVlRTE9hY2lOV1lhY2ZleUp4WFpVOVJwektZNVVnQnBsVUpBOGlnY2IxMGlyRnBR?oc=5",
-   "tags": [
-    "product"
-   ],
-   "weight": 0.01,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Hayleys forgets its own financial history?",
-   "source": "Sri Lanka Mirror",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY0VSSFpRTE9VRWFPYmNOUW90OHB1NmRkNlo2bjhVYjdBRTVEUkVtekw0Y09SNGdHbl8yR19mOVplbzBxOGp4ak1jSFZ3Q1lQWDBqVjdpdXFRbk1fZGllcmdIemJtWjFHQmFfWTFpSGdFTHV0ZU9jLWNFSHM3SHFjczQ1SjlxYVN3bGF1OA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-20",
-   "title": "WATCH \u2013 Brandix vs Hayleys PLC \u2013 54th Mercantile Rugby Sevens 2026 | 5th Place",
-   "source": "ThePapare",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNXBQNjB6SFlXTXR0TmVZVmdGWnRUYTJfYlkwRG92WW52VGRzWDM5NUVrb3BlMll4OEF3blNtcmQ5QXRuX0lKVHNtLUN1dWhVaF96U0ZnMnpBN2Vtd1hhZTg0OWs5dFNINEdJRDNVRG9Fc2p4bTBEV0dwRXBWZ0FFQlF2UWVyODVIT05xM1U5SV9jTjRSN092eThyUy1WeTJC?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-18",
-   "title": "Hayleys backs Sri Lanka Expo 2027 as Gold sponsor, opening a path to global markets for Sri Lankan SMEs",
-   "source": "Ceylon Daily News",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa1dBNDdsZHp6aFRJOVZwS25JazV3NFlJVnU2enZhUHhoVE1wV3hVRm5pWV8xTTd1a0ZydF9Sc3V6V01hRVo2Uzc3ak5qU1pLYUVyMkcyTWoyOGxOTWdaN1dwSGg2YXk4c2xpd0Eyd3dOaFdfNDFFYmJ5eVByYzlucFBIblV1YlNGTG1pc2tPWmh6R1hTXzNWZWJ3QTNqZW9adkVKSDZEVElVXzhGOGVCNTVsRHV4TWN5V1YzMEJpSVYyZkM4a3RJWVVqNm9MN2RFbHZTbFFB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
    "tone": 0.0
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "window_days": 6,
   "shrink_k": 15,
-  "baseline_ratio": 1.368,
-  "events": 8288,
+  "baseline_ratio": 1.367,
+  "events": 8315,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 117,
-    "excess_move": -0.098,
-    "se": 0.09,
+    "n": 118,
+    "excess_move": -0.108,
+    "se": 0.089,
     "n_toned": 81,
     "hit_rate": 0.543,
     "prior": 1.5,
-    "t": -1.09,
+    "t": -1.21,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5653,13 +5646,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 290,
-    "excess_move": 0.053,
-    "se": 0.082,
-    "n_toned": 164,
-    "hit_rate": 0.573,
+    "n": 291,
+    "excess_move": 0.05,
+    "se": 0.081,
+    "n_toned": 165,
+    "hit_rate": 0.57,
     "prior": 1.5,
-    "t": 0.65,
+    "t": 0.62,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5677,25 +5670,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 64,
-    "excess_move": -0.013,
-    "se": 0.155,
-    "n_toned": 17,
-    "hit_rate": 0.471,
+    "n": 63,
+    "excess_move": 0.0,
+    "se": 0.157,
+    "n_toned": 16,
+    "hit_rate": 0.5,
     "prior": 1.0,
-    "t": -0.08,
+    "t": 0.0,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 320,
-    "excess_move": 0.009,
-    "se": 0.08,
+    "n": 323,
+    "excess_move": 0.005,
+    "se": 0.079,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.11,
+    "t": 0.06,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5737,19 +5730,19 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5872,
-    "excess_move": -0.014,
+    "n": 5888,
+    "excess_move": -0.015,
     "se": 0.019,
-    "n_toned": 291,
-    "hit_rate": 0.491,
+    "n_toned": 293,
+    "hit_rate": 0.488,
     "prior": 0.5,
-    "t": -0.74,
+    "t": -0.79,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 179,
+    "n": 180,
     "excess_move": -0.1,
     "se": 0.1,
     "n_toned": 3,
@@ -5761,25 +5754,25 @@
     "weight": 0.2
    },
    "award": {
-    "n": 425,
-    "excess_move": -0.124,
+    "n": 429,
+    "excess_move": -0.122,
     "se": 0.059,
-    "n_toned": 12,
-    "hit_rate": 0.667,
+    "n_toned": 13,
+    "hit_rate": 0.615,
     "prior": 0.2,
-    "t": -2.1,
+    "t": -2.07,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 660,
-    "excess_move": -0.133,
+    "n": 662,
+    "excess_move": -0.135,
     "se": 0.045,
-    "n_toned": 25,
-    "hit_rate": 0.36,
+    "n_toned": 27,
+    "hit_rate": 0.407,
     "prior": 0.4,
-    "t": -2.96,
+    "t": -3.0,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -6062,7 +6055,7 @@
   },
   {
    "week": "2026-11-30",
-   "n": 16,
+   "n": 17,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -6076,7 +6069,7 @@
   },
   {
    "week": "2026-12-14",
-   "n": 9,
+   "n": 12,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -6179,246 +6172,246 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.1,
-  "usd_lkr_date": "2026-12-16",
+  "usd_lkr": 333.15,
+  "usd_lkr_date": "2026-12-17",
   "usd_lkr_ytd_pct": 8.5,
-  "usd_lkr_1m_pct": 2.9,
+  "usd_lkr_1m_pct": 3.2,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 220.585263480303,
-   "p25": 224.74074899695626,
-   "p50": 229.4870936385813,
-   "p75": 234.53275684642108,
-   "p90": 238.88985639117084,
-   "fair_value": 223.53354762060346
+   "p10": 220.41879132722946,
+   "p25": 224.530453014511,
+   "p50": 229.2258404411421,
+   "p75": 234.2162995033589,
+   "p90": 238.52488892136716,
+   "fair_value": 221.4137270068292
   },
   {
    "week": 2,
-   "p10": 218.2497142429347,
-   "p25": 224.39305012175996,
-   "p50": 231.63533343417788,
-   "p75": 238.46513345234834,
-   "p90": 244.8811711801757,
-   "fair_value": 224.26380111118803
+   "p10": 218.12229225454692,
+   "p25": 224.20160917790503,
+   "p50": 231.36634958918148,
+   "p75": 238.12102935310102,
+   "p90": 244.4647857668316,
+   "fair_value": 222.13705533374548
   },
   {
    "week": 3,
-   "p10": 217.60710101809653,
-   "p25": 224.98366950895834,
-   "p50": 233.33502804362513,
-   "p75": 241.87539938132304,
-   "p90": 249.5711921416708,
-   "fair_value": 224.99644023992929
+   "p10": 217.50093777478887,
+   "p25": 224.80113724492864,
+   "p50": 233.0632340651997,
+   "p75": 241.50935495686775,
+   "p90": 249.1177349320471,
+   "fair_value": 222.86274667525706
   },
   {
    "week": 4,
-   "p10": 217.2394179738817,
-   "p25": 225.46419974982214,
-   "p50": 234.8633402832619,
-   "p75": 244.81235312052402,
-   "p90": 253.96211646775,
-   "fair_value": 225.7314728003805
+   "p10": 217.15158379854083,
+   "p25": 225.2917425419238,
+   "p50": 234.59065338076903,
+   "p75": 244.42963935768586,
+   "p90": 253.47478404586755,
+   "fair_value": 223.59080875100906
   },
   {
    "week": 5,
-   "p10": 216.9717339461084,
-   "p25": 225.92961669711903,
-   "p50": 236.833032674178,
-   "p75": 248.14973561526617,
-   "p90": 258.10678129748567,
-   "fair_value": 226.46890661155518
+   "p10": 216.90112312376485,
+   "p25": 225.767396100712,
+   "p50": 236.55471320522992,
+   "p75": 247.74581960944238,
+   "p90": 257.5882529902651,
+   "fair_value": 224.32124930586562
   },
   {
    "week": 6,
-   "p10": 216.99588564362915,
-   "p25": 226.5950532625485,
-   "p50": 238.84055607732296,
-   "p75": 251.14787916910066,
-   "p90": 262.36436047037137,
-   "fair_value": 227.2087495180108
+   "p10": 216.93950511543292,
+   "p25": 226.4409959979093,
+   "p50": 238.55624301300412,
+   "p75": 250.72657568128074,
+   "p90": 261.81315726909156,
+   "fair_value": 225.05407610999225
   },
   {
    "week": 7,
-   "p10": 204.2177436927641,
-   "p25": 214.46652359622956,
-   "p50": 226.50109730775839,
-   "p75": 239.34605712662687,
-   "p90": 250.95507933269758,
-   "fair_value": 219.21980938993164
+   "p10": 204.1462076038848,
+   "p25": 214.2894985963341,
+   "p50": 226.19421055478844,
+   "p75": 238.89379519022236,
+   "p90": 250.36572666357472,
+   "fair_value": 217.14089695893858
   },
   {
    "week": 8,
-   "p10": 202.326064196717,
-   "p25": 213.9235824581922,
-   "p50": 226.2375421275421,
-   "p75": 239.55464803857973,
-   "p90": 252.2957920206616,
-   "fair_value": 219.9359704884169
+   "p10": 202.26114930707575,
+   "p25": 213.73925063381427,
+   "p50": 225.91980930305877,
+   "p75": 239.08541104621625,
+   "p90": 251.67494509135003,
+   "fair_value": 217.850266535187
   },
   {
    "week": 9,
-   "p10": 201.68610236023767,
-   "p25": 213.6951359279302,
-   "p50": 227.40240973169824,
-   "p75": 241.43027457905362,
-   "p90": 255.80120396720108,
-   "fair_value": 220.6544711871436
+   "p10": 201.62687848156355,
+   "p25": 213.51245779259153,
+   "p50": 227.07091255175465,
+   "p75": 240.93826369269215,
+   "p90": 255.1366433299924,
+   "fair_value": 218.56195352470368
   },
   {
    "week": 10,
-   "p10": 201.9481667600239,
-   "p25": 214.45596849404663,
-   "p50": 228.47328313547172,
-   "p75": 243.40699105711224,
-   "p90": 258.61883089897043,
-   "fair_value": 221.37531912926542
+   "p10": 201.8844351461536,
+   "p25": 214.26324538212077,
+   "p50": 228.1276883790054,
+   "p75": 242.88945354367956,
+   "p90": 257.91710849445116,
+   "fair_value": 219.2759654981605
   },
   {
    "week": 11,
-   "p10": 201.3975732084363,
-   "p25": 214.61287972974097,
-   "p50": 229.60667658982277,
-   "p75": 245.07845825219567,
-   "p90": 260.845652887475,
-   "fair_value": 222.09852198290505
+   "p10": 201.3366688844307,
+   "p25": 214.41563556205676,
+   "p50": 229.24529823229275,
+   "p75": 244.53785967721723,
+   "p90": 260.1127692838896,
+   "fair_value": 219.9923100509616
   },
   {
    "week": 12,
-   "p10": 201.18551807269048,
-   "p25": 214.4975065460353,
-   "p50": 230.39753844336806,
-   "p75": 247.0907722031654,
-   "p90": 263.0430729499525,
-   "fair_value": 222.82408744123603
+   "p10": 201.12350901974187,
+   "p25": 214.29804995280583,
+   "p50": 230.02354660878626,
+   "p75": 246.5222077332325,
+   "p90": 262.2784457840625,
+   "fair_value": 220.71099480332435
   },
   {
    "week": 13,
-   "p10": 200.5888316170113,
-   "p25": 214.6106915055883,
-   "p50": 231.6706703952277,
-   "p75": 249.1720579169904,
-   "p90": 264.5941706350351,
-   "fair_value": 223.55202322256426
+   "p10": 200.5292093131108,
+   "p25": 214.40620384894282,
+   "p50": 231.27810894091917,
+   "p75": 248.5740226853718,
+   "p90": 263.8052659257171,
+   "fair_value": 221.43202740036017
   },
   {
    "week": 14,
-   "p10": 200.9344164621018,
-   "p25": 214.8987966424114,
-   "p50": 232.4078722193458,
-   "p75": 250.59309302962197,
-   "p90": 267.4525433474306,
-   "fair_value": 224.28233707041048
+   "p10": 200.86751200281216,
+   "p25": 214.6871527788087,
+   "p50": 232.00249031086673,
+   "p75": 249.9730882192975,
+   "p90": 266.62222665473604,
+   "fair_value": 222.15541551215617
   },
   {
    "week": 15,
-   "p10": 200.53119730435867,
-   "p25": 214.95021408052978,
-   "p50": 233.15805930108007,
-   "p75": 252.07239441917022,
-   "p90": 270.062144307601,
-   "fair_value": 225.0150367535923
+   "p10": 200.46437599207738,
+   "p25": 214.73377821859484,
+   "p50": 232.73948825021438,
+   "p75": 251.4293935816162,
+   "p90": 269.19302854270586,
+   "fair_value": 222.88116683385647
   },
   {
    "week": 16,
-   "p10": 200.77913845010283,
-   "p25": 215.1991288360566,
-   "p50": 233.87837402696664,
-   "p75": 253.42169612777707,
-   "p90": 271.56104040566817,
-   "fair_value": 225.75013006630712
+   "p10": 200.70577865503094,
+   "p25": 214.97569093453117,
+   "p50": 233.44681004241505,
+   "p75": 252.75705442179296,
+   "p90": 270.66709649502917,
+   "fair_value": 223.60928908574428
   },
   {
    "week": 17,
-   "p10": 199.69234250767906,
-   "p25": 215.7212288246314,
-   "p50": 234.6138805000765,
-   "p75": 254.52034340644246,
-   "p90": 273.7766343078929,
-   "fair_value": 226.4876248282148
+   "p10": 199.62583527621862,
+   "p25": 215.48779242107656,
+   "p50": 234.16905361401962,
+   "p75": 253.83699167492293,
+   "p90": 272.8483164139844,
+   "fair_value": 224.3397900133238
   },
   {
    "week": 18,
-   "p10": 199.5789935092625,
-   "p25": 216.03442565927168,
-   "p50": 235.22386932105366,
-   "p75": 255.6768028869607,
-   "p90": 275.3131070095998,
-   "fair_value": 227.22752888452104
+   "p10": 199.50955622681636,
+   "p25": 215.79321114911818,
+   "p50": 234.76718091263558,
+   "p75": 254.97392509120425,
+   "p90": 274.3590778257657,
+   "fair_value": 225.07267738740282
   },
   {
    "week": 19,
-   "p10": 199.74047423599606,
-   "p25": 216.59548479456168,
-   "p50": 236.23092121297316,
-   "p75": 256.92068136476234,
-   "p90": 277.1584817244402,
-   "fair_value": 227.96985010606068
+   "p10": 199.66535809902416,
+   "p25": 216.34380217215144,
+   "p50": 235.7577109061345,
+   "p75": 256.1971088701958,
+   "p90": 276.1745359355578,
+   "fair_value": 225.80795900417527
   },
   {
    "week": 20,
-   "p10": 199.65621748869322,
-   "p25": 216.7889164126792,
-   "p50": 236.6057420075558,
-   "p75": 258.41719684441864,
-   "p90": 279.5936839285363,
-   "fair_value": 228.7145963893816
+   "p10": 199.5779287946193,
+   "p25": 216.53076904045233,
+   "p50": 236.12338809474863,
+   "p75": 257.66968724946815,
+   "p90": 278.5718183186609,
+   "fair_value": 226.54564268530416
   },
   {
    "week": 21,
-   "p10": 199.67924552059247,
-   "p25": 217.23172786000896,
-   "p50": 237.48914869563072,
-   "p75": 259.8027379029029,
-   "p90": 280.501993801296,
-   "fair_value": 229.46177565682854
+   "p10": 199.59674436502326,
+   "p25": 216.96442854678986,
+   "p50": 236.99169310754513,
+   "p75": 259.03260679733677,
+   "p90": 279.46243552438847,
+   "fair_value": 227.28573627800486
   },
   {
    "week": 22,
-   "p10": 198.45485505362407,
-   "p25": 216.69591333570952,
-   "p50": 237.39094551119115,
-   "p75": 259.3458460671117,
-   "p90": 282.0944709023453,
-   "fair_value": 230.21139585662752
+   "p10": 198.37367342383396,
+   "p25": 216.42242629467418,
+   "p50": 236.8814726675764,
+   "p75": 258.5671079131523,
+   "p90": 281.0179350975553,
+   "fair_value": 228.02824765512844
   },
   {
    "week": 23,
-   "p10": 197.2256276681179,
-   "p25": 216.0178714811534,
-   "p50": 237.0920110009599,
-   "p75": 260.21653385355506,
-   "p90": 282.9971057036574,
-   "fair_value": 230.96346496297022
+   "p10": 197.14593142162727,
+   "p25": 215.7398654598306,
+   "p50": 236.5729818572854,
+   "p75": 259.4123833830036,
+   "p90": 281.89278132354144,
+   "fair_value": 228.77318471524552
   },
   {
    "week": 24,
-   "p10": 198.16855850938367,
-   "p25": 216.74454385227503,
-   "p50": 238.19247101709044,
-   "p75": 262.11208718222923,
-   "p90": 285.6273113219714,
-   "fair_value": 231.717990976099
+   "p10": 198.0796886415052,
+   "p25": 216.45896017720682,
+   "p50": 237.66080359918658,
+   "p75": 261.2841675470805,
+   "p90": 284.4877159788357,
+   "fair_value": 229.5205553827303
   },
   {
    "week": 25,
-   "p10": 198.1990230217979,
-   "p25": 217.1814987970742,
-   "p50": 239.66994870532932,
-   "p75": 264.1360541569163,
-   "p90": 287.79688045849423,
-   "fair_value": 232.47498192239192
+   "p10": 198.10906312851893,
+   "p25": 216.89024375933485,
+   "p50": 239.11968483098784,
+   "p75": 263.281041191461,
+   "p90": 286.62644101571124,
+   "fair_value": 230.27036760784478
   },
   {
    "week": 26,
-   "p10": 198.52589712651266,
-   "p25": 217.52473868049123,
-   "p50": 240.61679894381814,
-   "p75": 266.4027422727322,
-   "p90": 291.45962831687876,
-   "fair_value": 233.23444585444807
+   "p10": 198.43102930228858,
+   "p25": 217.22795775819546,
+   "p50": 240.05325431910296,
+   "p75": 265.5162429259121,
+   "p90": 290.23633646012723,
+   "fair_value": 231.02262936682342
   }
  ],
  "checks": {
@@ -6434,9 +6427,9 @@
   "checks": [
    {
     "id": "price",
-    "label": "Last close (2026-12-16)",
-    "ours": 229.0,
-    "ref": 229.0,
+    "label": "Last close (2026-12-17)",
+    "ours": 228.75,
+    "ref": 228.75,
     "diff": 0.0,
     "status": "ok",
     "note": "Matches the exchange.",
@@ -6548,7 +6541,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "77 days old. Current.",
+    "note": "78 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/HAYL.N0000/statistics/"
@@ -6558,8 +6551,8 @@
    {
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
-    "ours": 182.1,
-    "ref": 182.1,
+    "ours": 181.9,
+    "ref": 181.9,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
@@ -6586,9 +6579,9 @@
   ]
  },
  "data_status": {
-  "rows": 2355,
+  "rows": 2356,
   "first": "2016-12-14",
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
