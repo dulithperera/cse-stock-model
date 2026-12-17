@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 22:50 (Colombo)",
+ "generated": "2026-12-18 00:30 (Colombo)",
  "symbol": "TJL.N0000",
  "name": "Teejay Lanka PLC",
  "sector": "Weft-knit fabric (exporter)",
@@ -4297,9 +4297,9 @@
    "to": "2026-12-17",
    "days": 473,
    "start": 16626.48,
-   "end": 20815.51,
-   "ann_return": 0.1218,
-   "ann_vol": 0.1588,
+   "end": 20904.33,
+   "ann_return": 0.1243,
+   "ann_vol": 0.1587,
    "max_drawdown": -0.1825
   }
  ],
@@ -4917,7 +4917,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-16",
@@ -4940,7 +4941,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-05",
@@ -4962,7 +4964,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-11-17",
@@ -4974,7 +4977,20 @@
    ],
    "weight": 0.5,
    "tone": 1.0,
-   "also_in": []
+   "also_in": [
+    "Island.lk"
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "title": "D.y_Lane_Ndofuga You [Teejay beatx FYM]",
+   "source": "YouTube",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03MUhkVmNmeVFQTEZiY3ZYNFFLMGxlZHpQYzI3ODR2NDd1WXBpZVpvWVhod1RWTHVrSnJSbTVrNXR5M2xrbnU1cDlFRXVscFZyOE1vR21NYkJLd0Ft?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-10-29",
@@ -5032,7 +5048,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-10",
@@ -5126,7 +5143,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-03",
@@ -5187,6 +5205,7 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": [
+    "Daily Mirror - Sri Lanka",
     "dailynews.lk"
    ]
   },
@@ -5199,7 +5218,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-29",
@@ -5269,7 +5289,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-21",
@@ -5280,7 +5301,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-21",
@@ -5366,17 +5388,6 @@
    "also_in": [
     "Island.lk"
    ]
-  },
-  {
-   "date": "2026-06-23",
-   "title": "David Licauco, Janeena Chan, Fabio Ide, Ellen Frojd, and Teejay Marquez share their wellness secrets at Bluewater Day Spa's 'Summer Unwind",
-   "source": "Manila Bulletin",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSG5CSlBvTTBDZEFuWGxhOUh0Tnc4OXFDc1l0MjlfNEJjam1DbENhVExlZ3lsbW1wT2NHTm5ZUFpsS1hWY3AzMHhpR3FCQnJ5Z2JuOXQ5dlJieGhPbUlKRmY4TnRYVFNZV0J1bG8ySmx6T3JpVmhha2RhUDRudjNIMzEtZ2tGcThrVkV0SVkwU0dCdDFTWXkwaEIxUFNsT3lrQjliT19kdDBWbGhnWVFhRUJ4Z2dZcHhHYU1YRGQzSkszTkhfRjFsMnJtRWlNMHBOT2xnZkd3bXRQWFdUZ2x0cG5EZG5fUG1IdlR0VkJKOW9kWjg?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   }
  ],
  "sentiment": 0.017,
@@ -5385,7 +5396,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8315,
+  "events": 8335,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5425,13 +5436,13 @@
     "weight": 1.5
    },
    "dividend": {
-    "n": 10,
-    "excess_move": 1.405,
-    "se": 0.862,
+    "n": 11,
+    "excess_move": 1.185,
+    "se": 0.81,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 1.63,
+    "t": 1.46,
     "significant": false,
     "measured": null,
     "weight": 1.2
@@ -5497,13 +5508,13 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5888,
-    "excess_move": -0.015,
+    "n": 5904,
+    "excess_move": -0.016,
     "se": 0.019,
     "n_toned": 293,
     "hit_rate": 0.488,
     "prior": 0.5,
-    "t": -0.79,
+    "t": -0.84,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -5521,25 +5532,25 @@
     "weight": 0.2
    },
    "award": {
-    "n": 429,
+    "n": 431,
     "excess_move": -0.122,
-    "se": 0.059,
+    "se": 0.058,
     "n_toned": 13,
     "hit_rate": 0.615,
     "prior": 0.2,
-    "t": -2.07,
+    "t": -2.1,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 662,
-    "excess_move": -0.135,
+    "n": 663,
+    "excess_move": -0.134,
     "se": 0.045,
     "n_toned": 27,
     "hit_rate": 0.407,
     "prior": 0.4,
-    "t": -3.0,
+    "t": -2.98,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5718,6 +5729,13 @@
   {
    "week": "2026-10-26",
    "n": 2,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-11-09",
+   "n": 1,
    "pos": 0,
    "neg": 0,
    "tone": 0.0

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 22:50",
+ "generated": "2026-12-18 00:30",
  "stocks": [
   {
    "name": "COMB",
@@ -181,10 +181,10 @@
    "fair_value": 119.52,
    "mode": "justified_pb",
    "median_6m": 103.4,
-   "p10_6m": 75.07,
+   "p10_6m": 75.08,
    "p90_6m": 142.34,
    "sigma": 0.3872,
-   "sentiment": 0.052,
+   "sentiment": 0.121,
    "peer": {
     "nim": 3.99,
     "stage3": 1.02,
@@ -4637,7 +4637,7 @@
    "p10_6m": 31.72,
    "p90_6m": 60.45,
    "sigma": 0.3805,
-   "sentiment": 0.005,
+   "sentiment": 0.014,
    "peer": {
     "rev_growth_q": 0.26,
     "ebitda_margin": null,
@@ -4678,7 +4678,7 @@
    "p10_6m": 1.5,
    "p90_6m": 8.55,
    "sigma": 1.026,
-   "sentiment": 0.0,
+   "sentiment": 0.54,
    "peer": {
     "rev_growth_q": -0.549,
     "ebitda_margin": null,
@@ -4883,7 +4883,7 @@
    "p10_6m": 36.02,
    "p90_6m": 64.25,
    "sigma": 0.3415,
-   "sentiment": 0.338,
+   "sentiment": 0.306,
    "peer": {
     "rev_growth_q": 0.745,
     "ebitda_margin": null,
@@ -6523,7 +6523,7 @@
    "p10_6m": 42.8,
    "p90_6m": 63.23,
    "sigma": 0.2303,
-   "sentiment": 0.009,
+   "sentiment": 0.005,
    "peer": {
     "rev_growth_q": -0.094,
     "ebitda_margin": 62.8,
@@ -7503,11 +7503,11 @@
    "dividend_yield": 0.0041,
    "fair_value": 2972.51,
    "mode": "justified_pb",
-   "median_6m": 2283.25,
-   "p10_6m": 1771.74,
-   "p90_6m": 2940.15,
+   "median_6m": 2283.27,
+   "p10_6m": 1771.75,
+   "p90_6m": 2940.17,
    "sigma": 0.2989,
-   "sentiment": 0.004,
+   "sentiment": 0.014,
    "peer": {
     "rev_growth_q": 0.212,
     "ebitda_margin": 11.2,
@@ -7986,7 +7986,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8315,
+  "events": 8335,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -8026,13 +8026,13 @@
     "weight": 1.5
    },
    "dividend": {
-    "n": 10,
-    "excess_move": 1.405,
-    "se": 0.862,
+    "n": 11,
+    "excess_move": 1.185,
+    "se": 0.81,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 1.63,
+    "t": 1.46,
     "significant": false,
     "measured": null,
     "weight": 1.2
@@ -8098,13 +8098,13 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5888,
-    "excess_move": -0.015,
+    "n": 5904,
+    "excess_move": -0.016,
     "se": 0.019,
     "n_toned": 293,
     "hit_rate": 0.488,
     "prior": 0.5,
-    "t": -0.79,
+    "t": -0.84,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -8122,25 +8122,25 @@
     "weight": 0.2
    },
    "award": {
-    "n": 429,
+    "n": 431,
     "excess_move": -0.122,
-    "se": 0.059,
+    "se": 0.058,
     "n_toned": 13,
     "hit_rate": 0.615,
     "prior": 0.2,
-    "t": -2.07,
+    "t": -2.1,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 662,
-    "excess_move": -0.135,
+    "n": 663,
+    "excess_move": -0.134,
     "se": 0.045,
     "n_toned": 27,
     "hit_rate": 0.407,
     "prior": 0.4,
-    "t": -3.0,
+    "t": -2.98,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
