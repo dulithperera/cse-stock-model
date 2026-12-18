@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 00:23 (Colombo)",
+ "generated": "2026-12-19 02:46 (Colombo)",
  "symbol": "BRWN.N0000",
  "name": "Brown and Company PLC",
  "sector": "Diversified holding company",
@@ -4780,6 +4780,18 @@
     "general"
    ],
    "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "After Anthropic\u2019s IPO, Co-Founder Tom Brown and Michelle Valentine Pledge Shares to Nearly 20 Million Children",
+   "source": "Observer",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcS02OE5wb2Z5R0xlWmFvbm9LQ3J6dHRGU3I4aFV1bVlZUmhPaU9lcERHMjJQOXlKbi1OM0RoSk9GeVBnRGxFejRXUTA4enYtNi1Pcnd0WDVjVHBDS0RDcXBSc2xwc2JoRG9BMzVLM214TWtzbmNHVDhHQ1MxNl9GOElHc1g5U3pCYzRXekcwdlhUZjd0M3l2c0h2dGhxdjBFRnYxQnQ0b3JvRW5MTVZDeFQ5QWc4RzVKNzBkT3NQLUgxNzVMU2hBWEJ6MERkVS1BU3VCYg?oc=5",
+   "tags": [
+    "csr"
+   ],
+   "weight": 0.2,
    "tone": 0.0
   },
   {
@@ -5202,17 +5214,6 @@
    ],
    "weight": 0.5,
    "tone": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Charlie Brown and friends to be featured in Youngstown play",
-   "source": "WKBN.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDc4cHktckdNQ21mUGd6eHU4aV84S1lnbS1VdnRraExXb1NYejA5aS10THlzWnctb1p2T0pHOFJ3XzBZTDV1MjhwOHVsM2pGU3JoVjF2WUhuaFFseHVBQVNmVXROSW5HYjc5MXFCLUNtLVNwaERTaHBiMFRRZDdkUElFVTJ0TUxUNVUya2QwUGU5LTJFb25hYUhuQ2pzYUFLTURRcG5qQ1lFLTJvcG5JY2Q1UdIBuAFBVV95cUxQR0ZWUG82MXFMUnFHc0dvQ2pVYW9yajg1V256cFFwU3lQVURHXzlWNnNwdV95VEVDbm5BS0tTdWFzZWdNZ2EzcVpGNlR4Zy1kdF9rS2trcXpzR2dyaWxLWWxsdnJnemdRWWt3aXJIZUpYYktBRnVoS092U0FLanBMb2c5RHNmSXBZdWt1cG1wN2l5dEE4YlpHVkJUNThoY1NTT0JzbjlvSFdpWnFrMU4tc2dTUU5rUG9q?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
@@ -5221,7 +5222,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8380,
+  "events": 8384,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5333,16 +5334,28 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5928,
+    "n": 5930,
     "excess_move": -0.018,
     "se": 0.019,
-    "n_toned": 297,
-    "hit_rate": 0.488,
+    "n_toned": 298,
+    "hit_rate": 0.49,
     "prior": 0.5,
     "t": -0.95,
     "significant": false,
     "measured": null,
     "weight": 0.5
+   },
+   "award": {
+    "n": 437,
+    "excess_move": -0.113,
+    "se": 0.058,
+    "n_toned": 13,
+    "hit_rate": 0.615,
+    "prior": 0.2,
+    "t": -1.95,
+    "significant": false,
+    "measured": null,
+    "weight": 0.2
    },
    "csr": {
     "n": 180,
@@ -5356,20 +5369,8 @@
     "measured": null,
     "weight": 0.2
    },
-   "award": {
-    "n": 436,
-    "excess_move": -0.116,
-    "se": 0.058,
-    "n_toned": 13,
-    "hit_rate": 0.615,
-    "prior": 0.2,
-    "t": -2.0,
-    "significant": true,
-    "measured": 0.0,
-    "weight": 0.01
-   },
    "product": {
-    "n": 669,
+    "n": 670,
     "excess_move": -0.122,
     "se": 0.046,
     "n_toned": 27,
@@ -5483,7 +5484,7 @@
   },
   {
    "week": "2026-12-14",
-   "n": 23,
+   "n": 24,
    "pos": 0,
    "neg": 0,
    "tone": 0.0

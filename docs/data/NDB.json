@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 00:23 (Colombo)",
+ "generated": "2026-12-19 02:46 (Colombo)",
  "symbol": "NDB.N0000",
  "name": "National Development Bank PLC",
  "sector": "banks",
@@ -4791,7 +4791,8 @@
     "product"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-14",
@@ -4803,7 +4804,8 @@
     "product"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-03",
@@ -4852,7 +4854,8 @@
     "product"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-11-10",
@@ -4889,7 +4892,8 @@
     "product"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-02",
@@ -4901,7 +4905,8 @@
     "product"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-22",
@@ -4924,7 +4929,8 @@
     "legal"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-10-09",
@@ -4936,7 +4942,8 @@
     "regulatory"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-10-08",
@@ -4985,7 +4992,8 @@
     "legal"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-09-29",
@@ -4996,7 +5004,8 @@
     "legal"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-09-29",
@@ -5030,7 +5039,10 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Island.lk"
+   ]
   },
   {
    "date": "2026-06-30",
@@ -5102,7 +5114,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-18",
@@ -5113,7 +5126,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-17",
@@ -5136,7 +5150,8 @@
     "legal"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-05-13",
@@ -5206,7 +5221,8 @@
     "regulatory"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-05-07",
@@ -5218,7 +5234,8 @@
     "management"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-05-05",
@@ -5229,7 +5246,8 @@
     "legal"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-05-03",
@@ -5240,7 +5258,8 @@
     "legal"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-04-30",
@@ -5261,7 +5280,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8380,
+  "events": 8384,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5373,16 +5392,28 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5928,
+    "n": 5930,
     "excess_move": -0.018,
     "se": 0.019,
-    "n_toned": 297,
-    "hit_rate": 0.488,
+    "n_toned": 298,
+    "hit_rate": 0.49,
     "prior": 0.5,
     "t": -0.95,
     "significant": false,
     "measured": null,
     "weight": 0.5
+   },
+   "award": {
+    "n": 437,
+    "excess_move": -0.113,
+    "se": 0.058,
+    "n_toned": 13,
+    "hit_rate": 0.615,
+    "prior": 0.2,
+    "t": -1.95,
+    "significant": false,
+    "measured": null,
+    "weight": 0.2
    },
    "csr": {
     "n": 180,
@@ -5396,20 +5427,8 @@
     "measured": null,
     "weight": 0.2
    },
-   "award": {
-    "n": 436,
-    "excess_move": -0.116,
-    "se": 0.058,
-    "n_toned": 13,
-    "hit_rate": 0.615,
-    "prior": 0.2,
-    "t": -2.0,
-    "significant": true,
-    "measured": 0.0,
-    "weight": 0.01
-   },
    "product": {
-    "n": 669,
+    "n": 670,
     "excess_move": -0.122,
     "se": 0.046,
     "n_toned": 27,
@@ -5512,7 +5531,7 @@
    "n": 3,
    "pos": 0,
    "neg": 2,
-   "tone": -0.997
+   "tone": -0.938
   },
   {
    "week": "2026-04-06",
