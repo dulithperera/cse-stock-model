@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 22:26 (Colombo)",
+ "generated": "2026-12-19 00:23 (Colombo)",
  "symbol": "DOCK.N0000",
  "name": "Colombo Dockyard PLC",
  "sector": "Shipbuilding & repair",
@@ -7,13 +7,9 @@
  "as_of": "2026-12-10",
  "price": {
   "last": 102.75,
-  "date": "2026-12-17"
+  "date": "2026-12-18"
  },
  "history": [
-  {
-   "date": "2024-10-23",
-   "close": 43.79999923706055
-  },
   {
    "date": "2024-10-24",
    "close": 43.099998474121094
@@ -2088,6 +2084,10 @@
   },
   {
    "date": "2026-12-17",
+   "close": 102.75
+  },
+  {
+   "date": "2026-12-18",
    "close": 102.75
   }
  ],
@@ -4233,12 +4233,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-17",
-   "days": 473,
+   "to": "2026-12-18",
+   "days": 474,
    "start": 67.1,
    "end": 102.75,
-   "ann_return": 0.2436,
-   "ann_vol": 1.3024,
+   "ann_return": 0.2432,
+   "ann_vol": 1.301,
    "max_drawdown": -0.7937
   }
  ],
@@ -4305,7 +4305,7 @@
   "roe": -0.0452,
   "payout_cash": 0.3,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1162,
+  "cost_of_equity": 0.1139,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "dps_annual": 0.0,
@@ -4323,7 +4323,7 @@
   "pb_override": 2.6079,
   "neutral_reason": "ROE -4.5% is at or below long-run growth, so a book-value fair value isn't meaningful; anchored to today's P/B",
   "reference_fair_value": null,
-  "coe_basis": "sector-relative: Telecom, energy & motors median implied 11.6% + premium +0.0%",
+  "coe_basis": "sector-relative: Telecom, energy & motors median implied 11.4% + premium +0.0%",
   "earnings_check": {
    "ttm": -704.27,
    "fy": [
@@ -4340,7 +4340,7 @@
   "dividend_yield": 0.0
  },
  "model": {
-  "sigma": 0.844,
+  "sigma": 0.8372,
   "vol_method": "50% EWMA + 50% last 756 days x 1.18 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.0,
@@ -4357,7 +4357,7 @@
     {
      "xd": "2019-03-08",
      "yield": 0.0071,
-     "runup": 0.0052,
+     "runup": 0.0053,
      "xd_return": -0.027
     },
     {
@@ -4408,7 +4408,7 @@
     {
      "day": "2018-05-17",
      "runup": -0.0343,
-     "post": -0.0562
+     "post": -0.0561
     },
     {
      "day": "2018-08-09",
@@ -4615,7 +4615,7 @@
    "date": "2027-01-22",
    "type": "macro",
    "label": "CBSL policy review (date TBC)",
-   "week": 6
+   "week": 5
   },
   {
    "date": "2027-02-16",
@@ -4627,7 +4627,7 @@
    "date": "2027-05-28",
    "type": "results",
    "label": "Full-year / Q1 results (est.)",
-   "week": 24
+   "week": 23
   }
  ],
  "events": [
@@ -4724,11 +4724,11 @@
  "sector_coe": {
   "members": {
    "DIAL.N0000": {
-    "implied": 0.1249,
+    "implied": 0.1209,
     "used": true
    },
    "SLTL.N0000": {
-    "implied": 0.1076,
+    "implied": 0.1069,
     "used": true
    },
    "UML.N0000": {
@@ -4736,7 +4736,7 @@
     "used": false
    },
    "LIOC.N0000": {
-    "implied": 0.1203,
+    "implied": 0.1205,
     "used": false
    },
    "ASHO.N0000": {
@@ -4744,15 +4744,15 @@
     "used": false
    },
    "SMOT.N0000": {
-    "implied": 0.3372,
+    "implied": 0.3391,
     "used": false
    },
    "PKME.N0000": {
-    "implied": 0.0925,
+    "implied": 0.0923,
     "used": false
    }
   },
-  "median": 0.11624999999999999,
+  "median": 0.1139,
   "n": 2
  },
  "sector_pb_fit": null,
@@ -4779,6 +4779,17 @@
  "debt_verdict": "Debt/equity 1.24x.",
  "news": [
   {
+   "date": "2026-12-18",
+   "title": "Telecom news: Fidium, 6G Technology Trial, Golden State Fiber, Colombo Dockyard",
+   "source": "TelecomLead",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1BTa0sxN3NsaEdYdm12UzhkaU40b21qODlpanIzdFRiUklrUDNYV01keG1WczNVZnJHcThlSnRaVVUwTlp0aUxYZXR0ZXFLYjJYcUUxR1hLNkRBa2VvODg2MkpCbGt2dEo5VE9ka29GVS1jOElVVW9EMTM3RzFnZ1VPdmxLX0tZTlJscFBJUmZITDVIdWNuak5QaE1PZG1lRFA4akdSUHNBZXNKMHFBX9IBuAFBVV95cUxNQTZXUV9pMEFQXzQydGJIeF91azBOVklTZ1BJRWt1aklFQkl2SmY3MGh1LVloeEkzd2VEWkFscmZfOXFyNFBqOV9WMUpma0lralZ6X3VSTkc3STY1eXJWMlZ5U2VYLUU4OFlYWFYyLWI0T3JuTWJiREt2Y053dG9zb1pUQlNwTUY2R1luaEtSVzFyZjMzVWxHZlVqa0NxZ212UFp0ZUlYcTd1Q3kwcGE2cExLZ1IxNE51?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-16",
    "title": "Govt pledges support to expand Colombo Dockyard\u2019s shipbuilding capacity",
    "source": "Ceylon Daily News",
@@ -4787,7 +4798,8 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-16",
@@ -4798,7 +4810,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-16",
@@ -4809,18 +4822,24 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-14",
-   "title": "MDL's Colombo Dockyard lays keel for second cable laying and repair vessel for France's Orange Marine",
+   "title": "Colombo Dockyard lays keel of the cable laying and repair vessel for Orange Marine, France - Lanka Business News",
    "source": "Ada Derana Biz English",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMmhhLWFPNEhIXzVjcm81WENzMUhNd1JCSWp4U3QzdHNQRzhlNldRZlJjTVVaY0g5WmpONjVfUGx2OTRDUmMzUWZuLWthV3BpMDBUYTNtMlZLXy1SbF9kOUpOelE0aWptMU1IMUpPVDA0OG0yNjhvaGFGTjdtZ0NZZW1mTGJKOXlqY0dSaVoybjNzRHlieWZIMWFBUmxCazFEa1A2cEpKM1l2aVJjeFZrRHpYdm82bTVnWHFEbTZHVnBSdlRsWF9zMTZuU0VOYWo3SUNoaDZR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9xMFFsN0hwV00yS252cnBjZlJfZVBLY2VWX1czQ1hoVXY4QnVhVnhPTUZmNno0bFR5X3Q4?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Howl.Link",
+    "India Shipping News",
+    "Indian Masterminds"
+   ]
   },
   {
    "date": "2026-12-14",
@@ -4831,7 +4850,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-04",
@@ -4853,7 +4873,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-12",
@@ -4864,7 +4885,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-08",
@@ -4875,7 +4897,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-03",
@@ -4886,7 +4909,10 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": [
+    "Ada Derana Biz English"
+   ]
   },
   {
    "date": "2026-10-23",
@@ -4908,7 +4934,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-08-12",
@@ -4919,7 +4948,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-03",
@@ -4930,7 +4960,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-03",
@@ -4941,7 +4972,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-02",
@@ -4952,7 +4984,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-30",
@@ -4963,29 +4996,35 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-29",
-   "title": "Colombo Dockyard returns to profit as ship repair earnings surge",
+   "title": "Colombo Dockyard returns to profit as ship repair earnings surge - Breaking News",
    "source": "Daily Mirror - Sri Lanka",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaDVHZ3JxWFVoUHBFRjkxVWFmYjdwSWN1RHJUY2I1aUFrYzQ1djNqU18xT2dCQjBDRXp6aGtzOHFrUDJqUWtSQWE4b2RuaHgyc3ByM1ROclRJVHhxSElBN3RsOEVIRmZPaGZmSmViVUNmR0lDcXlOOFZSOVVadVYxYkh3YlJUbkdwWWdVTmtBcXpWMy1jMGV2Sm9aVWYtNVVNcV8yRXFaelBDaE90c19MZ21TcEdXWm8?oc=5",
    "tags": [
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-07-28",
-   "title": "Colombo Dockyard to build advanced cable repair vessel for UK-based global marine systems",
+   "title": "Colombo Dockyard to build cable repair vessel for UK\u2019s Global Marine Systems | Shipyard news",
    "source": "The Morning",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zeUR6enVhZGN4ZkFkZUdFd1NZOF9KdTdNejZOcVhkb3ZEeW9sWGFSOU8zbnM2MTQ1Q25vN1NRVmtSdmhHZHVMQmplbUpzMzhxUjZpT2w0Y290eEZyMWlHSUU5MFRXUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcGd2SnRiWm5FODdxYjQtSUJSbEJjVVFLWlY4Y21SYlExbFdoal9BcGl5elMyaFkyY3I0Ykd2b1JtVlRxMk1wUzltWWV4WEJkblhRM29hWXgzT0NQaGZBa3hGczBZSUJqM2JRQlY0ZzEtOFhNZ0c5b3VfdGk3Rk9ITmRKRDR2MnVVREsyZ2syWlZzQ1BKUjBsUk9iTm5BN1VKTmJ6M0xvM2R0R0lqQldpRWFGazBGN01XQmV2Rw?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Ceylon Daily News",
+    "Shipping Telegraph"
+   ]
   },
   {
    "date": "2026-07-27",
@@ -4996,7 +5035,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-07-27",
@@ -5007,7 +5047,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-05",
@@ -5018,7 +5059,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-07-02",
@@ -5029,7 +5071,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-06-30",
@@ -5040,7 +5083,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-06-27",
@@ -5051,7 +5095,8 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-22",
@@ -5062,7 +5107,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-06",
@@ -5073,7 +5119,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": -1.0
+   "tone": -1.0,
+   "also_in": []
   },
   {
    "date": "2026-05-02",
@@ -5084,7 +5131,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-19",
@@ -5095,7 +5143,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-16",
@@ -5106,7 +5155,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-13",
@@ -5117,7 +5167,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-12",
@@ -5128,7 +5179,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-11",
@@ -5139,7 +5191,11 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Swarajya",
+    "The Economic Times"
+   ]
   },
   {
    "date": "2026-04-09",
@@ -5172,7 +5228,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-08",
@@ -5183,7 +5240,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-08",
@@ -5194,7 +5252,8 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-07",
@@ -5205,18 +5264,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-04-07",
-   "title": "Dredging Corporation of India and Colombo Dockyard ink historic MoU",
-   "source": "Hiru News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNV9ZWTRZS0QxSkY1a2NyNVFNLThFaTVTNTV3MFRRV0dsS3RFZC14T1ZTeUJORWpyZ0ljay1zRTZwSkxEMWtSaXp2SW9OaFpoNXBFU3lmQXdlbUhzQUJxUXpIVjhWdEJobzd0cEpDUFlOcktEVzhCZ2Q1c3BVRXQ4TjRiM2ZOUlJCWC1WZGJ1MXlaWVZqTlBQUldpQ2JCOTcwdURzdUU0TWw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5225,7 +5274,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8373,
+  "events": 8380,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5241,25 +5290,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 56,
-    "excess_move": -0.061,
-    "se": 0.209,
+    "n": 58,
+    "excess_move": -0.103,
+    "se": 0.204,
     "n_toned": 28,
     "hit_rate": 0.357,
     "prior": 1.5,
-    "t": -0.29,
+    "t": -0.5,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 294,
-    "excess_move": 0.049,
-    "se": 0.081,
+    "n": 295,
+    "excess_move": 0.046,
+    "se": 0.08,
     "n_toned": 166,
     "hit_rate": 0.572,
     "prior": 1.5,
-    "t": 0.6,
+    "t": 0.57,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5278,24 +5327,24 @@
    },
    "capital_raise": {
     "n": 63,
-    "excess_move": 0.0,
+    "excess_move": 0.001,
     "se": 0.157,
     "n_toned": 16,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": 0.0,
+    "t": 0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
     "n": 325,
-    "excess_move": 0.002,
+    "excess_move": -0.001,
     "se": 0.079,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.03,
+    "t": -0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5337,28 +5386,16 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5924,
-    "excess_move": -0.019,
+    "n": 5928,
+    "excess_move": -0.018,
     "se": 0.019,
-    "n_toned": 295,
-    "hit_rate": 0.492,
+    "n_toned": 297,
+    "hit_rate": 0.488,
     "prior": 0.5,
-    "t": -1.0,
+    "t": -0.95,
     "significant": false,
     "measured": null,
     "weight": 0.5
-   },
-   "award": {
-    "n": 436,
-    "excess_move": -0.116,
-    "se": 0.059,
-    "n_toned": 13,
-    "hit_rate": 0.615,
-    "prior": 0.2,
-    "t": -1.97,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
    },
    "csr": {
     "n": 180,
@@ -5371,6 +5408,18 @@
     "significant": false,
     "measured": null,
     "weight": 0.2
+   },
+   "award": {
+    "n": 436,
+    "excess_move": -0.116,
+    "se": 0.058,
+    "n_toned": 13,
+    "hit_rate": 0.615,
+    "prior": 0.2,
+    "t": -2.0,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.01
    },
    "product": {
     "n": 669,
@@ -5578,7 +5627,7 @@
   },
   {
    "week": "2026-12-14",
-   "n": 5,
+   "n": 6,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5666,236 +5715,236 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 88.28045802436144,
-   "p25": 94.63545761780517,
-   "p50": 102.29637106902476,
-   "p75": 110.9277526480183,
-   "p90": 118.7997737818434,
+   "p10": 88.38786087329684,
+   "p25": 94.69754076574037,
+   "p50": 102.29930151840253,
+   "p75": 110.85855532321415,
+   "p90": 118.66010200283117,
    "fair_value": 102.66198424946653
   },
   {
    "week": 2,
-   "p10": 82.30999711817294,
-   "p25": 91.27579353159048,
-   "p50": 102.73970717227192,
-   "p75": 114.48363098068373,
-   "p90": 126.38344885002718,
+   "p10": 82.4560671035879,
+   "p25": 91.36163630679047,
+   "p50": 102.73835120911913,
+   "p75": 114.38233273686308,
+   "p90": 126.1710565610321,
    "fair_value": 102.57278606644545
   },
   {
    "week": 3,
-   "p10": 78.98380872042333,
-   "p25": 89.42582190632929,
-   "p50": 102.42826545225037,
-   "p75": 117.10293175851162,
-   "p90": 131.59304121310194,
+   "p10": 79.14972239521799,
+   "p25": 89.52406592641819,
+   "p50": 102.42870176250818,
+   "p75": 116.97717459752953,
+   "p90": 131.32822684556876,
    "fair_value": 102.483665383542
   },
   {
    "week": 4,
-   "p10": 76.15645770524849,
-   "p25": 87.46178042301176,
-   "p50": 101.83202329511457,
-   "p75": 118.84885941762914,
-   "p90": 136.25398540800643,
+   "p10": 76.33831487505795,
+   "p25": 87.57292105391785,
+   "p50": 101.83653390900069,
+   "p75": 118.70624104214734,
+   "p90": 135.94071171172752,
    "fair_value": 102.39462213341996
   },
   {
    "week": 5,
-   "p10": 73.56395233336576,
-   "p25": 85.52768830906015,
-   "p50": 101.94043746698607,
-   "p75": 121.29708894659558,
-   "p90": 140.4390310695508,
+   "p10": 73.75968198170114,
+   "p25": 85.65120156161016,
+   "p50": 101.94336503000031,
+   "p75": 121.13078315439422,
+   "p90": 140.08100619316323,
    "fair_value": 102.3056562488016
   },
   {
    "week": 6,
-   "p10": 71.42433566984839,
-   "p25": 83.9199379286216,
-   "p50": 102.09425922560932,
-   "p75": 123.10565804336954,
-   "p90": 144.8618325625687,
+   "p10": 71.63090356704846,
+   "p25": 84.05339121093023,
+   "p50": 102.09523598186854,
+   "p75": 122.92135328615703,
+   "p90": 144.45542847300675,
    "fair_value": 102.21676766246767
   },
   {
    "week": 7,
-   "p10": 68.6673054937943,
-   "p25": 82.40584825608519,
-   "p50": 100.98848486881883,
-   "p75": 124.02203382557471,
-   "p90": 147.94943462947154,
+   "p10": 68.883543967854,
+   "p25": 82.5439679746484,
+   "p50": 100.99215310550431,
+   "p75": 123.82140660886071,
+   "p90": 147.50030599713324,
    "fair_value": 102.12795630725732
   },
   {
    "week": 8,
-   "p10": 65.99670934065888,
-   "p25": 81.22386266051137,
-   "p50": 100.04938239893295,
-   "p75": 123.80375748252175,
-   "p90": 150.16129971240392,
+   "p10": 66.22166185064984,
+   "p25": 81.3645101048034,
+   "p50": 100.05444615668057,
+   "p75": 123.5976999551178,
+   "p90": 149.678430634367,
    "fair_value": 102.03922211606805
   },
   {
    "week": 9,
-   "p10": 64.17179006311785,
-   "p25": 79.59792558116307,
-   "p50": 100.33863979855565,
-   "p75": 125.39956662643486,
-   "p90": 155.5337195472947,
+   "p10": 64.40665686456325,
+   "p25": 79.75071236410268,
+   "p50": 100.34385452791278,
+   "p75": 125.18101727098839,
+   "p90": 154.99348794556624,
    "fair_value": 101.95056502185565
   },
   {
    "week": 10,
-   "p10": 63.5208180858876,
-   "p25": 79.45516164308832,
-   "p50": 100.58638303971698,
-   "p75": 127.33785388833249,
-   "p90": 159.5938341097037,
+   "p10": 63.75951883311403,
+   "p25": 79.61004836791639,
+   "p50": 100.59115682551261,
+   "p75": 127.10217012620434,
+   "p90": 159.00892529268035,
    "fair_value": 101.86198495763418
   },
   {
    "week": 11,
-   "p10": 61.99285782479256,
-   "p25": 78.55015992190957,
-   "p50": 101.0149360496222,
-   "p75": 128.7861931126506,
-   "p90": 162.45250995372393,
+   "p10": 62.238573248111294,
+   "p25": 78.71124002743794,
+   "p50": 101.01715969607099,
+   "p75": 128.53724789642922,
+   "p90": 161.8353994529101,
    "fair_value": 101.7734818564759
   },
   {
    "week": 12,
-   "p10": 60.91729610806576,
-   "p25": 77.33574740257245,
-   "p50": 100.93707106051917,
-   "p75": 130.97847544174044,
-   "p90": 165.34813474520445,
+   "p10": 61.16762863719984,
+   "p25": 77.50438976035946,
+   "p50": 100.94034176010673,
+   "p75": 130.70806171812097,
+   "p90": 164.6972671225056,
    "fair_value": 101.6850556515112
   },
   {
    "week": 13,
-   "p10": 59.45973399077416,
-   "p25": 76.47519550228856,
-   "p50": 101.68374283392609,
-   "p75": 133.36903737819046,
-   "p90": 166.80026234399827,
+   "p10": 59.71578130303149,
+   "p25": 76.64894046758705,
+   "p50": 101.68109145877126,
+   "p75": 133.07441468136673,
+   "p90": 166.1321244929276,
    "fair_value": 101.59670627592861
   },
   {
    "week": 14,
-   "p10": 59.077716791732776,
-   "p25": 75.87644279123097,
-   "p50": 101.57971087044766,
-   "p75": 134.48387841172962,
-   "p90": 171.39329159564116,
+   "p10": 59.335116482726995,
+   "p25": 76.05353620633603,
+   "p50": 101.57775642886803,
+   "p75": 134.1776040438172,
+   "p90": 170.66915878616825,
    "fair_value": 101.50843366297465
   },
   {
    "week": 15,
-   "p10": 57.900376351193906,
-   "p25": 74.98958156149905,
-   "p50": 101.51423167167052,
-   "p75": 135.73694186658344,
-   "p90": 175.47185307073292,
+   "p10": 58.1619012228706,
+   "p25": 75.17149611558013,
+   "p50": 101.51249625460986,
+   "p75": 135.41728155510032,
+   "p90": 174.69685088669073,
    "fair_value": 101.4202377459539
   },
   {
    "week": 16,
-   "p10": 57.44477642605554,
-   "p25": 74.3778132872487,
-   "p50": 101.4114393895708,
-   "p75": 136.742660239792,
-   "p90": 176.90126077800457,
+   "p10": 57.70767348798661,
+   "p25": 74.56285088294928,
+   "p50": 101.41010677308712,
+   "p75": 136.41194392131817,
+   "p90": 176.10769241233336,
    "fair_value": 101.33211845822885
   },
   {
    "week": 17,
-   "p10": 55.60136121045013,
-   "p25": 74.12719856438393,
-   "p50": 101.33989589446368,
-   "p75": 137.25113981120282,
-   "p90": 180.0898717277868,
+   "p10": 55.87022108763796,
+   "p25": 74.31325995892155,
+   "p50": 101.33863106404652,
+   "p75": 136.91441122071276,
+   "p90": 179.2552962000265,
    "fair_value": 101.24407573321987
   },
   {
    "week": 18,
-   "p10": 54.803967777792245,
-   "p25": 73.61550748280459,
-   "p50": 101.07077307651801,
-   "p75": 137.87769719399157,
-   "p90": 181.62972722571234,
+   "p10": 55.07507246043136,
+   "p25": 73.80398962616681,
+   "p50": 101.0711104798588,
+   "p75": 137.53361342873265,
+   "p90": 180.77460128928539,
    "fair_value": 101.15610950440526
   },
   {
    "week": 19,
-   "p10": 54.29826064745706,
-   "p25": 73.42274498218592,
-   "p50": 101.43826585352312,
-   "p75": 138.6788677074228,
-   "p90": 183.93266504513915,
+   "p10": 54.57061136835277,
+   "p25": 73.61184581573114,
+   "p50": 101.43502821305513,
+   "p75": 138.32549525544903,
+   "p90": 183.04701300777884,
    "fair_value": 101.06821970532106
   },
   {
    "week": 20,
-   "p10": 53.55293398626312,
-   "p25": 72.77032013632609,
-   "p50": 100.79664668025742,
-   "p75": 139.98606578332925,
-   "p90": 187.71073970971077,
+   "p10": 53.82720063815981,
+   "p25": 72.96252744481676,
+   "p50": 100.79794711373725,
+   "p75": 139.6179282125388,
+   "p90": 186.77511908456844,
    "fair_value": 100.980406269561
   },
   {
    "week": 21,
-   "p10": 52.92472624147772,
-   "p25": 72.43423416003859,
-   "p50": 100.96323641866067,
-   "p75": 141.0663591515525,
-   "p90": 187.68282651652308,
+   "p10": 52.84523523068395,
+   "p25": 72.14281012189862,
+   "p50": 100.28835060787536,
+   "p75": 139.7463070258069,
+   "p90": 185.49933486124402,
    "fair_value": 100.89266913077664
   },
   {
    "week": 22,
-   "p10": 51.46113840939458,
-   "p25": 71.40343058226985,
-   "p50": 100.29152333580078,
-   "p75": 139.42679623525495,
-   "p90": 190.7005541232949,
+   "p10": 51.39234062972199,
+   "p25": 71.12005426162315,
+   "p50": 99.62044491115492,
+   "p75": 138.12672146774847,
+   "p90": 188.446306546139,
    "fair_value": 100.80500822267709
   },
   {
    "week": 23,
-   "p10": 50.02675092680266,
-   "p25": 70.2138959305312,
-   "p50": 99.31147176438414,
-   "p75": 140.45627295845966,
-   "p90": 191.99634286755546,
+   "p10": 50.50194704925033,
+   "p25": 70.68752188089464,
+   "p50": 99.7024725434882,
+   "p75": 140.61600520300647,
+   "p90": 191.73122049098095,
    "fair_value": 100.71742347902907
   },
   {
    "week": 24,
-   "p10": 50.09747180113132,
-   "p25": 69.94452426716087,
-   "p50": 99.4004471631487,
-   "p75": 141.96459961515268,
-   "p90": 195.5040847540362,
+   "p10": 50.51591460238341,
+   "p25": 70.33935559684066,
+   "p50": 99.67890187986475,
+   "p75": 141.95406449228142,
+   "p90": 194.986208918514,
    "fair_value": 100.62991483365687
   },
   {
    "week": 25,
-   "p10": 49.373158544302235,
-   "p25": 69.4125365786227,
-   "p50": 100.18839845693827,
-   "p75": 143.8961398613676,
-   "p90": 198.07181692698262,
+   "p10": 49.75170737645285,
+   "p25": 69.75301808991358,
+   "p50": 100.38259583642446,
+   "p75": 143.75512467652118,
+   "p90": 197.36893456819837,
    "fair_value": 100.54248222044225
   },
   {
    "week": 26,
-   "p10": 48.97288416484332,
-   "p25": 68.8321901481903,
-   "p50": 100.22926637887535,
-   "p75": 146.44361659745508,
-   "p90": 204.68157377779775,
+   "p10": 49.32368175498883,
+   "p25": 69.13537114953444,
+   "p50": 100.36640220701068,
+   "p75": 146.19666914236672,
+   "p90": 203.78595252628747,
    "fair_value": 100.45512557332448
   }
  ],
@@ -5912,7 +5961,7 @@
   "checks": [
    {
     "id": "price",
-    "label": "Last close (2026-12-17)",
+    "label": "Last close (2026-12-18)",
     "ours": 102.75,
     "ref": 102.75,
     "diff": 0.0,
@@ -5927,7 +5976,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 1,
+    "ours": 0,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -6050,10 +6099,10 @@
   ]
  },
  "data_status": {
-  "rows": 2331,
+  "rows": 2332,
   "first": "2016-12-14",
-  "last": "2026-12-17",
-  "traded_today": false,
+  "last": "2026-12-18",
+  "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
    "tried": "2026-12-10",

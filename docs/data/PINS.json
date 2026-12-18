@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 22:26 (Colombo)",
+ "generated": "2026-12-19 00:23 (Colombo)",
  "symbol": "PINS.N0000",
  "name": "People's Insurance PLC",
  "sector": "Insurance",
@@ -4305,7 +4305,7 @@
   "roe": 0.0916,
   "payout_cash": 0.3,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.149,
+  "cost_of_equity": 0.1502,
   "coe_fallback": 0.14,
   "coe_premium": 0.01,
   "dps_annual": 0.0,
@@ -4322,8 +4322,8 @@
   "sotp": null,
   "pb_override": 0.9318,
   "neutral_reason": "ROE 9.2% is only just above long-run growth (6%), so an earnings-based fair value would treat a weak year as permanent; anchored to today's P/B until earnings recover.",
-  "reference_fair_value": 16.46,
-  "coe_basis": "sector-relative: Insurance median implied 13.9% + premium +1.0%",
+  "reference_fair_value": 16.24,
+  "coe_basis": "sector-relative: Insurance median implied 14.0% + premium +1.0%",
   "earnings_check": {
    "ttm": 570.31,
    "fy": [
@@ -4758,19 +4758,19 @@
     "used": false
    },
    "UAL.N0000": {
-    "implied": 0.1104,
+    "implied": 0.1107,
     "used": true
    },
    "AAIC.N0000": {
-    "implied": 0.202,
+    "implied": 0.2011,
     "used": true
    },
    "HASU.N0000": {
-    "implied": 0.1372,
+    "implied": 0.1395,
     "used": true
    }
   },
-  "median": 0.139,
+  "median": 0.14015,
   "n": 4
  },
  "sector_pb_fit": null,
@@ -4805,7 +4805,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-12",
@@ -4895,7 +4896,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8373,
+  "events": 8380,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4911,25 +4912,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 56,
-    "excess_move": -0.061,
-    "se": 0.209,
+    "n": 58,
+    "excess_move": -0.103,
+    "se": 0.204,
     "n_toned": 28,
     "hit_rate": 0.357,
     "prior": 1.5,
-    "t": -0.29,
+    "t": -0.5,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 294,
-    "excess_move": 0.049,
-    "se": 0.081,
+    "n": 295,
+    "excess_move": 0.046,
+    "se": 0.08,
     "n_toned": 166,
     "hit_rate": 0.572,
     "prior": 1.5,
-    "t": 0.6,
+    "t": 0.57,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4948,24 +4949,24 @@
    },
    "capital_raise": {
     "n": 63,
-    "excess_move": 0.0,
+    "excess_move": 0.001,
     "se": 0.157,
     "n_toned": 16,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": 0.0,
+    "t": 0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
     "n": 325,
-    "excess_move": 0.002,
+    "excess_move": -0.001,
     "se": 0.079,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.03,
+    "t": -0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5007,28 +5008,16 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5924,
-    "excess_move": -0.019,
+    "n": 5928,
+    "excess_move": -0.018,
     "se": 0.019,
-    "n_toned": 295,
-    "hit_rate": 0.492,
+    "n_toned": 297,
+    "hit_rate": 0.488,
     "prior": 0.5,
-    "t": -1.0,
+    "t": -0.95,
     "significant": false,
     "measured": null,
     "weight": 0.5
-   },
-   "award": {
-    "n": 436,
-    "excess_move": -0.116,
-    "se": 0.059,
-    "n_toned": 13,
-    "hit_rate": 0.615,
-    "prior": 0.2,
-    "t": -1.97,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
    },
    "csr": {
     "n": 180,
@@ -5041,6 +5030,18 @@
     "significant": false,
     "measured": null,
     "weight": 0.2
+   },
+   "award": {
+    "n": 436,
+    "excess_move": -0.116,
+    "se": 0.058,
+    "n_toned": 13,
+    "hit_rate": 0.615,
+    "prior": 0.2,
+    "t": -2.0,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.01
    },
    "product": {
     "n": 669,

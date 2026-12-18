@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 22:26 (Colombo)",
+ "generated": "2026-12-19 00:23 (Colombo)",
  "symbol": "BRR.N0000",
  "name": "Bansei Royal Resorts Hikkaduwa PLC",
  "sector": "Hotels & travel",
@@ -4067,7 +4067,7 @@
   "pb_override": 3.9105,
   "neutral_reason": "Priced far from what peers with the same ROE trade at (left out of the sector fit as an outlier); usually thin trading or a special situation, so no value call.",
   "reference_fair_value": null,
-  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.5248 + 7.817 x ROE (R2 0.54, n 18)",
+  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.5248 + 7.825 x ROE (R2 0.54, n 18)",
   "earnings_check": {
    "ttm": 11.42,
    "fy": [
@@ -4463,7 +4463,7 @@
  "sector_coe": null,
  "sector_pb_fit": {
   "a": -0.5248,
-  "b": 7.817,
+  "b": 7.825,
   "r2": 0.54,
   "n": 18,
   "excluded": [
@@ -4489,7 +4489,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8373,
+  "events": 8380,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4505,25 +4505,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 56,
-    "excess_move": -0.061,
-    "se": 0.209,
+    "n": 58,
+    "excess_move": -0.103,
+    "se": 0.204,
     "n_toned": 28,
     "hit_rate": 0.357,
     "prior": 1.5,
-    "t": -0.29,
+    "t": -0.5,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 294,
-    "excess_move": 0.049,
-    "se": 0.081,
+    "n": 295,
+    "excess_move": 0.046,
+    "se": 0.08,
     "n_toned": 166,
     "hit_rate": 0.572,
     "prior": 1.5,
-    "t": 0.6,
+    "t": 0.57,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4542,24 +4542,24 @@
    },
    "capital_raise": {
     "n": 63,
-    "excess_move": 0.0,
+    "excess_move": 0.001,
     "se": 0.157,
     "n_toned": 16,
     "hit_rate": 0.5,
     "prior": 1.0,
-    "t": 0.0,
+    "t": 0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
     "n": 325,
-    "excess_move": 0.002,
+    "excess_move": -0.001,
     "se": 0.079,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": 0.03,
+    "t": -0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4601,28 +4601,16 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5924,
-    "excess_move": -0.019,
+    "n": 5928,
+    "excess_move": -0.018,
     "se": 0.019,
-    "n_toned": 295,
-    "hit_rate": 0.492,
+    "n_toned": 297,
+    "hit_rate": 0.488,
     "prior": 0.5,
-    "t": -1.0,
+    "t": -0.95,
     "significant": false,
     "measured": null,
     "weight": 0.5
-   },
-   "award": {
-    "n": 436,
-    "excess_move": -0.116,
-    "se": 0.059,
-    "n_toned": 13,
-    "hit_rate": 0.615,
-    "prior": 0.2,
-    "t": -1.97,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
    },
    "csr": {
     "n": 180,
@@ -4635,6 +4623,18 @@
     "significant": false,
     "measured": null,
     "weight": 0.2
+   },
+   "award": {
+    "n": 436,
+    "excess_move": -0.116,
+    "se": 0.058,
+    "n_toned": 13,
+    "hit_rate": 0.615,
+    "prior": 0.2,
+    "t": -2.0,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.01
    },
    "product": {
     "n": 669,
@@ -5150,8 +5150,8 @@
   "rows": 1766,
   "first": "2017-12-18",
   "last": "2026-12-18",
-  "traded_today": false,
-  "backfilled_cse": 189,
+  "traded_today": true,
+  "backfilled_cse": 188,
   "yahoo": {
    "tried": "2026-12-07",
    "rows": 1611,
