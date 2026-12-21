@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 02:46 (Colombo)",
+ "generated": "2026-12-22 01:57 (Colombo)",
  "symbol": "SPEN.N0000",
  "name": "Aitken Spence PLC",
  "sector": "Diversified holding company",
@@ -7,13 +7,9 @@
  "as_of": "2026-12-10",
  "price": {
   "last": 150.0,
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "history": [
-  {
-   "date": "2024-10-24",
-   "close": 120.0
-  },
   {
    "date": "2024-10-25",
    "close": 120.0
@@ -2088,6 +2084,10 @@
   },
   {
    "date": "2026-12-18",
+   "close": 150.0
+  },
+  {
+   "date": "2026-12-21",
    "close": 150.0
   }
  ],
@@ -4183,6 +4183,10 @@
   {
    "date": "2026-12-18",
    "close": 150.0
+  },
+  {
+   "date": "2026-12-25",
+   "close": 150.0
   }
  ],
  "regimes": [
@@ -4233,12 +4237,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-18",
-   "days": 474,
+   "to": "2026-12-21",
+   "days": 475,
    "start": 155.25,
    "end": 150.0,
-   "ann_return": -0.0174,
-   "ann_vol": 0.2281,
+   "ann_return": -0.0173,
+   "ann_vol": 0.2278,
    "max_drawdown": -0.2442
   }
  ],
@@ -4248,7 +4252,7 @@
    "from": "2016-12-05",
    "to": "2020-02-28",
    "days": 774,
-   "start": 8523.25,
+   "start": 8523.29,
    "end": 7586.1,
    "ann_return": -0.0354,
    "ann_vol": 0.0903,
@@ -4259,8 +4263,8 @@
    "from": "2020-03-02",
    "to": "2021-12-31",
    "days": 441,
-   "start": 7645.36,
-   "end": 14295.23,
+   "start": 7645.37,
+   "end": 14295.19,
    "ann_return": 0.4073,
    "ann_vol": 0.242,
    "max_drawdown": -0.2884
@@ -4270,8 +4274,8 @@
    "from": "2022-01-03",
    "to": "2022-12-30",
    "days": 237,
-   "start": 15072.58,
-   "end": 9642.57,
+   "start": 15072.54,
+   "end": 9642.54,
    "ann_return": -0.3636,
    "ann_vol": 0.3733,
    "max_drawdown": -0.5502
@@ -4281,7 +4285,7 @@
    "from": "2023-01-02",
    "to": "2024-12-31",
    "days": 479,
-   "start": 9641.88,
+   "start": 9641.85,
    "end": 16191.59,
    "ann_return": 0.2966,
    "ann_vol": 0.1248,
@@ -4290,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-18",
-   "days": 474,
+   "to": "2026-12-21",
+   "days": 475,
    "start": 16626.48,
-   "end": 20831.94,
-   "ann_return": 0.1221,
-   "ann_vol": 0.1585,
+   "end": 20815.86,
+   "ann_return": 0.1211,
+   "ann_vol": 0.1584,
    "max_drawdown": -0.1825
   }
  ],
@@ -4586,7 +4590,7 @@
   "dividend_yield": 0.0267
  },
  "model": {
-  "sigma": 0.2251,
+  "sigma": 0.2221,
   "vol_method": "50% EWMA + 50% last 756 days x 1.20 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.0,
@@ -4697,7 +4701,7 @@
     },
     {
      "day": "2017-11-16",
-     "runup": -0.0671,
+     "runup": -0.067,
      "post": -0.029
     },
     {
@@ -5024,7 +5028,7 @@
  "sector_coe": {
   "members": {
    "HAYL.N0000": {
-    "implied": 0.1304,
+    "implied": 0.1306,
     "used": true
    },
    "VONE.N0000": {
@@ -5032,7 +5036,7 @@
     "used": true
    },
    "JKH.N0000": {
-    "implied": 0.0884,
+    "implied": 0.0888,
     "used": false
    },
    "CARS.N0000": {
@@ -5044,11 +5048,11 @@
     "used": false
    },
    "MELS.N0000": {
-    "implied": 0.097,
+    "implied": 0.0969,
     "used": true
    },
    "CTHR.N0000": {
-    "implied": 0.1113,
+    "implied": 0.1088,
     "used": true
    },
    "CIC.N0000": {
@@ -5056,7 +5060,7 @@
     "used": true
    },
    "AEL.N0000": {
-    "implied": 0.1687,
+    "implied": 0.1669,
     "used": true
    },
    "SPEN.N0000": {
@@ -5083,6 +5087,28 @@
  "dossier": [],
  "debt_verdict": "Debt/equity 0.93x.",
  "news": [
+  {
+   "date": "2026-12-21",
+   "title": "BMW delivers new fleet to Aitken Spence Travels",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR3oyQVBSRHZ2MTN1azJHMml3MVZmd0d5a0E4ZHQzTVQ1ZWZSbjJ0LS1XUlBYUE9ZbHh1SlBZSE9OZEFZdDZ5T04yTF9rZE9NOUtnYTlEZW5kTXptclJwa0VTcno2MVFWYms1aGZNcHNOby1KSmlXVHJnTVFpM3NBTHpSN3FrZHZLb3ljcEZKQkF3U0xKZUwzaHpn?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Aitken Spence Cargo Honoured at SLFFA National Logistics Awards 2026",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NSjY5RDNsSzZYem1HYVZ3M1RNY3N6LTNiWW43UWxHUnJ0RVJmQU1NZFVaYkNJX24zSjdsUUQ3WGo5Sm1iSUtDWDlFaVhzU1JMcUFmUkx3?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
   {
    "date": "2026-12-14",
    "title": "Aitken Spence Hotels Recognises the Best in Bartending at the Spirit of Excellence Challenge",
@@ -5142,9 +5168,8 @@
    "tags": [
     "award"
    ],
-   "weight": 0.2,
-   "tone": 0.0,
-   "also_in": []
+   "weight": 0.01,
+   "tone": 0.0
   },
   {
    "date": "2026-12-03",
@@ -5169,6 +5194,17 @@
    "tone": 1.0
   },
   {
+   "date": "2026-12-03",
+   "title": "Aitken Spence and Lloyd\u2019s of London: Celebrating 150 years in partnership",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSE42bWZmSEJ1bjROVmlGcnNJQVBTekc2YkNKb1RfaURUZnFNVUp1dFg3eFFwcmExZ1NzMUpUOXg0RmFxUmtPcmdNYzgxYkhQQlREOGVwUlZDdEt3V29MaEdDakh5R2ZGQjJMN2k0UjFwZzUwV0xsd1paX3A0ZVBpUEU5ek0xeVNRM21uSW1qX3BJV0Mw?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
+  {
    "date": "2026-11-28",
    "title": "Aitken Spence Hotels advances digital learning with the launch of SEEN",
    "source": "Island.lk",
@@ -5188,7 +5224,7 @@
    "tags": [
     "award"
    ],
-   "weight": 0.2,
+   "weight": 0.01,
    "tone": 0.0
   },
   {
@@ -5199,7 +5235,7 @@
    "tags": [
     "award"
    ],
-   "weight": 0.2,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   },
@@ -5211,11 +5247,22 @@
    "tags": [
     "award"
    ],
-   "weight": 0.2,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": [
     "Ceylon Daily News"
    ]
+  },
+  {
+   "date": "2026-11-16",
+   "title": "Aitken Spence records strong 1-H performance with 71% growth in PBT",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTVSWnowSEZhd0xCTVREMjN1Sklya0xwZGdKbmJTb3dlR05kT0dONTItb2dGcTJKSmJsdWowX3c5c3pJR0d0RWV6bXBuSzRIbXczTkRnTHZ3dVZrZ3pKbDFGRTFxQVNMbEdqVjlBdU82UndsTDQwbHBPZ2hDRUVQS2hoM1RWV1A5NzNmU3VvV3pYSDhyTUluYURyOGs0cGhIbVRqbzVST2lSWUxGZGlxVjI0MnBzaE0?oc=5",
+   "tags": [
+    "results"
+   ],
+   "weight": 1.5,
+   "tone": 1.0
   },
   {
    "date": "2026-11-13",
@@ -5378,7 +5425,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-02",
@@ -5450,7 +5498,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-29",
@@ -5461,8 +5510,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-03-14",
@@ -5473,8 +5521,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-03-04",
@@ -5484,7 +5531,7 @@
    "tags": [
     "award"
    ],
-   "weight": 0.2,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   },
@@ -5511,80 +5558,32 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2026-02-17",
-   "title": "Third quarter financials highlight 30% PBT growth for Aitken Spence in FY 2025/26",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTTYyVzZWYzc0SGVLWlgzVEtvTlNIMVdYbS1NMkxHc0MwbTlJU29xbzJBTTJNMm1odEhPZGhmWTg5aGhaNll2VzBvLTNQdkQtaXp5a09ISTJ0OFJWeTcwbktEamVrYWpGb1hNcXUxMkdnOGVHWFdhaERjVHFvZ3JTWGphYmFhT1RSc2RHeGdBOHlHdHdlbDQ1NDlaYjR3eUty?oc=5",
-   "tags": [
-    "results"
-   ],
-   "weight": 1.5,
-   "tone": 1.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-02-13",
-   "title": "Tourism leads Aitken Spence turnaround as group profit climbs to Rs. 5.6bn",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZmxxSEZJWWU4OWxVWXd5NjB1UlIwVXRMWWRDSzBIWVNpV2N6Zmt6aWhBbFJGb2NsbGNpWXhoemhvampoMFhoYlNZTzlGYjJhTTdIVlp2VXJ1SUxUY0hpQlNhVlVlczYzTXJ4QnpIaVRPaFYyZkUtT1ZWTUJMYmNhOFd5VzJDa2xiWFAxa1ZPUDA4Y1F5bzBMTG05WWxlN0xoWUZUVGhEUDFVMTh2U1FxR2pPbVZfWEpWTkdLTjZJQlR3Mm9rNzZxdXlQaw?oc=5",
-   "tags": [
-    "results"
-   ],
-   "weight": 1.5,
-   "tone": 1.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-02-13",
-   "title": "Aitken Spence posts Rs. 67 b revenue",
-   "source": "The Morning",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrU0ZqUzFaendWdHRkRk5GZC1vMHdGeENBVDdoQUpKNTJPMU9UOXNBWnNUOHJ0b0lvWEp5ZnNmYnNRNHNkcm9hbWFZTC1zcmxiaUJPdW1GVFFRY2NmX0IyV010VWVHdw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-02-11",
-   "title": "Fitch assigns AA+(lka) first time rating to Aitken Spence Hotel",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnRLb3M4SWZGSk1ZWmxFN1BlckpPSDFLQzZrRng4RmNlcVRPZUhLaFFWUWVRT3hCcEdnbGRFQ3dTLTBwTm9ZQ3J4REJQZ0tQWUpSSHhuazZESjBrTi1pSzN3NnlQRkZEQ3lWcnozS1R3aW40WmZKOXB3NFJxMlpxSHJiUEdPRzkxSE9MMGZtWXZKWXFRV09BaUM5VUUzakJ4cFMxMl9MR0tHWEdH?oc=5",
-   "tags": [
-    "rating"
-   ],
-   "weight": 1.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
- "sentiment": 0.37,
+ "sentiment": 0.283,
  "news_calibration": {
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8384,
+  "events": 8444,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
     "n": 119,
-    "excess_move": -0.108,
+    "excess_move": -0.107,
     "se": 0.089,
     "n_toned": 82,
     "hit_rate": 0.549,
     "prior": 1.5,
-    "t": -1.21,
+    "t": -1.2,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
     "n": 58,
-    "excess_move": -0.103,
+    "excess_move": -0.102,
     "se": 0.204,
     "n_toned": 28,
     "hit_rate": 0.357,
@@ -5595,13 +5594,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 295,
-    "excess_move": 0.046,
-    "se": 0.08,
-    "n_toned": 166,
-    "hit_rate": 0.572,
+    "n": 303,
+    "excess_move": 0.031,
+    "se": 0.079,
+    "n_toned": 171,
+    "hit_rate": 0.585,
     "prior": 1.5,
-    "t": 0.57,
+    "t": 0.39,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5631,97 +5630,97 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 325,
-    "excess_move": -0.001,
+    "n": 327,
+    "excess_move": -0.004,
     "se": 0.079,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.01,
+    "t": -0.05,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
-    "n": 19,
-    "excess_move": -0.194,
-    "se": 0.256,
+    "n": 21,
+    "excess_move": -0.213,
+    "se": 0.237,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -0.76,
+    "t": -0.9,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
-    "n": 11,
-    "excess_move": -0.572,
-    "se": 0.194,
+    "n": 13,
+    "excess_move": -0.637,
+    "se": 0.17,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -2.95,
+    "t": -3.75,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 266,
-    "excess_move": -0.13,
+    "n": 268,
+    "excess_move": -0.133,
     "se": 0.07,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.86,
+    "t": -1.9,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5930,
-    "excess_move": -0.018,
+    "n": 5952,
+    "excess_move": -0.019,
     "se": 0.019,
-    "n_toned": 298,
+    "n_toned": 302,
     "hit_rate": 0.49,
     "prior": 0.5,
-    "t": -0.95,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
+   "csr": {
+    "n": 186,
+    "excess_move": -0.107,
+    "se": 0.098,
+    "n_toned": 3,
+    "hit_rate": 0.667,
+    "prior": 0.2,
+    "t": -1.09,
+    "significant": false,
+    "measured": null,
+    "weight": 0.2
+   },
    "award": {
-    "n": 437,
-    "excess_move": -0.113,
+    "n": 441,
+    "excess_move": -0.125,
     "se": 0.058,
     "n_toned": 13,
     "hit_rate": 0.615,
     "prior": 0.2,
-    "t": -1.95,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
-   },
-   "csr": {
-    "n": 180,
-    "excess_move": -0.1,
-    "se": 0.1,
-    "n_toned": 3,
-    "hit_rate": 0.667,
-    "prior": 0.2,
-    "t": -1.0,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
+    "t": -2.16,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.01
    },
    "product": {
-    "n": 670,
-    "excess_move": -0.122,
-    "se": 0.046,
+    "n": 682,
+    "excess_move": -0.132,
+    "se": 0.045,
     "n_toned": 27,
     "hit_rate": 0.407,
     "prior": 0.4,
-    "t": -2.65,
+    "t": -2.93,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5871,10 +5870,10 @@
   },
   {
    "week": "2026-11-16",
-   "n": 2,
-   "pos": 0,
+   "n": 3,
+   "pos": 1,
    "neg": 0,
-   "tone": 0.0
+   "tone": 0.987
   },
   {
    "week": "2026-11-23",
@@ -5885,10 +5884,10 @@
   },
   {
    "week": "2026-11-30",
-   "n": 3,
+   "n": 4,
    "pos": 1,
    "neg": 0,
-   "tone": 0.682
+   "tone": 0.743
   },
   {
    "week": "2026-12-07",
@@ -5899,10 +5898,17 @@
   },
   {
    "week": "2026-12-14",
-   "n": 2,
+   "n": 3,
    "pos": 1,
    "neg": 0,
-   "tone": 0.75
+   "tone": 0.746
+  },
+  {
+   "week": "2026-12-21",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
   }
  ],
  "fund_hist": [
@@ -6014,245 +6020,245 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.08,
-  "usd_lkr_date": "2026-12-18",
+  "usd_lkr": 333.2,
+  "usd_lkr_date": "2026-12-21",
   "usd_lkr_ytd_pct": 8.5,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 145.44313630397866,
-   "p25": 148.16475442497546,
-   "p50": 151.27294611981614,
-   "p75": 154.57668315950656,
-   "p90": 157.4291920532843,
+   "p10": 145.2681881794533,
+   "p25": 147.9499717242843,
+   "p50": 151.0118685415133,
+   "p75": 154.26547937062836,
+   "p90": 157.0739621226844,
    "fair_value": 150.31583693432643
   },
   {
    "week": 2,
-   "p10": 144.1334137989632,
-   "p25": 148.16328117041726,
-   "p50": 152.91309277259262,
-   "p75": 157.391478227849,
-   "p90": 161.59778062979603,
+   "p10": 143.7450993378242,
+   "p25": 147.7098147821397,
+   "p50": 152.38099278409635,
+   "p75": 156.7834659907277,
+   "p90": 160.91694695315633,
    "fair_value": 150.6164797930353
   },
   {
    "week": 3,
-   "p10": 142.53871539208208,
-   "p25": 147.3380558746117,
-   "p50": 152.77035842384709,
-   "p75": 158.32427716675335,
-   "p90": 163.32784176892912,
+   "p10": 142.253843951235,
+   "p25": 146.97870924974933,
+   "p50": 152.32424327362605,
+   "p75": 157.78683273206622,
+   "p90": 162.70592887864933,
    "fair_value": 150.91772395983207
   },
   {
    "week": 4,
-   "p10": 141.19499715171784,
-   "p25": 146.50465951220662,
-   "p50": 152.57088390889257,
-   "p75": 158.99024732026442,
-   "p90": 164.89238779665575,
+   "p10": 140.99626627042883,
+   "p25": 146.2264962514601,
+   "p50": 152.19888359876853,
+   "p75": 158.5155035014389,
+   "p90": 164.32017624656476,
    "fair_value": 151.2195706373777
   },
   {
    "week": 5,
-   "p10": 139.97587828444557,
-   "p25": 145.7158857958673,
-   "p50": 152.70051936404258,
-   "p75": 159.94765064388494,
-   "p90": 166.32225475185115,
+   "p10": 139.85038283360407,
+   "p25": 145.50728805721548,
+   "p50": 152.38680569962554,
+   "p75": 159.52043970692597,
+   "p90": 165.79164362728275,
    "fair_value": 151.52202103073853
   },
   {
    "week": 6,
-   "p10": 138.0724175251001,
-   "p25": 144.13896955010202,
-   "p50": 151.87551149822866,
-   "p75": 159.64846453599807,
-   "p90": 166.7302733304076,
+   "p10": 138.00810383426375,
+   "p25": 143.9892900350564,
+   "p50": 151.6121178077852,
+   "p75": 159.26560967694607,
+   "p90": 166.23424939058364,
    "fair_value": 151.82507634739108
   },
   {
    "week": 7,
-   "p10": 136.11082215277204,
-   "p25": 142.89529300283576,
-   "p50": 150.85918794712296,
-   "p75": 159.35626935174307,
-   "p90": 167.03316240978054,
+   "p10": 136.10047199582624,
+   "p25": 142.79182762180622,
+   "p50": 150.64103222738004,
+   "p75": 159.00966175544698,
+   "p90": 166.56537888334793,
    "fair_value": 152.12873779722693
   },
   {
    "week": 8,
-   "p10": 135.61399271308335,
-   "p25": 143.3346177745875,
-   "p50": 151.52915722332705,
-   "p75": 160.38793853552,
-   "p90": 168.8605245611291,
+   "p10": 135.65072812114644,
+   "p25": 143.2676840768997,
+   "p50": 151.3462148747435,
+   "p75": 160.07304301922187,
+   "p90": 168.41341268387953,
    "fair_value": 152.43300659255763
   },
   {
    "week": 9,
-   "p10": 135.0222515058721,
-   "p25": 143.00714420200865,
-   "p50": 152.11758699958324,
-   "p75": 161.4373448494493,
-   "p90": 170.98130929286702,
+   "p10": 135.10020002233796,
+   "p25": 142.98017679761983,
+   "p50": 151.963770160626,
+   "p75": 161.14634639697834,
+   "p90": 170.54250911734135,
    "fair_value": 152.73788394811928
   },
   {
    "week": 10,
-   "p10": 135.0247731644921,
-   "p25": 143.33060010170607,
-   "p50": 152.635018372077,
-   "p75": 162.54356676053038,
-   "p90": 172.63251877480315,
+   "p10": 135.13077707128284,
+   "p25": 143.32904851194183,
+   "p50": 152.50547672362572,
+   "p75": 162.26953666259578,
+   "p90": 172.20322014833687,
    "fair_value": 153.04337108107765
   },
   {
    "week": 11,
-   "p10": 134.4860047337248,
-   "p25": 143.25042852558704,
-   "p50": 153.1900351947436,
-   "p75": 163.44200149940704,
-   "p90": 173.88530737183123,
+   "p10": 134.62239082327505,
+   "p25": 143.27509825077846,
+   "p50": 153.0794920614406,
+   "p75": 163.18311775769462,
+   "p90": 173.46663143024486,
    "fair_value": 153.3494692110329
   },
   {
    "week": 12,
-   "p10": 134.1732044280086,
-   "p25": 142.99048218149588,
-   "p50": 153.51723582007742,
-   "p75": 164.56396370538926,
-   "p90": 175.1157568222673,
+   "p10": 134.33351171364265,
+   "p25": 143.0399399954963,
+   "p50": 153.4250169361817,
+   "p75": 164.31287246910006,
+   "p90": 174.7038037351104,
    "fair_value": 153.6561795600245
   },
   {
    "week": 13,
-   "p10": 133.60847600756549,
-   "p25": 142.88425216246142,
-   "p50": 154.16442473082492,
-   "p75": 165.73074550010708,
-   "p90": 175.91844258509641,
+   "p10": 133.7927721052825,
+   "p25": 142.95340664578652,
+   "p50": 154.08292277999095,
+   "p75": 165.4834979761317,
+   "p90": 175.51639476960418,
    "fair_value": 153.96350335253607
   },
   {
    "week": 14,
-   "p10": 133.6703949598952,
-   "p25": 142.89654468528477,
-   "p50": 154.45906468647084,
-   "p75": 166.46198957625435,
-   "p90": 177.58469356197156,
+   "p10": 133.86877739639553,
+   "p25": 142.98137799978727,
+   "p50": 154.39057905197876,
+   "p75": 166.22230992613805,
+   "p90": 177.17620266626452,
    "fair_value": 154.27144181550028
   },
   {
    "week": 15,
-   "p10": 133.2407854026251,
-   "p25": 142.75571354083615,
-   "p50": 154.7648368367923,
-   "p75": 167.23335837576306,
-   "p90": 179.0866266737882,
+   "p10": 133.45713505546118,
+   "p25": 142.8561272795443,
+   "p50": 154.70706894654234,
+   "p75": 166.99839596060306,
+   "p90": 178.6718704839107,
    "fair_value": 154.57999617830382
   },
   {
    "week": 16,
-   "p10": 133.2443868080293,
-   "p25": 142.74846609031778,
-   "p50": 155.05354921263208,
-   "p75": 167.92088778863874,
-   "p90": 179.8579535997954,
+   "p10": 133.4720098086059,
+   "p25": 142.86108295408815,
+   "p50": 155.00496477590843,
+   "p75": 167.69000727255275,
+   "p90": 179.44634652043086,
    "fair_value": 154.88916767279215
   },
   {
    "week": 17,
-   "p10": 132.37185736037668,
-   "p25": 142.92400317002182,
-   "p50": 155.35478466787984,
-   "p75": 168.44545759140252,
-   "p90": 181.10211214949615,
+   "p10": 132.6195594793216,
+   "p25": 143.04515766204833,
+   "p50": 155.3137517330063,
+   "p75": 168.21949585259003,
+   "p90": 180.68462638020247,
    "fair_value": 155.1989575332746
   },
   {
    "week": 18,
-   "p10": 132.14415156775652,
-   "p25": 142.9645341977314,
-   "p50": 155.5758171672598,
-   "p75": 169.00997329105707,
-   "p90": 181.90103465880824,
+   "p10": 132.40334669240187,
+   "p25": 143.09478080769793,
+   "p50": 155.5422121855066,
+   "p75": 168.7870502787907,
+   "p90": 181.48323454647198,
    "fair_value": 155.5093669965291
   },
   {
    "week": 19,
-   "p10": 132.09979594922888,
-   "p25": 143.17017959600688,
-   "p50": 156.0595820291377,
-   "p75": 169.63341108798386,
-   "p90": 182.90371489844924,
+   "p10": 132.3674948117388,
+   "p25": 143.30652789133381,
+   "p50": 156.02884500564198,
+   "p75": 169.4115897747401,
+   "p90": 182.48126984778398,
    "fair_value": 155.8203973018074
   },
   {
    "week": 20,
-   "p10": 131.89626883077503,
-   "p25": 143.13639242984502,
-   "p50": 156.1301604640122,
-   "p75": 170.42348125681,
-   "p90": 184.29304601234224,
+   "p10": 132.1735270518827,
+   "p25": 143.28102492007343,
+   "p50": 156.10703869480136,
+   "p75": 170.1994303003497,
+   "p90": 183.85894291699256,
    "fair_value": 156.13204969083964
   },
   {
    "week": 21,
-   "p10": 130.89190686899886,
-   "p25": 142.31835363116608,
-   "p50": 155.49810870229726,
-   "p75": 170.00703772485988,
-   "p90": 183.4588843204097,
+   "p10": 131.1753884867496,
+   "p25": 142.46758063691823,
+   "p50": 155.47752589939233,
+   "p75": 169.78256185068932,
+   "p90": 183.030795914239,
    "fair_value": 156.44432540783967
   },
   {
    "week": 22,
-   "p10": 129.56610285894993,
-   "p25": 141.39289718976946,
-   "p50": 154.80279502572216,
-   "p75": 169.02060472181904,
-   "p90": 183.74401950017645,
+   "p10": 129.8588552716699,
+   "p25": 141.54749117885765,
+   "p50": 154.7850211936696,
+   "p75": 168.80340357368624,
+   "p90": 183.3037407191502,
    "fair_value": 156.7572256995098
   },
   {
    "week": 23,
-   "p10": 129.6066802479301,
-   "p25": 141.87049172992602,
-   "p50": 155.61508703019018,
-   "p75": 170.6876569327538,
-   "p90": 185.52735709899383,
+   "p10": 129.91134434913567,
+   "p25": 142.0327407957159,
+   "p50": 155.60117412814301,
+   "p75": 170.46223782699204,
+   "p90": 185.0765931964147,
    "fair_value": 157.07075181504587
   },
   {
    "week": 24,
-   "p10": 130.1603169399292,
-   "p25": 142.27691172378434,
-   "p50": 156.25827148164325,
-   "p75": 171.84105523655938,
-   "p90": 187.15120131428955,
+   "p10": 130.4689526857275,
+   "p25": 142.44520231697462,
+   "p50": 156.2477860835536,
+   "p75": 171.611971223081,
+   "p90": 186.68923601586107,
    "fair_value": 157.38490500614213
   },
   {
    "week": 25,
-   "p10": 130.09635694072094,
-   "p25": 142.47002903811193,
-   "p50": 157.11983428361822,
-   "p75": 173.04763767886962,
-   "p90": 188.44188328404883,
+   "p10": 130.41407802463203,
+   "p25": 142.64513849120132,
+   "p50": 157.1078768731805,
+   "p75": 172.81193848340558,
+   "p90": 187.97159728838315,
    "fair_value": 157.6996865269964
   },
   {
    "week": 26,
-   "p10": 130.21014845242746,
-   "p25": 142.58491492984223,
-   "p50": 157.6161871623114,
-   "p75": 174.3897251445272,
-   "p90": 190.67869976795558,
+   "p10": 130.53377942946898,
+   "p25": 142.7664551800876,
+   "p50": 157.606203478648,
+   "p75": 174.1438102254143,
+   "p90": 190.18334296730154,
    "fair_value": 158.0150976343149
   }
  ],
@@ -6269,7 +6275,7 @@
   "checks": [
    {
     "id": "price",
-    "label": "Last close (2026-12-18)",
+    "label": "Last close (2026-12-21)",
     "ours": 150.0,
     "ref": 150.0,
     "diff": 0.0,
@@ -6383,7 +6389,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "79 days old. Current.",
+    "note": "82 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/SPEN.N0000/statistics/"
@@ -6421,9 +6427,9 @@
   ]
  },
  "data_status": {
-  "rows": 2383,
+  "rows": 2384,
   "first": "2016-12-14",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {

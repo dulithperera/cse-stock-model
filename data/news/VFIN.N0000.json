@@ -8,7 +8,8 @@
    "general"
   ],
   "weight": 0.5,
-  "tone": 1.0
+  "tone": 1.0,
+  "also_in": []
  },
  {
   "date": "2026-12-06",
@@ -19,8 +20,7 @@
    "results"
   ],
   "weight": 1.5,
-  "tone": 1.0,
-  "also_in": []
+  "tone": 1.0
  },
  {
   "date": "2026-11-18",
@@ -32,7 +32,9 @@
   ],
   "weight": 0.5,
   "tone": 0.0,
-  "also_in": []
+  "also_in": [
+   "dailynews.lk"
+  ]
  },
  {
   "date": "2026-11-13",
@@ -117,7 +119,7 @@
   "weight": 0.5,
   "tone": 1.0,
   "also_in": [
-   "Ceylon Daily News"
+   "dailynews.lk"
   ]
  },
  {
@@ -129,8 +131,7 @@
    "general"
   ],
   "weight": 0.5,
-  "tone": 0.0,
-  "also_in": []
+  "tone": 0.0
  },
  {
   "date": "2026-04-23",
@@ -289,7 +290,8 @@
    "general"
   ],
   "weight": 0.5,
-  "tone": 0.0
+  "tone": 0.0,
+  "also_in": []
  },
  {
   "date": "2025-07-12",
@@ -362,7 +364,8 @@
    "general"
   ],
   "weight": 0.5,
-  "tone": 1.0
+  "tone": 1.0,
+  "also_in": []
  },
  {
   "date": "2025-01-20",
@@ -399,7 +402,7 @@
   "weight": 0.01,
   "tone": 0.0,
   "also_in": [
-   "dailynews.lk"
+   "Daily Mirror - Sri Lanka"
   ]
  },
  {
@@ -500,7 +503,9 @@
   ],
   "weight": 1.0,
   "tone": 0.0,
-  "also_in": []
+  "also_in": [
+   "Daily Mirror - Sri Lanka"
+  ]
  },
  {
   "date": "2023-09-26",
@@ -663,6 +668,17 @@
   "also_in": []
  },
  {
+  "date": "2021-11-22",
+  "title": "Vallibel Finance records robust financial earnings for 1H2021/22, profits grow by impressive 158.1%",
+  "source": "Daily FT",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3JGVHJwbVJZclFfU1ZLV3hvVmRQNXRoUldVaWlKN3BKMmZMVGd5Q0VtLUM3NDA1UEwzZFBJQWpIUnY2aERtQXlad3dOOFdMaXczbk94QXFJOGZ3ZHJ4dlBMNVF1UmR0SnBBRlZ2MTJYVUdZaXVCT0I4TmY5WnlEc1RHeDJVMDNVUHVmMDZCOFgzQ0RoMTMxbmlMbnhaU0MyeHJzNkRjQnV3YnNSMWcweFhBVmhnVnhsUFF3Y0VIQzh2SVhiakRkSDUtTU1md3RLZWl5aDQyUWx4NHpS?oc=5",
+  "tags": [
+   "results"
+  ],
+  "weight": 1.5,
+  "tone": 1.0
+ },
+ {
   "date": "2021-08-02",
   "title": "Vallibel Finance profits soared in June quarter on new loans",
   "source": "Island.lk",
@@ -766,7 +782,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0,
   "also_in": []
  },
@@ -841,7 +857,6 @@
   "weight": 1.0,
   "tone": 0.0,
   "also_in": [
-   "Daily Mirror - Sri Lanka",
    "PressReader"
   ]
  },
@@ -877,7 +892,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -924,8 +939,7 @@
    "results"
   ],
   "weight": 1.5,
-  "tone": 1.0,
-  "also_in": []
+  "tone": 1.0
  },
  {
   "date": "2017-01-15",
@@ -944,18 +958,6 @@
   "title": "Vallibel Finance relocates branch in Kalutara",
   "source": "Daily FT",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlJqNndjUVRTMTE5d09RZWUyeEVXUTl2dnREWENnMENVSXBxbE5OdUQ4ZWprOWtPcGZEZm96MHpDV25WSnZjVW1TQkZEZUFWYWhjcFpTVzRwUGxkRmNEMnl0dHVhSVBjek1wbzhtX1E5SHh2RVoydThXZ19kUFlmbU41WlpxcWk4clBUYmVVRjJEQ2F6ZlFr?oc=5",
-  "tags": [
-   "general"
-  ],
-  "weight": 0.5,
-  "tone": 0.0,
-  "also_in": []
- },
- {
-  "date": "2016-10-31",
-  "title": "Vallibel Finance sets foot in Balangoda and Uragasmanhandiya",
-  "source": "Daily FT",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmU4T3dqZGhqSmIyNDR5Q2ppVzVxTWpWTVZIRHR0bGpoM3lKYW1CUlptTm0ybDhZZGFnSXlqTk5wUXJvdzJNNGdWVWNhX3BMbXliYThlci1BZFkzdTVFeWxjRFpTaTBkWXU5bGgydFQtLTVMTV80bWVOZE9GWHQzRDRlYWFMeGtPTmpvQ1dELVN3YVlmTjIzZjBqblk0Wi1QTGZGd2x6ZW9FRmc?oc=5",
   "tags": [
    "general"
   ],

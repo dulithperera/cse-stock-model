@@ -1,19 +1,15 @@
 {
- "generated": "2026-12-19 02:46 (Colombo)",
+ "generated": "2026-12-22 01:57 (Colombo)",
  "symbol": "SERV.N0000",
  "name": "The Kingsbury PLC",
  "sector": "Hotels & travel",
  "sector_group": "Hotels",
  "as_of": "2026-12-07",
  "price": {
-  "last": 13.9,
-  "date": "2026-12-18"
+  "last": 13.5,
+  "date": "2026-12-21"
  },
  "history": [
-  {
-   "date": "2024-10-24",
-   "close": 10.100000381469727
-  },
   {
    "date": "2024-10-25",
    "close": 10.100000381469727
@@ -2089,6 +2085,10 @@
   {
    "date": "2026-12-18",
    "close": 13.9
+  },
+  {
+   "date": "2026-12-21",
+   "close": 13.5
   }
  ],
  "history_weekly": [
@@ -4187,6 +4187,10 @@
   {
    "date": "2026-12-18",
    "close": 13.9
+  },
+  {
+   "date": "2026-12-25",
+   "close": 13.5
   }
  ],
  "regimes": [
@@ -4237,12 +4241,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-18",
-   "days": 474,
+   "to": "2026-12-21",
+   "days": 475,
    "start": 12.7,
-   "end": 13.9,
-   "ann_return": 0.0472,
-   "ann_vol": 0.3784,
+   "end": 13.5,
+   "ann_return": 0.0316,
+   "ann_vol": 0.3786,
    "max_drawdown": -0.4701
   }
  ],
@@ -4252,7 +4256,7 @@
    "from": "2016-12-05",
    "to": "2020-02-28",
    "days": 774,
-   "start": 8523.25,
+   "start": 8523.29,
    "end": 7586.1,
    "ann_return": -0.0354,
    "ann_vol": 0.0903,
@@ -4263,8 +4267,8 @@
    "from": "2020-03-02",
    "to": "2021-12-31",
    "days": 441,
-   "start": 7645.36,
-   "end": 14295.23,
+   "start": 7645.37,
+   "end": 14295.19,
    "ann_return": 0.4073,
    "ann_vol": 0.242,
    "max_drawdown": -0.2884
@@ -4274,8 +4278,8 @@
    "from": "2022-01-03",
    "to": "2022-12-30",
    "days": 237,
-   "start": 15072.58,
-   "end": 9642.57,
+   "start": 15072.54,
+   "end": 9642.54,
    "ann_return": -0.3636,
    "ann_vol": 0.3733,
    "max_drawdown": -0.5502
@@ -4285,7 +4289,7 @@
    "from": "2023-01-02",
    "to": "2024-12-31",
    "days": 479,
-   "start": 9641.88,
+   "start": 9641.85,
    "end": 16191.59,
    "ann_return": 0.2966,
    "ann_vol": 0.1248,
@@ -4294,12 +4298,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-18",
-   "days": 474,
+   "to": "2026-12-21",
+   "days": 475,
    "start": 16626.48,
-   "end": 20831.94,
-   "ann_return": 0.1221,
-   "ann_vol": 0.1585,
+   "end": 20815.86,
+   "ann_return": 0.1211,
+   "ann_vol": 0.1584,
    "max_drawdown": -0.1825
   }
  ],
@@ -4316,18 +4320,18 @@
   "dps_annual": 0.0
  },
  "valuation": {
-  "pe": 19.86,
+  "pe": 19.29,
   "pe_basis": "reported TTM EPS",
-  "pb": 2.36,
-  "fair_pb": 1.745,
-  "fair_value": 10.26,
+  "pb": 2.3,
+  "fair_pb": 1.741,
+  "fair_value": 10.24,
   "implied_coe": null,
   "mode": "pb_roe_fit",
   "sotp": null,
-  "pb_override": 1.7448,
+  "pb_override": 1.7407,
   "neutral_reason": null,
   "reference_fair_value": null,
-  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.5248 + 7.825 x ROE (R2 0.54, n 18)",
+  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.5994 + 8.348 x ROE (R2 0.69, n 17)",
   "earnings_check": {
    "ttm": 341.09,
    "fy": [
@@ -4340,12 +4344,12 @@
    "ratio": 0.87,
    "flag": null,
    "text": null,
-   "fair_value_avg_profit": 12.06
+   "fair_value_avg_profit": 12.16
   },
   "dividend_yield": 0.0
  },
  "model": {
-  "sigma": 0.2763,
+  "sigma": 0.2798,
   "vol_method": "50% EWMA + 50% last 756 days x 0.80 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.4,
@@ -4356,7 +4360,7 @@
     {
      "xd": "2017-04-17",
      "yield": 0.0312,
-     "runup": -0.0375,
+     "runup": -0.0371,
      "xd_return": 0.025
     }
    ],
@@ -4364,213 +4368,213 @@
   },
   "xd_drop_ratio": 1.0,
   "results_week_vol_multiplier": 1.0,
-  "results_runup": -0.0027,
+  "results_runup": -0.0025,
   "results_study": {
-   "runup": -0.0027,
-   "post": -0.018,
+   "runup": -0.0025,
+   "post": -0.0178,
    "vol_multiplier": 1.0,
    "events_used": 40,
    "method": "median of 40 past results",
    "detail": [
     {
      "day": "2017-02-14",
-     "runup": 0.0432,
-     "post": 0.0889
+     "runup": 0.0434,
+     "post": 0.089
     },
     {
      "day": "2017-05-18",
-     "runup": -0.0263,
-     "post": -0.015
+     "runup": -0.0262,
+     "post": -0.0148
     },
     {
      "day": "2017-08-02",
-     "runup": -0.0483,
-     "post": -0.0507
+     "runup": -0.0482,
+     "post": -0.0506
     },
     {
      "day": "2017-11-20",
-     "runup": 0.0045,
-     "post": -0.0321
+     "runup": 0.0047,
+     "post": -0.032
     },
     {
      "day": "2018-02-16",
-     "runup": 0.096,
-     "post": 0.093
+     "runup": 0.0961,
+     "post": 0.0931
     },
     {
      "day": "2018-05-10",
-     "runup": -0.0818,
-     "post": -0.045
+     "runup": -0.0817,
+     "post": -0.0448
     },
     {
      "day": "2018-08-16",
-     "runup": 0.0214,
-     "post": -0.021
+     "runup": 0.0216,
+     "post": -0.0208
     },
     {
      "day": "2018-11-07",
-     "runup": 0.0373,
-     "post": -0.0362
+     "runup": 0.0375,
+     "post": -0.036
     },
     {
      "day": "2019-02-21",
-     "runup": -0.0508,
-     "post": -0.0912
+     "runup": -0.0507,
+     "post": -0.0911
     },
     {
      "day": "2019-05-06",
-     "runup": -0.1016,
-     "post": -0.0691
-    },
-    {
-     "day": "2019-08-09",
-     "runup": -0.0027,
-     "post": -0.0276
-    },
-    {
-     "day": "2019-11-18",
-     "runup": 0.0125,
-     "post": -0.0029
-    },
-    {
-     "day": "2020-02-11",
-     "runup": -0.1458,
-     "post": -0.0624
-    },
-    {
-     "day": "2020-05-15",
-     "runup": -0.1511,
-     "post": 0.1682
-    },
-    {
-     "day": "2020-08-11",
-     "runup": -0.0221,
-     "post": -0.0128
-    },
-    {
-     "day": "2020-11-10",
-     "runup": 0.0471,
-     "post": 0.0258
-    },
-    {
-     "day": "2021-02-10",
-     "runup": 0.0135,
-     "post": -0.1128
-    },
-    {
-     "day": "2021-05-19",
-     "runup": 0.0478,
-     "post": 0.0606
-    },
-    {
-     "day": "2021-08-06",
-     "runup": -0.0876,
-     "post": -0.1097
-    },
-    {
-     "day": "2021-11-10",
-     "runup": -0.0244,
-     "post": -0.0029
-    },
-    {
-     "day": "2022-02-18",
-     "runup": -0.0325,
-     "post": -0.0872
-    },
-    {
-     "day": "2022-05-18",
-     "runup": 0.0619,
-     "post": -0.1223
-    },
-    {
-     "day": "2022-08-02",
-     "runup": 0.0521,
-     "post": 0.1455
-    },
-    {
-     "day": "2022-11-14",
-     "runup": 0.0196,
-     "post": -0.0252
-    },
-    {
-     "day": "2023-03-01",
-     "runup": 0.1479,
-     "post": 0.0183
-    },
-    {
-     "day": "2023-05-18",
-     "runup": -0.0027,
+     "runup": -0.1015,
      "post": -0.0689
     },
     {
+     "day": "2019-08-09",
+     "runup": -0.0025,
+     "post": -0.0275
+    },
+    {
+     "day": "2019-11-18",
+     "runup": 0.0126,
+     "post": -0.0028
+    },
+    {
+     "day": "2020-02-11",
+     "runup": -0.1456,
+     "post": -0.0622
+    },
+    {
+     "day": "2020-05-15",
+     "runup": -0.151,
+     "post": 0.1683
+    },
+    {
+     "day": "2020-08-11",
+     "runup": -0.022,
+     "post": -0.0127
+    },
+    {
+     "day": "2020-11-10",
+     "runup": 0.0472,
+     "post": 0.0259
+    },
+    {
+     "day": "2021-02-10",
+     "runup": 0.0136,
+     "post": -0.1126
+    },
+    {
+     "day": "2021-05-19",
+     "runup": 0.0479,
+     "post": 0.0607
+    },
+    {
+     "day": "2021-08-06",
+     "runup": -0.0874,
+     "post": -0.1096
+    },
+    {
+     "day": "2021-11-10",
+     "runup": -0.0243,
+     "post": -0.0028
+    },
+    {
+     "day": "2022-02-18",
+     "runup": -0.0324,
+     "post": -0.0871
+    },
+    {
+     "day": "2022-05-18",
+     "runup": 0.062,
+     "post": -0.1221
+    },
+    {
+     "day": "2022-08-02",
+     "runup": 0.0523,
+     "post": 0.1456
+    },
+    {
+     "day": "2022-11-14",
+     "runup": 0.0197,
+     "post": -0.025
+    },
+    {
+     "day": "2023-03-01",
+     "runup": 0.148,
+     "post": 0.0185
+    },
+    {
+     "day": "2023-05-18",
+     "runup": -0.0025,
+     "post": -0.0688
+    },
+    {
      "day": "2023-08-16",
-     "runup": -0.0027,
-     "post": 0.1083
+     "runup": -0.0025,
+     "post": 0.1084
     },
     {
      "day": "2023-11-08",
-     "runup": -0.0306,
-     "post": -0.0124
+     "runup": -0.0305,
+     "post": -0.0123
     },
     {
      "day": "2024-03-05",
-     "runup": -0.0118,
-     "post": -0.0029
+     "runup": -0.0117,
+     "post": -0.0028
     },
     {
      "day": "2024-05-08",
-     "runup": -0.0205,
-     "post": -0.0303
+     "runup": -0.0204,
+     "post": -0.0302
     },
     {
      "day": "2024-08-09",
-     "runup": -0.0325,
-     "post": -0.0131
+     "runup": -0.0324,
+     "post": -0.013
     },
     {
      "day": "2024-11-18",
-     "runup": 0.0909,
-     "post": 0.0744
+     "runup": 0.091,
+     "post": 0.0745
     },
     {
      "day": "2025-02-13",
-     "runup": -0.1794,
-     "post": 0.0054
+     "runup": -0.1792,
+     "post": 0.0056
     },
     {
      "day": "2025-05-02",
-     "runup": 0.0473,
-     "post": -0.0276
+     "runup": 0.0475,
+     "post": -0.0275
     },
     {
      "day": "2025-08-20",
-     "runup": 0.0341,
-     "post": 0.1321
+     "runup": 0.0343,
+     "post": 0.1322
     },
     {
      "day": "2025-11-14",
-     "runup": -0.0557,
-     "post": 0.0501
+     "runup": -0.0556,
+     "post": 0.0502
     },
     {
      "day": "2026-02-11",
-     "runup": -0.0932,
-     "post": -0.0515
+     "runup": -0.0931,
+     "post": -0.0513
     },
     {
      "day": "2026-05-06",
-     "runup": -0.0399,
-     "post": -0.0683
+     "runup": -0.0398,
+     "post": -0.0682
     },
     {
      "day": "2026-08-11",
-     "runup": 0.0255,
-     "post": -0.0311
+     "runup": 0.0256,
+     "post": -0.031
     },
     {
      "day": "2026-11-10",
-     "runup": 0.1399,
-     "post": -0.01
+     "runup": 0.14,
+     "post": -0.0098
     }
    ]
   }
@@ -4726,11 +4730,12 @@
  ],
  "sector_coe": null,
  "sector_pb_fit": {
-  "a": -0.5248,
-  "b": 7.825,
-  "r2": 0.54,
-  "n": 18,
+  "a": -0.5994,
+  "b": 8.348,
+  "r2": 0.69,
+  "n": 17,
   "excluded": [
+   "MARA.N0000",
    "BRR.N0000"
   ]
  },
@@ -4755,6 +4760,50 @@
  "debt_verdict": "Low debt (D/E 0.27).",
  "news": [
   {
+   "date": "2026-12-21",
+   "title": "Karen Kingsbury\u2019s The Christmas Ring Blu-ray Review",
+   "source": "DoBlu.com",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMTU4SFBfTkt6TzdGSGtIZW8xX3hFZkdpTm1ma3d5TjNMaXdLZFFZM1kyWXBSSGRNLUxBR2VHRENyT3hLbFJFRk1tOW84UHR0SXZqSVpTaTMwOEsyUHZLanlJbEo2V216MEhUQlgxcGdVd3hLVjRCZjV3cU0wR1ZGQ0MtdFI0U0x4bXlWUA?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-20",
+   "title": "What Matt Kingsbury's Return Means for Minnesota's 2027 Linebacker Room",
+   "source": "On3",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYV92RHd0NWFXVmE5OUQwWDI0ZFBES0tsbnpGanBlTGhoa3RRcWg4dWpmcTZoY2tkMWx2YlpGbUZWbnk0Mmx2LUJOMzloandGSU1yRG9kSUVScFRvZFk2NklUeU03Q3J3NDhTY1N4U2dvVmxwaVllVmFvYnN3OVBtWmhoRWU0bmhEU3UtS1ctMA?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Ex-NFL coach hints it wasn\u2019t Dan Quinn\u2019s idea to part with Kliff Kingsbury",
+   "source": "Commanders Wire",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaUptUUs5czN1Q0R3OE5RamFHbXdncEFqckYtQjJFb2ZwdUpUYXBoVVRCcEpUUDh6M0FOTEF5Y25sOU03N1o5blBPMlByeDg3N3pUTVQ5eUZ6MUVucWRmSU8xVHBFOUZOY21jaGpYZl9DUWo3ZjZkd25ZM25oMkJqZlM4SHl4T0xCX1Z1VkJMQU40V2RPVUthYjdXaVdJNFpVbWZkWnJLTTZOVmxWdlI5eHpBd1hnRnFEZG4yZ2JMVW4zWWJWNUJfVDlWdjRyNEFPczE4bWhKUFFOTHE4U1Jxem5tYw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Watertown @ Kingsbury County - Information",
+   "source": "FloWrestling",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWC16WWEyNkhqQVZPQVpSMWcwWWlnTmRSMmxuMjhHWVBmQUlRZFJReExsc2NpZk1DcF9vN2lDbU1QeDhkQjNjZ00ydU9BLXpNX1RtaE5RaWhDek5QRHRNYWRVNzZnanF5bTJneE1oLV9EMG5TSldJRUpqZEt5clBHaUVPU0lrVlpodXc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-18",
    "title": "Why Kliff Kingsbury Could Be the Cowboys\u2019 Next Head Coach",
    "source": "Inside The Star",
@@ -4768,9 +4817,20 @@
   },
   {
    "date": "2026-12-18",
-   "title": "Ronald E. Kingsbury Obituary (2026) - Pittsfield, MA - Dery Funeral Home - Pittsfield",
+   "title": "Ronald E. Kingsbury Obituary (2026) - Pittsfield, MA - Dery Funeral Home",
    "source": "Legacy | Obituary",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVThCbWM5T0lXaWJFczhiZXNYZ2puNnZCU3BVUFR3RmpVaS1DY25hdUdNcE96TmM1SXRyS2hzYTRrUjZTVllWY09KT0tLOTFoMUkySzRFeno0SWlLdlNYNFZaa0lKMlhiLTQxN25wdjdINEZ2RFl0eUI5M3VzdW00NEtQSnlXUQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Ronald Kingsbury Obituary (1932 - 2026) - Pittsfield, MA - The Berkshire Eagle",
+   "source": "Legacy | Obituary",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVUVfNk8wT2E4bzF1ZktCMDk0c2w4WUFCaDZBcHRyc1RnNG9TamdicndXX3hIQ0VQc21vS0p1RVRqczBKdUNrX2pvZllvREsxQ3lFbnRnTWpfS3FaWF95cGxRZVNCaG5Vc0dCdWozaEd2NU91ZGNRamhKZjBnRF9XbG45ZUV3eTdXOW5na2U3N2lkVFU?oc=5",
    "tags": [
     "general"
    ],
@@ -4786,8 +4846,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-18",
@@ -4798,7 +4857,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-16",
@@ -4821,8 +4881,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-14",
@@ -4835,6 +4894,17 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Kingsbury Club Helps Medfield Residents Get Moving With Pilates",
+   "source": "Patch",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFJpajZPOGJMY29wRFlKeFBzN2owYm1OcExuVzE1R0RYbTVWV1hueFVCd0RnZmdrZ0Rlc1BwYi1xd0ZsaUpNdzA5WnFnLTZ0bXZLT2VRTV9sYjFyS3djM2o0SUdfa1VFdDBUelBtbUt5VGV0RkdJRU9XX1hER3hvQnFDaHJ2YlZTdmt4bjRuVXAxdW0xOGRCbTR2eU4zbVlo0gG4AUFVX3lxTE9aelpxUHpBekxnYkhjR0RqMU5BUjJvSnFEV3phaXVVdkxZQXF0cHgzTzRjaE1wNmtlLVhHeml4OU1Sdjg1ajhxRTNOWmpmTHZpSkxJY3Jnd3E5cFFUaEJJcHV1Z2dqV0ptLWlSaTFkZVMzN0Q3LS01ckgtUlp1WnQ1NlgzWlhSNTlLQkRiLUloZkN2Qzc5Ni1sdnFzbnd1MkozT1YwemhZYnd2S0tUYlVBQWkzVHFldEc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-12-13",
@@ -4850,9 +4920,9 @@
   },
   {
    "date": "2026-12-12",
-   "title": "Kingsbury High School (Memphis, TN) Soccer",
+   "title": "Kingsbury High School (Memphis, TN) Freshman Basketball",
    "source": "MaxPreps",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTlBjbE52R1pGelN5YUI2MTBTR3R1LTExUE1iUWtQWUxVQlJTYmhrS1pxd3FBLUszb1JZZEg3NVdfeFkwUVItWHhBWjJMT0IwdkdfVFozZDNxclVCUWRMenpiWTNpeXRyaV82Ri1tbmxOT2hOQlBKbzdCbFY0MVRfZQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeG0zeTZnUXNubThhVS1yMjI0YkNQN1FXSDJ2TU04N3Q3cGlseFJaSTBlaGxDMkMzaWowLU1oUFMwSC05bktNYU5qTXNWSHJzZ2RWdmVNcG95cFA3SXRNaUczdTZLSzFoaDZDcWwwcFg1ZkxSSG43UHMxSXZ0Zk45STRCSVcwQjZm?oc=5",
    "tags": [
     "csr"
    ],
@@ -4869,7 +4939,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-10",
@@ -4880,7 +4951,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-09",
@@ -4984,6 +5056,17 @@
    "also_in": []
   },
   {
+   "date": "2026-12-06",
+   "title": "Fayette Academy Boys Varsity Basketball @ Kingsbury",
+   "source": "MaxPreps",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd3d2RU1lVFk2Y0ttTW5VR29yTHhOd092SGg4TmZpQUZIVk9WeGNNS0p4YmxpSENjZy1lMXRPcVVIQkxaVWV5R0gzWi1fc0ZILXZIYjlyRFB0bTc0d1M1ZXhLTzNjVUhQQlJJb1NzZFpjX3VVMjJYRDRHcFZybFlJM1UtQjlUbEpmb3UxZzJoUXl1OEpjWlhkNG1yQWxuc29MN3JsYy05S2pFWUNUc3RhXzkxME9GeUstZjYtV1huT2ZmSXRXUzUwLURTVjlmN3ZraFl1Vl9NVE4?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-05",
    "title": "Kingsbury High School (Memphis, TN) JV Basketball",
    "source": "MaxPreps",
@@ -4994,6 +5077,17 @@
    "weight": 0.2,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Douglass Boys Varsity Basketball @ Kingsbury",
+   "source": "MaxPreps",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMTdlWU5vRnJFb0JvRUU3YW5TY29aYzduWXh1QUdMSF9uOHV4Tk53cGc0WWo2OHlBVFpSbDJOWHVaaW1hVVdiWjNmeXFkeGViSDRCLVZkRTJ6ZkRSTEVWc2ktVUY1X0dOQlF2SlB6dFI3YV9SQWNpZks4elFYaGZxbWc2WXR1U0VtUTBiWVgwTDcyREtwVnNIMVRSQ2JSMVB2b0tNRGJhaGdFcmpVZDBjVXdPSmRvNnZvM3R3SXNzRTRjdE5NZ0lYVGRESl8?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-12-04",
@@ -5014,7 +5108,7 @@
    "tags": [
     "award"
    ],
-   "weight": 0.2,
+   "weight": 0.01,
    "tone": 0.0
   },
   {
@@ -5053,6 +5147,17 @@
    "also_in": [
     "KTAR News 92.3 FM"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "title": "White Station Boys Varsity Basketball @ Kingsbury",
+   "source": "MaxPreps",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNF9TNE1tZkk1X1h5UXJYQlhQelphTlF0SktTMFcyMFFNWjVWNFkwMXItaFlEcHRDY2xlaGFQT3FkcE01WXB3aVVGelpYcGxyV1VjLThBM3pEd2xPR3VtcnVFcXZNN2QyTEtHT3IyN3UyUXlyZFZvb29DdmV3eFdhazQ2dkFWOV9PNTZJRGlJOF9fbDdkc2FrUTN2SWgyNk9RZ3lhTGZXbW5mMVZlaVBPdmo3SkFEVzVzclhqT1BiS2hsQ1JGS09UU1RXWW5aQW51bVVQaGZCQU9Udmc4SmZrMkNmdUhVYjl2dnN3Yw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-11-29",
@@ -5109,138 +5214,32 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2026-11-17",
-   "title": "Rams Film Review: New Offensive Wrinkle Has Kliff Kingsbury's Fingerprints All Over It",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVTVZVjJ3VHZKcHZnYVRxTGhJSnBSYVRpM0t0dG9TNzBRRVhFaUhlaDVXYl9nSHNkLWh0VjhMcU8wM3R2azVvMU9WWmVaOGFwemdXcW1Pb0RZbjNaQU5kX0hfQ3h1djJhLW01SE9MYnA2UlZ0N2NoZk9DQUxjbVRxZ1dMSW5aOVhEVXlhemEzSkZJSGE2WlMxQVp1ZGdlZw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-16",
-   "title": "Judy Rae Kingsbury Obituary (2026) - Bartlesville, OK - Stumpff Funeral Home & Crematory - Bartlesville",
-   "source": "Legacy obituary",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQW1KWVgyZDNQX3NmdzlNZjhUTU9FQWJ6WVZDWWdCSzFrTGRBVjFmR3JEM2cxeGFvNFVKd1JSa3ROVmpOWlBfWHM2aXNJVC1WeG5UVXZYOVFYLTZhQkJUYm5DeXc5ZXFQYmRLc0pJNlhtSjljRm9yVmotcmpfbmJZSEFwcw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-11",
-   "title": "How would Commanders season be different if Kliff Kingsbury was still OC? | Kevin Sheehan Show",
-   "source": "Audacy",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMDNVdUE1WWVtWl9CMzB2YzNtZ0lJMGltdU45eTZGVEgtUzcxTlFOWEpTSmJmQ2hqSjU5VnVQTFdGZmszNnZIUGl0eWNQQnVDc2RyMFc4OTJ1N0dkQlV1X3hRUk4zV0Z1c1hHYVFHOEJCb2l3QXlKazRIamNSRVBjcDV4dUxXc0haQ1J4Tm9FeTdMZlEwbTg5RW5hV1JDelVhZVNaR2xqTUI1S0ZPSG5LWWtET3l2R0xDUjZudjlrR2J6ZUdkWTNrdXdMa0l5Vk94R1dheEN3?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-10",
-   "title": "Sawyer Kingsbury",
-   "source": "FloWrestling",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yYTdQNTJXRlY3UTI0N2FoYWc1R3Z2UWQ3My1Sd2RRQjZ1Z2dYbi1jeC1QSEtkSXZ4TnE3NmVFUmZfVWJuWE44SmNCVTcwTXZsaS1pYUNreXZTaDRKMkVMaU9UZHAtcllQR2lCcDFMTUIwOHFydjNSeVZB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-09",
-   "title": "Prescribed burns in Kingsbury Grade area | Fire Watch | 2news.com",
-   "source": "KTVN",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNVBIVWdta3lMazdLWUFONEFJV3NIdC1SS3p6UkJTZmV5Zkw1Zm94VVBfVHBFeDRoR3VTdWQ0Vlp2cFNzejQ0bUFUeE9hUUo3YU14RU5BdWZGTnprV3F0SkJrRk1mbGgwSm50blFGeHdoSDh1Rm9NaHJWZ0NZTk5kMXA4cUU3dVlGUkxpdHpsZlAxZ0lxbWhqbGlCamR4R0hhbWtUZVQ0b051UUlBY2hyY2N0MGtBVThfSi1KZg?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-08",
-   "title": "Connor Kingsbury",
-   "source": "FloWrestling",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43WlZXMGs3NE5MUEhQeVhHVDNLY3Y5dGhfUWJ4YUNmRmRMOG5oRDNjQW5SNk5qZEpYZ3ljNGo4Q0kwX0ViSUVWbmprMDJSMFBwc2ZEbTRBaHJfY1JfazJVNVlVN1lCeXhWTlExb0J4cC1xejNpTmdSanBB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-11-07",
-   "title": "Emerald Kingsbury",
-   "source": "FloWrestling",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfQko1VFVTMFhLb25UYUFBX25FSU9MYmRaNVJDc1Z1LTVNNXpUSVdZWkhCV0xnaWdQRlNrZHBFOUJKSS1BemxIbTBlQ0ZXYXNvRDNsVi1TNDk1TkYyNnRjbTZhX0hGRC1XUHVXaFJGM2hPNDd2Y2ZBSXU1VQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-07",
-   "title": "Kam Kingsbury",
-   "source": "FloWrestling",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhNlRnbW9RV0IwMGxWRE51NVNNUVN0Z2w1U1Z6VDFlNDFhQlYwVC05VE14cmROaVVLQ2lyRUlsS2cwX1pQVHVTcW1GMXptYTBiUHZsLThUQzJPZmp2LVJYaEhSSVdpODQwcFhBb1J6UVluc1JCNWc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-11-07",
-   "title": "Kliff Kingsbury becomes Nebraska's first 'no way that's happening' OC name mentioned",
-   "source": "Husker Corner",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEgxTGZnY0ZHdlgtb3UwejNBT25QbzRfbU9tdXRuQkJ3b3ZZR29YWGNUZ280QndKMlFQVXViZDJmTHlZUnVqaXJ3TmJob0pfMWNyYzJseERmU2tlMkJCNjkxbUNkSUwxUGtaQ1VaYzFjaEVsUkdMVjVvdHdoc0lHd1JYWUUza3hZdlVaR0Q1TXpRT3VBN2U4Y2UxWVpua3hZbVg4Q3FBY2dHQQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8384,
+  "events": 8444,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
     "n": 119,
-    "excess_move": -0.108,
+    "excess_move": -0.107,
     "se": 0.089,
     "n_toned": 82,
     "hit_rate": 0.549,
     "prior": 1.5,
-    "t": -1.21,
+    "t": -1.2,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
     "n": 58,
-    "excess_move": -0.103,
+    "excess_move": -0.102,
     "se": 0.204,
     "n_toned": 28,
     "hit_rate": 0.357,
@@ -5251,13 +5250,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 295,
-    "excess_move": 0.046,
-    "se": 0.08,
-    "n_toned": 166,
-    "hit_rate": 0.572,
+    "n": 303,
+    "excess_move": 0.031,
+    "se": 0.079,
+    "n_toned": 171,
+    "hit_rate": 0.585,
     "prior": 1.5,
-    "t": 0.57,
+    "t": 0.39,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5287,97 +5286,97 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 325,
-    "excess_move": -0.001,
+    "n": 327,
+    "excess_move": -0.004,
     "se": 0.079,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.01,
+    "t": -0.05,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "regulatory": {
-    "n": 19,
-    "excess_move": -0.194,
-    "se": 0.256,
+    "n": 21,
+    "excess_move": -0.213,
+    "se": 0.237,
     "n_toned": 1,
     "hit_rate": 0.0,
     "prior": 1.0,
-    "t": -0.76,
+    "t": -0.9,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "index": {
-    "n": 11,
-    "excess_move": -0.572,
-    "se": 0.194,
+    "n": 13,
+    "excess_move": -0.637,
+    "se": 0.17,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -2.95,
+    "t": -3.75,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 266,
-    "excess_move": -0.13,
+    "n": 268,
+    "excess_move": -0.133,
     "se": 0.07,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.86,
+    "t": -1.9,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5930,
-    "excess_move": -0.018,
+    "n": 5952,
+    "excess_move": -0.019,
     "se": 0.019,
-    "n_toned": 298,
+    "n_toned": 302,
     "hit_rate": 0.49,
     "prior": 0.5,
-    "t": -0.95,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
+   "csr": {
+    "n": 186,
+    "excess_move": -0.107,
+    "se": 0.098,
+    "n_toned": 3,
+    "hit_rate": 0.667,
+    "prior": 0.2,
+    "t": -1.09,
+    "significant": false,
+    "measured": null,
+    "weight": 0.2
+   },
    "award": {
-    "n": 437,
-    "excess_move": -0.113,
+    "n": 441,
+    "excess_move": -0.125,
     "se": 0.058,
     "n_toned": 13,
     "hit_rate": 0.615,
     "prior": 0.2,
-    "t": -1.95,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
-   },
-   "csr": {
-    "n": 180,
-    "excess_move": -0.1,
-    "se": 0.1,
-    "n_toned": 3,
-    "hit_rate": 0.667,
-    "prior": 0.2,
-    "t": -1.0,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
+    "t": -2.16,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.01
    },
    "product": {
-    "n": 670,
-    "excess_move": -0.122,
-    "se": 0.046,
+    "n": 682,
+    "excess_move": -0.132,
+    "se": 0.045,
     "n_toned": 27,
     "hit_rate": 0.407,
     "prior": 0.4,
-    "t": -2.65,
+    "t": -2.93,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5464,7 +5463,7 @@
   },
   {
    "week": "2026-03-16",
-   "n": 2,
+   "n": 3,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5583,7 +5582,7 @@
   },
   {
    "week": "2026-07-13",
-   "n": 10,
+   "n": 9,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5681,7 +5680,7 @@
   },
   {
    "week": "2026-10-26",
-   "n": 8,
+   "n": 10,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5709,14 +5708,14 @@
   },
   {
    "week": "2026-11-23",
-   "n": 4,
+   "n": 5,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
   },
   {
    "week": "2026-11-30",
-   "n": 6,
+   "n": 8,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5730,7 +5729,14 @@
   },
   {
    "week": "2026-12-14",
-   "n": 7,
+   "n": 12,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-12-21",
+   "n": 1,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5801,246 +5807,246 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.08,
-  "usd_lkr_date": "2026-12-18",
+  "usd_lkr": 333.2,
+  "usd_lkr_date": "2026-12-21",
   "usd_lkr_ytd_pct": 8.5,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 13.238450730626203,
-   "p25": 13.54316679937538,
-   "p50": 13.8927236871472,
-   "p75": 14.266066973453537,
-   "p90": 14.589883400723211,
-   "fair_value": 10.286726657206536
+   "p10": 12.851735918866929,
+   "p25": 13.151341325775917,
+   "p50": 13.495140561601858,
+   "p75": 13.862455384286212,
+   "p90": 14.181141817418178,
+   "fair_value": 10.262554500343546
   },
   {
    "week": 2,
-   "p10": 12.950564292434144,
-   "p25": 13.396414654572546,
-   "p50": 13.92546551180766,
-   "p75": 14.427721700094736,
-   "p90": 14.902435060740093,
-   "fair_value": 10.314101972984407
+   "p10": 12.570880732712086,
+   "p25": 13.00923637006416,
+   "p50": 13.529633272181835,
+   "p75": 14.023905793534162,
+   "p90": 14.491273866603066,
+   "fair_value": 10.289865488522443
   },
   {
    "week": 3,
-   "p10": 12.789020902971044,
-   "p25": 13.31958407128773,
-   "p50": 13.924876653373474,
-   "p75": 14.548801944965685,
-   "p90": 15.115185007092373,
-   "fair_value": 10.341550140694569
+   "p10": 12.414179199435207,
+   "p25": 12.935850817790614,
+   "p50": 13.531320517987352,
+   "p75": 14.145463783864082,
+   "p90": 14.703256407481701,
+   "fair_value": 10.317249157443282
   },
   {
    "week": 4,
-   "p10": 12.632442099647154,
-   "p25": 13.218008413970086,
-   "p50": 13.89293640270175,
-   "p75": 14.613829543391706,
-   "p90": 15.282513646173744,
-   "fair_value": 10.369071354212561
+   "p10": 12.263750010069392,
+   "p25": 12.839593510566036,
+   "p50": 13.503715168902575,
+   "p75": 14.213517255194667,
+   "p90": 14.872310808283217,
+   "fair_value": 10.344705700526022
   },
   {
    "week": 5,
-   "p10": 12.485373804393559,
-   "p25": 13.116717671391825,
-   "p50": 13.892607160815828,
-   "p75": 14.7062328181234,
-   "p90": 15.428880174363488,
-   "fair_value": 10.396665807929864
+   "p10": 12.122593773310886,
+   "p25": 12.743553747503881,
+   "p50": 13.507199045326908,
+   "p75": 14.308565305912069,
+   "p90": 15.020796363541647,
+   "fair_value": 10.372235311705362
   },
   {
    "week": 6,
-   "p10": 12.387363496339821,
-   "p25": 13.058730537393826,
-   "p50": 13.92425472922229,
-   "p75": 14.804013787074187,
-   "p90": 15.614088945162722,
-   "fair_value": 10.424333696755284
+   "p10": 12.027372505235837,
+   "p25": 12.687708830981562,
+   "p50": 13.539644311718861,
+   "p75": 14.406279110842377,
+   "p90": 15.20484790672808,
+   "fair_value": 10.399838185432097
   },
   {
    "week": 7,
-   "p10": 12.274775113295876,
-   "p25": 13.029982923448442,
-   "p50": 13.926921103876825,
-   "p75": 14.895851222215795,
-   "p90": 15.781438148502248,
-   "fair_value": 10.452075216116318
+   "p10": 11.918033010322393,
+   "p25": 12.66086434866273,
+   "p50": 13.543810067227053,
+   "p75": 14.498433555710383,
+   "p90": 15.371634454220127,
+   "fair_value": 10.427514516674504
   },
   {
    "week": 8,
-   "p10": 12.16016902417053,
-   "p25": 13.015345641192427,
-   "p50": 13.934543166303957,
-   "p75": 14.941038506928237,
-   "p90": 15.915573156030423,
-   "fair_value": 10.479890561960547
+   "p10": 11.806849851307309,
+   "p25": 12.648063185569098,
+   "p50": 13.55303249786567,
+   "p75": 14.54481494426926,
+   "p90": 15.505911836662122,
+   "fair_value": 10.455264500919718
   },
   {
    "week": 9,
-   "p10": 12.049345225833038,
-   "p25": 12.929786923736257,
-   "p50": 13.948058997862944,
-   "p75": 15.00418014323214,
-   "p90": 16.100177723004933,
-   "fair_value": 10.507779930757007
+   "p10": 11.699473148002065,
+   "p25": 12.565570214220934,
+   "p50": 13.568181672387862,
+   "p75": 14.609040101650226,
+   "p90": 15.69018039247971,
+   "fair_value": 10.483088334175104
   },
   {
    "week": 10,
-   "p10": 12.013174620159598,
-   "p25": 12.926475086190887,
-   "p50": 13.96395229543657,
-   "p75": 15.08471169319216,
-   "p90": 16.241959099375933,
-   "fair_value": 10.535743519497583
+   "p10": 11.665555704757844,
+   "p25": 12.564084862252232,
+   "p50": 13.585756283445765,
+   "p75": 14.690520978556574,
+   "p90": 15.832344713432128,
+   "fair_value": 10.510986212969648
   },
   {
    "week": 11,
-   "p10": 11.924383483835113,
-   "p25": 12.885204314576143,
-   "p50": 13.991126626413326,
-   "p75": 15.149031030645865,
-   "p90": 16.3456583476995,
-   "fair_value": 10.563781525698403
+   "p10": 11.579924150985612,
+   "p25": 12.525279201882892,
+   "p50": 13.614503148924943,
+   "p75": 14.756093457828914,
+   "p90": 15.937023224340487,
+   "fair_value": 10.538958334355346
   },
   {
    "week": 12,
-   "p10": 11.86470207982518,
-   "p25": 12.828778953490687,
-   "p50": 13.997558985598499,
-   "p75": 15.243824240743587,
-   "p90": 16.45218280449533,
-   "fair_value": 10.591894147401229
+   "p10": 11.522930909260804,
+   "p25": 12.471572843871396,
+   "p50": 13.622847273996424,
+   "p75": 14.85178778405502,
+   "p90": 16.04456674417105,
+   "fair_value": 10.567004895908596
   },
   {
    "week": 13,
-   "p10": 11.780766371140754,
-   "p25": 12.792466179965473,
-   "p50": 14.043004338699314,
-   "p75": 15.347064568723821,
-   "p90": 16.513022177634845,
-   "fair_value": 10.620081583174859
+   "p10": 11.442082999576032,
+   "p25": 12.437671332776914,
+   "p50": 13.669666874229833,
+   "p75": 14.955872115427688,
+   "p90": 16.10704327929566,
+   "fair_value": 10.595126095731588
   },
   {
    "week": 14,
-   "p10": 11.766691424087185,
-   "p25": 12.771266528572918,
-   "p50": 14.051144778609313,
-   "p75": 15.403025746442491,
-   "p90": 16.67576586392261,
-   "fair_value": 10.648344032116523
+   "p10": 11.429942714035912,
+   "p25": 12.4186491749235,
+   "p50": 13.67972961317054,
+   "p75": 15.0133359639702,
+   "p90": 16.270231004923,
+   "fair_value": 10.623322132453708
   },
   {
    "week": 15,
-   "p10": 11.700853672996542,
-   "p25": 12.734666056622764,
-   "p50": 14.061938184836542,
-   "p75": 15.46499502973223,
-   "p90": 16.821107289982248,
-   "fair_value": 10.676681693853299
+   "p10": 11.36687518061597,
+   "p25": 12.384454553391492,
+   "p50": 13.692411264985465,
+   "p75": 15.076750812688426,
+   "p90": 16.4162884147314,
+   "fair_value": 10.651593205232942
   },
   {
    "week": 16,
-   "p10": 11.682635662017386,
-   "p25": 12.713624288212758,
-   "p50": 14.071732930716756,
-   "p75": 15.518357497318974,
-   "p90": 16.883189340911315,
-   "fair_value": 10.705094768543514
+   "p10": 11.350640658229324,
+   "p25": 12.365570841027829,
+   "p50": 13.704106866924601,
+   "p75": 15.131683404953561,
+   "p90": 16.480095414094148,
+   "fair_value": 10.679939513757276
   },
   {
    "week": 17,
-   "p10": 11.570885833580604,
-   "p25": 12.71313077433505,
-   "p50": 14.083488842336518,
-   "p75": 15.553798289020811,
-   "p90": 17.000329911611985,
-   "fair_value": 10.733583456878167
+   "p10": 11.242362532616413,
+   "p25": 12.366915958443556,
+   "p50": 13.717731960790303,
+   "p75": 15.168925473445244,
+   "p90": 16.598350474092513,
+   "fair_value": 10.708361258246116
   },
   {
    "week": 18,
-   "p10": 11.528932166905282,
-   "p25": 12.698251525855245,
-   "p50": 14.08667240937324,
-   "p75": 15.594097654197007,
-   "p90": 17.066484766524876,
-   "fair_value": 10.762147960082334
+   "p10": 11.202734777386699,
+   "p25": 12.35407842113133,
+   "p50": 13.722893505253865,
+   "p75": 15.210966718645698,
+   "p90": 16.666215796455692,
+   "fair_value": 10.736858639451697
   },
   {
    "week": 19,
-   "p10": 11.506895483203284,
-   "p25": 12.701593856794933,
-   "p50": 14.119245882064387,
-   "p75": 15.64123623290514,
-   "p90": 17.15625526021006,
-   "fair_value": 10.790788479916602
+   "p10": 11.18268779524367,
+   "p25": 12.359180793105729,
+   "p50": 13.75704231154972,
+   "p75": 15.259764584560722,
+   "p90": 16.75744765466283,
+   "fair_value": 10.765431858660493
   },
   {
    "week": 20,
-   "p10": 11.468042222102099,
-   "p25": 12.679013507797826,
-   "p50": 14.106055644967842,
-   "p75": 15.707287186778071,
-   "p90": 17.290577249806862,
-   "fair_value": 10.819505218678488
+   "p10": 11.14607266585206,
+   "p25": 12.338725456380589,
+   "p50": 13.74602673781949,
+   "p75": 15.327251626158587,
+   "p90": 16.89277240520456,
+   "fair_value": 10.794081117694661
   },
   {
    "week": 21,
-   "p10": 11.421668581805383,
-   "p25": 12.657420609006254,
-   "p50": 14.11101540993484,
-   "p75": 15.743890042516085,
-   "p90": 17.286466772985946,
-   "fair_value": 10.848298379203866
+   "p10": 11.103334350719605,
+   "p25": 12.320667561519166,
+   "p50": 13.754517486987059,
+   "p75": 15.367439920731195,
+   "p90": 16.89312261024416,
+   "fair_value": 10.822806618913441
   },
   {
    "week": 22,
-   "p10": 11.340181259156212,
-   "p25": 12.623650191460147,
-   "p50": 14.108692320993596,
-   "p75": 15.715473577205273,
-   "p90": 17.412118634939745,
-   "fair_value": 10.877168164868408
+   "p10": 11.025989416682064,
+   "p25": 12.290580141204623,
+   "p50": 13.755806306405573,
+   "p75": 15.343347167134931,
+   "p90": 17.02190887280734,
+   "fair_value": 10.851608565214601
   },
   {
    "week": 23,
-   "p10": 11.282740972299987,
-   "p25": 12.60695589628985,
-   "p50": 14.122264687792944,
-   "p75": 15.81929606747525,
-   "p90": 17.523795486841,
-   "fair_value": 10.906114779589005
+   "p10": 10.97024263769056,
+   "p25": 12.275024334085593,
+   "p50": 13.770220771287045,
+   "p75": 15.447136875146066,
+   "p90": 17.13373195767963,
+   "fair_value": 10.880487160035868
   },
   {
    "week": 24,
-   "p10": 11.293383841930162,
-   "p25": 12.597151818850069,
-   "p50": 14.133193333025037,
-   "p75": 15.882337657620903,
-   "p90": 17.636437760839762,
-   "fair_value": 10.93513842782523
+   "p10": 10.981738814067588,
+   "p25": 12.266493424406576,
+   "p50": 13.78228829674995,
+   "p75": 15.510913077017095,
+   "p90": 17.246863675271793,
+   "fair_value": 10.909442607356361
   },
   {
    "week": 25,
-   "p10": 11.247607194426472,
-   "p25": 12.574580414679822,
-   "p50": 14.17978097570587,
-   "p75": 15.964025463438297,
-   "p90": 17.724445720004564,
-   "fair_value": 10.964239314580759
+   "p10": 10.93781864625772,
+   "p25": 12.245530498609064,
+   "p50": 13.829757292425533,
+   "p75": 15.593351718937917,
+   "p90": 17.33585271125231,
+   "fair_value": 10.938475111698033
   },
   {
    "week": 26,
-   "p10": 11.227425274875307,
-   "p25": 12.550966332597618,
-   "p50": 14.194002108240074,
-   "p75": 16.06995861971943,
-   "p90": 17.93151667788354,
-   "fair_value": 10.993417645404833
+   "p10": 10.91919558362227,
+   "p25": 12.22364419603666,
+   "p50": 13.84538989870639,
+   "p75": 15.699939581312291,
+   "p90": 17.54297496559836,
+   "fair_value": 10.967584878127116
   }
  ],
  "checks": {
@@ -6056,9 +6062,9 @@
   "checks": [
    {
     "id": "price",
-    "label": "Last close (2026-12-18)",
-    "ours": 13.9,
-    "ref": 13.9,
+    "label": "Last close (2026-12-21)",
+    "ours": 13.5,
+    "ref": 13.5,
     "diff": 0.0,
     "status": "ok",
     "note": "Matches the exchange.",
@@ -6156,7 +6162,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "79 days old. Current.",
+    "note": "82 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/SERV.N0000/statistics/"
@@ -6166,8 +6172,8 @@
    {
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
-    "ours": 6.7,
-    "ref": 6.7,
+    "ours": 6.5,
+    "ref": 6.5,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
@@ -6194,9 +6200,9 @@
   ]
  },
  "data_status": {
-  "rows": 2310,
+  "rows": 2311,
   "first": "2016-12-07",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
