@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 03:35 (Colombo)",
+ "generated": "2026-12-22 05:13 (Colombo)",
  "symbol": "ELPL.N0000",
  "name": "Elpitiya Plantations PLC",
  "sector": "Tea, rubber & palm oil plantations",
@@ -4839,7 +4839,8 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-21",
@@ -4850,7 +4851,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-04-03",
@@ -4861,7 +4863,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-11-25",
@@ -4872,7 +4875,8 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-07-22",
@@ -4916,7 +4920,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-12-12",
@@ -4927,7 +4932,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-03-27",
@@ -4938,7 +4944,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2023-11-07",
@@ -4949,7 +4956,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2022-12-08",
@@ -4982,7 +4990,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2021-12-11",
@@ -4993,7 +5002,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2021-09-13",
@@ -5004,7 +5014,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2021-09-02",
@@ -5026,7 +5037,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2020-06-25",
@@ -5037,7 +5049,10 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "blooloop"
+   ]
   },
   {
    "date": "2020-06-25",
@@ -5059,7 +5074,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2019-05-03",
@@ -5070,7 +5086,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2018-08-18",
@@ -5081,7 +5098,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5090,7 +5108,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8498,
+  "events": 8500,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5202,7 +5220,7 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5984,
+    "n": 5985,
     "excess_move": -0.018,
     "se": 0.019,
     "n_toned": 308,
@@ -5214,13 +5232,13 @@
     "weight": 0.5
    },
    "award": {
-    "n": 448,
-    "excess_move": -0.107,
+    "n": 449,
+    "excess_move": -0.108,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.81,
+    "t": -1.83,
     "significant": false,
     "measured": null,
     "weight": 0.2

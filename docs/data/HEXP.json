@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 03:35 (Colombo)",
+ "generated": "2026-12-22 05:13 (Colombo)",
  "symbol": "HEXP.N0000",
  "name": "Hayleys Fibre PLC",
  "sector": "Manufacturing",
@@ -4948,7 +4948,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-03-18",
@@ -4959,7 +4960,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-03-12",
@@ -4971,7 +4973,8 @@
     "award"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-10-03",
@@ -4982,7 +4985,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-09-26",
@@ -4993,7 +4997,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-09-25",
@@ -5015,7 +5020,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-09-24",
@@ -5026,7 +5032,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "MMJDaily"
+   ]
   },
   {
    "date": "2017-09-11",
@@ -5037,7 +5046,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5046,7 +5056,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8498,
+  "events": 8500,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5158,7 +5168,7 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5984,
+    "n": 5985,
     "excess_move": -0.018,
     "se": 0.019,
     "n_toned": 308,
@@ -5170,13 +5180,13 @@
     "weight": 0.5
    },
    "award": {
-    "n": 448,
-    "excess_move": -0.107,
+    "n": 449,
+    "excess_move": -0.108,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.81,
+    "t": -1.83,
     "significant": false,
     "measured": null,
     "weight": 0.2

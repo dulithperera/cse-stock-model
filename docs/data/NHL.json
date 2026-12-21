@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 03:35 (Colombo)",
+ "generated": "2026-12-22 05:13 (Colombo)",
  "symbol": "NHL.N0000",
  "name": "Nawaloka Hospitals PLC",
  "sector": "Private hospitals",
@@ -4624,7 +4624,8 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-03",
@@ -4786,6 +4787,17 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
+  },
+  {
+   "date": "2026-04-27",
+   "title": "Nawaloka Hospitals drives excellence through innovation",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVBWSkdGTmFXRTJ6OG1XOHY2T1hsNFZleG4ydkFiRGRyT3I2bVh2djA4YUFLVVdmWEoxdlM2N2tkVTN2b09DU1JRNElBdTJsbW1YVlR3WVRoVFlnazZKcHZQcE1xakl4TWQyd01KQ1pvbXlyTGE1LUZodDlpZEJIXzI3RXJOTF9pTnFqdFpSdktveWxtS2lCV2x3?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2026-02-07",
@@ -5088,18 +5100,6 @@
    ],
    "weight": 1.5,
    "tone": 1.0
-  },
-  {
-   "date": "2024-10-18",
-   "title": "Nawaloka Hospitals fiscal year revenue surges to Rs 10 Bn",
-   "source": "Ceylon Daily News",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXE5cW83Slh5QVZaNlFkTlJEY1lXSmZyNTY1TjZoNWFGVEJid0gyeWx2UDluZHFKRXN5R2s4dEctN1pHMEtLWk9vY2ViS0FCMWFyVHI0bXV0Rmg5Smw3RmtnaFpzNGNjUy1Za1ozNzZvWTM4VGlFUG9UampPT1A3QmxoODVpYTlnbmpxUm9TVUpzckNsVUkwS19mdmFrYUhCWDlCeTNnaTNkQQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 1.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.089,
@@ -5108,7 +5108,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.367,
-  "events": 8498,
+  "events": 8500,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5220,7 +5220,7 @@
     "weight": 0.8
    },
    "general": {
-    "n": 5984,
+    "n": 5985,
     "excess_move": -0.018,
     "se": 0.019,
     "n_toned": 308,
@@ -5232,13 +5232,13 @@
     "weight": 0.5
    },
    "award": {
-    "n": 448,
-    "excess_move": -0.107,
+    "n": 449,
+    "excess_move": -0.108,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.81,
+    "t": -1.83,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -5293,6 +5293,13 @@
   },
   {
    "week": "2026-02-02",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-04-27",
    "n": 1,
    "pos": 0,
    "neg": 0,
