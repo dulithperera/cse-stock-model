@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 23:43 (Colombo)",
+ "generated": "2026-12-24 01:28 (Colombo)",
  "symbol": "VFIN.N0000",
  "name": "Vallibel Finance PLC",
  "sector": "Licensed finance company",
@@ -5026,9 +5026,7 @@
    ],
    "weight": 1.0,
    "tone": 0.0,
-   "also_in": [
-    "Daily FT"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-03-27",
@@ -5138,6 +5136,17 @@
    "also_in": [
     "dailynews.lk"
    ]
+  },
+  {
+   "date": "2025-08-25",
+   "title": "Vallibel Finance partners Toyota Lanka to offer attractive leasing solutions",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDRabXdfclhZV0VYQWJjbEVXTm1HQ2JQdjhEdXJQNXNJNmc0SXljODV5OXVtd2laYjhuTUl2M2g4azNUNFJHVmhUMTR4M2gweFRaTVBOei1ZSlM0cV9jY0RnNjZxMmJHMWlsY01nVGtlRVNraGpaRVI1dEFSSlRCSElEem5ibGxQeVFUZDFSekJPbF95LTBZX09XcVg2OG94bk1WWGh0WG8yRUdHTVJZ?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
   },
   {
    "date": "2025-07-18",
@@ -5336,18 +5345,6 @@
    "weight": 1.0,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2024-01-24",
-   "title": "Vallibel Finance moves to multi-faceted new location in Kandy",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjkyNHNjOWQ5cXN2THBUSS0tWG5pNW4xNW8tbXNaN1g2YkJwZ1I0dFdzQXVMcXNuNU5veWYzUjM0SmJYZndsTU1BZ0JwMmVMYmo3bTNrNDhDR0R5ZzZ2UmNIc3ZGcDBLeHE1T1o1eDR1d3hMLWNPcjZ0UXZTcWoyWmNMRjZhT0RiWjBmZjFhV1lEZjI1Q0F3Yjh2NnJsMUtOa3ZPaGVVdW1CaHlT?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.203,
@@ -5356,17 +5353,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8510,
+  "events": 8526,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 121,
-    "excess_move": -0.113,
+    "n": 122,
+    "excess_move": -0.119,
     "se": 0.087,
-    "n_toned": 83,
-    "hit_rate": 0.554,
+    "n_toned": 84,
+    "hit_rate": 0.56,
     "prior": 1.5,
-    "t": -1.3,
+    "t": -1.37,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5385,12 +5382,12 @@
    },
    "results": {
     "n": 310,
-    "excess_move": 0.032,
+    "excess_move": 0.031,
     "se": 0.078,
     "n_toned": 175,
     "hit_rate": 0.577,
     "prior": 1.5,
-    "t": 0.41,
+    "t": 0.4,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5420,13 +5417,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 332,
-    "excess_move": -0.006,
+    "n": 333,
+    "excess_move": -0.003,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.08,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5445,72 +5442,72 @@
    },
    "index": {
     "n": 12,
-    "excess_move": -0.591,
+    "excess_move": -0.592,
     "se": 0.178,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -3.32,
+    "t": -3.33,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 271,
-    "excess_move": -0.132,
-    "se": 0.069,
+    "n": 272,
+    "excess_move": -0.121,
+    "se": 0.07,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.91,
+    "t": -1.73,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5997,
-    "excess_move": -0.018,
+    "n": 6007,
+    "excess_move": -0.019,
     "se": 0.019,
-    "n_toned": 303,
-    "hit_rate": 0.495,
+    "n_toned": 304,
+    "hit_rate": 0.497,
     "prior": 0.5,
-    "t": -0.95,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 448,
-    "excess_move": -0.104,
+    "n": 449,
+    "excess_move": -0.099,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.76,
+    "t": -1.68,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
     "n": 186,
-    "excess_move": -0.105,
+    "excess_move": -0.106,
     "se": 0.098,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.07,
+    "t": -1.08,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 679,
-    "excess_move": -0.127,
+    "n": 681,
+    "excess_move": -0.126,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.82,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5803,7 +5800,7 @@
    "p10": 76.0942635118738,
    "p25": 81.33610998769133,
    "p50": 87.25007822323829,
-   "p75": 93.59413378818752,
+   "p75": 93.59413378818753,
    "p90": 100.0999431500144,
    "fair_value": 105.11760077075675
   },
@@ -5828,7 +5825,7 @@
   {
    "week": 13,
    "p10": 75.70115447454207,
-   "p25": 81.58922304749207,
+   "p25": 81.58922304749208,
    "p50": 88.80938739927905,
    "p75": 96.27660489997044,
    "p90": 102.9041953351951,
@@ -5867,7 +5864,7 @@
    "p25": 82.54130054538294,
    "p50": 90.59210685635412,
    "p75": 99.15139796994134,
-   "p90": 107.50069709041001,
+   "p90": 107.50069709041003,
    "fair_value": 108.13450669782712
   },
   {
@@ -5885,7 +5882,7 @@
    "p25": 83.19204973313043,
    "p50": 91.59263595749997,
    "p75": 100.52666569098011,
-   "p90": 109.34154711976295,
+   "p90": 109.34154711976296,
    "fair_value": 109.0122760270103
   },
   {
@@ -5944,11 +5941,11 @@
   },
   {
    "week": 26,
-   "p10": 76.7069801509883,
+   "p10": 76.70698015098831,
    "p25": 84.88585650720162,
    "p50": 94.93131307399416,
    "p75": 106.27277699961684,
-   "p90": 117.40861065618296,
+   "p90": 117.40861065618297,
    "fair_value": 112.14096027453749
   }
  ],

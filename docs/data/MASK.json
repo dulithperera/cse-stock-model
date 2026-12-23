@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 23:43 (Colombo)",
+ "generated": "2026-12-24 01:28 (Colombo)",
  "symbol": "MASK.N0000",
  "name": "Maskeliya Plantations PLC",
  "sector": "Tea, rubber & palm oil plantations",
@@ -4805,7 +4805,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2017-08-08",
@@ -4816,7 +4817,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2017-08-02",
@@ -4827,7 +4829,8 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -4836,17 +4839,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8510,
+  "events": 8526,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 121,
-    "excess_move": -0.113,
+    "n": 122,
+    "excess_move": -0.119,
     "se": 0.087,
-    "n_toned": 83,
-    "hit_rate": 0.554,
+    "n_toned": 84,
+    "hit_rate": 0.56,
     "prior": 1.5,
-    "t": -1.3,
+    "t": -1.37,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4865,12 +4868,12 @@
    },
    "results": {
     "n": 310,
-    "excess_move": 0.032,
+    "excess_move": 0.031,
     "se": 0.078,
     "n_toned": 175,
     "hit_rate": 0.577,
     "prior": 1.5,
-    "t": 0.41,
+    "t": 0.4,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4900,13 +4903,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 332,
-    "excess_move": -0.006,
+    "n": 333,
+    "excess_move": -0.003,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.08,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4925,72 +4928,72 @@
    },
    "index": {
     "n": 12,
-    "excess_move": -0.591,
+    "excess_move": -0.592,
     "se": 0.178,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -3.32,
+    "t": -3.33,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 271,
-    "excess_move": -0.132,
-    "se": 0.069,
+    "n": 272,
+    "excess_move": -0.121,
+    "se": 0.07,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.91,
+    "t": -1.73,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5997,
-    "excess_move": -0.018,
+    "n": 6007,
+    "excess_move": -0.019,
     "se": 0.019,
-    "n_toned": 303,
-    "hit_rate": 0.495,
+    "n_toned": 304,
+    "hit_rate": 0.497,
     "prior": 0.5,
-    "t": -0.95,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 448,
-    "excess_move": -0.104,
+    "n": 449,
+    "excess_move": -0.099,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.76,
+    "t": -1.68,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
     "n": 186,
-    "excess_move": -0.105,
+    "excess_move": -0.106,
     "se": 0.098,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.07,
+    "t": -1.08,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 679,
-    "excess_move": -0.127,
+    "n": 681,
+    "excess_move": -0.126,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.82,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5122,10 +5125,10 @@
   {
    "week": 6,
    "p10": 55.02607238995104,
-   "p25": 58.23151733227233,
+   "p25": 58.23151733227234,
    "p50": 62.381618410868086,
    "p75": 66.6192557906169,
-   "p90": 70.53750673547182,
+   "p90": 70.53750673547184,
    "fair_value": 70.78561416647892
   },
   {
@@ -5185,7 +5188,7 @@
   {
    "week": 13,
    "p10": 53.539689854927495,
-   "p25": 58.48702438691854,
+   "p25": 58.48702438691855,
    "p50": 64.64157829351218,
    "p75": 71.10215302099094,
    "p90": 76.91259088942758,
@@ -5203,7 +5206,7 @@
   {
    "week": 15,
    "p10": 53.521080465890655,
-   "p25": 58.60973981979304,
+   "p25": 58.60973981979305,
    "p50": 65.18681027372008,
    "p75": 72.18868276349522,
    "p90": 79.00044330224198,
@@ -5222,7 +5225,7 @@
    "week": 17,
    "p10": 51.01862069465929,
    "p25": 56.440252312376764,
-   "p50": 62.991341003060946,
+   "p50": 62.99134100306095,
    "p75": 70.0719761212608,
    "p90": 77.08587503690197,
    "fair_value": 68.41210331991249
@@ -5231,7 +5234,7 @@
    "week": 18,
    "p10": 50.9646586562798,
    "p25": 56.52961785769676,
-   "p50": 63.185706588851936,
+   "p50": 63.18570658885194,
    "p75": 70.46648280469252,
    "p90": 77.62773764887983,
    "fair_value": 68.62041894569296
@@ -5267,7 +5270,7 @@
    "week": 22,
    "p10": 49.76145200422301,
    "p25": 55.82715046278029,
-   "p50": 62.90151194227839,
+   "p50": 62.9015119422784,
    "p75": 70.61700862918408,
    "p90": 78.82653923921296,
    "fair_value": 69.46004402774746

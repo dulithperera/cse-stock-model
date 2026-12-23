@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 23:43 (Colombo)",
+ "generated": "2026-12-24 01:28 (Colombo)",
  "symbol": "LOFC.N0000",
  "name": "LOLC Finance PLC",
  "sector": "Licensed finance company",
@@ -4868,6 +4868,17 @@
    "also_in": []
   },
   {
+   "date": "2026-11-27",
+   "title": "LOLC Finance expands branch network islandwide",
+   "source": "dailynews.lk",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU0FEd2JFbURFVXVrOEQyRng4Y1pxaGI5LWhkakIwTEE0THozXzZ1VkN2Vkd1X2d6enVCY09JTzIzV3dBWUh3OUdHd0EwLUJONEJhQS1uZ1pJdkQ4Q3VobzdMdXg2RmNPamJXai1oSVNZT0ZaXzlKcWRXWENSZFQzUlF1Z2J5c2tLQ3FFN1BGZXZHXzl0Ny0tbkdBcWc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-11-26",
    "title": "LOLC Finance expands its branch network across Sri Lanka",
    "source": "Daily Mirror - Sri Lanka",
@@ -4876,8 +4887,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-02",
@@ -5021,7 +5031,8 @@
    "also_in": [
     "Daily Mirror - Sri Lanka",
     "Island.lk",
-    "Newswire"
+    "Newswire",
+    "The Morning"
    ]
   },
   {
@@ -5303,18 +5314,6 @@
    "weight": 0.2,
    "tone": 1.0,
    "also_in": []
-  },
-  {
-   "date": "2025-11-18",
-   "title": "Sri Lanka\u2019s LOLC Finance to raise Rs15bn from debt sale",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV1AxN2kyNVlOZElSSDVUQVh0U1JtU2tKczFKR2l4WW9vUGREWjlNcTQxc1Q5YUpzSUxDVGxzc0ZEVjRseW1jSG9iOW9kcFVxWDNDY0xvdTQzOHBzMFBuVTc1Y3E2RjdpUk1fRjQ5aFItbGpISGJralZXZldKMGN1UmxBMVU0Vi1ybExjYWd0cw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5323,17 +5322,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8510,
+  "events": 8526,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 121,
-    "excess_move": -0.113,
+    "n": 122,
+    "excess_move": -0.119,
     "se": 0.087,
-    "n_toned": 83,
-    "hit_rate": 0.554,
+    "n_toned": 84,
+    "hit_rate": 0.56,
     "prior": 1.5,
-    "t": -1.3,
+    "t": -1.37,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5352,12 +5351,12 @@
    },
    "results": {
     "n": 310,
-    "excess_move": 0.032,
+    "excess_move": 0.031,
     "se": 0.078,
     "n_toned": 175,
     "hit_rate": 0.577,
     "prior": 1.5,
-    "t": 0.41,
+    "t": 0.4,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5387,13 +5386,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 332,
-    "excess_move": -0.006,
+    "n": 333,
+    "excess_move": -0.003,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.08,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5412,72 +5411,72 @@
    },
    "index": {
     "n": 12,
-    "excess_move": -0.591,
+    "excess_move": -0.592,
     "se": 0.178,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -3.32,
+    "t": -3.33,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 271,
-    "excess_move": -0.132,
-    "se": 0.069,
+    "n": 272,
+    "excess_move": -0.121,
+    "se": 0.07,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.91,
+    "t": -1.73,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5997,
-    "excess_move": -0.018,
+    "n": 6007,
+    "excess_move": -0.019,
     "se": 0.019,
-    "n_toned": 303,
-    "hit_rate": 0.495,
+    "n_toned": 304,
+    "hit_rate": 0.497,
     "prior": 0.5,
-    "t": -0.95,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 448,
-    "excess_move": -0.104,
+    "n": 449,
+    "excess_move": -0.099,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.76,
+    "t": -1.68,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
     "n": 186,
-    "excess_move": -0.105,
+    "excess_move": -0.106,
     "se": 0.098,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.07,
+    "t": -1.08,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 679,
-    "excess_move": -0.127,
+    "n": 681,
+    "excess_move": -0.126,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.82,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5641,7 +5640,7 @@
   },
   {
    "week": "2026-11-23",
-   "n": 1,
+   "n": 2,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5766,7 +5765,7 @@
   },
   {
    "week": 5,
-   "p10": 3.803657874032802,
+   "p10": 3.8036578740328024,
    "p25": 4.055217580512287,
    "p50": 4.369342193441678,
    "p75": 4.704410490046681,
@@ -5847,7 +5846,7 @@
   },
   {
    "week": 14,
-   "p10": 3.5871301442971744,
+   "p10": 3.587130144297175,
    "p25": 3.989675009553771,
    "p50": 4.516323314300477,
    "p75": 5.088349188236581,
@@ -5878,7 +5877,7 @@
    "p25": 3.9965862879572907,
    "p50": 4.564628237819661,
    "p75": 5.192697243367656,
-   "p90": 5.828162659009521,
+   "p90": 5.8281626590095215,
    "fair_value": 4.7313198855994285
   },
   {
@@ -5892,7 +5891,7 @@
   },
   {
    "week": 19,
-   "p10": 3.528452515408397,
+   "p10": 3.5284525154083974,
    "p25": 4.011236489046887,
    "p50": 4.601887891423114,
    "p75": 5.255991260381273,

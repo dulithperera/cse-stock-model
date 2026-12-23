@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 23:43 (Colombo)",
+ "generated": "2026-12-24 01:28 (Colombo)",
  "symbol": "DOCK.N0000",
  "name": "Colombo Dockyard PLC",
  "sector": "Shipbuilding & repair",
@@ -5124,8 +5124,7 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-05-22",
@@ -5279,17 +5278,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8510,
+  "events": 8526,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 121,
-    "excess_move": -0.113,
+    "n": 122,
+    "excess_move": -0.119,
     "se": 0.087,
-    "n_toned": 83,
-    "hit_rate": 0.554,
+    "n_toned": 84,
+    "hit_rate": 0.56,
     "prior": 1.5,
-    "t": -1.3,
+    "t": -1.37,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5308,12 +5307,12 @@
    },
    "results": {
     "n": 310,
-    "excess_move": 0.032,
+    "excess_move": 0.031,
     "se": 0.078,
     "n_toned": 175,
     "hit_rate": 0.577,
     "prior": 1.5,
-    "t": 0.41,
+    "t": 0.4,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5343,13 +5342,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 332,
-    "excess_move": -0.006,
+    "n": 333,
+    "excess_move": -0.003,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.08,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5368,72 +5367,72 @@
    },
    "index": {
     "n": 12,
-    "excess_move": -0.591,
+    "excess_move": -0.592,
     "se": 0.178,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -3.32,
+    "t": -3.33,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 271,
-    "excess_move": -0.132,
-    "se": 0.069,
+    "n": 272,
+    "excess_move": -0.121,
+    "se": 0.07,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.91,
+    "t": -1.73,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5997,
-    "excess_move": -0.018,
+    "n": 6007,
+    "excess_move": -0.019,
     "se": 0.019,
-    "n_toned": 303,
-    "hit_rate": 0.495,
+    "n_toned": 304,
+    "hit_rate": 0.497,
     "prior": 0.5,
-    "t": -0.95,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 448,
-    "excess_move": -0.104,
+    "n": 449,
+    "excess_move": -0.099,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.76,
+    "t": -1.68,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
     "n": 186,
-    "excess_move": -0.105,
+    "excess_move": -0.106,
     "se": 0.098,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.07,
+    "t": -1.08,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 679,
-    "excess_move": -0.127,
+    "n": 681,
+    "excess_move": -0.126,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.82,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5733,12 +5732,12 @@
    "p25": 92.34262882994354,
    "p50": 103.73674589543347,
    "p75": 115.38729359356425,
-   "p90": 127.17226509931739,
+   "p90": 127.1722650993174,
    "fair_value": 103.56787463866105
   },
   {
    "week": 3,
-   "p10": 80.09775381230395,
+   "p10": 80.09775381230396,
    "p25": 90.50044550884124,
    "p50": 103.42597824901014,
    "p75": 117.98126480155327,
@@ -5760,7 +5759,7 @@
    "p25": 86.6169503863191,
    "p50": 102.93854079199726,
    "p75": 122.13199708851855,
-   "p90": 141.06241264364928,
+   "p90": 141.0624126436493,
    "fair_value": 103.29815331659357
   },
   {
@@ -5893,7 +5892,7 @@
    "week": 20,
    "p10": 54.64898004854899,
    "p25": 73.88292510277611,
-   "p50": 101.78619036172682,
+   "p50": 101.78619036172684,
    "p75": 140.59230096277187,
    "p90": 187.6084995486332,
    "fair_value": 101.96004670002993
@@ -5930,7 +5929,7 @@
    "p10": 51.30833460571083,
    "p25": 71.23962848834,
    "p50": 100.65246354588925,
-   "p75": 142.9053534242443,
+   "p75": 142.90535342424434,
    "p90": 195.75775971307758,
    "fair_value": 101.60615504428286
   },

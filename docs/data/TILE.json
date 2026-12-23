@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 23:43 (Colombo)",
+ "generated": "2026-12-24 01:28 (Colombo)",
  "symbol": "TILE.N0000",
  "name": "Lanka Tiles PLC",
  "sector": "Tiles",
@@ -4947,7 +4947,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-03-23",
@@ -4958,7 +4959,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-12-11",
@@ -4969,7 +4971,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-11-04",
@@ -4980,7 +4983,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-05-02",
@@ -4991,7 +4995,8 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2022-02-24",
@@ -5002,7 +5007,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2021-03-15",
@@ -5013,7 +5019,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2020-10-19",
@@ -5024,7 +5031,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2019-12-16",
@@ -5035,7 +5043,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2017-07-09",
@@ -5046,7 +5055,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5055,17 +5065,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8510,
+  "events": 8526,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 121,
-    "excess_move": -0.113,
+    "n": 122,
+    "excess_move": -0.119,
     "se": 0.087,
-    "n_toned": 83,
-    "hit_rate": 0.554,
+    "n_toned": 84,
+    "hit_rate": 0.56,
     "prior": 1.5,
-    "t": -1.3,
+    "t": -1.37,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5084,12 +5094,12 @@
    },
    "results": {
     "n": 310,
-    "excess_move": 0.032,
+    "excess_move": 0.031,
     "se": 0.078,
     "n_toned": 175,
     "hit_rate": 0.577,
     "prior": 1.5,
-    "t": 0.41,
+    "t": 0.4,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5119,13 +5129,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 332,
-    "excess_move": -0.006,
+    "n": 333,
+    "excess_move": -0.003,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.08,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5144,72 +5154,72 @@
    },
    "index": {
     "n": 12,
-    "excess_move": -0.591,
+    "excess_move": -0.592,
     "se": 0.178,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -3.32,
+    "t": -3.33,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 271,
-    "excess_move": -0.132,
-    "se": 0.069,
+    "n": 272,
+    "excess_move": -0.121,
+    "se": 0.07,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.91,
+    "t": -1.73,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5997,
-    "excess_move": -0.018,
+    "n": 6007,
+    "excess_move": -0.019,
     "se": 0.019,
-    "n_toned": 303,
-    "hit_rate": 0.495,
+    "n_toned": 304,
+    "hit_rate": 0.497,
     "prior": 0.5,
-    "t": -0.95,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 448,
-    "excess_move": -0.104,
+    "n": 449,
+    "excess_move": -0.099,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.76,
+    "t": -1.68,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
     "n": 186,
-    "excess_move": -0.105,
+    "excess_move": -0.106,
     "se": 0.098,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.07,
+    "t": -1.08,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 679,
-    "excess_move": -0.127,
+    "n": 681,
+    "excess_move": -0.126,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.82,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5385,7 +5395,7 @@
   },
   {
    "week": 3,
-   "p10": 35.96853604242557,
+   "p10": 35.968536042425576,
    "p25": 37.32868745073492,
    "p50": 38.87468778990997,
    "p75": 40.46218140843109,
@@ -5405,7 +5415,7 @@
    "week": 5,
    "p10": 35.415342236382365,
    "p25": 37.047095379149496,
-   "p50": 39.043144930398086,
+   "p50": 39.04314493039809,
    "p75": 41.12590279498838,
    "p90": 42.967374599609606,
    "fair_value": 39.27532124746963
@@ -5439,7 +5449,7 @@
   },
   {
    "week": 9,
-   "p10": 35.344497744823826,
+   "p10": 35.34449774482383,
    "p25": 37.69548447851868,
    "p50": 40.397270969765195,
    "p75": 43.18144025625056,
@@ -5532,7 +5542,7 @@
    "p10": 32.68826621445189,
    "p25": 35.77383917737285,
    "p50": 39.402813358218324,
-   "p75": 43.26382898268268,
+   "p75": 43.26382898268269,
    "p90": 47.07482778764809,
    "fair_value": 39.10874206620333
   },
@@ -5576,7 +5586,7 @@
    "week": 24,
    "p10": 32.028579201455905,
    "p25": 35.388690345440494,
-   "p50": 39.30901003540394,
+   "p50": 39.30901003540393,
    "p75": 43.728499049549455,
    "p90": 48.11816960457003,
    "fair_value": 39.38611456374807

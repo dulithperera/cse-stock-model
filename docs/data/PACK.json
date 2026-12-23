@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 23:43 (Colombo)",
+ "generated": "2026-12-24 01:28 (Colombo)",
  "symbol": "PACK.N0000",
  "name": "Ex-pack Corrugated Cartons PLC",
  "sector": "Manufacturing",
@@ -3774,19 +3774,21 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-12",
-   "title": "Aberdeen Group announces leadership transition at Ex-pack Corrugated Cartons PLC",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd0M2UldTck1qZGhaQmF1Wkl0ZW9DMUw5a1pKU3M1MzhYaWx0ZlJEVW5qV2p1MVk2S0FDRUozWDFaUm5aNzItUVRubVRRZEhpdFhPX1dESTNOeVU3MzdTR0lTUzJXZEhhamV1bUM0bFlMOE5vMmRnUmtEQ3p6MnB5U1NRWjRocHk1eTVuZ3UxNWJxbXBXMEhMRGFzTzVUYm5w?oc=5",
+   "title": "Aberdeen Group announces leadership transition at Ex-pack Corrugated Cartons PLC: Sattar Kassim retires as Chairman, Thulci Aluwihare appointed",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQWm42Yl9DajlraU5RYnIyZzBPOF9tN05Sa0dvQnFuYnk1Tl9nSGFFREIwTXF0MUI2THhqbW12WWhQek5KRlVucWZBVFNqTl9taGN4emhsbzJWUEdLNmFPRFBnejlqTE00LUZUVTRoWVBuMDBJOGFUd3VPTDQxTFVLcTVSWUV1Q0RQQ3R3ZDJac3NKMEd0cHI3emtFb1dGVHNyT0ZSVGxlY2xXVjNvTlpMNl9XcmdxTkJZSlFBRkJtT2NzMFRWbGp6cFVUTWdYOXY2SlJCblRlWVpiOGozV211UVU0TjBOZ2hKT2EtSFhiY0hfWGNzUU1KUDVWX3hQMU1GMGIydWpuVFJ0Zw?oc=5",
    "tags": [
-    "general"
+    "management"
    ],
-   "weight": 0.5,
-   "tone": 0.0
+   "weight": 0.8,
+   "tone": 0.0,
+   "also_in": [
+    "Island.lk"
+   ]
   }
  ],
  "sentiment": 0.0,
@@ -3795,17 +3797,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8510,
+  "events": 8526,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 121,
-    "excess_move": -0.113,
+    "n": 122,
+    "excess_move": -0.119,
     "se": 0.087,
-    "n_toned": 83,
-    "hit_rate": 0.554,
+    "n_toned": 84,
+    "hit_rate": 0.56,
     "prior": 1.5,
-    "t": -1.3,
+    "t": -1.37,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -3824,12 +3826,12 @@
    },
    "results": {
     "n": 310,
-    "excess_move": 0.032,
+    "excess_move": 0.031,
     "se": 0.078,
     "n_toned": 175,
     "hit_rate": 0.577,
     "prior": 1.5,
-    "t": 0.41,
+    "t": 0.4,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -3859,13 +3861,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 332,
-    "excess_move": -0.006,
+    "n": 333,
+    "excess_move": -0.003,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.08,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -3884,72 +3886,72 @@
    },
    "index": {
     "n": 12,
-    "excess_move": -0.591,
+    "excess_move": -0.592,
     "se": 0.178,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -3.32,
+    "t": -3.33,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 271,
-    "excess_move": -0.132,
-    "se": 0.069,
+    "n": 272,
+    "excess_move": -0.121,
+    "se": 0.07,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.91,
+    "t": -1.73,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5997,
-    "excess_move": -0.018,
+    "n": 6007,
+    "excess_move": -0.019,
     "se": 0.019,
-    "n_toned": 303,
-    "hit_rate": 0.495,
+    "n_toned": 304,
+    "hit_rate": 0.497,
     "prior": 0.5,
-    "t": -0.95,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 448,
-    "excess_move": -0.104,
+    "n": 449,
+    "excess_move": -0.099,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.76,
+    "t": -1.68,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
     "n": 186,
-    "excess_move": -0.105,
+    "excess_move": -0.106,
     "se": 0.098,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.07,
+    "t": -1.08,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 679,
-    "excess_move": -0.127,
+    "n": 681,
+    "excess_move": -0.126,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.82,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -4100,7 +4102,7 @@
  "baseline": [
   {
    "week": 1,
-   "p10": 9.669539355235036,
+   "p10": 9.669539355235038,
    "p25": 9.915355159952725,
    "p50": 10.198047031252635,
    "p75": 10.500786310078134,
@@ -4111,7 +4113,7 @@
    "week": 2,
    "p10": 9.441340868334086,
    "p25": 9.80053631539607,
-   "p50": 10.228361344312804,
+   "p50": 10.228361344312805,
    "p75": 10.63607407389646,
    "p90": 11.022777797046588,
    "fair_value": 10.2226652153938
@@ -4136,7 +4138,7 @@
   },
   {
    "week": 5,
-   "p10": 9.140800910383694,
+   "p10": 9.140800910383696,
    "p25": 9.652008397668158,
    "p50": 10.283731347504034,
    "p75": 10.95009790734111,
@@ -4280,11 +4282,11 @@
   },
   {
    "week": 21,
-   "p10": 8.181809383745346,
+   "p10": 8.181809383745348,
    "p25": 9.163619853158089,
    "p50": 10.331183754151763,
    "p75": 11.657595478651691,
-   "p90": 12.923805367915739,
+   "p90": 12.923805367915735,
    "fair_value": 10.121954693620296
   },
   {
@@ -4298,7 +4300,7 @@
   },
   {
    "week": 23,
-   "p10": 8.089954137495752,
+   "p10": 8.089954137495754,
    "p25": 9.143511025164745,
    "p50": 10.363148787339725,
    "p75": 11.745134647896272,
@@ -4318,7 +4320,7 @@
    "week": 25,
    "p10": 8.03015030572717,
    "p25": 9.081401499969413,
-   "p50": 10.368377197280335,
+   "p50": 10.368377197280337,
    "p75": 11.816613801398777,
    "p90": 13.262010466143634,
    "fair_value": 10.166276605333213

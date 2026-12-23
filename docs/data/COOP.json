@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 23:43 (Colombo)",
+ "generated": "2026-12-24 01:28 (Colombo)",
  "symbol": "COOP.N0000",
  "name": "Co-operative Insurance Company PLC",
  "sector": "Insurance",
@@ -1563,7 +1563,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-23",
@@ -1693,17 +1694,17 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8510,
+  "events": 8526,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 121,
-    "excess_move": -0.113,
+    "n": 122,
+    "excess_move": -0.119,
     "se": 0.087,
-    "n_toned": 83,
-    "hit_rate": 0.554,
+    "n_toned": 84,
+    "hit_rate": 0.56,
     "prior": 1.5,
-    "t": -1.3,
+    "t": -1.37,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -1722,12 +1723,12 @@
    },
    "results": {
     "n": 310,
-    "excess_move": 0.032,
+    "excess_move": 0.031,
     "se": 0.078,
     "n_toned": 175,
     "hit_rate": 0.577,
     "prior": 1.5,
-    "t": 0.41,
+    "t": 0.4,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -1757,13 +1758,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 332,
-    "excess_move": -0.006,
+    "n": 333,
+    "excess_move": -0.003,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.08,
+    "t": -0.04,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -1782,72 +1783,72 @@
    },
    "index": {
     "n": 12,
-    "excess_move": -0.591,
+    "excess_move": -0.592,
     "se": 0.178,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -3.32,
+    "t": -3.33,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
-    "n": 271,
-    "excess_move": -0.132,
-    "se": 0.069,
+    "n": 272,
+    "excess_move": -0.121,
+    "se": 0.07,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.91,
+    "t": -1.73,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 5997,
-    "excess_move": -0.018,
+    "n": 6007,
+    "excess_move": -0.019,
     "se": 0.019,
-    "n_toned": 303,
-    "hit_rate": 0.495,
+    "n_toned": 304,
+    "hit_rate": 0.497,
     "prior": 0.5,
-    "t": -0.95,
+    "t": -1.0,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 448,
-    "excess_move": -0.104,
+    "n": 449,
+    "excess_move": -0.099,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.76,
+    "t": -1.68,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
     "n": 186,
-    "excess_move": -0.105,
+    "excess_move": -0.106,
     "se": 0.098,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.07,
+    "t": -1.08,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 679,
-    "excess_move": -0.127,
+    "n": 681,
+    "excess_move": -0.126,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.82,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -1957,7 +1958,7 @@
    "week": 2,
    "p10": 2.7553040580375745,
    "p25": 2.8727356991897386,
-   "p50": 3.0132660798589233,
+   "p50": 3.0132660798589237,
    "p75": 3.147836451563143,
    "p90": 3.2760356978443887,
    "fair_value": 3.00622205644781
@@ -1983,7 +1984,7 @@
   {
    "week": 5,
    "p10": 2.6425238140367364,
-   "p25": 2.8082511696555215,
+   "p25": 2.808251169655522,
    "p50": 3.0144763408930313,
    "p75": 3.233633223432016,
    "p90": 3.43067419277451,
@@ -2028,7 +2029,7 @@
   {
    "week": 10,
    "p10": 2.5452734860374826,
-   "p25": 2.7859538724197574,
+   "p25": 2.785953872419758,
    "p50": 3.064198721335407,
    "p75": 3.3702370102644506,
    "p90": 3.6918499067908654,
@@ -2074,7 +2075,7 @@
    "week": 15,
    "p10": 2.437679665053446,
    "p25": 2.705932762739651,
-   "p50": 3.0578099879655642,
+   "p50": 3.0578099879655647,
    "p75": 3.438288944662239,
    "p90": 3.813780591667261,
    "fair_value": 3.047766903517912
@@ -2156,7 +2157,7 @@
    "p10": 2.373050493218213,
    "p25": 2.715279223774062,
    "p50": 3.1291685738116075,
-   "p75": 3.613384755103059,
+   "p75": 3.6133847551030596,
    "p90": 4.111638888507101,
    "fair_value": 3.0768645731739235
   },
@@ -2165,7 +2166,7 @@
    "p10": 2.3474489358201334,
    "p25": 2.6935085764303466,
    "p50": 3.1236011129556465,
-   "p75": 3.6151453135722553,
+   "p75": 3.615145313572256,
    "p90": 4.112869139077045,
    "fair_value": 3.080114747532665
   },
@@ -2336,7 +2337,7 @@
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
-   "tried": "2026-12-17",
+   "tried": "2026-12-24",
    "rows": 0,
    "dividends": 0,
    "first": null,
