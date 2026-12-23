@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "SDF.N0000",
  "name": "Sarvodaya Development Finance PLC",
  "sector": "Licensed finance company",
@@ -3228,12 +3228,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -3993,8 +3993,7 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 1.0,
-   "also_in": []
+   "tone": 1.0
   },
   {
    "date": "2024-08-05",
@@ -4112,7 +4111,8 @@
     "rating"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2022-10-13",
@@ -4193,11 +4193,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4261,13 +4261,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4526,19 +4526,19 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
    "p10": 32.80370349243048,
-   "p25": 34.06980221525881,
+   "p25": 34.069802215258804,
    "p50": 35.54568259116448,
-   "p75": 37.149455122690675,
+   "p75": 37.14945512269067,
    "p90": 38.563255576960195,
    "fair_value": 32.07462932374223
   },
@@ -4547,7 +4547,7 @@
    "p10": 31.69291730844137,
    "p25": 33.529323558166055,
    "p50": 35.7616385451886,
-   "p75": 37.933695025703656,
+   "p75": 37.93369502570365,
    "p90": 40.033355983171404,
    "fair_value": 32.200707707756784
   },
@@ -4634,7 +4634,7 @@
   },
   {
    "week": 12,
-   "p10": 27.667685940557845,
+   "p10": 27.667685940557842,
    "p25": 31.50898068851712,
    "p50": 36.429235660275396,
    "p75": 41.984816493611774,
@@ -4683,7 +4683,7 @@
    "p25": 31.33237292381165,
    "p50": 37.151545647427426,
    "p75": 43.8272924510429,
-   "p90": 50.817692734662536,
+   "p90": 50.81769273466253,
    "fair_value": 33.10085904040552
   },
   {
@@ -4764,7 +4764,7 @@
    "p25": 31.081573484347956,
    "p50": 38.142908505156655,
    "p75": 46.89505486188571,
-   "p90": 56.27863557573746,
+   "p90": 56.278635575737454,
    "fair_value": 34.29045128547984
   }
  ],
@@ -4772,10 +4772,10 @@
   "symbol": "SDF.N0000",
   "label": "Sarvodaya Development Finance PLC",
   "group": "Finance companies",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 9,
-   "warn": 0,
+   "ok": 8,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -4783,10 +4783,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 35.5,
-    "ref": 35.5,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 35.9,
+    "diff": -0.01114206128133699,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=SDF.N0000"
@@ -4796,7 +4796,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -4895,7 +4895,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/SDF.N0000/statistics/"

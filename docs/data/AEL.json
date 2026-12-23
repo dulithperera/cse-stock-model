@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "AEL.N0000",
  "name": "Access Engineering PLC",
  "sector": "Diversified holding company",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4908,7 +4908,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-02",
@@ -4931,7 +4932,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-13",
@@ -5000,7 +5002,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2025-12-26",
@@ -5325,8 +5328,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2021-02-20",
@@ -5337,8 +5339,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2021-02-11",
@@ -5377,11 +5378,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5445,13 +5446,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5730,16 +5731,16 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 76.01143425514299,
+   "p10": 76.01143425514297,
    "p25": 77.90783012813424,
    "p50": 80.08764748650398,
    "p75": 82.42081891804733,
@@ -5761,7 +5762,7 @@
    "p25": 77.4324234124914,
    "p50": 81.24996910144682,
    "p75": 85.19944983462351,
-   "p90": 88.79688037549633,
+   "p90": 88.79688037549631,
    "fair_value": 106.1892631807989
   },
   {
@@ -5769,7 +5770,7 @@
    "p10": 73.65733459820619,
    "p25": 77.36164508085338,
    "p50": 81.64813530421968,
-   "p75": 86.24564084207303,
+   "p75": 86.24564084207302,
    "p90": 90.52704571732455,
    "fair_value": 106.7079945110006
   },
@@ -5892,7 +5893,7 @@
   },
   {
    "week": 18,
-   "p10": 72.16867653975791,
+   "p10": 72.1686765397579,
    "p25": 80.12736062972238,
    "p50": 89.65619714022006,
    "p75": 100.09018531336194,
@@ -5968,7 +5969,7 @@
    "p25": 82.59587912072706,
    "p50": 94.36571136073113,
    "p75": 107.9424355589056,
-   "p90": 121.54575594730844,
+   "p90": 121.54575594730842,
    "fair_value": 118.78365020675798
   }
  ],
@@ -5987,8 +5988,8 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 81.0,
-    "ref": 81.0,
-    "diff": 0.0,
+    "ref": 81.2,
+    "diff": -0.0024630541871921707,
     "status": "ok",
     "note": "Matches the exchange.",
     "source": {
@@ -6000,7 +6001,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -6099,7 +6100,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/AEL.N0000/statistics/"

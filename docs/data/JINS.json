@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "JINS.N0000",
  "name": "Janashakthi Insurance PLC",
  "sector": "Insurance",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -5038,11 +5038,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5106,13 +5106,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5312,10 +5312,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5332,7 +5332,7 @@
    "week": 2,
    "p10": 26.81078475921105,
    "p25": 28.529483267942197,
-   "p50": 30.63178001423684,
+   "p50": 30.63178001423683,
    "p75": 32.69036966885521,
    "p90": 34.69194293699978,
    "fair_value": 30.601299702489772
@@ -5343,7 +5343,7 @@
    "p25": 28.220847251653844,
    "p50": 30.61963842926746,
    "p75": 33.18516217234978,
-   "p90": 35.595169215167594,
+   "p90": 35.59516921516759,
    "fair_value": 30.629029974899723
   },
   {
@@ -5422,7 +5422,7 @@
    "week": 12,
    "p10": 22.610024135204206,
    "p25": 26.096548048435015,
-   "p50": 30.626329548944526,
+   "p50": 30.626329548944522,
    "p75": 35.81720899866941,
    "p90": 41.20095426722812,
    "fair_value": 30.87973595072757
@@ -5442,7 +5442,7 @@
    "p25": 25.922757022959235,
    "p50": 30.89024052584447,
    "p75": 36.56408854105335,
-   "p90": 42.30081533322666,
+   "p90": 42.30081533322665,
    "fair_value": 30.93572647927056
   },
   {
@@ -5520,7 +5520,7 @@
   {
    "week": 23,
    "p10": 20.40664963585931,
-   "p25": 25.01748902209814,
+   "p25": 25.017489022098136,
    "p50": 30.8128759730605,
    "p75": 37.948968647537725,
    "p90": 45.79095870110507,
@@ -5541,7 +5541,7 @@
    "p25": 24.96269616718211,
    "p50": 31.12219880825147,
    "p75": 38.68640102378699,
-   "p90": 46.87637244584962,
+   "p90": 46.87637244584961,
    "fair_value": 31.245494016118435
   },
   {
@@ -5558,10 +5558,10 @@
   "symbol": "JINS.N0000",
   "label": "Janashakthi Insurance PLC",
   "group": "Insurance",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 8,
-   "warn": 0,
+   "ok": 7,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -5569,10 +5569,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 35.3,
-    "ref": 35.3,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 35.9,
+    "diff": -0.016713091922005652,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=JINS.N0000"
@@ -5582,7 +5582,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5681,7 +5681,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/JINS.N0000/statistics/"

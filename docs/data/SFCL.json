@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "SFCL.N0000",
  "name": "Senkadagala Finance PLC",
  "sector": "Licensed finance company",
@@ -3180,12 +3180,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -3725,11 +3725,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -3793,13 +3793,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4035,10 +4035,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -4054,7 +4054,7 @@
   {
    "week": 2,
    "p10": 230.13870270301717,
-   "p25": 245.6669129160326,
+   "p25": 245.66691291603257,
    "p50": 264.72545335898815,
    "p75": 283.45242896635534,
    "p90": 301.71840524438056,
@@ -4092,15 +4092,15 @@
    "p10": 207.3112920243842,
    "p25": 229.5308596323198,
    "p50": 259.78016345494984,
-   "p75": 292.37050791849407,
+   "p75": 292.370507918494,
    "p90": 324.0161118556193,
    "fair_value": 120.92302997330347
   },
   {
    "week": 7,
    "p10": 201.1769252733812,
-   "p25": 225.73523128284762,
-   "p50": 256.66756596250866,
+   "p25": 225.7352312828476,
+   "p50": 256.6675659625086,
    "p75": 292.2263123417087,
    "p90": 326.6650123015827,
    "fair_value": 121.2716503444876
@@ -4197,7 +4197,7 @@
   },
   {
    "week": 18,
-   "p10": 173.5175777077001,
+   "p10": 173.51757770770007,
    "p25": 209.062899624624,
    "p50": 255.39311902062767,
    "p75": 310.7283258779503,
@@ -4207,7 +4207,7 @@
   {
    "week": 19,
    "p10": 172.28215389575058,
-   "p25": 208.44773825158666,
+   "p25": 208.44773825158663,
    "p50": 255.64890390637566,
    "p75": 311.4649898911877,
    "p90": 372.27497891658373,
@@ -4292,8 +4292,8 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 265.75,
-    "ref": 265.75,
-    "diff": 0.0,
+    "ref": 266.0,
+    "diff": -0.0009398496240601295,
     "status": "ok",
     "note": "Matches the exchange.",
     "source": {
@@ -4305,7 +4305,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -4404,7 +4404,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/SFCL.N0000/statistics/"

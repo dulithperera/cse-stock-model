@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "CLND.N0000",
  "name": "Colombo Land and Development Company PLC",
  "sector": "Real estate",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4737,11 +4737,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4805,13 +4805,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4971,10 +4971,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5000,14 +5000,14 @@
    "week": 3,
    "p10": 52.2038345175337,
    "p25": 54.92912176785866,
-   "p50": 58.0717876948699,
+   "p50": 58.07178769486989,
    "p75": 61.34740680722904,
    "p90": 64.35177337203439,
    "fair_value": 58.0837584937149
   },
   {
    "week": 4,
-   "p10": 51.47298049981504,
+   "p10": 51.472980499815044,
    "p25": 54.47723949939152,
    "p50": 57.981736489905344,
    "p75": 61.7725387361446,
@@ -5016,7 +5016,7 @@
   },
   {
    "week": 5,
-   "p10": 50.79019223715205,
+   "p10": 50.79019223715204,
    "p25": 54.02566116009942,
    "p50": 58.05581755676269,
    "p75": 62.34330384547586,
@@ -5065,7 +5065,7 @@
    "p25": 51.85267564018041,
    "p50": 57.11434262182962,
    "p75": 62.91000394404372,
-   "p90": 69.00927386050338,
+   "p90": 69.00927386050337,
    "fair_value": 58.28113105941156
   },
   {
@@ -5090,14 +5090,14 @@
    "week": 13,
    "p10": 46.612305303910205,
    "p25": 51.67666598923139,
-   "p50": 58.07692887252905,
+   "p50": 58.076928872529045,
    "p75": 64.90580396889285,
    "p90": 71.1369949717999,
    "fair_value": 58.36592448100358
   },
   {
    "week": 14,
-   "p10": 46.60112192426829,
+   "p10": 46.601121924268284,
    "p25": 51.63432243322259,
    "p50": 58.19215893438481,
    "p75": 65.28421544131533,
@@ -5126,7 +5126,7 @@
    "week": 17,
    "p10": 45.68308302434934,
    "p25": 51.39732015601969,
-   "p50": 58.424785230786526,
+   "p50": 58.42478523078653,
    "p75": 66.15867971092666,
    "p90": 73.94968402984004,
    "fair_value": 58.47917431052354
@@ -5217,10 +5217,10 @@
   "symbol": "CLND.N0000",
   "label": "Colombo Land and Development Company PLC",
   "group": "Real estate",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 8,
-   "warn": 0,
+   "ok": 7,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -5228,10 +5228,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 58.0,
-    "ref": 58.0,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 59.0,
+    "diff": -0.016949152542372836,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=CLND.N0000"
@@ -5241,7 +5241,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5326,7 +5326,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/CLND.N0000/statistics/"

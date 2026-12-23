@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "RHTL.N0000",
  "name": "The Fortress Resorts PLC",
  "sector": "Hotels & travel",
@@ -4286,12 +4286,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4794,11 +4794,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4862,13 +4862,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5041,10 +5041,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5062,7 +5062,7 @@
    "p10": 23.82094290595731,
    "p25": 24.920922876765705,
    "p50": 26.242088522711335,
-   "p75": 27.51194818205267,
+   "p75": 27.511948182052667,
    "p90": 28.725818279121082,
    "fair_value": 33.66651549723508
   },
@@ -5161,7 +5161,7 @@
    "p10": 21.75588415178873,
    "p25": 24.28271999968524,
    "p50": 27.499174839769225,
-   "p75": 30.956653569853867,
+   "p75": 30.956653569853863,
    "p90": 34.13242751859855,
    "fair_value": 34.643278979708164
   },
@@ -5196,7 +5196,7 @@
    "week": 17,
    "p10": 21.498183348371022,
    "p25": 24.37424102352307,
-   "p50": 27.939856923415906,
+   "p50": 27.939856923415903,
    "p75": 31.896380068072254,
    "p90": 35.91285169292722,
    "fair_value": 35.00544910137565
@@ -5277,7 +5277,7 @@
    "week": 26,
    "p10": 21.193812870283022,
    "p25": 24.58985305171541,
-   "p50": 28.974250094347646,
+   "p50": 28.974250094347642,
    "p75": 34.1909819073833,
    "p90": 39.572955801966074,
    "fair_value": 35.83423559514233
@@ -5287,10 +5287,10 @@
   "symbol": "RHTL.N0000",
   "label": "The Fortress Resorts PLC",
   "group": "Hotels",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 8,
-   "warn": 0,
+   "ok": 7,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -5298,10 +5298,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 26.0,
-    "ref": 26.0,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 26.7,
+    "diff": -0.02621722846441943,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=RHTL.N0000"
@@ -5311,7 +5311,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5396,7 +5396,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/RHTL.N0000/statistics/"

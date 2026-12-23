@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "HUNA.N0000",
  "name": "Hunas Holdings PLC",
  "sector": "Hotels & travel",
@@ -4130,12 +4130,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4739,11 +4739,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4807,13 +4807,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4994,16 +4994,16 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 12.682256591788404,
+   "p10": 12.682256591788402,
    "p25": 13.093973451776634,
    "p50": 13.570903252278177,
    "p75": 14.085665673445066,
@@ -5015,8 +5015,8 @@
    "p10": 12.279262408352006,
    "p25": 12.876848454846208,
    "p50": 13.596431258143435,
-   "p75": 14.289871658429583,
-   "p90": 14.954316161138944,
+   "p75": 14.28987165842958,
+   "p90": 14.95431616113894,
    "fair_value": 13.586266707672728
   },
   {
@@ -5030,11 +5030,11 @@
   },
   {
    "week": 4,
-   "p10": 11.8459201716959,
+   "p10": 11.845920171695898,
    "p25": 12.623968795291,
    "p50": 13.538161326755827,
    "p75": 14.534615481737143,
-   "p90": 15.47684940742394,
+   "p90": 15.476849407423938,
    "fair_value": 13.572478422868025
   },
   {
@@ -5079,7 +5079,7 @@
    "p25": 12.010852964810962,
    "p50": 13.359613943582595,
    "p75": 14.80115827578249,
-   "p90": 16.341094614290395,
+   "p90": 16.34109461429039,
    "fair_value": 13.538068900511801
   },
   {
@@ -5132,7 +5132,7 @@
    "p10": 10.42378501883703,
    "p25": 11.739434843500957,
    "p50": 13.492616176219851,
-   "p75": 15.41998878437417,
+   "p75": 15.419988784374167,
    "p90": 17.35135766869605,
    "fair_value": 13.496892606364149
   },
@@ -5140,7 +5140,7 @@
    "week": 16,
    "p10": 10.387144681027342,
    "p25": 11.6966017044984,
-   "p50": 13.487811554808559,
+   "p50": 13.487811554808557,
    "p75": 15.474087330118984,
    "p90": 17.418083688226886,
    "fair_value": 13.49004207693784
@@ -5242,8 +5242,8 @@
   "group": "Hotels",
   "worst": "fail",
   "n": {
-   "ok": 7,
-   "warn": 0,
+   "ok": 6,
+   "warn": 1,
    "fail": 1
   },
   "checks": [
@@ -5251,10 +5251,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 13.6,
-    "ref": 13.6,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 13.3,
+    "diff": 0.022556390977443552,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=HUNA.N0000"
@@ -5264,7 +5264,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5289,9 +5289,9 @@
    {
     "id": "range",
     "label": "52-week high / low",
-    "ours": "21.80 / 12.80",
+    "ours": "21.30 / 12.80",
     "ref": "21.80 / 12.90",
-    "diff": -0.007751937984496138,
+    "diff": -0.022935779816513735,
     "status": "ok",
     "note": "Price history matches the exchange's 52-week range.",
     "source": {
@@ -5349,7 +5349,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/HUNA.N0000/statistics/"

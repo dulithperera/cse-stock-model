@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "EDEN.N0000",
  "name": "Eden Hotel Lanka PLC",
  "sector": "Hotels & travel",
@@ -4298,12 +4298,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4764,11 +4764,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4832,13 +4832,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4990,10 +4990,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5017,7 +5017,7 @@
   },
   {
    "week": 3,
-   "p10": 7.930687160453855,
+   "p10": 7.9306871604538545,
    "p25": 8.254717738891053,
    "p50": 8.624154321353068,
    "p75": 9.004713962342212,
@@ -5039,7 +5039,7 @@
    "p25": 8.095008602591133,
    "p50": 8.566541837768398,
    "p75": 9.060589146011957,
-   "p90": 9.499052052539849,
+   "p90": 9.499052052539847,
    "fair_value": 8.57598051341503
   },
   {
@@ -5066,7 +5066,7 @@
    "p25": 7.863193164094881,
    "p50": 8.410003792773601,
    "p75": 9.00813318918873,
-   "p90": 9.586699051602647,
+   "p90": 9.586699051602645,
    "fair_value": 8.502674122941244
   },
   {
@@ -5107,7 +5107,7 @@
   },
   {
    "week": 13,
-   "p10": 7.046461445106643,
+   "p10": 7.046461445106642,
    "p25": 7.642243405078746,
    "p50": 8.377714493122847,
    "p75": 9.14362861175848,
@@ -5164,7 +5164,7 @@
    "p10": 6.742768770339119,
    "p25": 7.43193201953639,
    "p50": 8.248464508985379,
-   "p75": 9.123741055980021,
+   "p75": 9.12374105598002,
    "p90": 9.993752050370835,
    "fair_value": 8.239204464097071
   },
@@ -5215,7 +5215,7 @@
   },
   {
    "week": 25,
-   "p10": 6.424226390253908,
+   "p10": 6.424226390253909,
    "p25": 7.170269824065839,
    "p50": 8.071184630560902,
    "p75": 9.070816217998694,
@@ -5236,10 +5236,10 @@
   "symbol": "EDEN.N0000",
   "label": "Eden Hotel Lanka PLC",
   "group": "Hotels",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 8,
-   "warn": 0,
+   "ok": 7,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -5247,10 +5247,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 8.7,
-    "ref": 8.7,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 8.9,
+    "diff": -0.022471910112359716,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=EDEN.N0000"
@@ -5260,7 +5260,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5345,7 +5345,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/EDEN.N0000/statistics/"

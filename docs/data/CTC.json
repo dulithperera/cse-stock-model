@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "CTC.N0000",
  "name": "Ceylon Tobacco Company PLC",
  "sector": "Tobacco",
@@ -4298,12 +4298,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -5462,11 +5462,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5530,13 +5530,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5904,16 +5904,16 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 1905.0375768887857,
+   "p10": 1905.0375768887855,
    "p25": 1923.9592320425813,
    "p50": 1945.3710744946593,
    "p75": 1967.9059909574626,
@@ -5995,9 +5995,9 @@
   {
    "week": 10,
    "p10": 2204.1091966616113,
-   "p25": 2275.379698946816,
+   "p25": 2275.3796989468156,
    "p50": 2352.965437285048,
-   "p75": 2433.1976995584687,
+   "p75": 2433.1976995584682,
    "p90": 2512.576952553213,
    "fair_value": 2294.716215170271
   },
@@ -6105,7 +6105,7 @@
    "p10": 4219.825525597478,
    "p25": 4420.975872705308,
    "p50": 4639.766560621268,
-   "p75": 4862.275290507727,
+   "p75": 4862.275290507728,
    "p90": 5083.6641235913485,
    "fair_value": 4525.136054011144
   },
@@ -6161,8 +6161,8 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 1839.5,
-    "ref": 1839.5,
-    "diff": 0.0,
+    "ref": 1840.25,
+    "diff": -0.0004075533215596172,
     "status": "ok",
     "note": "Matches the exchange.",
     "source": {
@@ -6174,7 +6174,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -6273,7 +6273,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/CTC.N0000/statistics/"

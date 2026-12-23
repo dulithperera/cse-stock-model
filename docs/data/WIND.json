@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "WIND.N0000",
  "name": "WindForce PLC",
  "sector": "Power - wind, solar, hydro, BESS",
@@ -3375,12 +3375,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4076,7 +4076,6 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": [
-    "Daily Mirror - Sri Lanka",
     "Island.lk"
    ]
   },
@@ -4183,7 +4182,8 @@
     "rating"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-01-22",
@@ -4283,11 +4283,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4351,13 +4351,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4639,10 +4639,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -4651,7 +4651,7 @@
    "p10": 34.48760859329418,
    "p25": 35.19551892737108,
    "p50": 36.00550598380222,
-   "p75": 36.86820370274947,
+   "p75": 36.86820370274946,
    "p90": 37.614499309275566,
    "fair_value": 36.04237198867459
   },
@@ -4760,7 +4760,7 @@
    "p25": 33.665966919858846,
    "p50": 36.589583539485716,
    "p75": 39.60876121016478,
-   "p90": 42.28493217107477,
+   "p90": 42.284932171074765,
    "fair_value": 36.561761932548315
   },
   {
@@ -4829,7 +4829,7 @@
   {
    "week": 21,
    "p10": 30.545032429139443,
-   "p25": 33.479315956885486,
+   "p25": 33.47931595688548,
    "p50": 36.89195743038697,
    "p75": 40.68094635201217,
    "p90": 44.221796564942196,
@@ -4855,7 +4855,7 @@
   },
   {
    "week": 24,
-   "p10": 30.27261046455595,
+   "p10": 30.272610464555946,
    "p25": 33.37451908064533,
    "p50": 36.98536345026369,
    "p75": 41.04642151800148,
@@ -4885,10 +4885,10 @@
   "symbol": "WIND.N0000",
   "label": "WindForce PLC",
   "group": "Power",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 8,
-   "warn": 0,
+   "ok": 7,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -4896,10 +4896,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 36.0,
-    "ref": 36.0,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 36.2,
+    "diff": -0.005524861878453136,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=WIND.N0000"
@@ -4909,7 +4909,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -4994,7 +4994,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/WIND.N0000/statistics/"

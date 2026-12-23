@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "COCR.N0000",
  "name": "Commercial Credit and Finance PLC",
  "sector": "Licensed finance company",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4925,6 +4925,17 @@
    "also_in": []
   },
   {
+   "date": "2026-01-16",
+   "title": "Karnjote Singh joins Commercial Credit and Finance Board",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTFlNng3TlUtUVRlaFVZSVdOZUlRc1FiTFppSDM3WGMzQ0hXVVNYSjNSblVwVS1GLXR5RzZxUmw1bzFZaHRSODhTbWh4LWhtV1VBdUg3NjhnZWxUUnIzclRiUFFrbGxYZFdsZlZCSG93aG92bDNueDJDVlFsa0lDaHBYSkxWaGl5TWMxVGFRLTVGVkVRMEs4VEFFSU1wZ3NNcUFESWRR?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2025-06-17",
    "title": "Christine Jesudian appointed to Commercial Credit and Finance Board",
    "source": "Daily FT",
@@ -5018,17 +5029,16 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5092,13 +5102,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5190,6 +5200,13 @@
   }
  },
  "news_weekly": [
+  {
+   "week": "2026-01-12",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
   {
    "week": "2026-03-16",
    "n": 1,
@@ -5314,10 +5331,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5413,7 +5430,7 @@
   },
   {
    "week": 11,
-   "p10": 89.87451878549582,
+   "p10": 89.87451878549581,
    "p25": 96.65159983351529,
    "p50": 104.41362652579907,
    "p75": 112.49991079120463,
@@ -5496,7 +5513,7 @@
    "week": 20,
    "p10": 92.08148267361682,
    "p25": 101.17433318058248,
-   "p50": 111.82110021906838,
+   "p50": 111.82110021906837,
    "p75": 123.6885212670065,
    "p90": 135.34942332206668,
    "fair_value": 206.1965249818785
@@ -5524,7 +5541,7 @@
    "p10": 92.68322898360618,
    "p25": 102.85229360896506,
    "p50": 114.40824357560004,
-   "p75": 127.25945230176308,
+   "p75": 127.25945230176306,
    "p90": 140.0814569082538,
    "fair_value": 209.4952094741268
   },
@@ -5571,8 +5588,8 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 93.7,
-    "ref": 93.7,
-    "diff": 0.0,
+    "ref": 93.9,
+    "diff": -0.0021299254526091493,
     "status": "ok",
     "note": "Matches the exchange.",
     "source": {
@@ -5584,7 +5601,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5683,7 +5700,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/COCR.N0000/statistics/"

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "PARQ.N0000",
  "name": "Swisstek (Ceylon) PLC",
  "sector": "Tile adhesives & aluminium",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -5006,8 +5006,7 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-01-24",
@@ -5206,7 +5205,8 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2018-11-07",
@@ -5223,11 +5223,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5291,13 +5291,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5554,10 +5554,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5716,10 +5716,10 @@
   },
   {
    "week": 18,
-   "p10": 68.44475101542554,
+   "p10": 68.44475101542552,
    "p25": 77.47095576654146,
    "p50": 88.49631609011081,
-   "p75": 100.81871811857575,
+   "p75": 100.81871811857573,
    "p90": 113.18442426000841,
    "fair_value": 76.68755595014852
   },
@@ -5765,7 +5765,7 @@
    "p25": 77.57929223485249,
    "p50": 89.7337357778182,
    "p75": 103.78896492422953,
-   "p90": 118.34174969355335,
+   "p90": 118.34174969355333,
    "fair_value": 78.71741797227787
   },
   {
@@ -5783,7 +5783,7 @@
    "p25": 78.00625199779442,
    "p50": 90.99862258561834,
    "p75": 105.93478755464628,
-   "p90": 121.14176422968352,
+   "p90": 121.1417642296835,
    "fair_value": 79.5443280703099
   },
   {
@@ -5791,7 +5791,7 @@
    "p10": 67.71649519211329,
    "p25": 78.11852303459105,
    "p50": 91.4670058507783,
-   "p75": 107.2489917667102,
+   "p75": 107.24899176671019,
    "p90": 123.43368424131884,
    "fair_value": 79.96103488299613
   }
@@ -5811,8 +5811,8 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 85.8,
-    "ref": 85.8,
-    "diff": 0.0,
+    "ref": 85.6,
+    "diff": 0.00233644859813098,
     "status": "ok",
     "note": "Matches the exchange.",
     "source": {
@@ -5824,7 +5824,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5923,7 +5923,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/PARQ.N0000/statistics/"

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "GREG.N0000",
  "name": "Ambeon Holdings PLC",
  "sector": "Diversified holding company",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4902,11 +4902,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4970,13 +4970,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5153,10 +5153,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5216,7 +5216,7 @@
   },
   {
    "week": 7,
-   "p10": 24.0130770858971,
+   "p10": 24.013077085897095,
    "p25": 27.58006182799578,
    "p50": 32.18527602100285,
    "p75": 37.619469219152286,
@@ -5235,7 +5235,7 @@
   {
    "week": 9,
    "p10": 22.79201060152154,
-   "p25": 26.84272196090732,
+   "p25": 26.842721960907316,
    "p50": 32.00314934429439,
    "p75": 37.90704363892679,
    "p90": 44.64180549855154,
@@ -5256,7 +5256,7 @@
    "p25": 26.385909853803504,
    "p50": 31.939157592759425,
    "p75": 38.408167702265025,
-   "p90": 45.81529328826958,
+   "p90": 45.81529328826957,
    "fair_value": 32.02546441588194
   },
   {
@@ -5297,9 +5297,9 @@
   },
   {
    "week": 16,
-   "p10": 20.541436248567,
+   "p10": 20.541436248566995,
    "p25": 24.9934149350241,
-   "p50": 31.627767952845254,
+   "p50": 31.627767952845247,
    "p75": 39.68683451083409,
    "p90": 48.257337922248894,
    "fair_value": 31.592076622071882
@@ -5363,7 +5363,7 @@
    "p10": 18.37376609694531,
    "p25": 23.767952879125048,
    "p50": 30.9266905219339,
-   "p75": 40.23915482576373,
+   "p75": 40.23915482576372,
    "p90": 51.019167870448804,
    "fair_value": 30.99516886712922
   },
@@ -5380,7 +5380,7 @@
    "week": 25,
    "p10": 18.039801805443865,
    "p25": 23.365594045582053,
-   "p50": 30.87473854949235,
+   "p50": 30.874738549492342,
    "p75": 40.644219348235495,
    "p90": 51.805741191590855,
    "fair_value": 30.82670467870059
@@ -5401,8 +5401,8 @@
   "group": "Diversified",
   "worst": "warn",
   "n": {
-   "ok": 6,
-   "warn": 1,
+   "ok": 5,
+   "warn": 2,
    "fail": 0
   },
   "checks": [
@@ -5410,10 +5410,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 33.0,
-    "ref": 33.0,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 32.8,
+    "diff": 0.0060975609756097615,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=GREG.N0000"
@@ -5423,7 +5423,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5508,7 +5508,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/GREG.N0000/statistics/"

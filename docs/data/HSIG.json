@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "HSIG.N0000",
  "name": "Hotel Sigiriya PLC",
  "sector": "Hotels & travel",
@@ -4274,12 +4274,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4751,11 +4751,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4819,13 +4819,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4986,10 +4986,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -4999,7 +4999,7 @@
    "p25": 65.11675793951503,
    "p50": 67.3505038460425,
    "p75": 69.75640979541119,
-   "p90": 71.8597360090492,
+   "p90": 71.85973600904919,
    "fair_value": 65.61928415840363
   },
   {
@@ -5017,7 +5017,7 @@
    "p25": 63.68928887565193,
    "p50": 67.54793109017265,
    "p75": 71.58255570759374,
-   "p90": 75.29395324095569,
+   "p90": 75.29395324095567,
    "fair_value": 65.74938962932798
   },
   {
@@ -5032,7 +5032,7 @@
   {
    "week": 5,
    "p10": 58.66172556113178,
-   "p25": 62.6196031314718,
+   "p25": 62.61960313147179,
    "p50": 67.56853903912798,
    "p75": 72.85508963725904,
    "p90": 77.63071918719868,
@@ -5067,7 +5067,7 @@
   },
   {
    "week": 9,
-   "p10": 54.96080230841269,
+   "p10": 54.96080230841268,
    "p25": 60.33801174079638,
    "p50": 66.70614169532769,
    "p75": 73.47180729320314,
@@ -5115,7 +5115,7 @@
    "p10": 53.81786656699811,
    "p25": 59.98163032787406,
    "p50": 68.06386386127551,
-   "p75": 76.86333009207894,
+   "p75": 76.86333009207893,
    "p90": 85.37982449946611,
    "fair_value": 66.46959456922539
   },
@@ -5131,7 +5131,7 @@
   {
    "week": 16,
    "p10": 53.346541434707625,
-   "p25": 59.664876299829004,
+   "p25": 59.664876299829,
    "p50": 68.2431336371925,
    "p75": 77.67976357198275,
    "p90": 86.84839678772863,
@@ -5158,7 +5158,7 @@
   {
    "week": 19,
    "p10": 52.280408836246686,
-   "p25": 59.58265188743155,
+   "p25": 59.58265188743154,
    "p50": 68.53963890353894,
    "p75": 78.48502222803869,
    "p90": 88.70123330859614,
@@ -5185,7 +5185,7 @@
   {
    "week": 22,
    "p10": 49.91919926411145,
-   "p25": 57.530637447948386,
+   "p25": 57.53063744794838,
    "p50": 66.65451847170294,
    "p75": 76.88226146531821,
    "p90": 88.05551999550178,
@@ -5232,10 +5232,10 @@
   "symbol": "HSIG.N0000",
   "label": "Hotel Sigiriya PLC",
   "group": "Hotels",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 8,
-   "warn": 0,
+   "ok": 7,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -5243,10 +5243,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 67.4,
-    "ref": 67.4,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 66.4,
+    "diff": 0.015060240963855387,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=HSIG.N0000"
@@ -5256,7 +5256,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5341,7 +5341,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/HSIG.N0000/statistics/"

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "CHOT.N0000",
  "name": "Ceylon Hotels Corporation PLC",
  "sector": "Hotels & travel",
@@ -4290,12 +4290,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4749,11 +4749,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4817,13 +4817,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4990,10 +4990,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5012,7 +5012,7 @@
    "p25": 25.91033587281323,
    "p50": 27.027383670604298,
    "p75": 28.09139023892266,
-   "p90": 29.10011186532153,
+   "p90": 29.100111865321526,
    "fair_value": 33.96670133102066
   },
   {
@@ -5073,7 +5073,7 @@
    "week": 9,
    "p10": 23.287649775550562,
    "p25": 25.147954583968897,
-   "p50": 27.313673171798154,
+   "p50": 27.31367317179815,
    "p75": 29.57493374331115,
    "p90": 31.936727455297532,
    "fair_value": 34.093594369917895
@@ -5218,7 +5218,7 @@
    "p10": 21.960388449166764,
    "p25": 24.79822736415921,
    "p50": 28.26700835893019,
-   "p75": 32.16420452284448,
+   "p75": 32.16420452284447,
    "p90": 36.047966603444884,
    "fair_value": 34.385418550711336
   },
@@ -5226,7 +5226,7 @@
    "week": 26,
    "p10": 21.93178413207331,
    "p25": 24.76366654541274,
-   "p50": 28.316409581564542,
+   "p50": 28.31640958156454,
    "p75": 32.41805064089726,
    "p90": 36.531022084295834,
    "fair_value": 34.40374027815847
@@ -5247,8 +5247,8 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 26.9,
-    "ref": 26.9,
-    "diff": 0.0,
+    "ref": 27.0,
+    "diff": -0.0037037037037037646,
     "status": "ok",
     "note": "Matches the exchange.",
     "source": {
@@ -5260,7 +5260,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5345,7 +5345,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/CHOT.N0000/statistics/"

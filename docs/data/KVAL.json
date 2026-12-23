@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "KVAL.N0000",
  "name": "Kelani Valley Plantations PLC",
  "sector": "Tea, rubber & palm oil plantations",
@@ -4122,12 +4122,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4769,7 +4769,8 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-06-03",
@@ -4811,11 +4812,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4879,13 +4880,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5126,10 +5127,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5156,7 +5157,7 @@
    "p10": 75.05510683295734,
    "p25": 77.19287830005572,
    "p50": 79.59987512258141,
-   "p75": 82.04735228841304,
+   "p75": 82.04735228841302,
    "p90": 84.24114492014442,
    "fair_value": 117.15478314920898
   },
@@ -5324,7 +5325,7 @@
   },
   {
    "week": 22,
-   "p10": 73.43840773235327,
+   "p10": 73.43840773235326,
    "p25": 79.08528952490254,
    "p50": 85.40202874317379,
    "p75": 92.0091816393194,
@@ -5372,10 +5373,10 @@
   "symbol": "KVAL.N0000",
   "label": "Kelani Valley Plantations PLC",
   "group": "Plantations",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 9,
-   "warn": 0,
+   "ok": 8,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -5383,10 +5384,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 78.8,
-    "ref": 78.8,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 78.0,
+    "diff": 0.01025641025641022,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=KVAL.N0000"
@@ -5396,7 +5397,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5495,7 +5496,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/KVAL.N0000/statistics/"

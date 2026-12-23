@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "LPL.N0000",
  "name": "LAUGFS Power PLC",
  "sector": "Power - solar, mini-hydro",
@@ -1314,12 +1314,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -1662,11 +1662,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -1730,13 +1730,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -1896,10 +1896,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -1918,7 +1918,7 @@
    "p25": 9.425673840524233,
    "p50": 10.021979026787104,
    "p75": 10.60046311488317,
-   "p90": 11.15814615697421,
+   "p90": 11.158146156974206,
    "fair_value": 10.013469601832414
   },
   {
@@ -2033,7 +2033,7 @@
    "week": 15,
    "p10": 7.566766598829741,
    "p25": 8.652590678880774,
-   "p50": 10.123721972366772,
+   "p50": 10.12372197236677,
    "p75": 11.769495485032737,
    "p90": 13.445396753094405,
    "fair_value": 10.101471909472036
@@ -2076,7 +2076,7 @@
   },
   {
    "week": 20,
-   "p10": 7.29729645963383,
+   "p10": 7.297296459633829,
    "p25": 8.554782789157235,
    "p50": 10.129083312878148,
    "p75": 12.00952845367945,
@@ -2144,8 +2144,8 @@
   "group": "Power",
   "worst": "fail",
   "n": {
-   "ok": 7,
-   "warn": 0,
+   "ok": 6,
+   "warn": 1,
    "fail": 1
   },
   "checks": [
@@ -2153,10 +2153,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 10.0,
-    "ref": 10.0,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 10.2,
+    "diff": -0.019607843137254832,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=LPL.N0000"
@@ -2166,7 +2166,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -2251,7 +2251,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/LPL.N0000/statistics/"

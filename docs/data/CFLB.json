@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "CFLB.N0000",
  "name": "The Colombo Fort Land & Building PLC",
  "sector": "Diversified holding company",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4795,11 +4795,11 @@
  "news": [],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4863,13 +4863,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5038,16 +5038,16 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 46.39965982208727,
+   "p10": 46.399659822087266,
    "p25": 48.89455625932023,
    "p50": 51.84793024459476,
    "p75": 55.110873330834636,
@@ -5065,7 +5065,7 @@
   },
   {
    "week": 3,
-   "p10": 42.70272963933478,
+   "p10": 42.70272963933477,
    "p25": 46.890468809475266,
    "p50": 51.94034262626073,
    "p75": 57.45337819905996,
@@ -5148,7 +5148,7 @@
    "week": 12,
    "p10": 35.200151415338176,
    "p25": 42.13377690905312,
-   "p50": 51.496847757697516,
+   "p50": 51.49684775769751,
    "p75": 62.66591031441137,
    "p90": 74.69277486362753,
    "fair_value": 51.845348417201386
@@ -5157,7 +5157,7 @@
    "week": 13,
    "p10": 34.58955188301567,
    "p25": 41.8113040693489,
-   "p50": 51.82234372499103,
+   "p50": 51.82234372499102,
    "p75": 63.573254559187504,
    "p90": 75.24272318552826,
    "fair_value": 51.832388700129215
@@ -5273,7 +5273,7 @@
   {
    "week": 26,
    "p10": 30.017735688867393,
-   "p25": 38.79384497206139,
+   "p25": 38.793844972061386,
    "p50": 51.49034687186621,
    "p75": 68.51703606401504,
    "p90": 88.17681719301054,
@@ -5286,19 +5286,19 @@
   "group": "Diversified",
   "worst": "fail",
   "n": {
-   "ok": 7,
+   "ok": 6,
    "warn": 0,
-   "fail": 1
+   "fail": 2
   },
   "checks": [
    {
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 52.0,
-    "ref": 52.0,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 48.3,
+    "diff": 0.07660455486542439,
+    "status": "fail",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=CFLB.N0000"
@@ -5308,7 +5308,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5393,7 +5393,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/CFLB.N0000/statistics/"

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "HOPL.N0000",
  "name": "Horana Plantations PLC",
  "sector": "Tea, rubber & palm oil plantations",
@@ -4206,12 +4206,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4815,11 +4815,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4883,13 +4883,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5090,10 +5090,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5200,7 +5200,7 @@
    "week": 12,
    "p10": 42.44466067473718,
    "p25": 47.10435323380953,
-   "p50": 52.911534569428454,
+   "p50": 52.91153456942844,
    "p75": 59.28423125995384,
    "p90": 65.63144806852213,
    "fair_value": 45.44015396177932
@@ -5236,7 +5236,7 @@
    "week": 16,
    "p10": 41.676440225521006,
    "p25": 46.651112368981465,
-   "p50": 53.411275789928986,
+   "p50": 53.41127578992898,
    "p75": 60.85512761882849,
    "p90": 68.09399717350831,
    "fair_value": 45.90001268461686
@@ -5308,7 +5308,7 @@
    "week": 24,
    "p10": 39.74422988931834,
    "p25": 45.97676942428242,
-   "p50": 53.59970124643569,
+   "p50": 53.599701246435686,
    "p75": 62.622134541427485,
    "p90": 72.0095000260699,
    "fair_value": 46.83373867068139
@@ -5360,7 +5360,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5459,7 +5459,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/HOPL.N0000/statistics/"

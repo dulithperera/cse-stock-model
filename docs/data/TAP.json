@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "TAP.N0000",
  "name": "Ambeon Capital PLC",
  "sector": "Diversified holding company",
@@ -4290,12 +4290,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4917,11 +4917,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4985,13 +4985,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5167,10 +5167,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5261,7 +5261,7 @@
    "p25": 20.622185201143854,
    "p50": 23.160201184491562,
    "p75": 26.010613442998658,
-   "p90": 29.06786061727433,
+   "p90": 29.067860617274327,
    "fair_value": 22.796132833365686
   },
   {
@@ -5321,10 +5321,10 @@
   {
    "week": 17,
    "p10": 16.729173323459033,
-   "p25": 19.27276017839275,
+   "p25": 19.272760178392748,
    "p50": 22.479331159852848,
    "p75": 26.09882639657339,
-   "p90": 29.832187494015656,
+   "p90": 29.83218749401565,
    "fair_value": 21.985712972953447
   },
   {
@@ -5368,7 +5368,7 @@
    "p10": 15.586317439048928,
    "p25": 18.31264411211377,
    "p50": 21.64561084238612,
-   "p75": 25.456105648615896,
+   "p75": 25.456105648615893,
    "p90": 29.69827799517228,
    "fair_value": 21.424541474880723
   },
@@ -5376,7 +5376,7 @@
    "week": 23,
    "p10": 15.398889058777046,
    "p25": 18.194851874539722,
-   "p50": 21.580384969420553,
+   "p50": 21.58038496942055,
    "p75": 25.594864938192018,
    "p90": 29.851570061691522,
    "fair_value": 21.314037836734013
@@ -5392,7 +5392,7 @@
   },
   {
    "week": 25,
-   "p10": 15.16312743954337,
+   "p10": 15.163127439543368,
    "p25": 17.93103488946613,
    "p50": 21.480717431637935,
    "p75": 25.670545409079327,
@@ -5415,8 +5415,8 @@
   "group": "Diversified",
   "worst": "fail",
   "n": {
-   "ok": 8,
-   "warn": 0,
+   "ok": 7,
+   "warn": 1,
    "fail": 1
   },
   "checks": [
@@ -5424,10 +5424,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 28.5,
-    "ref": 28.5,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 28.0,
+    "diff": 0.017857142857142794,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=TAP.N0000"
@@ -5437,7 +5437,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5536,7 +5536,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/TAP.N0000/statistics/"

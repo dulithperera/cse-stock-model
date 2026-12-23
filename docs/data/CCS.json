@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "CCS.N0000",
  "name": "Ceylon Cold Stores PLC",
  "sector": "Beverages, ice cream & supermarkets (Keells)",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -5133,7 +5133,9 @@
    ],
    "weight": 0.2,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2026-10-17",
@@ -5206,7 +5208,8 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-28",
@@ -5481,11 +5484,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5549,13 +5552,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -6002,10 +6005,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -6032,14 +6035,14 @@
    "p10": 115.61937199522887,
    "p25": 119.2629188075079,
    "p50": 123.37798353425768,
-   "p75": 127.57564294435824,
+   "p75": 127.57564294435822,
    "p90": 131.34938746991597,
    "fair_value": 90.81250044966603
   },
   {
    "week": 4,
    "p10": 113.75308406253025,
-   "p25": 117.75624610597583,
+   "p25": 117.75624610597582,
    "p50": 122.31863879501378,
    "p75": 127.13418675574005,
    "p90": 131.5509105629997,
@@ -6068,8 +6071,8 @@
    "p10": 108.43393345947874,
    "p25": 113.4900615093278,
    "p50": 119.4059106199829,
-   "p75": 125.696157315884,
-   "p90": 131.36102829346976,
+   "p75": 125.69615731588398,
+   "p90": 131.36102829346973,
    "fair_value": 87.71661370164706
   },
   {
@@ -6101,9 +6104,9 @@
   },
   {
    "week": 11,
-   "p10": 108.26076429678612,
+   "p10": 108.2607642967861,
    "p25": 114.85773880600433,
-   "p50": 122.3085870228216,
+   "p50": 122.30858702282157,
    "p75": 129.96169863874943,
    "p90": 137.72656285676095,
    "fair_value": 90.00291768643241
@@ -6156,7 +6159,7 @@
   {
    "week": 17,
    "p10": 108.40727740888893,
-   "p25": 116.48410857297456,
+   "p25": 116.48410857297455,
    "p50": 125.95090922148106,
    "p75": 135.8687483390003,
    "p90": 145.41155768889269,
@@ -6272,7 +6275,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -6371,7 +6374,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/CCS.N0000/statistics/"

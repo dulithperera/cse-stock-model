@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "MASK.N0000",
  "name": "Maskeliya Plantations PLC",
  "sector": "Tea, rubber & palm oil plantations",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4805,8 +4805,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2017-08-08",
@@ -4817,8 +4816,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2017-08-02",
@@ -4829,17 +4827,16 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4903,13 +4900,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5070,10 +5067,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5125,10 +5122,10 @@
   {
    "week": 6,
    "p10": 55.02607238995104,
-   "p25": 58.23151733227234,
+   "p25": 58.23151733227233,
    "p50": 62.381618410868086,
    "p75": 66.6192557906169,
-   "p90": 70.53750673547184,
+   "p90": 70.53750673547182,
    "fair_value": 70.78561416647892
   },
   {
@@ -5188,7 +5185,7 @@
   {
    "week": 13,
    "p10": 53.539689854927495,
-   "p25": 58.48702438691855,
+   "p25": 58.48702438691854,
    "p50": 64.64157829351218,
    "p75": 71.10215302099094,
    "p90": 76.91259088942758,
@@ -5206,7 +5203,7 @@
   {
    "week": 15,
    "p10": 53.521080465890655,
-   "p25": 58.60973981979305,
+   "p25": 58.60973981979304,
    "p50": 65.18681027372008,
    "p75": 72.18868276349522,
    "p90": 79.00044330224198,
@@ -5225,7 +5222,7 @@
    "week": 17,
    "p10": 51.01862069465929,
    "p25": 56.440252312376764,
-   "p50": 62.99134100306095,
+   "p50": 62.991341003060946,
    "p75": 70.0719761212608,
    "p90": 77.08587503690197,
    "fair_value": 68.41210331991249
@@ -5234,7 +5231,7 @@
    "week": 18,
    "p10": 50.9646586562798,
    "p25": 56.52961785769676,
-   "p50": 63.18570658885194,
+   "p50": 63.185706588851936,
    "p75": 70.46648280469252,
    "p90": 77.62773764887983,
    "fair_value": 68.62041894569296
@@ -5270,7 +5267,7 @@
    "week": 22,
    "p10": 49.76145200422301,
    "p25": 55.82715046278029,
-   "p50": 62.9015119422784,
+   "p50": 62.90151194227839,
    "p75": 70.61700862918408,
    "p90": 78.82653923921296,
    "fair_value": 69.46004402774746
@@ -5327,8 +5324,8 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 61.6,
-    "ref": 61.6,
-    "diff": 0.0,
+    "ref": 61.8,
+    "diff": -0.003236245954692518,
     "status": "ok",
     "note": "Matches the exchange.",
     "source": {
@@ -5340,7 +5337,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5439,7 +5436,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/MASK.N0000/statistics/"

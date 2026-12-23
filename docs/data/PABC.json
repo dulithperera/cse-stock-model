@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "PABC.N0000",
  "name": "Pan Asia Banking Corporation PLC",
  "sector": "banks",
@@ -4298,12 +4298,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4757,7 +4757,6 @@
    "tone": 0.0,
    "also_in": [
     "Daily Mirror - Sri Lanka",
-    "Island.lk",
     "The Sunday Times, Sri Lanka"
    ]
   },
@@ -4981,7 +4980,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-10-02",
@@ -5222,11 +5222,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5290,13 +5290,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5637,10 +5637,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5692,7 +5692,7 @@
   {
    "week": 6,
    "p10": 44.62965035938907,
-   "p25": 47.64562391194647,
+   "p25": 47.645623911946466,
    "p50": 51.58749700389238,
    "p75": 55.64272912014473,
    "p90": 59.44039998667983,
@@ -5766,7 +5766,7 @@
    "p10": 42.95358348414965,
    "p25": 47.51646850371368,
    "p50": 53.4050175346934,
-   "p75": 59.8097703780819,
+   "p75": 59.80977037808189,
    "p90": 65.92003037558467,
    "fair_value": 62.137785244423604
   },
@@ -5828,7 +5828,7 @@
    "week": 21,
    "p10": 42.47036237147211,
    "p25": 48.04094331556448,
-   "p50": 54.82844664972861,
+   "p50": 54.82844664972862,
    "p75": 62.651270987947505,
    "p90": 70.23412792708376,
    "fair_value": 62.54204226457086
@@ -5864,7 +5864,7 @@
    "week": 25,
    "p10": 42.05950134195538,
    "p25": 48.213025756681894,
-   "p50": 55.7257187629994,
+   "p50": 55.72571876299939,
    "p75": 64.37228151468616,
    "p90": 73.06809641202256,
    "fair_value": 63.241099064109754
@@ -5894,8 +5894,8 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 50.3,
-    "ref": 50.3,
-    "diff": 0.0,
+    "ref": 50.1,
+    "diff": 0.003992015968063756,
     "status": "ok",
     "note": "Matches the exchange.",
     "source": {
@@ -5907,7 +5907,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -6006,7 +6006,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/PABC.N0000/statistics/"

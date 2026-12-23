@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "AAIC.N0000",
  "name": "Softlogic Life Insurance PLC",
  "sector": "Insurance",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4929,11 +4929,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4997,13 +4997,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5217,10 +5217,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5236,7 +5236,7 @@
   {
    "week": 2,
    "p10": 71.35942429387795,
-   "p25": 73.4058220961083,
+   "p25": 73.40582209610828,
    "p50": 75.81962077304144,
    "p75": 78.09722476179144,
    "p90": 80.23794963863227,
@@ -5245,9 +5245,9 @@
   {
    "week": 3,
    "p10": 71.27531224488736,
-   "p25": 73.73699038450692,
+   "p25": 73.73699038450691,
    "p50": 76.52577537686493,
-   "p75": 79.37959163730707,
+   "p75": 79.37959163730706,
    "p90": 81.95278931445304,
    "fair_value": 130.84902184087255
   },
@@ -5266,7 +5266,7 @@
    "p25": 74.324958408771,
    "p50": 77.97999045819607,
    "p75": 81.77686333326396,
-   "p90": 85.12021775653957,
+   "p90": 85.12021775653956,
    "fair_value": 132.50203445408425
   },
   {
@@ -5435,7 +5435,7 @@
    "week": 24,
    "p10": 77.03931823895037,
    "p25": 84.4009061281306,
-   "p50": 92.9151476627784,
+   "p50": 92.91514766277838,
    "p75": 102.42732504059123,
    "p90": 111.79441290430525,
    "fair_value": 149.28534447512152
@@ -5453,7 +5453,7 @@
    "week": 26,
    "p10": 78.22600161752857,
    "p25": 85.85751161434206,
-   "p50": 95.14976806195604,
+   "p50": 95.14976806195602,
    "p75": 105.54555729418628,
    "p90": 115.66534801081404,
    "fair_value": 151.17126271824853
@@ -5465,8 +5465,8 @@
   "group": "Insurance",
   "worst": "warn",
   "n": {
-   "ok": 8,
-   "warn": 1,
+   "ok": 7,
+   "warn": 2,
    "fail": 0
   },
   "checks": [
@@ -5474,10 +5474,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 74.3,
-    "ref": 74.3,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 73.6,
+    "diff": 0.009510869565217517,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=AAIC.N0000"
@@ -5487,7 +5487,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5586,7 +5586,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/AAIC.N0000/statistics/"

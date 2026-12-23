@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "UML.N0000",
  "name": "United Motors Lanka PLC",
  "sector": "Vehicle distribution (Mitsubishi)",
@@ -4286,12 +4286,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4981,11 +4981,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5049,13 +5049,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5297,10 +5297,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5316,7 +5316,7 @@
   {
    "week": 2,
    "p10": 20.004990435596284,
-   "p25": 21.08393362930326,
+   "p25": 21.083933629303264,
    "p50": 22.39014872982092,
    "p75": 23.655832032959744,
    "p90": 24.87468832391499,
@@ -5371,7 +5371,7 @@
    "week": 8,
    "p10": 18.72453280608563,
    "p25": 20.80741304586521,
-   "p50": 23.131983296855367,
+   "p50": 23.13198329685536,
    "p75": 25.776146652428345,
    "p90": 28.431871727496535,
    "fair_value": 22.894690138118932
@@ -5424,7 +5424,7 @@
   {
    "week": 14,
    "p10": 17.699042532899572,
-   "p25": 20.098657590086354,
+   "p25": 20.09865759008635,
    "p50": 23.309763227534734,
    "p75": 26.88136546001443,
    "p90": 30.406168513243014,
@@ -5444,7 +5444,7 @@
    "p10": 17.593038676281978,
    "p25": 20.06047500084697,
    "p50": 23.482686924159104,
-   "p75": 27.333940242647035,
+   "p75": 27.33394024264703,
    "p90": 31.15420475772268,
    "fair_value": 23.295792328590718
   },
@@ -5515,7 +5515,7 @@
    "week": 24,
    "p10": 17.00729066286347,
    "p25": 20.149850759968366,
-   "p50": 24.08900664999948,
+   "p50": 24.089006649999476,
    "p75": 28.871004975156527,
    "p90": 33.96796190035877,
    "fair_value": 24.024097110290793
@@ -5543,10 +5543,10 @@
   "symbol": "UML.N0000",
   "label": "United Motors Lanka PLC",
   "group": "Telecom, energy & motors",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 8,
-   "warn": 0,
+   "ok": 7,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -5554,10 +5554,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 22.2,
-    "ref": 22.2,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 22.0,
+    "diff": 0.009090909090909038,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=UML.N0000"
@@ -5567,7 +5567,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5666,7 +5666,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/UML.N0000/statistics/"

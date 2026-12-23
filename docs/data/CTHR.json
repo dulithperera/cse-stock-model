@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "CTHR.N0000",
  "name": "C T Holdings PLC",
  "sector": "Diversified holding company",
@@ -4222,12 +4222,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -5039,11 +5039,11 @@
  "news": [],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5107,13 +5107,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5350,16 +5350,16 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 507.20086771454095,
+   "p10": 507.2008677145409,
    "p25": 527.2413389558857,
    "p50": 550.6241912729257,
    "p75": 576.0588855354152,
@@ -5426,7 +5426,7 @@
    "p25": 501.8038910288558,
    "p50": 563.63987884182,
    "p75": 634.7138826471979,
-   "p90": 706.8170308122674,
+   "p90": 706.8170308122673,
    "fair_value": 558.1408553274099
   },
   {
@@ -5451,9 +5451,9 @@
    "week": 11,
    "p10": 437.25026252771494,
    "p25": 498.9309488534674,
-   "p50": 574.0332327460115,
+   "p50": 574.0332327460114,
    "p75": 657.2649242748741,
-   "p90": 748.1087180079348,
+   "p90": 748.1087180079347,
    "fair_value": 565.1201042816299
   },
   {
@@ -5468,7 +5468,7 @@
   {
    "week": 13,
    "p10": 431.2770963144153,
-   "p25": 496.23334646053416,
+   "p25": 496.2333464605341,
    "p50": 581.6497410477891,
    "p75": 676.6012548750435,
    "p90": 766.4535564012715,
@@ -5557,7 +5557,7 @@
   },
   {
    "week": 23,
-   "p10": 394.65702946111867,
+   "p10": 394.6570294611186,
    "p25": 476.74943921862985,
    "p50": 578.4037966045184,
    "p75": 701.7021532486092,
@@ -5620,7 +5620,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5719,7 +5719,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/CTHR.N0000/statistics/"

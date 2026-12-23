@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45",
+ "generated": "2026-12-23 23:43",
  "stocks": [
   {
    "name": "COMB",
@@ -17,10 +17,10 @@
    "fair_value": 253.0,
    "mode": "justified_pb",
    "median_6m": 230.62,
-   "p10_6m": 189.28,
+   "p10_6m": 189.29,
    "p90_6m": 280.89,
    "sigma": 0.2389,
-   "sentiment": -0.045,
+   "sentiment": -0.044,
    "peer": {
     "nim": 4.45,
     "stage3": 5.31,
@@ -57,11 +57,11 @@
    "dividend_yield": 0.038,
    "fair_value": 487.1,
    "mode": "justified_pb",
-   "median_6m": 436.86,
+   "median_6m": 436.85,
    "p10_6m": 353.44,
-   "p90_6m": 539.79,
+   "p90_6m": 539.78,
    "sigma": 0.2563,
-   "sentiment": 0.272,
+   "sentiment": 0.257,
    "peer": {
     "nim": 4.5,
     "stage3": 1.09,
@@ -77,9 +77,9 @@
    "etext": null,
    "fv_avg_profit": 399.26,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -139,11 +139,11 @@
    "dividend_yield": 0.0114,
    "fair_value": 430.79,
    "mode": "justified_pb",
-   "median_6m": 361.96,
+   "median_6m": 361.95,
    "p10_6m": 296.79,
-   "p90_6m": 441.3,
+   "p90_6m": 441.29,
    "sigma": 0.2401,
-   "sentiment": 0.5,
+   "sentiment": 0.476,
    "peer": {
     "nim": 5.4,
     "stage3": 0.72,
@@ -184,7 +184,7 @@
    "p10_6m": 75.52,
    "p90_6m": 139.55,
    "sigma": 0.3716,
-   "sentiment": 0.093,
+   "sentiment": 0.09,
    "peer": {
     "nim": 3.99,
     "stage3": 1.02,
@@ -241,9 +241,9 @@
    "etext": null,
    "fv_avg_profit": 123.45,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -266,7 +266,7 @@
    "p10_6m": 89.63,
    "p90_6m": 138.68,
    "sigma": 0.2642,
-   "sentiment": -0.164,
+   "sentiment": -0.158,
    "peer": {
     "nim": 3.6,
     "stage3": 3.0,
@@ -283,8 +283,8 @@
    "fv_avg_profit": 69.05,
    "dq": {
     "worst": "fail",
-    "ok": 7,
-    "warn": 1,
+    "ok": 6,
+    "warn": 2,
     "fail": 1
    }
   },
@@ -405,9 +405,9 @@
    "etext": "Last-12-month profit (Rs 1,014 mn) jumped to 2.2x the average of the last three years (Rs mn: 645, 298, 456) and is well above the latest full year. Check for one-off gains or a cyclical peak before trusting the fair value.",
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -568,9 +568,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -726,8 +726,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "fail",
-    "ok": 7,
-    "warn": 0,
+    "ok": 6,
+    "warn": 1,
     "fail": 1
    }
   },
@@ -764,10 +764,10 @@
    "etext": "Last-12-month profit (Rs 73 mn) is only 29% of the three-year average (Rs mn: 157, 215, 374); if profits recover, the fair value would be higher.",
    "fv_avg_profit": null,
    "dq": {
-    "worst": "warn",
-    "ok": 7,
+    "worst": "fail",
+    "ok": 6,
     "warn": 1,
-    "fail": 0
+    "fail": 1
    }
   },
   {
@@ -804,9 +804,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -868,7 +868,7 @@
    "p10_6m": 3.18,
    "p90_6m": 8.35,
    "sigma": 0.5695,
-   "sentiment": 0.273,
+   "sentiment": 0.258,
    "peer": {
     "capacity_mw": null,
     "mix": "small renewable",
@@ -883,9 +883,9 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "fail",
-    "ok": 6,
+    "ok": 5,
     "warn": 0,
-    "fail": 2
+    "fail": 3
    }
   },
   {
@@ -960,9 +960,9 @@
    "etext": "Profit has held at a much higher level for a full year (last 12 months Rs 1,002 mn, 2.4x the three-year average; Rs mn: 1,934, -229, -436). Likely a recovery from the 2022-23 crisis, but the fair value assumes it lasts.",
    "fv_avg_profit": 15.04,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -1077,9 +1077,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -1117,8 +1117,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "fail",
-    "ok": 7,
-    "warn": 0,
+    "ok": 6,
+    "warn": 1,
     "fail": 1
    }
   },
@@ -1233,10 +1233,10 @@
    "etext": null,
    "fv_avg_profit": 8.62,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
+    "worst": "fail",
+    "ok": 8,
     "warn": 0,
-    "fail": 0
+    "fail": 1
    }
   },
   {
@@ -1312,8 +1312,8 @@
    "fv_avg_profit": 8.65,
    "dq": {
     "worst": "warn",
-    "ok": 7,
-    "warn": 1,
+    "ok": 6,
+    "warn": 2,
     "fail": 0
    }
   },
@@ -1351,8 +1351,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "fail",
-    "ok": 8,
-    "warn": 0,
+    "ok": 7,
+    "warn": 1,
     "fail": 1
    }
   },
@@ -1389,9 +1389,9 @@
    "etext": null,
    "fv_avg_profit": 11.88,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -1428,10 +1428,10 @@
    "etext": "Last-12-month profit (Rs 271 mn) is only 58% of the three-year average (Rs mn: 464, 524, 425); if profits recover, the fair value would be higher.",
    "fv_avg_profit": 15.29,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
+    "worst": "fail",
+    "ok": 7,
     "warn": 0,
-    "fail": 0
+    "fail": 1
    }
   },
   {
@@ -1467,9 +1467,9 @@
    "etext": "Profit has held at a much higher level for a full year (last 12 months Rs 1,668 mn, 2.2x the three-year average; Rs mn: 1,324, 690, 263). Likely a recovery from the 2022-23 crisis, but the fair value assumes it lasts.",
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -1546,8 +1546,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "warn",
-    "ok": 7,
-    "warn": 1,
+    "ok": 6,
+    "warn": 2,
     "fail": 0
    }
   },
@@ -1585,8 +1585,8 @@
    "fv_avg_profit": 68.16,
    "dq": {
     "worst": "warn",
-    "ok": 8,
-    "warn": 1,
+    "ok": 7,
+    "warn": 2,
     "fail": 0
    }
   },
@@ -1623,9 +1623,9 @@
    "etext": null,
    "fv_avg_profit": 24.94,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -1701,9 +1701,9 @@
    "etext": null,
    "fv_avg_profit": 66.29,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -1740,9 +1740,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -2013,9 +2013,9 @@
    "etext": null,
    "fv_avg_profit": 73.72,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -2130,9 +2130,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -2325,9 +2325,9 @@
    "etext": null,
    "fv_avg_profit": 376.57,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -2506,7 +2506,7 @@
    "p10_6m": 19.64,
    "p90_6m": 35.81,
    "sigma": 0.3545,
-   "sentiment": 0.377,
+   "sentiment": 0.354,
    "peer": {
     "rev_growth_q": 0.103,
     "ebitda_margin": 9.6,
@@ -2560,8 +2560,8 @@
    "fv_avg_profit": 26.81,
    "dq": {
     "worst": "warn",
-    "ok": 8,
-    "warn": 1,
+    "ok": 7,
+    "warn": 2,
     "fail": 0
    }
   },
@@ -2584,7 +2584,7 @@
    "p10_6m": 29.28,
    "p90_6m": 40.39,
    "sigma": 0.1898,
-   "sentiment": 0.149,
+   "sentiment": 0.139,
    "peer": {
     "rev_growth_q": 0.171,
     "ebitda_margin": 11.4,
@@ -2598,9 +2598,9 @@
    "etext": null,
    "fv_avg_profit": 28.29,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -2623,7 +2623,7 @@
    "p10_6m": 63.82,
    "p90_6m": 115.57,
    "sigma": 0.3504,
-   "sentiment": -0.03,
+   "sentiment": -0.029,
    "peer": {
     "rev_growth_q": 0.21,
     "ebitda_margin": 11.7,
@@ -2677,8 +2677,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "warn",
-    "ok": 7,
-    "warn": 1,
+    "ok": 6,
+    "warn": 2,
     "fail": 0
    }
   },
@@ -2715,9 +2715,9 @@
    "etext": null,
    "fv_avg_profit": 45.49,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -2754,9 +2754,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -3091,7 +3091,7 @@
    "p10_6m": 64.88,
    "p90_6m": 110.5,
    "sigma": 0.3142,
-   "sentiment": -0.055,
+   "sentiment": -0.052,
    "peer": {
     "rev_growth_q": 0.283,
     "ebitda_margin": 10.0,
@@ -3105,9 +3105,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -3144,9 +3144,9 @@
    "etext": null,
    "fv_avg_profit": 9.26,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -3261,9 +3261,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -3424,8 +3424,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "warn",
-    "ok": 7,
-    "warn": 2,
+    "ok": 6,
+    "warn": 3,
     "fail": 0
    }
   },
@@ -3464,9 +3464,9 @@
    "etext": null,
    "fv_avg_profit": 61.43,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -3505,9 +3505,9 @@
    "etext": null,
    "fv_avg_profit": 42.44,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -3546,10 +3546,10 @@
    "etext": null,
    "fv_avg_profit": 25.83,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
+    "worst": "fail",
+    "ok": 8,
     "warn": 0,
-    "fail": 0
+    "fail": 1
    }
   },
   {
@@ -3587,9 +3587,9 @@
    "etext": null,
    "fv_avg_profit": 204.52,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -3628,10 +3628,10 @@
    "etext": null,
    "fv_avg_profit": 64.81,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
+    "worst": "fail",
+    "ok": 8,
     "warn": 0,
-    "fail": 0
+    "fail": 1
    }
   },
   {
@@ -3669,10 +3669,10 @@
    "etext": "Last-12-month profit (Rs 138 mn) is only 26% of the three-year average (Rs mn: 312, 801, 465); if profits recover, the fair value would be higher.",
    "fv_avg_profit": null,
    "dq": {
-    "worst": "warn",
-    "ok": 7,
+    "worst": "fail",
+    "ok": 6,
     "warn": 2,
-    "fail": 0
+    "fail": 1
    }
   },
   {
@@ -3751,9 +3751,9 @@
    "etext": null,
    "fv_avg_profit": 128.95,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -3792,10 +3792,10 @@
    "etext": "Last-12-month profit (Rs 23 mn) is only 25% of the three-year average (Rs mn: 104, 444, -273); if profits recover, the fair value would be higher.",
    "fv_avg_profit": 125.8,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
+    "worst": "fail",
+    "ok": 8,
     "warn": 0,
-    "fail": 0
+    "fail": 1
    }
   },
   {
@@ -3833,9 +3833,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -4080,9 +4080,9 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "fail",
-    "ok": 7,
+    "ok": 6,
     "warn": 0,
-    "fail": 1
+    "fail": 2
    }
   },
   {
@@ -4203,8 +4203,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "warn",
-    "ok": 7,
-    "warn": 2,
+    "ok": 6,
+    "warn": 3,
     "fail": 0
    }
   },
@@ -4350,7 +4350,7 @@
    "p10_6m": 188.31,
    "p90_6m": 284.92,
    "sigma": 0.2444,
-   "sentiment": 0.057,
+   "sentiment": 0.055,
    "peer": {
     "rev_growth_q": 0.003,
     "ebitda_margin": null,
@@ -4391,7 +4391,7 @@
    "p10_6m": 76.71,
    "p90_6m": 117.41,
    "sigma": 0.2512,
-   "sentiment": 0.219,
+   "sentiment": 0.203,
    "peer": {
     "rev_growth_q": 0.317,
     "ebitda_margin": null,
@@ -4490,8 +4490,8 @@
    "fv_avg_profit": 2.55,
    "dq": {
     "worst": "fail",
-    "ok": 7,
-    "warn": 0,
+    "ok": 6,
+    "warn": 1,
     "fail": 1
    }
   },
@@ -4514,7 +4514,7 @@
    "p10_6m": 148.26,
    "p90_6m": 208.64,
    "sigma": 0.2016,
-   "sentiment": 0.234,
+   "sentiment": 0.227,
    "peer": {
     "rev_growth_q": 0.202,
     "ebitda_margin": null,
@@ -4572,8 +4572,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "warn",
-    "ok": 8,
-    "warn": 1,
+    "ok": 7,
+    "warn": 2,
     "fail": 0
    }
   },
@@ -4612,9 +4612,9 @@
    "etext": null,
    "fv_avg_profit": 18.26,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -4654,8 +4654,8 @@
    "fv_avg_profit": 20.31,
    "dq": {
     "worst": "warn",
-    "ok": 8,
-    "warn": 1,
+    "ok": 7,
+    "warn": 2,
     "fail": 0
    }
   },
@@ -4678,7 +4678,7 @@
    "p10_6m": 1.49,
    "p90_6m": 7.69,
    "sigma": 0.9678,
-   "sentiment": 0.429,
+   "sentiment": 0.406,
    "peer": {
     "rev_growth_q": -0.549,
     "ebitda_margin": null,
@@ -4735,9 +4735,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -4842,7 +4842,7 @@
    "p10_6m": 52.8,
    "p90_6m": 124.23,
    "sigma": 0.5049,
-   "sentiment": 0.04,
+   "sentiment": 0.036,
    "peer": {
     "rev_growth_q": 0.354,
     "ebitda_margin": null,
@@ -4883,7 +4883,7 @@
    "p10_6m": 36.42,
    "p90_6m": 64.52,
    "sigma": 0.3375,
-   "sentiment": 0.24,
+   "sentiment": 0.229,
    "peer": {
     "rev_growth_q": 0.745,
     "ebitda_margin": null,
@@ -4900,8 +4900,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "fail",
-    "ok": 8,
-    "warn": 0,
+    "ok": 7,
+    "warn": 1,
     "fail": 1
    }
   },
@@ -4940,10 +4940,10 @@
    "etext": null,
    "fv_avg_profit": 28.19,
    "dq": {
-    "worst": "warn",
-    "ok": 7,
+    "worst": "fail",
+    "ok": 6,
     "warn": 1,
-    "fail": 0
+    "fail": 1
    }
   },
   {
@@ -4965,7 +4965,7 @@
    "p10_6m": 6.0,
    "p90_6m": 13.78,
    "sigma": 0.4906,
-   "sentiment": 0.013,
+   "sentiment": 0.012,
    "peer": {
     "rev_growth_q": 0.169,
     "ebitda_margin": null,
@@ -4981,9 +4981,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -5064,8 +5064,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "fail",
-    "ok": 7,
-    "warn": 0,
+    "ok": 6,
+    "warn": 1,
     "fail": 1
    }
   },
@@ -5145,9 +5145,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -5228,8 +5228,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "warn",
-    "ok": 7,
-    "warn": 1,
+    "ok": 6,
+    "warn": 2,
     "fail": 0
    }
   },
@@ -5309,9 +5309,9 @@
    "etext": null,
    "fv_avg_profit": 46.53,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -5350,9 +5350,9 @@
    "etext": "Last-12-month profit (Rs 831 mn) is only 21% of the three-year average (Rs mn: 3,466, 4,512, 4,135); if profits recover, the fair value would be higher.",
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -5392,8 +5392,8 @@
    "fv_avg_profit": 131.03,
    "dq": {
     "worst": "warn",
-    "ok": 8,
-    "warn": 1,
+    "ok": 7,
+    "warn": 2,
     "fail": 0
    }
   },
@@ -5416,7 +5416,7 @@
    "p10_6m": 111.84,
    "p90_6m": 163.53,
    "sigma": 0.2242,
-   "sentiment": 0.284,
+   "sentiment": 0.268,
    "peer": {
     "rev_growth_q": 0.239,
     "ebitda_margin": null,
@@ -5473,9 +5473,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -5498,7 +5498,7 @@
    "p10_6m": 2.33,
    "p90_6m": 4.15,
    "sigma": 0.3407,
-   "sentiment": 0.054,
+   "sentiment": 0.041,
    "peer": {
     "rev_growth_q": -0.013,
     "ebitda_margin": null,
@@ -5596,9 +5596,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -5720,8 +5720,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "warn",
-    "ok": 7,
-    "warn": 1,
+    "ok": 6,
+    "warn": 2,
     "fail": 0
    }
   },
@@ -5761,9 +5761,9 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "fail",
-    "ok": 7,
+    "ok": 6,
     "warn": 0,
-    "fail": 1
+    "fail": 2
    }
   },
   {
@@ -5924,9 +5924,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -6047,9 +6047,9 @@
    "etext": null,
    "fv_avg_profit": 33.37,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -6113,7 +6113,7 @@
    "p10_6m": 6.37,
    "p90_6m": 12.42,
    "sigma": 0.3843,
-   "sentiment": 0.078,
+   "sentiment": 0.075,
    "peer": {
     "rev_growth_q": -0.121,
     "ebitda_margin": null,
@@ -6150,11 +6150,11 @@
    "dividend_yield": 0.0265,
    "fair_value": 151.03,
    "mode": "justified_pb",
-   "median_6m": 158.65,
+   "median_6m": 158.66,
    "p10_6m": 131.54,
-   "p90_6m": 191.25,
+   "p90_6m": 191.26,
    "sigma": 0.2209,
-   "sentiment": 0.244,
+   "sentiment": 0.265,
    "peer": {
     "rev_growth_q": 0.058,
     "ebitda_margin": 19.2,
@@ -6170,9 +6170,9 @@
    "etext": null,
    "fv_avg_profit": 98.71,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -6212,8 +6212,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "warn",
-    "ok": 6,
-    "warn": 1,
+    "ok": 5,
+    "warn": 2,
     "fail": 0
    }
   },
@@ -6253,8 +6253,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "fail",
-    "ok": 8,
-    "warn": 0,
+    "ok": 7,
+    "warn": 1,
     "fail": 1
    }
   },
@@ -6277,7 +6277,7 @@
    "p10_6m": 7.97,
    "p90_6m": 15.49,
    "sigma": 0.3919,
-   "sentiment": 0.083,
+   "sentiment": 0.076,
    "peer": {
     "rev_growth_q": 0.089,
     "ebitda_margin": 19.9,
@@ -6375,9 +6375,9 @@
    "etext": "Last-12-month profit (Rs 2,573 mn) jumped to 1.7x the average of the last three years (Rs mn: 1,944, 1,339, 1,345) and is well above the latest full year. Check for one-off gains or a cyclical peak before trusting the fair value.",
    "fv_avg_profit": 62.25,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -6416,10 +6416,10 @@
    "etext": "Profit has held at a much higher level for a full year (last 12 months Rs 242 mn, 2.0x the three-year average; Rs mn: 216, 116, 25). Likely a recovery from the 2022-23 crisis, but the fair value assumes it lasts.",
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
+    "worst": "fail",
+    "ok": 7,
     "warn": 0,
-    "fail": 0
+    "fail": 1
    }
   },
   {
@@ -6498,9 +6498,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -6523,7 +6523,7 @@
    "p10_6m": 42.92,
    "p90_6m": 62.77,
    "sigma": 0.2243,
-   "sentiment": 0.008,
+   "sentiment": 0.007,
    "peer": {
     "rev_growth_q": -0.094,
     "ebitda_margin": 62.8,
@@ -6539,9 +6539,9 @@
    "etext": null,
    "fv_avg_profit": 35.54,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -6580,9 +6580,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -6621,9 +6621,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -6728,7 +6728,7 @@
    "p10_6m": 26.45,
    "p90_6m": 45.14,
    "sigma": 0.3154,
-   "sentiment": 0.345,
+   "sentiment": 0.325,
    "peer": {
     "rev_growth_q": 0.06,
     "ebitda_margin": 21.9,
@@ -6908,9 +6908,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -6990,9 +6990,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -7113,9 +7113,9 @@
    "etext": "Profit has held at a much higher level for a full year (last 12 months Rs 3,318 mn, 2.9x the three-year average; Rs mn: 3,611, 73, -273). Likely a recovery from the 2022-23 crisis, but the fair value assumes it lasts.",
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -7154,9 +7154,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -7302,7 +7302,7 @@
    "p10_6m": 67.67,
    "p90_6m": 110.88,
    "sigma": 0.2914,
-   "sentiment": 0.015,
+   "sentiment": 0.011,
    "peer": {
     "rev_growth_q": 0.259,
     "ebitda_margin": 7.7,
@@ -7318,9 +7318,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -7605,9 +7605,9 @@
    "etext": null,
    "fv_avg_profit": 133.64,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -7687,9 +7687,9 @@
    "etext": null,
    "fv_avg_profit": null,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -7769,9 +7769,9 @@
    "etext": null,
    "fv_avg_profit": 35.16,
    "dq": {
-    "worst": "ok",
-    "ok": 8,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 7,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -7810,9 +7810,9 @@
    "etext": null,
    "fv_avg_profit": 25.63,
    "dq": {
-    "worst": "ok",
-    "ok": 9,
-    "warn": 0,
+    "worst": "warn",
+    "ok": 8,
+    "warn": 1,
     "fail": 0
    }
   },
@@ -7893,8 +7893,8 @@
    "fv_avg_profit": 13.77,
    "dq": {
     "worst": "warn",
-    "ok": 7,
-    "warn": 1,
+    "ok": 6,
+    "warn": 2,
     "fail": 0
    }
   },
@@ -7934,8 +7934,8 @@
    "fv_avg_profit": null,
    "dq": {
     "worst": "fail",
-    "ok": 7,
-    "warn": 0,
+    "ok": 6,
+    "warn": 1,
     "fail": 1
    }
   },
@@ -7982,11 +7982,11 @@
   }
  ],
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -8050,13 +8050,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0

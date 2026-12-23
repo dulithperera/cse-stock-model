@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "PLC.N0000",
  "name": "People's Leasing & Finance PLC",
  "sector": "Licensed finance company",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4863,11 +4863,11 @@
  "news": [],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4931,13 +4931,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5126,10 +5126,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5174,7 +5174,7 @@
    "p10": 16.25953082718338,
    "p25": 16.966830149721154,
    "p50": 17.829730033979423,
-   "p75": 18.727546195972206,
+   "p75": 18.727546195972202,
    "p90": 19.51927726100849,
    "fair_value": 14.180038097791522
   },
@@ -5218,7 +5218,7 @@
    "week": 10,
    "p10": 15.670305777999653,
    "p25": 16.693455852906762,
-   "p50": 17.843809172738858,
+   "p50": 17.843809172738855,
    "p75": 19.073449567903666,
    "p90": 20.330072204524136,
    "fair_value": 14.329299564334805
@@ -5354,7 +5354,7 @@
    "p10": 14.798109030510561,
    "p25": 16.293467624327207,
    "p50": 18.073882504634856,
-   "p75": 20.020847149862867,
+   "p75": 20.020847149862863,
    "p90": 21.912780458980397,
    "fair_value": 14.786577198704151
   },
@@ -5396,7 +5396,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5481,7 +5481,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/PLC.N0000/statistics/"

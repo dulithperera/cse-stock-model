@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "TANG.N0000",
  "name": "Tangerine Beach Hotels PLC",
  "sector": "Hotels & travel",
@@ -4238,12 +4238,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4651,11 +4651,11 @@
  "news": [],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4719,13 +4719,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4890,10 +4890,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -4921,7 +4921,7 @@
    "p25": 88.06079859044522,
    "p50": 93.00773104435108,
    "p75": 98.1589264707842,
-   "p90": 102.87928282609005,
+   "p90": 102.87928282609003,
    "fair_value": 143.24977630423703
   },
   {
@@ -4953,7 +4953,7 @@
   },
   {
    "week": 7,
-   "p10": 78.82442673315524,
+   "p10": 78.8244267331552,
    "p25": 84.83020075980455,
    "p50": 92.06747401136533,
    "p75": 100.0068174512825,
@@ -4990,7 +4990,7 @@
   {
    "week": 11,
    "p10": 78.11889702188773,
-   "p25": 85.9302836652757,
+   "p25": 85.93028366527568,
    "p50": 95.08815003295324,
    "p75": 104.85637527497816,
    "p90": 115.13320290809713,
@@ -5055,7 +5055,7 @@
    "p10": 76.61649141237842,
    "p25": 86.2818147267179,
    "p50": 98.02584650733061,
-   "p75": 111.0809352763142,
+   "p75": 111.08093527631418,
    "p90": 124.11626187770952,
    "fair_value": 144.97076504453418
   },
@@ -5074,7 +5074,7 @@
    "p25": 86.53986637205051,
    "p50": 98.66923536404835,
    "p75": 112.61832383536469,
-   "p90": 126.736842079097,
+   "p90": 126.73684207909699,
    "fair_value": 145.20178698907208
   },
   {
@@ -5101,7 +5101,7 @@
    "p25": 85.32326259625324,
    "p50": 98.10484894276101,
    "p75": 112.7975286095012,
-   "p90": 127.92462738411058,
+   "p90": 127.92462738411056,
    "fair_value": 145.54901037239102
   },
   {
@@ -5160,7 +5160,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5245,7 +5245,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/TANG.N0000/statistics/"

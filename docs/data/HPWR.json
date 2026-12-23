@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "HPWR.N0000",
  "name": "Resus Energy PLC",
  "sector": "Power - mini-hydro, solar",
@@ -4282,12 +4282,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4847,6 +4847,17 @@
   },
   {
    "date": "2025-06-25",
+   "title": "Resus Energy, first local energy company to launch a Green Bond",
+   "source": "Island.lk",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTFFSdEZkZzhlWTJMcmlnc1ZnaHNUMWgyaVJiRlhRUC1xUVJ4aVptTDR2d0RIZzBVNVROZEktUjc5ZlNaSXBGOXFQY2pSbGRjLUJjOVBnVXlCUVE4N1pCUkNJMFBQR1JWVDdZUlV6TU1nNTFNZE9LbjNmS1kxaDBxa25OSnFUWDJm?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
+  {
+   "date": "2025-06-25",
    "title": "Resus Energy\u2019s Rs. 1 b green bond issue opens today",
    "source": "The Morning",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44SWxQN055SXZ3TUI4dkRlRnl4OWlsY2NOWkFxdTFZVmdVQjhJRGNmSTJaSklTakM5UGtjQm9RQW5NXzFfbEhHX1JwN1FnZ0N0UklIbU01dHRiREhFTG04ZWNveHRfQQ?oc=5",
@@ -4973,11 +4984,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5041,13 +5052,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5275,10 +5286,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5287,7 +5298,7 @@
    "p10": 8.562360266896155,
    "p25": 8.808132445992316,
    "p50": 9.09173361190096,
-   "p75": 9.396557845110502,
+   "p75": 9.3965578451105,
    "p90": 9.662524870973233,
    "fair_value": 9.105188474047662
   },
@@ -5378,7 +5389,7 @@
    "p25": 8.245742000799261,
    "p50": 9.134856450687504,
    "p75": 10.084284655641929,
-   "p90": 11.084214921934226,
+   "p90": 11.084214921934224,
    "fair_value": 9.154348647518578
   },
   {
@@ -5413,7 +5424,7 @@
    "p10": 7.303758613124079,
    "p25": 8.114704511537045,
    "p50": 9.179481053639226,
-   "p75": 10.33197941249026,
+   "p75": 10.331979412490258,
    "p90": 11.470438322161245,
    "fair_value": 9.174086955152404
   },
@@ -5510,7 +5521,7 @@
   {
    "week": 26,
    "p10": 6.901455786535059,
-   "p25": 7.9273135910419406,
+   "p25": 7.92731359104194,
    "p50": 9.237776174601642,
    "p75": 10.779744688330558,
    "p90": 12.353940415597375,
@@ -5521,21 +5532,21 @@
   "symbol": "HPWR.N0000",
   "label": "Resus Energy PLC",
   "group": "Power",
-  "worst": "warn",
+  "worst": "fail",
   "n": {
-   "ok": 7,
+   "ok": 6,
    "warn": 1,
-   "fail": 0
+   "fail": 1
   },
   "checks": [
    {
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 9.1,
-    "ref": 9.1,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 8.8,
+    "diff": 0.03409090909090895,
+    "status": "fail",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=HPWR.N0000"
@@ -5545,7 +5556,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5644,7 +5655,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/HPWR.N0000/statistics/"

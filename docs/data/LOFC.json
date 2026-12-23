@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "LOFC.N0000",
  "name": "LOLC Finance PLC",
  "sector": "Licensed finance company",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -5170,9 +5170,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "dailynews.lk"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-04-06",
@@ -5321,11 +5319,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5389,13 +5387,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5723,10 +5721,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5768,7 +5766,7 @@
   },
   {
    "week": 5,
-   "p10": 3.8036578740328024,
+   "p10": 3.803657874032802,
    "p25": 4.055217580512287,
    "p50": 4.369342193441678,
    "p75": 4.704410490046681,
@@ -5849,7 +5847,7 @@
   },
   {
    "week": 14,
-   "p10": 3.587130144297175,
+   "p10": 3.5871301442971744,
    "p25": 3.989675009553771,
    "p50": 4.516323314300477,
    "p75": 5.088349188236581,
@@ -5880,7 +5878,7 @@
    "p25": 3.9965862879572907,
    "p50": 4.564628237819661,
    "p75": 5.192697243367656,
-   "p90": 5.8281626590095215,
+   "p90": 5.828162659009521,
    "fair_value": 4.7313198855994285
   },
   {
@@ -5894,7 +5892,7 @@
   },
   {
    "week": 19,
-   "p10": 3.5284525154083974,
+   "p10": 3.528452515408397,
    "p25": 4.011236489046887,
    "p50": 4.601887891423114,
    "p75": 5.255991260381273,
@@ -5993,7 +5991,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -6078,7 +6076,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/LOFC.N0000/statistics/"

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "CARG.N0000",
  "name": "Cargills (Ceylon) PLC",
  "sector": "Supermarkets & food manufacturing",
@@ -4298,12 +4298,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -5092,8 +5092,7 @@
    "weight": 0.01,
    "tone": 0.0,
    "also_in": [
-    "Island.lk",
-    "dailynews.lk"
+    "Island.lk"
    ]
   },
   {
@@ -5439,11 +5438,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5507,13 +5506,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5926,10 +5925,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5948,7 +5947,7 @@
    "p25": 643.1912527165591,
    "p50": 663.5594501795754,
    "p75": 682.7567602449387,
-   "p90": 700.781772962597,
+   "p90": 700.7817729625968,
    "fair_value": 532.3908586092454
   },
   {
@@ -6008,8 +6007,8 @@
   {
    "week": 9,
    "p10": 603.6091159319382,
-   "p25": 638.8646862564148,
-   "p50": 679.0611101902778,
+   "p25": 638.8646862564146,
+   "p50": 679.0611101902776,
    "p75": 720.1511861019756,
    "p90": 762.2002904736233,
    "fair_value": 550.953819312906
@@ -6065,14 +6064,14 @@
    "p25": 649.9483285404319,
    "p50": 703.9419838359456,
    "p75": 759.9479659010238,
-   "p90": 813.1438416173953,
+   "p90": 813.1438416173952,
    "fair_value": 567.3792300468787
   },
   {
    "week": 16,
    "p10": 609.1770532751556,
    "p25": 652.0894180664022,
-   "p50": 707.598139796231,
+   "p50": 707.5981397962308,
    "p75": 765.5867364874664,
    "p90": 819.3351500932806,
    "fair_value": 570.164017857926
@@ -6142,7 +6141,7 @@
   },
   {
    "week": 24,
-   "p10": 558.3522786711626,
+   "p10": 558.3522786711625,
    "p25": 609.677912021034,
    "p50": 668.837725513561,
    "p75": 734.6990690240368,
@@ -6153,7 +6152,7 @@
    "week": 25,
    "p10": 558.3688317443585,
    "p25": 610.8101640851926,
-   "p50": 672.8277442629812,
+   "p50": 672.8277442629811,
    "p75": 740.1769587061331,
    "p90": 805.1992815914697,
    "fair_value": 555.4804083529242
@@ -6172,10 +6171,10 @@
   "symbol": "CARG.N0000",
   "label": "Cargills (Ceylon) PLC",
   "group": "Consumer",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 9,
-   "warn": 0,
+   "ok": 8,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -6183,10 +6182,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 658.75,
-    "ref": 658.75,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 646.0,
+    "diff": 0.019736842105263053,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=CARG.N0000"
@@ -6196,7 +6195,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -6295,7 +6294,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/CARG.N0000/statistics/"

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "TPL.N0000",
  "name": "Talawakelle Tea Estates PLC",
  "sector": "Tea, rubber & palm oil plantations",
@@ -4250,12 +4250,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4922,14 +4922,24 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-03",
    "title": "Talawakelle Tea Estates takes Ceylon tea into the global matcha market",
    "source": "Ada Derana Biz English",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85Z1dPYTRtWC1rMVg3RDkydzNkX3kzR19IdVlqNzY3Wkd5R01yLWczUmFSanJyb0NYaEJ0LTBHUDBuUEtNc2dKNW8yN0dxMW8wU0NOTlJn?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-11-13",
+   "title": "Talawakelle Tea Estates takes Ceylon tea into global matcha market",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdHFUUHN1cjRuby1faE5vM2syOUg3ZDkxdjZCdFNfVlpyMEdZZ0pLTm9IbUxzenhUZ1ZTaUZzR1dLMmxWZlBGWVFFX1BTdDlSUFZwWS1sOFF4Zkc2QnctbFFlcEJPSzFLOFBsc2NwTmo2YTJWTEJQRVgxS1ZXUmo1ZGVRc3ZCX0JsWUFwSm00U0NHZXo5LWdDQ29ENHcwWGRIMHJfa0NSbjF1UQ?oc=5",
    "tags": [
     "general"
    ],
@@ -5045,11 +5055,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5113,13 +5123,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5213,6 +5223,13 @@
  "news_weekly": [
   {
    "week": "2026-05-18",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-11-09",
    "n": 1,
    "pos": 0,
    "neg": 0,
@@ -5398,10 +5415,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5419,7 +5436,7 @@
    "p10": 127.07227555769848,
    "p25": 131.03702640818838,
    "p50": 135.72589993863755,
-   "p75": 140.16209733975205,
+   "p75": 140.16209733975202,
    "p90": 144.34192919707624,
    "fair_value": 167.29211139998694
   },
@@ -5437,7 +5454,7 @@
    "p10": 124.44496624897039,
    "p25": 129.67010858859103,
    "p50": 135.66625182808727,
-   "p75": 142.04115144227617,
+   "p75": 142.04115144227615,
    "p90": 147.92843243356506,
    "fair_value": 166.52436263910428
   },
@@ -5447,14 +5464,14 @@
    "p25": 129.87842639248615,
    "p50": 136.83341007166445,
    "p75": 144.08826525933284,
-   "p90": 150.50082703312094,
+   "p90": 150.50082703312097,
    "fair_value": 166.92674815922098
   },
   {
    "week": 6,
    "p10": 123.30136792278718,
    "p25": 129.3523943773974,
-   "p50": 137.11129391093033,
+   "p50": 137.1112939109303,
    "p75": 144.95230172814422,
    "p90": 152.13422697009787,
    "fair_value": 167.3301059941644
@@ -5474,7 +5491,7 @@
    "p25": 129.2700816036488,
    "p50": 137.53075324528749,
    "p75": 146.51853153023472,
-   "p90": 155.16774634473225,
+   "p90": 155.16774634473222,
    "fair_value": 168.13974801212245
   },
   {
@@ -5500,7 +5517,7 @@
    "p10": 120.19751026721302,
    "p25": 128.95695183081062,
    "p50": 138.96508073016813,
-   "p75": 149.36568817670417,
+   "p75": 149.36568817670414,
    "p90": 160.03728783053162,
    "fair_value": 169.36156232201992
   },
@@ -5609,7 +5626,7 @@
    "p25": 131.7526537758027,
    "p50": 146.05084770454323,
    "p75": 161.8968991883694,
-   "p90": 177.65525020300242,
+   "p90": 177.6552502030024,
    "fair_value": 174.3382521666788
   },
   {
@@ -5644,10 +5661,10 @@
   "symbol": "TPL.N0000",
   "label": "Talawakelle Tea Estates PLC",
   "group": "Plantations",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 9,
-   "warn": 0,
+   "ok": 8,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -5655,10 +5672,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 134.25,
-    "ref": 134.25,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 130.75,
+    "diff": 0.026768642447418722,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=TPL.N0000"
@@ -5668,7 +5685,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5767,7 +5784,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/TPL.N0000/statistics/"

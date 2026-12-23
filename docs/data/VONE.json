@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "VONE.N0000",
  "name": "Vallibel One PLC",
  "sector": "Diversified holding company",
@@ -4294,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -5256,11 +5256,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5324,13 +5324,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5530,10 +5530,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5710,7 +5710,7 @@
   },
   {
    "week": 20,
-   "p10": 73.2231871719774,
+   "p10": 73.22318717197739,
    "p25": 80.69679683281731,
    "p50": 89.47488613684348,
    "p75": 99.2909160772096,
@@ -5731,7 +5731,7 @@
    "p10": 72.46340910122746,
    "p25": 80.38974468353457,
    "p50": 89.52907035526266,
-   "p75": 99.38319048524048,
+   "p75": 99.38319048524046,
    "p90": 109.75365966961138,
    "fair_value": 95.07301803958987
   },
@@ -5741,7 +5741,7 @@
    "p25": 81.48657499221189,
    "p50": 90.95156734396824,
    "p75": 101.51339795701494,
-   "p90": 112.08537916962362,
+   "p90": 112.08537916962361,
    "fair_value": 95.31063135555469
   },
   {
@@ -5757,7 +5757,7 @@
    "week": 25,
    "p10": 71.86144379909894,
    "p25": 80.0546798084945,
-   "p50": 89.92924928274225,
+   "p50": 89.92924928274223,
    "p75": 100.86360223355969,
    "p90": 111.61377508959683,
    "fair_value": 94.56469105250505
@@ -5776,10 +5776,10 @@
   "symbol": "VONE.N0000",
   "label": "Vallibel One PLC",
   "group": "Diversified",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 9,
-   "warn": 0,
+   "ok": 8,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -5787,10 +5787,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 84.5,
-    "ref": 84.5,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 84.0,
+    "diff": 0.005952380952380931,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=VONE.N0000"
@@ -5800,7 +5800,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5899,7 +5899,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/VONE.N0000/statistics/"

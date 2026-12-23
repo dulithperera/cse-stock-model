@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "LGIL.N0000",
  "name": "LOLC General Insurance PLC",
  "sector": "Insurance",
@@ -1302,12 +1302,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -1861,11 +1861,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -1929,13 +1929,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -2116,10 +2116,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -2153,7 +2153,7 @@
   {
    "week": 4,
    "p10": 5.662283499813525,
-   "p25": 5.993848072286672,
+   "p25": 5.993848072286671,
    "p50": 6.380694635263405,
    "p75": 6.799228863190912,
    "p90": 7.192210382205343,
@@ -2161,7 +2161,7 @@
   },
   {
    "week": 5,
-   "p10": 5.583159108959288,
+   "p10": 5.583159108959287,
    "p25": 5.939987481091347,
    "p50": 6.384553773580811,
    "p75": 6.857613796800212,
@@ -2245,7 +2245,7 @@
    "p10": 5.111455699864425,
    "p25": 5.665371062188481,
    "p50": 6.387331812643783,
-   "p75": 7.168396575352721,
+   "p75": 7.16839657535272,
    "p90": 7.9199874558190215,
    "fair_value": 6.383157735561353
   },
@@ -2253,7 +2253,7 @@
    "week": 15,
    "p10": 5.0695980306699235,
    "p25": 5.638353439830751,
-   "p50": 6.385980086187686,
+   "p50": 6.385980086187685,
    "p75": 7.196167019744915,
    "p90": 7.997365133489354,
    "fair_value": 6.381942596206518
@@ -2279,7 +2279,7 @@
   {
    "week": 18,
    "p10": 4.957932520935996,
-   "p25": 5.597458827222547,
+   "p25": 5.597458827222546,
    "p50": 6.376561566692673,
    "p75": 7.244960466767564,
    "p90": 8.114210242908054,
@@ -2350,7 +2350,7 @@
   },
   {
    "week": 26,
-   "p10": 4.7469701570162615,
+   "p10": 4.746970157016261,
    "p25": 5.460059524661535,
    "p50": 6.372300194477911,
    "p75": 7.44733093381795,
@@ -2362,10 +2362,10 @@
   "symbol": "LGIL.N0000",
   "label": "LOLC General Insurance PLC",
   "group": "Insurance",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 8,
-   "warn": 0,
+   "ok": 7,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -2373,10 +2373,10 @@
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 6.4,
-    "ref": 6.4,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 6.3,
+    "diff": 0.01587301587301604,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=LGIL.N0000"
@@ -2386,7 +2386,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -2471,7 +2471,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/LGIL.N0000/statistics/"

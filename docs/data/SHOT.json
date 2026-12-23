@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "SHOT.N0000",
  "name": "Serendib Hotels PLC",
  "sector": "Hotels & travel",
@@ -4134,12 +4134,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4624,11 +4624,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4692,13 +4692,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4865,16 +4865,16 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 14.667558487579136,
+   "p10": 14.667558487579134,
    "p25": 15.172190588532834,
    "p50": 15.757918129223569,
    "p75": 16.391466909012564,
@@ -4949,7 +4949,7 @@
    "p10": 12.563400903607219,
    "p25": 13.951901783496455,
    "p50": 15.616014103208602,
-   "p75": 17.40554854794774,
+   "p75": 17.405548547947735,
    "p90": 19.328571429352543,
    "fair_value": 12.26607544136438
   },
@@ -5011,7 +5011,7 @@
    "week": 16,
    "p10": 11.828728047063207,
    "p25": 13.413199068646694,
-   "p50": 15.597372643338641,
+   "p50": 15.59737264333864,
    "p75": 18.039392538538827,
    "p90": 20.44740290694705,
    "fair_value": 12.334293983249173
@@ -5029,14 +5029,14 @@
    "week": 18,
    "p10": 11.55113096413335,
    "p25": 13.334825628652823,
-   "p50": 15.558669346697172,
-   "p75": 18.096765770296983,
+   "p50": 15.558669346697169,
+   "p75": 18.09676577029698,
    "p90": 20.694021513235477,
    "fair_value": 12.353854589178875
   },
   {
    "week": 19,
-   "p10": 11.494876099649682,
+   "p10": 11.49487609964968,
    "p25": 13.31288340317208,
    "p50": 15.580391209053001,
    "p75": 18.141128714615707,
@@ -5054,7 +5054,7 @@
   },
   {
    "week": 21,
-   "p10": 11.338612143353888,
+   "p10": 11.33861214335389,
    "p25": 13.20924068978125,
    "p50": 15.525895173879409,
    "p75": 18.27014156920215,
@@ -5072,7 +5072,7 @@
   },
   {
    "week": 23,
-   "p10": 11.095131915490429,
+   "p10": 11.095131915490427,
    "p25": 13.084941128660082,
    "p50": 15.489732539103835,
    "p75": 18.335774049244765,
@@ -5111,21 +5111,21 @@
   "symbol": "SHOT.N0000",
   "label": "Serendib Hotels PLC",
   "group": "Hotels",
-  "worst": "ok",
+  "worst": "fail",
   "n": {
-   "ok": 8,
+   "ok": 7,
    "warn": 0,
-   "fail": 0
+   "fail": 1
   },
   "checks": [
    {
     "id": "price",
     "label": "Last close (2026-12-22)",
     "ours": 15.8,
-    "ref": 15.8,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 15.0,
+    "diff": 0.053333333333333455,
+    "status": "fail",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=SHOT.N0000"
@@ -5135,7 +5135,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5220,7 +5220,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/SHOT.N0000/statistics/"

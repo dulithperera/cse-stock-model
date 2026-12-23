@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 03:45 (Colombo)",
+ "generated": "2026-12-23 23:43 (Colombo)",
  "symbol": "VPEL.N0000",
  "name": "Vallibel Power Erathna PLC",
  "sector": "Power - mini-hydro, solar",
@@ -4298,12 +4298,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-23",
+   "days": 477,
    "start": 16626.48,
    "end": 20810.7,
-   "ann_return": 0.1208,
-   "ann_vol": 0.1582,
+   "ann_return": 0.1206,
+   "ann_vol": 0.158,
    "max_drawdown": -0.1825
   }
  ],
@@ -4904,11 +4904,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8509,
+  "events": 8510,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -4972,13 +4972,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 331,
-    "excess_move": -0.005,
+    "n": 332,
+    "excess_move": -0.006,
     "se": 0.078,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5195,10 +5195,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.38,
-  "usd_lkr_date": "2026-12-22",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.2,
+  "usd_lkr": 333.25,
+  "usd_lkr_date": "2026-12-23",
+  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr_1m_pct": 3.5,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5324,7 +5324,7 @@
    "p10": 11.664465057348337,
    "p25": 12.537038699121037,
    "p50": 13.636998611531407,
-   "p75": 14.785919368857124,
+   "p75": 14.785919368857122,
    "p90": 15.856596632911831,
    "fair_value": 10.465926363074136
   },
@@ -5357,7 +5357,7 @@
   },
   {
    "week": 18,
-   "p10": 11.535572442316337,
+   "p10": 11.535572442316335,
    "p25": 12.559810892017861,
    "p50": 13.761484807508037,
    "p75": 15.050254283703948,
@@ -5411,7 +5411,7 @@
   },
   {
    "week": 24,
-   "p10": 11.444736171233492,
+   "p10": 11.444736171233489,
    "p25": 12.600479038844536,
    "p50": 13.94398965743382,
    "p75": 15.452860828059276,
@@ -5433,7 +5433,7 @@
    "p25": 12.602475731758943,
    "p50": 14.044374836537948,
    "p75": 15.666556729613013,
-   "p90": 17.25402512388465,
+   "p90": 17.254025123884645,
    "fair_value": 11.003372262997159
   }
  ],
@@ -5465,7 +5465,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5564,7 +5564,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "83 days old. Current.",
+    "note": "84 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/VPEL.N0000/statistics/"
