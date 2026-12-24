@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 03:30 (Colombo)",
+ "generated": "2026-12-24 23:26 (Colombo)",
  "symbol": "SINS.N0000",
  "name": "Singer (Sri Lanka) PLC",
  "sector": "Consumer durables retail",
@@ -7,13 +7,9 @@
  "as_of": "2026-12-08",
  "price": {
   "last": 70.0,
-  "date": "2026-12-22"
+  "date": "2026-12-24"
  },
  "history": [
-  {
-   "date": "2024-10-28",
-   "close": 19.0
-  },
   {
    "date": "2024-10-29",
    "close": 19.200000762939453
@@ -2088,6 +2084,10 @@
   },
   {
    "date": "2026-12-22",
+   "close": 70.0
+  },
+  {
+   "date": "2026-12-24",
    "close": 70.0
   }
  ],
@@ -4241,12 +4241,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 476,
+   "to": "2026-12-24",
+   "days": 477,
    "start": 26.2,
    "end": 70.0,
-   "ann_return": 0.6474,
-   "ann_vol": 0.4165,
+   "ann_return": 0.6452,
+   "ann_vol": 0.4161,
    "max_drawdown": -0.379
   }
  ],
@@ -4298,12 +4298,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-23",
-   "days": 477,
+   "to": "2026-12-24",
+   "days": 478,
    "start": 16626.48,
-   "end": 20810.7,
-   "ann_return": 0.1206,
-   "ann_vol": 0.158,
+   "end": 20790.95,
+   "ann_return": 0.1199,
+   "ann_vol": 0.1579,
    "max_drawdown": -0.1825
   }
  ],
@@ -4313,7 +4313,7 @@
   "roe": 0.3873,
   "payout_cash": 0.31,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.1324,
+  "cost_of_equity": 0.1316,
   "coe_fallback": 0.14,
   "coe_premium": 0.01,
   "roe_incremental": 0.3,
@@ -4323,8 +4323,8 @@
   "pe": 10.32,
   "pe_basis": "reported TTM EPS",
   "pb": 3.64,
-  "fair_pb": 4.28,
-  "fair_value": 82.3,
+  "fair_pb": 4.327,
+  "fair_value": 83.22,
   "implied_coe": 0.1451,
   "mode": "justified_pb",
   "sotp": null,
@@ -4344,12 +4344,12 @@
    "ratio": 2.12,
    "flag": "elevated",
    "text": "Profit has held at a much higher level for a full year (last 12 months Rs 7,917 mn, 2.1x the three-year average; Rs mn: 7,342, 4,007, -160). Likely a recovery from the 2022-23 crisis, but the fair value assumes it lasts.",
-   "fair_value_avg_profit": 38.82
+   "fair_value_avg_profit": 39.25
   },
   "dividend_yield": 0.0286
  },
  "model": {
-  "sigma": 0.3504,
+  "sigma": 0.3465,
   "vol_method": "50% EWMA + 50% last 756 days x 1.13 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 1.375,
@@ -4438,7 +4438,7 @@
     {
      "xd": "2024-10-09",
      "yield": 0.0105,
-     "runup": 0.1138,
+     "runup": 0.1139,
      "xd_return": -0.0117
     },
     {
@@ -4510,7 +4510,7 @@
     },
     {
      "day": "2017-05-04",
-     "runup": 0.0189,
+     "runup": 0.019,
      "post": -0.0476
     },
     {
@@ -4556,7 +4556,7 @@
     {
      "day": "2019-08-05",
      "runup": 0.0185,
-     "post": -0.0404
+     "post": -0.0403
     },
     {
      "day": "2019-11-05",
@@ -4675,7 +4675,7 @@
     },
     {
      "day": "2025-08-15",
-     "runup": 0.0701,
+     "runup": 0.0702,
      "post": 0.0119
     },
     {
@@ -4685,7 +4685,7 @@
     },
     {
      "day": "2026-03-03",
-     "runup": -0.0548,
+     "runup": -0.0547,
      "post": -0.2608
     },
     {
@@ -4752,7 +4752,7 @@
    "date": "2027-02-03",
    "type": "results",
    "label": "Next quarterly results",
-   "week": 7
+   "week": 6
   },
   {
    "date": "2027-04-15",
@@ -4760,13 +4760,13 @@
    "label": "XD - dividend (est. = 2026-04 Rs 0.85)",
    "dps_cash": 0.85,
    "dps_scrip": 0,
-   "week": 17
+   "week": 16
   },
   {
    "date": "2027-05-27",
    "type": "results",
    "label": "Full-year results (est.)",
-   "week": 23
+   "week": 22
   }
  ],
  "events": [
@@ -4871,11 +4871,11 @@
  "sector_coe": {
   "members": {
    "CTC.N0000": {
-    "implied": 0.1209,
+    "implied": 0.121,
     "used": true
    },
    "DIST.N0000": {
-    "implied": 0.1091,
+    "implied": 0.1089,
     "used": true
    },
    "LION.N0000": {
@@ -4883,7 +4883,7 @@
     "used": true
    },
    "CCS.N0000": {
-    "implied": 0.1123,
+    "implied": 0.1122,
     "used": true
    },
    "CARG.N0000": {
@@ -4891,11 +4891,11 @@
     "used": true
    },
    "KFP.N0000": {
-    "implied": 0.0933,
+    "implied": 0.0938,
     "used": false
    },
    "BFL.N0000": {
-    "implied": 0.1565,
+    "implied": 0.1563,
     "used": true
    },
    "HARI.N0000": {
@@ -4903,19 +4903,19 @@
     "used": false
    },
    "LLUB.N0000": {
-    "implied": 0.1238,
+    "implied": 0.1234,
     "used": true
    },
    "RICH.N0000": {
-    "implied": 0.0819,
+    "implied": 0.0816,
     "used": false
    },
    "SUN.N0000": {
-    "implied": 0.1163,
+    "implied": 0.1159,
     "used": true
    },
    "HHL.N0000": {
-    "implied": 0.1224,
+    "implied": 0.1216,
     "used": true
    },
    "SINS.N0000": {
@@ -4927,7 +4927,7 @@
     "used": false
    },
    "LMF.N0000": {
-    "implied": 0.1044,
+    "implied": 0.1045,
     "used": false
    },
    "LAMB.N0000": {
@@ -4939,11 +4939,11 @@
     "used": true
    },
    "GRAN.N0000": {
-    "implied": 0.1718,
+    "implied": 0.1693,
     "used": true
    },
    "TAFL.N0000": {
-    "implied": 0.1708,
+    "implied": 0.1714,
     "used": true
    },
    "SOY.N0000": {
@@ -4955,7 +4955,7 @@
     "used": true
    }
   },
-  "median": 0.1224,
+  "median": 0.1216,
   "n": 15
  },
  "sector_pb_fit": null,
@@ -4979,6 +4979,238 @@
  ],
  "debt_verdict": "Debt/equity 4.1x: hire-purchase book and inventory funded with debt; profits sensitive to rates.",
  "news": [
+  {
+   "date": "2026-12-24",
+   "title": "The Masked Singer\u2019 Christmas Special airs on Boxing Day \u2013 preview the costumes!",
+   "source": "Entertainment Focus",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLVI5bEU3c1JFbkFOeWNnc2M1VXpCVlBJc0t5aG15UE5DMktheHNtajFJbXdPMUozTmV6Vmw5Qk5CTTl1Q1JnX19fNnJpWFk5bDNtWllYUkMzTHlYOGtYa2duTWpkT29adC1UenJiMVRfN1FfQXBuTTd3aU9YSzB4QWlUMkkyWFpza3A1XzBLWHY4MmJMT3VfV2VlcG4zM1VtQ3AyRENRMTVlNTJPemlDd3RUSWRIQnhZT0U4?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Davina McCall was filming The Masked Singer when she got breast cancer diagnosis",
+   "source": "Female First",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbTdxaVZ4bjJ2VGluNnJuanJXd3MzeWttcXc1R09iTW5EWlJxcEYxRl85cmpPd2xDSERqcElPOEpQaVQ3enFQS2pwTFJTNVFIcmRNRU9GMHJ0NXhPbUtGRE1yLUxqY3RpU1NPaktUdXVfNU1NdERHVFVEU2syZmlrLUM1LVVrX1QyTTJfRkdvTjAtd0lvZVVxS0VOY0NEbmlrUEdhSGZ0RXJCRGFCcTVhTVVXZHY?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "The Forgotten Rock Singer Who Stole The Show On One Of Meat Loaf's '70s Classics",
+   "source": "Grunge",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSjNHZmc3WTEwdDdMaEhPbi1PSXJZWVhNaVVUM1VwVUJSLS1BOXlhRDdSN1pEZTZlTVNZOTA3R1l1X19WNE5xQ2EzQi1UNTlRamdKRkhXMXhlRkpkLTk2bFFkb1V2bzBiVHo2WlUwbHZYc2cyejFQbERERVhjVV9DT05hSEpPSkg2MzZxa1ItbnBLcVFDM1ZwQ2RPX0RRMUd4Q0E?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Houston Underground Singer and Songwriter Bliss Blood Has Died",
+   "source": "Houston Press",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEtkNUk0UmJabkpSMWgxbGNISzREM1Zyd0JJV21OVWtkU3hnQkJqS29PbDBzdnBLLUs4ZDFrVzdyZEwwOS1QdUVwS3R4TnA4QUN4UmlidFhWeTFERTZLS0NzSEgyZHF4NGp6N3k2YzF0ZWgzN2ZhMnI1anBCTXpVWVpvWXh6U2ZSSTU3S1JXekhwdkhBYW1kZTR1ZnJBaXc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Ed Force One: Iron Maiden\u2019s Boeing 747 and Its Singer Pilot",
+   "source": "MiGFlug",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQWxHVVlMZUhBaUEzY1FjbklRenpuV0M4ajBMZHFwVUVSV2V5bFNJc3RSOWtJRWJJak1kZ0s2eV9QRnlWdm5naW1HSU5lNmlpcUJURjltZUt5RkRINFYzMmlaLS1GSXZQdWVwRF9BT1ZYTXVkNVVyY0I2czJJcmlockhtb0VvX1NwQ0ZGcjJHV2NIQW1WYXhhVWFhR1ZSNG5JRTJLVW1NR2ZUVFE?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "1978 Rock Song, With 20-Year-Old Singer From Northern Ireland, Is Still a Beloved Hit 48 Years Later",
+   "source": "Parade Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVWk0eV8yQVNqcHA5QjBGRTVtblFhb2xZNjJfaHNKN3hLbHo0cm9VZklMLXVCeC1YaWpKRE8wNkRVY0VkN1pkc2lMUEpmajRNOFhqVUgzV2JuQ1JuZk1FTjFJazlEV3Y1TXVzSHFEdS1WV0M0RVlUNl9xTUxkWXIwWnFyaHFmRVZnZXpvaDFWb0VTWTE1TU42eUhwX1BNejFmbUpFaFVYajZocUlmYkhaT2g0NXRDRHVTaGhnQXhDMTJ1ZjlGMUpUdUFfSQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Blues Singer Jovin Webb Covers Delbert McClinton\u2019s \u201cEvery Time I Roll The Dice\u201d",
+   "source": "That Eric Alper",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPalZrXzMxRGRNWG43QzhKLVd3WHphUE5HbWMxaDRlYnJnTHYtQ292Nm1XUDliM3RiLVU5Y1FpcjVvdkZsZUg5ZU85SGpPMHNQTmcwU21RSmhtOXl2OXBoSzJzRXpTekNuMHB0cjc5dG5FLUd1Z21FUjNUc21RYzBESTM4UVJ6U3ZZOFlRSVZacU1zSkFmekRjNHVUZ2RTSW5NZWliWU8tNDFQMGMwaXh4QVJXMmRMUHY4UGc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "\u201cKingdom of Fear\u201d Singer Cameron Whitcomb Caps \u2018The Hard Way\u2019 With \u201cWant for Nothing\u201d",
+   "source": "That Eric Alper",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0lSaGVJNlozZVE3b0xpZHM2TlItR1Y2NXAzRnVCaXRwQXg1bGxaQ2VZanJpVnpxYTJXSUxEYnREUTk3RnJXS2FnX08yX1ozZnZLZW5YbTJ2SldIWHBYSXlhVE5LZVVPS0E3WTVGQ1BSYkh2WlBxTXF3dXJiN2dpclU4VnVkaVNyTGtlX3pyeEFFX01pNVhhRmFyTWk4cWM1ZW0weWhGLWxlOTFyLUt4OEhBb2UwcDRuMmtFUkln?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Singer Sam Garrett issues urgent plea after brother goes missing in Portugal",
+   "source": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONTR2TE9UcmNwVFRqdzV3R2Q2X042aEEzYVBCalk0WkZrM20wdUxSOFkyLUoxUEs1R3BXQ3BEOXZYZ2JGcEx1eUk1aUU5ZnoxYk1CYTZydmItOTczQUNNYXFYTHlnSlc1UzVOSmtmbEtUSXptTnk4REJUTnVZMVQ3QzF5WVk3LUZzem9WTERkbEJaNnBOdDd5S19OTzNCSGJuS0Q0R3lKa25qQQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Hyomin abs \u2014 Singer Showcases Flawless Physique in Gym Mirror Selfie",
+   "source": "The Korea Daily",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53bGNMUThyN044eTRsMWVvSjJCTW56Z3JjRWl6M2Z2WGdYMHNnNGdIU3VEbkxMR0czSDFXZmM2UVNOdmt6WGpESTJnb2hNZmlrZ3ZZejVIQnFTZEYybzNBNWVoeDdRUQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Gabi pregnancy \u2014 LaChica Leader Gabi Announces Surprise Marriage and Pregnancy with Singer-Songwriter Rovv",
+   "source": "The Korea Daily",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWeHZhZXVwRkNNT1pVekE1LXltdlRrTXNkTS05ZVctRC1iaE5GQUFBM3BJcmhJbDN4T3ExUXNwdXQxTnRoZG5pNkZXTlR6WEtaS2k0?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Dawn I Live Alone \u2014 Singer\u2019s Healthier Look & Used Goods Struggle",
+   "source": "The Korea Daily",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42QmhBTHY5ZTdrN3I3V21yUnRwc04xQ2J2RVhXeVEtOW4wQThCR2JialNSYmlkQ2xfUHlyTXlKaVFhZkdZQXVsZV96RHg4YTNZd2dmZ3VRUQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Exclusive: Singer behind \u2018I Want a Hippopotamus for Christmas\u2019 reflects on song at 83",
+   "source": "WKEF",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmZyY1BYVmwxcTR6Z2R0SWF6SmlzWmdab09PTy0xb3pfY2lEMjl3VVozMjE3bWE5ZTRRS0FfbE5RajBjemxTeGRNY3RMb1hYNEdVek40TjV1ZHBEVDczQTBMVXM2TnI2TUtQUUFhc2M2bHV4eENBUWNmRzFLclc1MEdqWGpHV2pxeVdTTmlxOTNSdWhKdF93RUpjVEw0MXVTTnpuQ3hmcUxNQkcxZ3J4Q254eE5YTVVvOFE?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Former Black Sabbath Singer Releases Christmas Song \"Who Put The Devil In Santa",
+   "source": "XS ROCK",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzJ0eHliVHduOFlfaVFHNDlJOUJVRjBodmJPSUN1Y2hzTGl5bTRkRExPRXZFbzdVQ0lRUmVjcXFVT3RKQ1NxX0JZeEdENEJaeHk5RHlsSXRBWTRvSGtEb3BBem9VYlVCM3JrZkZPTjM3ZnprRmctdzEyQ0trN1N5X1lkUzdQNzBpWFRIOV9rS1Bnb2NKUzV2MXVMUDNUUG8?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Pregnant Before Marriage, Dancer Gabi and Singer-Songwriter Rob Share Date Photos",
+   "source": "\uc2a4\ud3ec\uce20\uc870\uc120",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRktzemNMZVZqRFNPRUpmOWoxSFBJNEtGRlRzV2ludXl0cVdjdE1rM283Y3l6Z05wcllOalc5Sk1McDZOR0FDNXVBbWFneXVybmJOZEJfck9BS3VzZV8ybGhfa0o4NzdNb1pnc3dWTGVVZDZpdW81TXhqZDVQT0NYVnlBVQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Exclusive: Dancer Gabi to Marry Singer Rob, 3 Years Younger, as They Expect a Baby",
+   "source": "\uc2a4\ud3ec\uce20\uc870\uc120",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDZYRjZxUDl5MWtmNHBPU2pwTWtOUEZINmdMNk96M3NXTUE3U2VJTkpkeXJ5U0xmS1MxMWJyWGktaDVKaWEwbUhfUEFJYklGTW5fT1JRSWJManhWa0JRbTF4b3p1QlBHeUVJVnhFWVA2NkJyRDlMOFQtWS0yZ0M2YlQ2VQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Hangang Sisters Tease Debut as Korea's First Active-Singer-Produced Retro Girl Band",
+   "source": "\uc2a4\ud3ec\uce20\uc870\uc120",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMk9lc0huV1FfYnJwWnhXc05VTDBCQ1dHMTZaYmltVU5TaWFkYjFsbk5NR01LOEE3TzZSbkMzZFJKUE5qc042WFYwLXFZNmVneGUwTUZ6QS04WEQzVllhRm9DOWkzcGN3VWtMY3pKTXhIMDNiZjNLRm9XQ0prQkxIcmV6OA?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Exclusive: Dancer Gabi Marries Singer Rob, Expecting Child",
+   "source": "\uc870\uc120\uc77c\ubcf4",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3hBaXZTcjNiRlVvSll2QXNqdlJTNWRkcHBCN3FieFB2TklDV2oyQVlWRDdFMjM2UkJBRFpabU9OOEwyS2t0c0pFS1MzMTU3OHU4cXZYcGd6cDIyampiZ3V0RjFfbGFtUWRrd3RPd3lWWjRwc2hvRjBrSGQwVGx3cFc0dlZDb1l1QmhRNE1n?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Singer Kim Hee-jae's Fan Club Donates 23 Million Won to Community Chest of Korea",
+   "source": "\uc870\uc120\uc77c\ubcf4",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaVY0SUpGb3hFQnpJSmprTVRmOW0tZlVPem1reGNJdTcwVjVVVEdUOWtTNkRoSm5QQ2RPMFo4NFotd0c4TkNJVzlOTUxCbU82Rk1aZUUzeGo2Z3M5N2lQb1dHbXRaZFFIekwxYlROejgtdVJtNFN2MkZfRk5GRUZSMGdtRFNGZzJ3Nlgxcg?oc=5",
+   "tags": [
+    "csr"
+   ],
+   "weight": 0.2,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Breaking: Singer Lee Sang-min Denies Ex-Wife's Debt Repayment Claim",
+   "source": "\uc870\uc120\uc77c\ubcf4",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVBsNDd1R2FBWjhTVVo5dWEtNDdDSUVfd3J3ZURtNG5QZEJ2UzF4UThGY2cyS2kwanN5Z29hVktYT21oOEtGdXJ5UFJwUVZOU0JSWTlTNGlUTzRSSUhOazdsTU5adWgzRkg4eFZwdHBfOGFqZEVRZzV5dkd0Nk53OVJweXc1QUE4WGtzNTBB?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Former Singer Kim Song Shares 'Survival Report' After 9-Hour Surgery",
+   "source": "\uc870\uc120\uc77c\ubcf4",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnN5M1c2R25rWkVyTmV0dUlzT3NtYnZWT1hUMXdTZnpvVG9RaW11bzJzdUlnMXlncWo0ZzhSeXdKTmRkSk0wUkVkMkFVM2pCd1hpT0RsaFlRT0lSTlluSHhHUXpWaWpXYW1PTzlvVVVrYkh4cHhrM3gzdGphV3VlYXBTVGIxTWVubFU5akVR?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
   {
    "date": "2026-12-23",
    "title": "7 Moon Ritual Series (1985) by Michael Singer",
@@ -5012,8 +5244,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5024,8 +5255,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5036,8 +5266,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5048,8 +5277,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5060,8 +5288,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5072,8 +5299,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5084,8 +5310,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5096,8 +5321,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5108,8 +5332,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5120,8 +5343,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5132,8 +5354,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5144,8 +5365,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5167,8 +5387,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5179,8 +5398,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-23",
@@ -5203,268 +5421,25 @@
    ],
    "weight": 0.5,
    "tone": 0.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "\u25b6\ufe0f Twilight Night - The Masked Singer: The Reveal: Heidi Montag Is Snowcone",
-   "source": "IMDb",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51b0N1c21rVWlPQ3pDUXk3enhGY1ZPRm9OOTFvenJKbWJ4T2ZLNU1kb3R3SVl3ZVRtTnJkWmxtUDlZRTV6Q3V0WFNiNWtzeW0wdnc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "\u25b6\ufe0f Twilight Night - The Masked Singer: Spice Girls Night",
-   "source": "IMDb",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wQkxJcWE3MUt5bzllZDBUaFpSQkxIMjV4UVN5UVVoTGw1Rm1lamg5Y3A1LVU0VDhHN1B1UnJrNkg1cDhsNllXNlRCX3ZuQWJq?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "\u25b6\ufe0f Premiere Part 2 - The Masked Singer: Fear Night",
-   "source": "IMDb",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YZWw2dUlCdUJFOVh3dVl3TVNQTmtGOFlxVjM0YWxMWS12NkVGdTRDMVFmTjNLYU9tWS1renl4UDNBaFhscHkySDFfSHpIWkE3NkE?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Fans Left Heartbroken After Female Country Singer Found Dead At 25",
-   "source": "NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa2ljRnpKR3VIalBFcTJoMk9EWnhaaFdUWE9iRUd4SFFhSVZ1Wng4ZUJ6UFBiQWdvOElISWVIQURPNzduUXNMUVkxWG5jOGtkV1NSZ1BmVHBBNnA4SXFnbmJpMlJHekVkOFZQbUpmWHdyQ2xkMnExU09yUko1RXNCWm44Zm5OYlBVcV90czFjUk9TNGFCVGs5clNWWVc0Zk5FbTJwYm1fVGtPUkpiTXF1S2tfZFFRQ0t6anVFTS1Ia0xPNmhqQWdheWhJOGJsZw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "The Golden Life' finale recap: Ramona Singer and Luann de Lesseps face off at cabaret star's birthday party",
-   "source": "Page Six",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZTVuaTE5SGRHRTB1ZjVZRXNIOUZHNkVCaFlmMnZVV3NsX2hvdUNxaUVPZEZnNC1TOTVRaFoyd1hUSmZjLUxBbzExc21vQnluUTJnQjZTT3hLeExuZ3l5TXFUUlY3LW5zUE1ZSmhPeHc0bEgtTzUxZG9pdnNiRFVqdXhpSUhZdWdhMEZZT24yZ253SXNrR2lmUUlxMWJjUXAtYk8yc21mclMyX3hvcmVjREJlSjViYkttZ0J5NjdxOVl1ZERRVjlXRV9VWQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Queen of Versailles' Jackie Siegel talks \u2018Golden Life\u2019 cameo \u2014 and Ramona Singer\u2019s 'sweeter' side \u2014 with VRT",
-   "source": "Page Six",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPczdtX01saEdsOEpIN3hDWlRqdHF2SGxYZnlKaTdGb1hiN09GdlJKWFFUTzY3YTFxY0FIQnJaS0JxUFBWMENUMUlmTGVYMExKTkw3YUNrRUo1X3Zkd25pZlRaN2RzZE5qbFpfUGJhU3c5Vks3S2pWcmJFeFRJVm5QRGtEVEhsSUNfN1ZJdk41YWpEdDRuMzBZQkIzbzlIM2kxaTNHbENDYk8wdl9JdlU5TWxZczRKMkdiUzZvdnpyTE9DWFk?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Beloved Singer Cat Stevens Shows off His Long White Beard While Snuggling up With Grandson",
-   "source": "Parade Magazine",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmJqekN4eTZlNnlwanROSTNIaUZmV1MtMTZ2cWdJM0NESkdlTXR5NGVIU2FaUkZVdkw4a0xGalI1YnRFR1FHaEY0dmxlOUowSjBqZmo1cFV6SldUdS1SSF9EbFBybEVDaFphWVhDS0dWZnFWcDlxeFRGa3RYYUkwT2tFZGhOUkNsOGJmZllYb3gzclB6V2s0?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Grammy-Winning Singer Richard Marx To Bring His Biggest Hits To Aliso Viejo",
-   "source": "Patch",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0tHMVk5S09IQmNjNXpZUVk2cjBQUnpvNHZYLXJpa00ycXJVYy02NG5QSlBMYmlhZmptRmFxdHdPWmhzMWlGZkhQMkZFNTRnTGlGVHVLRFNqR3NNWUF4RjFOU3QwbTVLVmR6MVhyRVNCQUx3bDJnMEZ2a2lNS21wS1dNRzM1VVZ3cTlDcnFXY1lFQWNlbDNBWThKU2xLaVp0VGhXcEhiaG5QbDJHNXfSAccBQVVfeXFMTlhrQjhPcG01dnFWS3lLbHZoWTlnTUhVbzZubkVMU2owN0wwYl83a242ZG1acEFJTnpyaENuQndSU2JfYzhmOWNGNEpXLWVlLUtIOXBEYmlQRk5tRlhCOUt6eGNLOWIwVlZUQktRT19nYjFSdlBzR3VOMVc5c3Z1MVRsSjhTc2l6SXN4TnFzMWhrMlJIbV9od3RJSUF3Yk1JcDhqZmhFX0VFNzZ0cm4xV2duRURhMGJWbElaWkFoYjlZN2JJZzg4aw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Beloved Singer/Guitarist Dies of 'Cardiac Arrest Due to Complications From Pneumonia': Corey Mac Was 43",
-   "source": "PopCulture.com",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcmlTcUV5VUFxM1QxZDdiUVdCVy1YT3o2aGVna1RPTzM1dFd4ZzN6eVBYRTFJYkROOS1MUWpsSUx3TXNaUjVhVldxWm5lUzNhaFZpZTloTDYzSmYtMFBjVXAxUjh3aFJHR0FTR1FLUzZ5SjZ1aTg3aVYyTzVOMkwycllqU0NOQlRfNzVhdWRIejZTdWFacTQ2U2phb1lQOUcwdklHRWpieFFjMU5HbWhJSXFTQ2pEeWxBTTFtbmZwUE1GVEhGRGxCSjg4WFFfa0lHdnBid2ZpMnl3dFU?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "It\u2019s a pity\u2019: Singer Monika J\u00e4gerov\u00e1 on the uncertain future of Prague\u2019s Smetana and Dvo\u0159\u00e1k museums",
-   "source": "Radio Prague International",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOEwycDBHcHEzRDV2cDBzUV96alA3U05QSHBEVGlwYU9ZeFZEd2RlVExrQ2F4cmdXUGZyTHpBRGVmMk9OTlUtX3RGaVlEYU1YckltNmRldFpEWkVkcVNvTkgwWFNYRURqb3FDcXZKX0hhQTVlTEhUc1VfOVcwTTdvUmlnSkRwRXdkOWZmV3A2ZjljX3dBWnFJMldjQXE3WUZYd0RhTk9LVk5LMzQ1ZjYw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Singer Rauw Alejandro Announces He Has a Baby Boy and Confirms New GF",
-   "source": "TMZ",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSjB3Z3RtR2ZjaGdYTTk4ODVpa1FzYWczSXIwd1ZPVW43TXZyM0h0NGFWRVFINTR1aElFTDVPT1QyTExiSF9MODZqcGg4MEpNbTJlbzBCbXlxbXBONV9CWFk4OGVGTDZtSmdTeXYyT0t1QTEzbUhUU1p5X3NwM3dPcDNWNUVUVFFYUzdwby1hbGllemFhbl9B?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Sami Pitk\u00e4m\u00f6, Finnish Singer and Bandleader of 'Tanssii t\u00e4htien kanssa,' Finland's 'Dancing With the Stars,' Dies at 53",
-   "source": "That Eric Alper",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZzNmZGVmZzUwWmpyTVllbzBnZ2ltNlVucG5LSzFKV3NDY2t5d1Z5LWdoWE1iWjJxOWhGY3prbW5FeV9wQWRYeF9iUWsza1pOa3JWeDlWS1BZNXV2MVpCRmtRdXp5QmdLd0ViZHZzNVNPbUoySFJHXy1wY2dYdWxOQTNYcTE4c0NOS0lBdGJuRnpzelVDRUpnMEVXNmY3U1NaR05wQzkyMFNSQ0lvNnFGSHA4VFNYY294cjA1Vl9XN0FKaXhraTFWS0dESXFlU2YxNG96d2k1SGlOMDZzNDZWazVsaWsyRlk5?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Qu\u00e9bec Folk Singer-Songwriter S\u00e9bastien De Francesco Celebrates Musical Friendship With \u201cFrom That Cup\u201d",
-   "source": "That Eric Alper",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRGhTajc4WE8tT2dJbndwSGw5cm9FZTgyRlp6S1U3REp4R1VxYzlEc2ctODBSbTFGb082NWFtcFRFTXhHb3A4RVRXYzVSaS1PUVBBSW1LVk1OUDc5UUlQV0JqLXBQdkFOenRfY1d2MEg5OTVaUnhtNVpxcGp0VUVOSHE2dGhPQnFWSmJ5S0JsZGRadjJfNUZKRmNvZDlPZGVhZVJfbG1VVklQeXZRU0l0R0w5Vk1KRUpoN0YxZFFvWWpfal9obUpRTmdUb0NHNEtZYkstTUg0OGI1LXc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Singer-Songwriter Hudson Freeman Announces 2027 North American Tour Supporting \u2018Doom Country",
-   "source": "That Eric Alper",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWnFVUFYzUGhBODM1TF9PNTFkcDFUMi12Qzc1Z2lRZlV5Z2t5MkJ2cUhtU3dlbFh4YUhubDducHlpeFhWQVE2QXVuSVhGWEl5VmdRcXloSjdfMVpQSERBc01iTHVIaXZtV2NvQ21zaGlWODlqTFNnRlBJZEl5WnhIYzd3THd0aDdob2tHSzNmUTlycTNKVmgzemw5VmhfZklMcHFzUEU0UlpwUDRkVktSczF3RkJhWWIweUFocG14SEJqVUhGV3FoZjR0Zzd2dw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Masked Singer judge recognised Christmas special contestant \u2018straight away",
-   "source": "The Independent",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeXVZbWtaZmJVM0tiQWRwWFp2VjRxajhZZktnX1UxQUFvSGRHSmtCZ3ZlYUdkdlV3eGdOYWlqbkVraEpnMkxwclB3Nm1yT3llTFVFVVZpYkVlekZzNFg5LUlaX3FNY3VBQ2NWQndjd2JBendIaHY4X3NpRkdWemlrOTdtNG12NlQ5QlFvOHVjMzZncU1nSUJGRlotLWlyLUhGeVlBLUdiXzZnWEVzc2U2YkdEYl84ZGp2aFFoaFFB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Singer-songwriter Morgana: \u2018Dustin the Turkey was my first crush",
-   "source": "The Irish Times",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWG03Q0FtR25OejExTENKSTRXUWxadTBoNko3ZHpqa3lCWE4zSkZkOTk3b3RmZkdrNjJGZkxsMll6eEdhOVBUU0J2aUs5bTJjSUFhSzFVNTUwN1NFZzgtUFNEMVZPNWdFdUEwMnBFaDZXVzduRm5TMEpXQjRwTVpSYlc1bkdPTXZmdHpLYXRlRFN6LWZJS3lFcW9hcWY2QzFTeENWVUNGVUFZaUFPblNManY5VUJfZw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "I'll Kill You': R&B Singer Monica Says Former NBA Player Ex-Husband Shannon Brown Has Mental Health Condition After His Threatening Outbursts On Instagram",
-   "source": "The Shadow League",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVGxDWGxHandmU01hT2VfQ2w2dGFXdmZDczF6RDdncy1qd2xNbjdTV3lzN21ucUFrNWFmcTdrcmM1eXY2d1VXWUVtU2hpQ0pfTmsyS1JmS01HOGNZbHdGaWFOMC1kVGhmVzR1M0F6V1dmSXZhMGhRc3pScmNtM3RPb20xSVVwMzM0U0hyZWZfaEI5R1d3c0tVTS1GM3gyUnlGa1BKdkVNQmNLMkwyeDJ5YW41VFM5U0tTUnJn?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Charli XCX Fires Back at Allegations That She Stole Another Singer\u2019s Song",
-   "source": "VICE",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0xlaklRRlhaLTN4eGEyWnNtd1hUT3ZDdkVQRy1mbERQaFVnTGUzMHRxRjRfRGF1NVcwZFRBb2paM3JvWEdZUXpxZzJfYVE4OExKTjlhMVVwX1BmQ0F0LVUtOThxWkxETnFwZERPbXA4Q2dKTG9jQ2JNNEVreDdCNVQ3dV8wUVVYazQ1djNfeUxPc3I0SE9rR0VWS0M0dXd5TU9zWmFlUUc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Beloved Singer Dead at 46 After Heart Attack",
-   "source": "Wide Open Country",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbnJDQkMtOGVQa2FEZy1MM291eFhCLTZ0RG5GY1hGSW15VXpPLUIxUlNkUEJWMXpBUXhDbV9BM0dPOUVKZUg4Z2VOd3psaGV5V1ItSXlsanN0RFlURDVSNXgwUTF1R1V0dFR6MUJpWktpS1k1aDRUNldhZWFIR2l4S0xOUQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Masked Singer' Star Reveals Wild 6-Figure Amount He Pays Every Month in Child Support",
-   "source": "Wide Open Country",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWVud05mZlJKSXZSZEpSVk4zb3NvQl9FaEkxRFBrbFE3YlZkYzdjZFZQNUdFYVE4RjlmQXNDWUljZC0wZXp0cFFpX3NmdDljWVgyaUQycVFOdXBoOWVXWXlEbHZ5RzJvd2lHMlUzWVRhY2llLTkzc1hHUnNOTjc1WldSQ1o0Ymk3cTJCNTRGSm1Na1lpS0E3RHRDemtGYllCRmlaam9ERGE0clp1TDF1WG15UTRVWGNO?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Singer Solbi and Actor Lee Gyu-han Perform Christmas Carol",
-   "source": "\uc870\uc120\uc77c\ubcf4",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEs2Q2NVaDRBcHM1TnNMOHRmMkgyYXpqN1p3WWhlV3dRSmo3a0lFQ2oxWi1KV3Z1T1JtS0luVTkwZ3lCU0kzSnY0aVhqeWFrWEppVE5NOElvcm94U3FMZWdMZmFPM3pNXzduN09EeTBQVktoS1IyTEVsamdLOGdIZktQa3BSM1JLQjlpcllB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
- "sentiment": -0.023,
+ "sentiment": -0.021,
  "news_calibration": {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8535,
+  "events": 8556,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 122,
-    "excess_move": -0.119,
-    "se": 0.087,
-    "n_toned": 84,
-    "hit_rate": 0.56,
+    "n": 124,
+    "excess_move": -0.126,
+    "se": 0.086,
+    "n_toned": 86,
+    "hit_rate": 0.558,
     "prior": 1.5,
-    "t": -1.37,
+    "t": -1.47,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5482,13 +5457,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 312,
-    "excess_move": 0.029,
+    "n": 315,
+    "excess_move": 0.023,
     "se": 0.077,
-    "n_toned": 176,
-    "hit_rate": 0.58,
+    "n_toned": 178,
+    "hit_rate": 0.579,
     "prior": 1.5,
-    "t": 0.38,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5506,25 +5481,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 63,
-    "excess_move": 0.001,
-    "se": 0.157,
-    "n_toned": 16,
-    "hit_rate": 0.5,
+    "n": 64,
+    "excess_move": -0.01,
+    "se": 0.155,
+    "n_toned": 17,
+    "hit_rate": 0.529,
     "prior": 1.0,
-    "t": 0.01,
+    "t": -0.06,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 333,
-    "excess_move": -0.003,
-    "se": 0.078,
+    "n": 335,
+    "excess_move": -0.01,
+    "se": 0.077,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.04,
+    "t": -0.13,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5543,72 +5518,72 @@
    },
    "index": {
     "n": 12,
-    "excess_move": -0.592,
+    "excess_move": -0.591,
     "se": 0.178,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -3.33,
+    "t": -3.32,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
     "n": 275,
-    "excess_move": -0.123,
+    "excess_move": -0.122,
     "se": 0.069,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.78,
+    "t": -1.77,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 6008,
-    "excess_move": -0.019,
+    "n": 6017,
+    "excess_move": -0.02,
     "se": 0.019,
     "n_toned": 304,
     "hit_rate": 0.497,
     "prior": 0.5,
-    "t": -1.0,
+    "t": -1.05,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 450,
-    "excess_move": -0.092,
+    "n": 452,
+    "excess_move": -0.093,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.56,
+    "t": -1.58,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
-    "n": 186,
-    "excess_move": -0.106,
-    "se": 0.098,
+    "n": 187,
+    "excess_move": -0.1,
+    "se": 0.097,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.08,
+    "t": -1.03,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 683,
-    "excess_move": -0.124,
+    "n": 684,
+    "excess_move": -0.126,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.76,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5884,7 +5859,7 @@
   },
   {
    "week": "2026-12-21",
-   "n": 104,
+   "n": 124,
    "pos": 1,
    "neg": 1,
    "tone": 0.0
@@ -6039,246 +6014,246 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.25,
-  "usd_lkr_date": "2026-12-23",
+  "usd_lkr": 333.32,
+  "usd_lkr_date": "2026-12-24",
   "usd_lkr_ytd_pct": 8.5,
-  "usd_lkr_1m_pct": 3.5,
+  "usd_lkr_1m_pct": 3.4,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 66.50868744369669,
-   "p25": 68.45606758740281,
-   "p50": 70.70452144072932,
-   "p75": 73.12278384494101,
-   "p90": 75.2340509267401,
-   "fair_value": 82.9111350631192
+   "p10": 66.56013680797155,
+   "p25": 68.48702104471963,
+   "p50": 70.71105248917763,
+   "p75": 73.1021701439205,
+   "p90": 75.18901783056084,
+   "fair_value": 83.83751646047249
   },
   {
    "week": 2,
-   "p10": 65.25824283297837,
-   "p25": 68.12046138116892,
-   "p50": 71.55004777279983,
-   "p75": 74.83845783341398,
-   "p90": 77.97490923230893,
-   "fair_value": 83.53096899487198
+   "p10": 65.33579239164935,
+   "p25": 68.1688358513474,
+   "p50": 71.56172369026976,
+   "p75": 74.81324469433562,
+   "p90": 77.91302892217664,
+   "fair_value": 84.4642759110158
   },
   {
    "week": 3,
-   "p10": 63.55272478508813,
-   "p25": 66.91476245527727,
-   "p50": 70.7943868028459,
-   "p75": 74.84104947002741,
-   "p90": 78.55508680536043,
-   "fair_value": 82.82877374905257
+   "p10": 63.64569255567695,
+   "p25": 66.97421051049103,
+   "p50": 70.81284704180554,
+   "p75": 74.81426384200105,
+   "p90": 78.48465159397041,
+   "fair_value": 83.75423490825986
   },
   {
    "week": 4,
-   "p10": 63.162079762979396,
-   "p25": 66.89793282673246,
-   "p50": 71.25922114467852,
-   "p75": 75.98067041140419,
-   "p90": 80.41645951281832,
-   "fair_value": 83.44799195727097
+   "p10": 63.038279793297015,
+   "p25": 66.72412127691433,
+   "p50": 71.0241352427812,
+   "p75": 75.67595254299346,
+   "p90": 80.04338685370948,
+   "fair_value": 84.38037175567622
   },
   {
    "week": 5,
-   "p10": 62.59070405753368,
-   "p25": 66.63140784755586,
-   "p50": 71.66896554192603,
-   "p75": 77.03317046109701,
-   "p90": 81.86492495290234,
-   "fair_value": 84.07183936826556
+   "p10": 62.48171122653439,
+   "p25": 66.46908060438572,
+   "p50": 71.43639424709659,
+   "p75": 76.7215325689678,
+   "p90": 81.47855265841893,
+   "fair_value": 85.01118952880483
   },
   {
    "week": 6,
-   "p10": 62.15498656005526,
-   "p25": 66.4577224137701,
-   "p50": 72.0926658791438,
-   "p75": 77.91738914140547,
-   "p90": 83.36363463160828,
-   "fair_value": 84.70035058941396
+   "p10": 62.41918497427103,
+   "p25": 66.69050759285604,
+   "p50": 72.27968532746672,
+   "p75": 78.05199209796352,
+   "p90": 83.44487307334512,
+   "fair_value": 85.64672322169791
   },
   {
    "week": 7,
-   "p10": 61.99820655119945,
-   "p25": 66.87496893101212,
-   "p50": 72.7659964673163,
-   "p75": 79.2451119523221,
-   "p90": 85.26684507671236,
-   "fair_value": 85.33356048681445
+   "p10": 62.23593172896686,
+   "p25": 67.07484128146844,
+   "p50": 72.91492882830889,
+   "p75": 79.33195441775104,
+   "p90": 85.29073173040808,
+   "fair_value": 86.28700809001909
   },
   {
    "week": 8,
-   "p10": 61.79419970494189,
-   "p25": 67.35651855682097,
-   "p50": 73.44545400664342,
-   "p75": 80.23721079044121,
-   "p90": 86.93141879635546,
-   "fair_value": 85.97150418722019
+   "p10": 62.01692587531682,
+   "p25": 67.53447563188323,
+   "p50": 73.5685998648317,
+   "p75": 80.29266551953577,
+   "p90": 86.91394859143588,
+   "fair_value": 86.93207965299919
   },
   {
    "week": 9,
-   "p10": 61.588205437323836,
-   "p25": 67.35029038335281,
-   "p50": 74.14659877589202,
-   "p75": 81.3375045742372,
-   "p90": 88.94482685601838,
-   "fair_value": 86.61421707998784
+   "p10": 61.80377576474543,
+   "p25": 67.51878445036851,
+   "p50": 74.25260142691747,
+   "p75": 81.36991393800274,
+   "p90": 88.89176408003972,
+   "fair_value": 87.5819736954067
   },
   {
    "week": 10,
-   "p10": 61.84858134258991,
-   "p25": 67.87133456065183,
-   "p50": 74.85252632937095,
-   "p75": 82.55189782955098,
-   "p90": 90.6645752581282,
-   "fair_value": 87.26173481904071
+   "p10": 62.058883191405904,
+   "p25": 68.03171628507206,
+   "p50": 74.94768916470659,
+   "p75": 82.56682527056293,
+   "p90": 90.58640845665195,
+   "fair_value": 88.2367262695328
   },
   {
    "week": 11,
-   "p10": 61.75252755758649,
-   "p25": 68.12963134076205,
-   "p50": 75.62896283721369,
-   "p75": 83.65297345442349,
-   "p90": 92.1199762583162,
-   "fair_value": 87.9140933248467
+   "p10": 61.96417911863437,
+   "p25": 68.28840242364441,
+   "p50": 75.71715427604244,
+   "p75": 83.65657816972673,
+   "p90": 92.025139685991,
+   "fair_value": 88.89637369719136
   },
   {
    "week": 12,
-   "p10": 61.836431836479925,
-   "p25": 68.27662981496674,
-   "p50": 76.25959309427397,
-   "p75": 84.97089324090256,
-   "p90": 93.60190706354302,
-   "fair_value": 88.57132878641092
+   "p10": 62.05076998964104,
+   "p25": 68.43778196142412,
+   "p50": 76.34556924003692,
+   "p75": 84.9643406876078,
+   "p90": 93.49396491167646,
+   "fair_value": 89.56095257173394
   },
   {
    "week": 13,
-   "p10": 61.75092424589258,
-   "p25": 68.55199758650738,
-   "p50": 77.1594233672056,
-   "p75": 86.35688406089218,
-   "p90": 94.76039905814655,
-   "fair_value": 89.2334776632832
+   "p10": 61.971175895897446,
+   "p25": 68.71654902613339,
+   "p50": 77.24287986865517,
+   "p75": 86.34199815007688,
+   "p90": 94.64618971255973,
+   "fair_value": 90.23049976007965
   },
   {
    "week": 14,
-   "p10": 62.12410446514032,
-   "p25": 68.92578541219851,
-   "p50": 77.80065338450711,
-   "p75": 87.41313750527229,
-   "p90": 96.67261534074743,
-   "fair_value": 89.90057668758072
+   "p10": 62.34815559739683,
+   "p25": 69.09442125681241,
+   "p50": 77.88593574763361,
+   "p75": 87.39556495205493,
+   "p90": 96.5449292625738,
+   "fair_value": 90.90505240476038
   },
   {
    "week": 15,
-   "p10": 62.14665589076903,
-   "p25": 69.19090435133782,
-   "p50": 78.46104985044528,
-   "p75": 88.51891089622859,
-   "p90": 98.47612722682157,
-   "fair_value": 90.57266286602568
+   "p10": 62.37814536416947,
+   "p25": 69.3656865037916,
+   "p50": 78.54924849242065,
+   "p75": 88.49952975612798,
+   "p90": 98.33782383888007,
+   "fair_value": 91.58464792598127
   },
   {
    "week": 16,
-   "p10": 62.48638460556887,
-   "p25": 69.56071633588402,
-   "p50": 79.11584100577656,
-   "p75": 89.56927609473505,
-   "p90": 99.67489368039132,
-   "fair_value": 91.2497734819982
+   "p10": 62.72365802370135,
+   "p25": 69.7415507098923,
+   "p50": 79.2079612442731,
+   "p75": 89.54979265116829,
+   "p90": 99.53471236228961,
+   "fair_value": 92.2693240236965
   },
   {
    "week": 17,
-   "p10": 62.186913500785316,
-   "p25": 70.07287984521435,
-   "p50": 79.78673306386074,
-   "p75": 90.49462176924628,
-   "p90": 101.29809238274572,
-   "fair_value": 91.93194609760454
+   "p10": 62.435139604383004,
+   "p25": 70.25915836194923,
+   "p50": 79.88332520201331,
+   "p75": 90.4772704794718,
+   "p90": 101.15162186064667,
+   "fair_value": 92.95911867970068
   },
   {
    "week": 18,
-   "p10": 62.35765307616099,
-   "p25": 70.48493949438244,
-   "p50": 80.39823602776482,
-   "p75": 91.46170474644565,
-   "p90": 102.54906461783978,
-   "fair_value": 92.6192185557609
+   "p10": 62.613750070713444,
+   "p25": 70.67797352904834,
+   "p50": 80.50042783380611,
+   "p75": 91.44664000141118,
+   "p90": 102.40167984921575,
+   "fair_value": 93.65407015973588
   },
   {
    "week": 19,
-   "p10": 62.66330122324359,
-   "p25": 71.02619526563451,
-   "p50": 81.22615404234004,
-   "p75": 92.48662534069726,
-   "p90": 103.99164235783316,
-   "fair_value": 93.31162898229269
+   "p10": 62.92659633742795,
+   "p25": 71.22525023939532,
+   "p50": 81.33223156051704,
+   "p75": 92.4736883993765,
+   "p90": 103.84149766168348,
+   "fair_value": 94.3542170156144
   },
   {
    "week": 20,
-   "p10": 62.85140657899421,
-   "p25": 71.38436425430098,
-   "p50": 81.72325728745992,
-   "p75": 93.66220957466152,
-   "p90": 105.79333864157164,
-   "fair_value": 94.00921578804949
+   "p10": 62.892952998960176,
+   "p25": 71.33040952239548,
+   "p50": 81.53864248334378,
+   "p75": 93.30890542032395,
+   "p90": 105.25150199807696,
+   "fair_value": 95.0595980873573
   },
   {
    "week": 21,
-   "p10": 62.86291367125926,
-   "p25": 71.61029993667414,
-   "p50": 82.19595818713458,
-   "p75": 94.44033928558075,
-   "p90": 106.32577343598196,
-   "fair_value": 94.71201767103592
+   "p10": 62.911394302015395,
+   "p25": 71.56168247432765,
+   "p50": 82.0142080922646,
+   "p75": 94.08598715376347,
+   "p90": 105.78716218924825,
+   "fair_value": 95.77025250534916
   },
   {
    "week": 22,
-   "p10": 62.625497138056794,
-   "p25": 71.74708262934699,
-   "p50": 82.61520081029084,
-   "p75": 94.72458943241574,
-   "p90": 107.87670227214805,
-   "fair_value": 95.42007361855836
+   "p10": 63.0473952975973,
+   "p25": 72.12119938974081,
+   "p50": 82.91571924211044,
+   "p75": 94.92453537634988,
+   "p90": 107.94808639821123,
+   "fair_value": 96.48621969250873
   },
   {
    "week": 23,
-   "p10": 62.74494570196418,
-   "p25": 72.22703538433112,
-   "p50": 83.40919573513202,
-   "p75": 96.3193924536187,
-   "p90": 109.66631501617672,
-   "fair_value": 96.1334229093877
+   "p10": 63.13800586970342,
+   "p25": 72.56573810311494,
+   "p50": 83.66618571371717,
+   "p75": 96.4615286448869,
+   "p90": 109.66962713068197,
+   "fair_value": 97.20753936647583
   },
   {
    "week": 24,
-   "p10": 63.323949026861875,
-   "p25": 72.73463498303175,
-   "p50": 84.16081646570976,
-   "p75": 97.58300605799393,
-   "p90": 111.44797529016515,
-   "fair_value": 96.85210511593833
+   "p10": 63.69682808614918,
+   "p25": 73.05018877190453,
+   "p50": 84.38878163374588,
+   "p75": 97.68630876374921,
+   "p90": 111.4011061676826,
+   "fair_value": 97.93425154181473
   },
   {
    "week": 25,
-   "p10": 63.48762881285877,
-   "p25": 73.13270794553019,
-   "p50": 85.1688125686143,
-   "p75": 98.98236563963577,
-   "p90": 113.02431174120234,
-   "fair_value": 97.57616010646336
+   "p10": 63.85027235849342,
+   "p25": 73.4347567220455,
+   "p50": 85.37567075211595,
+   "p75": 99.05692014316523,
+   "p90": 112.94255566452408,
+   "fair_value": 98.6663965322339
   },
   {
    "week": 26,
-   "p10": 63.82288421292919,
-   "p25": 73.51108787908277,
-   "p50": 85.92294462750273,
-   "p75": 100.57197166518597,
-   "p90": 115.57011030910802,
-   "fair_value": 98.30562804726631
+   "p10": 64.17992374685997,
+   "p25": 73.80613991216372,
+   "p50": 86.11814322416221,
+   "p75": 100.62398823900651,
+   "p90": 115.45112778585568,
+   "fair_value": 99.40401495282237
   }
  ],
  "checks": {
@@ -6294,7 +6269,7 @@
   "checks": [
    {
     "id": "price",
-    "label": "Last close (2026-12-22)",
+    "label": "Last close (2026-12-24)",
     "ours": 70.0,
     "ref": 70.0,
     "diff": 0.0,
@@ -6309,7 +6284,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 1,
+    "ours": 0,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -6408,7 +6383,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "84 days old. Current.",
+    "note": "85 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/SINS.N0000/statistics/"
@@ -6446,9 +6421,9 @@
   ]
  },
  "data_status": {
-  "rows": 2314,
+  "rows": 2315,
   "first": "2016-12-08",
-  "last": "2026-12-22",
+  "last": "2026-12-24",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 03:30 (Colombo)",
+ "generated": "2026-12-24 23:26 (Colombo)",
  "symbol": "SOY.N0000",
  "name": "Convenience Foods (Lanka) PLC",
  "sector": "Food & beverages",
@@ -7,13 +7,9 @@
  "as_of": "2026-12-10",
  "price": {
   "last": 1961.25,
-  "date": "2026-12-22"
+  "date": "2026-12-24"
  },
  "history": [
-  {
-   "date": "2024-10-22",
-   "close": 730.25
-  },
   {
    "date": "2024-10-23",
    "close": 750.5
@@ -2089,6 +2085,10 @@
   {
    "date": "2026-12-22",
    "close": 1961.25
+  },
+  {
+   "date": "2026-12-24",
+   "close": 1961.25
   }
  ],
  "history_weekly": [
@@ -4117,12 +4117,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-22",
-   "days": 472,
+   "to": "2026-12-24",
+   "days": 473,
    "start": 948.0,
    "end": 1961.25,
-   "ann_return": 0.4467,
-   "ann_vol": 0.3928,
+   "ann_return": 0.4452,
+   "ann_vol": 0.3924,
    "max_drawdown": -0.2931
   }
  ],
@@ -4174,12 +4174,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-23",
-   "days": 477,
+   "to": "2026-12-24",
+   "days": 478,
    "start": 16626.48,
-   "end": 20810.7,
-   "ann_return": 0.1206,
-   "ann_vol": 0.158,
+   "end": 20790.95,
+   "ann_return": 0.1199,
+   "ann_vol": 0.1579,
    "max_drawdown": -0.1825
   }
  ],
@@ -4189,7 +4189,7 @@
   "roe": 0.1959,
   "payout_cash": 0.03,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.1324,
+  "cost_of_equity": 0.1316,
   "coe_fallback": 0.14,
   "coe_premium": 0.01,
   "dps_annual": 8,
@@ -4199,8 +4199,8 @@
   "pe": 6.94,
   "pe_basis": "reported TTM EPS",
   "pb": 1.24,
-  "fair_pb": 1.877,
-  "fair_value": 2964.3,
+  "fair_pb": 1.898,
+  "fair_value": 2997.42,
   "implied_coe": 0.1694,
   "mode": "justified_pb",
   "sotp": null,
@@ -4220,12 +4220,12 @@
    "ratio": 1.43,
    "flag": null,
    "text": null,
-   "fair_value_avg_profit": 2072.94
+   "fair_value_avg_profit": 2096.1
   },
   "dividend_yield": 0.0041
  },
  "model": {
-  "sigma": 0.292,
+  "sigma": 0.289,
   "vol_method": "50% EWMA + 50% last 756 days x 1.13 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.0,
@@ -4236,7 +4236,7 @@
     {
      "xd": "2017-09-25",
      "yield": 0.0121,
-     "runup": -0.0171,
+     "runup": -0.017,
      "xd_return": 0.0
     },
     {
@@ -4254,7 +4254,7 @@
     {
      "xd": "2020-09-16",
      "yield": 0.0089,
-     "runup": 0.1224,
+     "runup": 0.1225,
      "xd_return": 0.0
     },
     {
@@ -4278,7 +4278,7 @@
     {
      "xd": "2024-09-10",
      "yield": 0.0059,
-     "runup": -0.1018,
+     "runup": -0.1017,
      "xd_return": -0.028
     },
     {
@@ -4290,7 +4290,7 @@
     {
      "xd": "2026-08-14",
      "yield": 0.0036,
-     "runup": -0.081,
+     "runup": -0.0809,
      "xd_return": 0.0
     }
    ],
@@ -4315,11 +4315,11 @@
     {
      "day": "2018-05-17",
      "runup": 0.0038,
-     "post": 0.1965
+     "post": 0.1966
     },
     {
      "day": "2018-08-09",
-     "runup": 0.0091,
+     "runup": 0.0092,
      "post": -0.0317
     },
     {
@@ -4360,17 +4360,17 @@
     {
      "day": "2022-02-10",
      "runup": -0.2064,
-     "post": -0.0614
+     "post": -0.0613
     },
     {
      "day": "2022-08-04",
      "runup": -0.0566,
-     "post": 0.0626
+     "post": 0.0627
     },
     {
      "day": "2022-11-04",
      "runup": -0.1776,
-     "post": 0.1154
+     "post": 0.1155
     },
     {
      "day": "2023-08-16",
@@ -4586,11 +4586,11 @@
  "sector_coe": {
   "members": {
    "CTC.N0000": {
-    "implied": 0.1209,
+    "implied": 0.121,
     "used": true
    },
    "DIST.N0000": {
-    "implied": 0.1091,
+    "implied": 0.1089,
     "used": true
    },
    "LION.N0000": {
@@ -4598,7 +4598,7 @@
     "used": true
    },
    "CCS.N0000": {
-    "implied": 0.1123,
+    "implied": 0.1122,
     "used": true
    },
    "CARG.N0000": {
@@ -4606,11 +4606,11 @@
     "used": true
    },
    "KFP.N0000": {
-    "implied": 0.0933,
+    "implied": 0.0938,
     "used": false
    },
    "BFL.N0000": {
-    "implied": 0.1565,
+    "implied": 0.1563,
     "used": true
    },
    "HARI.N0000": {
@@ -4618,19 +4618,19 @@
     "used": false
    },
    "LLUB.N0000": {
-    "implied": 0.1238,
+    "implied": 0.1234,
     "used": true
    },
    "RICH.N0000": {
-    "implied": 0.0819,
+    "implied": 0.0816,
     "used": false
    },
    "SUN.N0000": {
-    "implied": 0.1163,
+    "implied": 0.1159,
     "used": true
    },
    "HHL.N0000": {
-    "implied": 0.1224,
+    "implied": 0.1216,
     "used": true
    },
    "SINS.N0000": {
@@ -4642,7 +4642,7 @@
     "used": false
    },
    "LMF.N0000": {
-    "implied": 0.1044,
+    "implied": 0.1045,
     "used": false
    },
    "LAMB.N0000": {
@@ -4654,11 +4654,11 @@
     "used": true
    },
    "GRAN.N0000": {
-    "implied": 0.1718,
+    "implied": 0.1693,
     "used": true
    },
    "TAFL.N0000": {
-    "implied": 0.1708,
+    "implied": 0.1714,
     "used": true
    },
    "SOY.N0000": {
@@ -4670,7 +4670,7 @@
     "used": true
    }
   },
-  "median": 0.1224,
+  "median": 0.1216,
   "n": 15
  },
  "sector_pb_fit": null,
@@ -4690,69 +4690,132 @@
  "debt_verdict": "Net cash.",
  "news": [
   {
-   "date": "2026-12-23",
-   "title": "India v Sri Lanka Second T20 Tips: Cash in on Kishan at 4/1",
-   "source": "Betfair",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLUcxOGUxYVNESmg4QjJTZmVYbS1zXy1wN2xFT291SjdxLWFMMmIzVF9sdUE3TC1tRncwSVNtbTVMNzZ6WXJsa0p3YmNEcGRnNHZIT3RMOVpLYjVGOHNYV182bkpWdHloMkdtVVNyakxTeDk4Z2VfOThZOExyUFVpQ2xWRnFLYTZvem4xMTZDV0tVa1BETThfU0h3bHBzRDg0UU1JMnBMZ2h4Z0tFN19DUW9ybmhPSDRFOUFZZnp4RVFqd9IBygFBVV95cUxQRkVGdG5QZ1FlNTYtNzA2dnpFNEFEdC14T0Fkcjk5eElzVHNiRGV3V3VHRTYwQXkzNnZTUUw0YjVHS2MxYy1mZGpDdXluYVBPR1EweGw0SEItR3BWaENTVGZ2MHBpajdjc2ltUUF6UWdaX1dhdnAtY01qVC13UjNmTUU3cVpmRkdFd0hydDJZdWotVEEyRzRvNUpxVU9LWkhUZlQwMU85bzNkYjlReV9SM2RHMEFqMlZKdkh1NUctQ3g1ODViTnBnUTlR?oc=5",
+   "date": "2026-12-24",
+   "title": "India vs Sri Lanka Second T20I in Cuttack: How to Watch and What to Expect",
+   "source": "Around Prague",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdTZrRGQ2TDZhb3RFOGVVQVBkUkZwRE94N05uU2FmVGxkWkNUbVhGWDRhckk2TzdpYnpBQWJ4b1JLLWtRODZKMDlwUjR5TW54MFRFczJZelo4Mkp3eDdhMXhTWlpjbkoxcFJLc2toYW5xMmJYQUxiYnN2MkdzWk5QU01wT1ZKYURISjllTUdSc2Z5WlJ5Qm1RUm03WnczanpkaFVyVjhLNGZWU3o0WHB6RQ?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
-   "date": "2026-12-23",
-   "title": "Where Hopper's co-founder Karan Gokani eats, sleeps and plays in Sri Lanka",
-   "source": "CN Traveller",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGhGYmhBNzJnUlFsSFhyTUVIQVo4NVBTZ0lSWE5YNjJ6Z1lydnU0Tk54YV82SGhkSXhILWc0NFpGMk5kUnMzN2MxclRZVmpoV2NuZHRuQ2Y1WjVZbjduNzZ4ME1FZ0FUS0V0S19wa1E5czZ6MzNvc3VucFRCdnNabEJ6Z0RlZWpSY2xrNnJZMFRYYzRhdW9VeFZYVWpKY3JXUXNIVFRFNWI3c3lk?oc=5",
+   "date": "2026-12-24",
+   "title": "Sri Lanka bowl, make three changes against unchanged India",
+   "source": "Cricinfo",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0lCemVJX1lrTGxkeUlYVm4wd3JFc1ZwSnh6TlFUcHk3RElFVzNJOGRkMkNuajFRYWhnVE5QQXl3d1dTUDlpWnYyNTdIWkZlYWhjY0d3Vzl4Umg3NHZrNTlrTTBDZ2htU2dZY3dfdFFKa0dxdVlrRjlQLWxyV0ZkazY0T2YxcVBjcjdkcmZxelQ4clBkWExBWHh1X2ZXNW9sSWJwOWtnYXRNQdIBuwFBVV95cUxPRFdWQTVURFhmenlfdVJmOERSSVF6eFljaFppMmlKYldXMlBrcS1OWmhheTBXVk5Ia3IxZ1R5TUNFN1E1UW4tZ3RSWk9xQXVPX3NLX3VQaTIzcVI3TVR4VTVQakhMN2dCVlJPbmdUODZTN0RnSk1BVUZSRnZwQjF4UlhTVnJfQlBfZFg5RDFfYV9GTEMzYXdzWXNwMV9KeUllcGFfU3Fncmo2bmY1VXZNTjQwZ01Udnl4bXhV?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
-   "date": "2026-12-23",
-   "title": "South Africa tour of Sri Lanka, 2027 schedule, live scores and results",
-   "source": "Cricbuzz",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUGZqb2lhcUhDdGJZMXkxbVNISWUyWWRPNERjbmtmYzdoZHVLLU5CZ1NyMzRYUWRaTWJCOTdTSU5ZS215WldUeExQblpVSE13YjVWeF80R0U2RGhKYzFlTkZzRTFOWmg0M0FPd2E2eGF0QXdOM2ZKa1BIZEd1OFpMQUNpMGpxelcwRWZtYXItSkplMlk?oc=5",
+   "date": "2026-12-24",
+   "title": "BlackRock\u2019s chief billionaire Larry Fink enjoys Sri Lanka in private visit",
+   "source": "Daily FT",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRmVlV2pmbk9UbTV1Znk2RE9CMnEydW1USm9KMTVnaHczS2NEOS0tT2doeHNrX1haNW1CZ3hyeTlZa0FkWFRORkxqd2hoOEpma2hCN29Fa2dkX240RF80S3Nvb1ZOUEVnNEZud2ZhNENpblI1Yjk5S05XV2hnYWZwMVZlTkxBaUNBZE11VERzMnF4LWhETkNLQ0EtUS1oYTF4LVhJZnNyYThiSm8zTEhtdTdZMA?oc=5",
    "tags": [
-    "results"
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "2nd T20 | Sri Lanka put unchanged India to bat first at Cuttack",
+   "source": "Deccan Herald",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnFTUHNpUGVqdzZfemhzQWtjZE9tNGlvQ2tJckpfbng3RFdtMk4yUzNObkpOWmRLVjJxOThJX1dVZ3FUVGFJRkZ0MzFOSUdJeUg2NTNVRU5QV2tHSUpEQkRWYV9JbU40ZmFNOHdGZVUxWmRDcmhjUWpuTEQ4RnMyQXh3V3VMRGRYXzJldE9EcGxBZTJJeFhocWJKQmI?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Ishan Kishan carries India to T20 series victory over Sri Lanka",
+   "source": "Dubai Eye 103.8",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc3FOVVZ2SWFaZ2V4bTZmQ1lwRmlmOWlUc0x3S2lQUER5WUxKcFQ2YUs3ZmRvOFdNNDVKMUhRN080ZGp2Y0hyUHVDZFVUMnplalRTcEdISWxta3lzcFF5eU5hUXVHXzZpQ3VDeWJqSE1jZ1duVXBFZ0lGSENVR29CcXhkUXoxa3R5Z2JCZXB2TjdDcUJmRzFMdEpSZUEtSVpEZEUxOUxPb0s?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Sri Lanka to crack down on visa overstays, illegal tourism business",
+   "source": "ET TravelWorld",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV2R6Sm15ZjZkamJ2eENMWUdiRWR6dWFibGFZMzNuM19LY244NDhWNE9ITjltc2JOWEk3SzI2QlhhV3B1a2sxN2hjWUNSbzJKQ0ExYTdVcnZ0aE9Bbmc2TjExU0lOMVMzVVVxOURDVW1GVnJOMWJmRVF5emZzNlk1Q1Z4TldnYzJiZm5DUHVXT0dxZko0RnhrZUM4aDFMbjR0N2V3SDlhbVEyeHJBdF9qLVdUOFlGdjlvQ2JrRVY5dldPUzY5X0N2MW1NNWVKaUFEVDdlRTJHN3plZkNVTHfSAeMBQVVfeXFMTjNUZU9la0E5Z08wLVR6eVRQVXQyQ2d0bk9KcW80N3JXMlNJMlV1ajdKVWstU24zNDFuTnRGdDNkUnFzX05JWVBoalJ0c1hCRXRJbzZ0cmJtaW5yOVNGSU0zMGtoc3JiM3NPTm5kbFRtczl4SkpkaXd1T1NYaVRYY3FBQXEtU2k4QnlNUlV5c0xRYmp5T1ozcDl5cm5fVjBqd2toR3hRblpTQWk1eXh3ZHZYYW5OWXpNUXl1aHluQzVjZVZWTnVPanFvRzhRM3hrRFBXaW92LVM4OXl4eHBybERmaW8?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Sri Lanka rupee at 335.45/55 to US dollar spot, bond yields steady",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFU1bVkyUm1OOFJaM0ZTTXJiTXZrLWRsOG5ZQzNrTnYzYlBvSEg1ZFV1eGNiRDd5MGVxR1Jlc1NWUVFTTFdySVd3TkJ5bEZEMWY1R3l6b21Ib3pyc3lqaEY1THJEQkJyd1loMkNkcV8xOG15VWs2Zk9qaV9oQzFSVXhuN1ZnZTVPX3FUQmdxQ0xsYmlKWjZYb1pwSGRZQQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Sri Lanka picks GovTech for public sector staff system",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQm9fWEt4WlVSQnlaMWNOTHE5MGxjdDZ2TFRXN1E4emhINGRmNEdEejFRaEtCSW9HS0ZRLTJfX1QzZVRVdjJWMGp6dVRYZTE0aGhYemhhY01zRldDVU8xT3k1WHdxOC1RT2xQV2RYTjlzdFMzNzJvQWVIRzZWRDhHSXFQTXRZc0tvQklBaHV0bw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Sri Lanka Cabinet approves 6.4mn euro coin contract with China\u2019s Shenyang Mint",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXI1Z3NodUE4bUE1WXVHNWs5RURENjd4QlFBLXoyOUcwck9Danlodjd5dE04alJFVmhpRWRzb0dmOWpuMWMwVHpETzlNY1BLU1kxLVozWE9vblg3Z2J3SzBRb3NXS0tqQkVMVlNTeHpWVlFCZ0wwZC1saTI0MTliai1HSGNNUEJINDBXSmNYZzBUamVmMURXNlBKWkREM2VQOFBIOWdmRFRZclVpVnc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Sri Lanka sells 81-pct of offered Treasury bills at weekly auction",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUjFleVNpci1CSzlRRThLa19ZRE1OZ2JHaFZyblJNTWxTRTZaNmVIUEhKOGltRG90RW81ekNRT3RsWG16WmQwbUZFTnpIVU1mMHpMd1pfZFRvZlcxSEJGRDd1OGhHZnRxVUtSMWdTTXRkYjY2eWJMZ1ZCdUl4Z2EzVHZiOEhUMXY0dlA5ekpKZWNvc1ZyWlFSM2M0TUY0RlU?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Sri Lanka\u2019s Softlogic Life gets court approval for subsidiary merger",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3dOUnh5aTNBRDF6c3g4MS1DRGxFSTkzd2RLZmZ4NmI1WURLYWtpem13WVp5d0dGVWg2X0tUa25RS1BMVkFjRlVaUUhqTjE1eTUtNU9SX2QydnhOZkZ0aF9ZQ3B1X2RYOGp6blU2XzRYSHg3Zmx6MGlmVVpFTjhTVzNiLUlpaHJTeVctLWRtTWIzdmJINTFmRWdRSkdiTl9z?oc=5",
+   "tags": [
+    "legal",
+    "expansion"
    ],
    "weight": 1.5,
    "tone": 0.0
   },
   {
-   "date": "2026-12-23",
-   "title": "Sri Lanka hunt for Powerplay answers as the series heads east",
-   "source": "Cricbuzz",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRW56NWVZZVRaZC1rajViTmgxeHcwNnJjMFd4bFg5WndjT3BwSWN6M0ZYb2pDVVpmSExJTzZRZml0dHp4TUdzbm1mSXItVXA0bzlKZEZ4STNpZlNCYk1HbEw0ZU5YdE1lV3FTX0dxU1RlLWFwYURTVWhUSy1ybGdDTU0tNmZJa196Z283RTZ3WHhnTVVqNjBkNS1EMk40ZVVESE9Rb1lFT1VKcHJUdF9FdEZLaTQwVUdUSUVXY01SOV9SOTg2V3N4ZEVvNGRpakZSNU9KZVZOZGZwTkNSVHdhWWt2Q3hxMjZrS180Wk1QS0V1UklqREZjLWNibDFqaHRf?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "No quick fixes for Sri Lanka's diffidence in T20Is",
-   "source": "Cricinfo",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUy0tVXI0VGx6Q29vbGdjYXpWODFjX0NobFVVT3VRdTZzY2JJRDFMOE9VZjVvN1d6VnJGamVJNGFmZnIycmFDcFJ0V2lySUxHeGItNGRiN29BMFJlU0pISnM5b0ppMDZJSi1makJkTzBtQzNFSVZmZzQ0eTE4aHltXzBDZU5VUU5ScmViSXVTdk9fNGVYZ0hfUTZoVDJzN1Q3RWttQUhsV290cHYz0gG-AUFVX3lxTFBfYUI1dTBRQ2hIYmNTa1JuQTNTZHpTcnRDYkJOajh3bWxNLTZ0NG91ZnV4U2NWRjZBblBCLVVPMkRaVVA2WHE0OUVqVlRUbk5GekdLVTg2blNtd3dPOENmaVgydWRaRmEwaTdXanZBYUJ2TllBQUl1UTcwZTVrNlhIamp0Q0k5bS1YU3hSdG13MHdiRjRSWlBLaWhvcWlxNzNidE1FZ2N4ZHpqb3o2NTNvenRFNVdMZlhlM09TcUE?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
-   "source": "Cricinfo",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDY5N1Y0dFFaMVlyTzREWkEzaEx3aVYyZ3IwYlY1bzRNcFpxMTRhSF9heWdDYkcxckdvYmRxSWZMOENWelVkektyVWRPZnl2eFRVeE01bHN6YWJHWEUwbmpReU9lcnJyV3hrb2t5cDVkaWdPRDlTZXltMDN3YzNMSk80eDNRM2pmbVpVY2o5N0xnTHpIYXVhWGh1U1N2Rmd5Vlpnb1NfSEc0OHJrbFBwQzl4MGxScFE?oc=5",
+   "date": "2026-12-24",
+   "title": "Sri Lanka SEC approves Industrial Asphalts share transfer",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDE1MFF1NHV0dWY1ZUdYb3pZVmhiZGU0akdKOTdxZkotb0J5YU5jSGR2SE9kVGNxUlRvWDRELVhpOVR0MUJ2dFlmcXpFUWRqRm9JSS1MM3hHelJxVGpRYUhLZS1LcnFUdS1oaFBpUEVhdGFQbFhOWTYtb210WGhQT01CMGtpS0JJUFlyQW9FUVRxZm8?oc=5",
    "tags": [
     "general"
    ],
@@ -4760,94 +4823,37 @@
    "tone": 0.0
   },
   {
-   "date": "2026-12-23",
-   "title": "Sri Lanka Tightens Tourism Rules, Targets Visa Overstays And Illegal Foreign-Run Businesses",
-   "source": "Curly Tales",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcUFqeGlMRzZwaGg2QWdxZjY4VDNNeHRUeEt4RTZPNlA2dFl2WjdydlZPUHlSVDRpOVRCX0VrYVdQZk0zQ2tZcUswSU5oUll2eUJzei1oY0puYTh0RDFfaE9xQ1Z1X2JNWmhzczZRUkdqYUxtZml4T1Q0cUsyc0NSMFVJS0NUYnBFeGZVa1h0ZkptcVZiVktmS1VSeGVQc09EbnVyaUxrRnBwcnd3OW4zLVpUUDdYRmkzN2JwaExULTdtYlJaQ0pLNtIBzgFBVV95cUxOTnNBTTRvNmtZYVM1YzdFbzZxNS03cTUzZW8wVVVrZFhsLWxoTFJEb1lESHJIdE5NLWFmRDdHWFVoaTJaOW9BU055TEEyUGc5VjNJV3g3SE0wWldidXNscmg5QmJEUDZydndETVlTRTlOSThHNEtsOTM1UV9tclJ1UmJOSjlOUXFCODRmTkNZbXcyMXVEdmJiRmNSZDE5THBmRzNVRVd1QTBuSmZSU3VYMGxVVlBBQTB2STdfS1EtUEVZMlhXMzhLX3NQM2lBdw?oc=5",
+   "date": "2026-12-24",
+   "title": "Sri Lanka\u2019s Lankem Ceylon acquires Lanka Paints for Rs825mn",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb1YxbEJhblBVeWhuRWxMTVljSkowNUc0TmFyczdoM1E3MzdlV25EcTZOMDZYQjlBOFJuWGI4Wi1ydmhOV1V2SjFES2FJV0ZNQ1VrWkJ0RzRET1JwRDFGd05vT2psN3AwVXY1dWVHSGJVSnpjRFFZdkhMX1YtY2w2OF83aFBZYnNQTTc1UFdZSEhGWjdv?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
-   "date": "2026-12-23",
-   "title": "Sri Lanka Highlights Indian Investment Opportunities Amid Trade Talks",
-   "source": "DD India",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ0FUMVkxNnQ3Rnd1aHFLQnNnRmpRb1l4ckN5UVF1enZLYkhNQllyNnhMY1IyYjRkQm1uNXBMOUhOS0RDakN0bTlmT3NpVG56b2hpQTFWWUZmOGljTTR4eEV5WTNrb0E0ZzVhX0dSV1VzU0RvZ19yTnZzMEZINWhwOHM0eWlGWEhPSi1LM1UzUnZQWmk3b2Ezc2VsaUh6NU9NZVE?oc=5",
+   "date": "2026-12-24",
+   "title": "India vs Sri Lanka Free Live Streaming, 2nd T20I Live Telecast: When And Where To Watch IND vs SL Live",
+   "source": "Esquire India",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM2ROWVk0YzRsMzFBVms5VjgxYkkxaWI3bHNrT0RkaXJWQ0k1dmxOQ3AxU2drdzVrajBJNVlHbUlnaHBwT2c3NU4yQm4xSlJrcmZlVURINGhiNHRQYkdFZFJWMjY1WXJRNVFsanBiblo5ODZLTnFFalRWNWtWRklQOFd5NDZ5Q1NtT2RqZExXTWxOemU2Q0ZFZFRTLXNCMkRBZlNSazZHRlhGQTVscFR1VnhBNUZabTNMTzlSTTVhZ2tHOWJCSklELWpYN3RVS25UU2lhcVBMQ1E?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
    "tone": 0.0,
    "also_in": [
-    "DD News"
+    "Moneycontrol.com",
+    "NDTV Profit",
+    "NDTV Sports"
    ]
   },
   {
-   "date": "2026-12-23",
-   "title": "In meeting with Sri Lanka minister, PM calls for intensified cooperation in countering terrorism, narcotics",
-   "source": "Dawn",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pa3hMd2g1R0JVVDN0a1hOY21WWFdFcUFMejNHX2pyNFo4ajB1Y1BhRFQwOVJ5amxJcUtpTDMwa1dqUVNkWWF4Zw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Sri Lanka, Pakistan to enhance cooperation to prevent cybercrime",
-   "source": "Dawn",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVTNPTHZnTU8xMnlzVXJnbWNoMTdtUnRoakVvSzljYS1QSWlsSUFKZEE4Mkk0ZXhPTTlpbXhqQlJuRTAxbHhQZ1RmWFVtZlBEdkFWLS1iMHdhOXRfV3dKdERCNjduLUo4QkthQ0hka1UxTjB6Xy0zVnB0aUdGbG1MLWs3bWZ2RlVWRFh2cG8xTFplemZTRnE0bFJZWVQzQQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "England to tour Pakistan instead of Sri Lanka in next WTC cycle",
-   "source": "Dunya News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbzB0THVtN2ZSU3RKZHV4anN2TTRvUHNPWFlMUzJ1aTVLVEtLNG95b0owYks3UVZuOWN4eklhaUlpeVNVUDVCT3lDQkphX20wT0tZd2tLbUJRNzc2alRDX2k3b0dPREg0T3JyYlRUcXNBczRGVENjUTFJaHlpSTIwY0NhX0VSOHdWWFlBYU5xb0hKcUxfMTdraWhkTnlqXzNTVksw0gFWQVVfeXFMTU1SX0xpbmJTSFo2Wmt6bFZlczh0MEhoZjRJZjhTR2o0QjBrdTJVZXY5dUhMMkdjTEV0SkpIakNoYlBaeXBFZW9PRU9pRnFHbXZUeGtXaVE?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "2nd T20I (N), Sri Lanka tour of India at Cuttack, Dec 24 2026",
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUxsREdRVU1taXY0U3hnYnJkNllVOHhaN0Z3Q0JZT3dubDNScFJ2WjNGZkpPTUJ2aDNveHVMa3NIeVBWQ2xJX2RlcTRhSktfZTQweUNVREVhQVFrMFZiNTdBcWREcTNjUGgxaXdKX1hjOUQxRlk3ZkZJd1lWdGd5RnJmaGZaRzVXMkMyTkp3cVJweWlnRVE?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Could India and Sri Lanka soon be linked by a 30-km sea bridge?",
+   "date": "2026-12-24",
+   "title": "Reach in 28 Minutes': India, Sri Lanka to Soon Be Linked By 30 Kilometre Sea Bridge | Vantage",
    "source": "Firstpost",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMWhHOVlYM1lQc29lTzVGb2Z0UWFVQmpyMzRYZWNPbTlNSUNoOWRyRVFBd2FnVFBaYlJZNXJjUW9OZGNhNkFQdE9SMWFMYVEzMmxWV1F4MFFEUzdkeXhPVmd1R3AtTGxNNUh5UGIzc0FaWml1R25SR1J1UXlqWDNRNFdPdk83R1pYSlQ0OFZheFNJVmlTRUJoZTVvV2xxWUJjZ3ZVLWIyaTVQRUw3S3dnc2NuUdIBuAFBVV95cUxPWkQtNHVHQW8xVTRSbHNHUzJ6VDJSVmJyNVpIMnJrajF6RVVua1Yta0hXa0hNRWpCLWxlTTU2bDdQMjRHR0FOSzhRSEh5SE9ycWM3blZ4OWttYlJCWXZ0WTl5ei1DWEJBb3M4MVkzZEs3ZTVnVlpmY2t0eTRaWUhFQUxVako1NUJXbWpCbTJ0eVlvMXBjWGdwTXVxMFRHd2hMZU9vTlJqeUFwY05hdjQxM3pkQWlSTjdM?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Sri Lanka vs India Live Stream: How to Watch T20 Cricket (Dec. 24, 2026)",
-   "source": "Fubo",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSHlPN2ZxOWdGb3Q0YzJaRFpUTDItc25oWEpwRnBZaFZTNURIQ2RiNlZEMjhMY25UQkx1b3phb1NKMk1MbWVEQ2RGTW44YU1uTTZtbF85VVpidGEzdk9feldSQUI1TFRVNXBzc2hKOGFlRWJpV1N1ZW84bzZMc2Z3Q2VHejNSZ0U4dlVmTUliV2h5UUVlNVVCZU1PRHdJclBEQ2F3WEdsdkc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMjcwYkNNQXA4YXR0VklKMlRZX1VfcTRPNWpLMmphT1Q1T0NFYU84ME1PU2xOYURFVDVCeHhxczZyTzgwLVZOVjU5Z0ljSlVLMlRFdjZ0ZXRrWTM2blJOZWF3MzJ3c2ZGTXJkY196TnpScFFoNkN3aHo1d0wzV2pZMHJHRndUejRRWlRMam9KQ014dFViSHVfMFl6YlhjVm1ZLVhmUC1JaEo1VWota0ZuN1lhLUNZd3V0RlZFQksyUEFJMGZ4UWp3LXd5LWY3SFBNM3hSckRBd9IB3AFBVV95cUxNOVJ4QTg4clN2aFladG1fWGRSZHZSX2FMajBSQzlkcFRSbmZ3TTZrc3piTllocEM0Y2l4ZHlVMjJmWHhJRWR1TWFoa2FEMUVlUDE5VlF1R0Q3dHQtUFJrWjRxejlMMWRHakZPM29RTHI1Rm9YQVlzVTF3NTE1TzdPMWt6TWdhV2czelUxaGt2cGF6TFRyU0Z4Q1ZybmRwU0hiMnhYLV9QcU9wUzNfVEhIdjZ3UHVkVVBYUkozenZ4M0NhSDJfV0ZEQmNHNFNmaWdmNnpNYS10RlM5SXBw?oc=5",
    "tags": [
     "general"
    ],
@@ -4855,58 +4861,10 @@
    "tone": 0.0
   },
   {
-   "date": "2026-12-23",
-   "title": "Pakistan, Sri Lanka to establish joint working group on security cooperation",
-   "source": "Geo News",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeGFvTXgxUGc2S0pnd3BkWldZNmo0RUtIamQ0TnhDT0l2MENYQ3pBbDM5QXRiOGgtVmJuTk1QM1pVMzJjbzBxbVpFaTFKaDBfRWlfSUF2RlA4aHJwaTBEQmk2bmRGb2JaNjUtZ0pULXZRVDh1TGYxeUxxZGNUdFJ2THpRMjE4UnB0dEFYU19ZNWVaMkVveHV1UEI2LXNzQk1kUDVMZi1zUGpONDdq?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Axar and Abhishek power India to five-wicket win over Sri Lanka",
-   "source": "Gulf Today",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1N2cHFtbGgzS0JndmgyR1hidXF3RzZoX0l4WHI3d1QxNzU1ajhVSDNHRTJQWmVCbUdEdEN0cU5PUHhKLXd1RHA5Q3hFQmozVm9XY1pFSnBkYlNMUmE0WlVRLXktcnJMM0xjUnlQZUZjeDZzSUlNZkhraElSWnpiNG81RzJsU2h0RGpGekVJTm9IMzhjSi02OFRQeXg5bUVmdXR3aVh4NEs?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Sri Lanka's Negombo fishermen hold on to Christmas traditions",
-   "source": "Herald Malaysia Online",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEVtOEFpZUlDckZWMHRNMWFTdDJvU1lLdWdRNERDZ2dUTk1wMDRLNVRNQmdtT0ZmSUZaVkRLMmppR1B3Mnc3dkxYZVYwalM5MElXZWN5T2tpQ0J3R2ZoWmtWTFdvbThYVURGcGRrN2lMZ2dxeFZCNUxjTUREWnlOc3dBalFQdkVwby0taTJsOEd4VE9kZVpiRTJielBRN1R0eFkxTTVTNA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Abhishek Sharma reflects on batting alongside Vaibhav Sooryavanshi in explosive Sri Lanka chase: \u2018Always a pleasure\u2019 | Cricket",
-   "source": "Hindustan Times",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc1BfMDkySFgycDlJaTJIMV9Mckt3amhGeWhvWm9rWDBZUGNUQVVLV29uUVBlbXQzOTd3M0pBMUE2dk1DUlYxS1NwNGl3a1lxQjcxN19XWVNBNEZNeDJvWmJFSHd5Y3JBU2ZyUDdHWElycFdIV1FaYnFsa29uSmFvdVc4T1A3NTRWRkFSaGJDX2hrTklpQ3FiblNCcHJXSDFLcjZ3MEh3Ung3Mk1zcVRVN2dGSmxNb3hMZnQyYlM4Q25tcGU3T01jVEdodDVaWGlQMkRiNGtjb1NRN0RYSm5pZzhaLUZ5R0FVNTFyMnQ3TnVqSzJ5WFhXV2pEb1JSc0hsWlZv0gGIAkFVX3lxTE5ScFhXX2xHcWJBWS1pVjV5V0hwRU1RVV80dGVtZmFKM1h4Wm9lcDBlODk4X0RiQXhqMWlmNmpyaDN1M04zeUNuUS0yVlZtcmF1a1lsdnlqUlZPOHFHVjRNR3diVDlDckVSYXBFMC1PNFZBVVVkZFlzV3lEaUlDa2E1bThPZnV6ejdqdzdoV1JucXdITy05MEJ1eVV0NS1IYWNLck5rUkpBNHIyVS1VbnNpRmVRd3BHbXk4V09EWlQzOFVOQXRLeW1hbkVUYTdvWHB0d3ByVEx3Tm1vbTZ6bmFFQm5jUnNXVHdMMVBrdEg0UW51VGNBQXZvLVNLcGZrQ0NvbzlCTTZKbA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "India-Sri Lanka 'Ram Setu' Plan Revived: 30-Km Bridge in Focus",
-   "source": "Howl.link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3YmRqLVZPaU05a2c5R2ctN21YTXJoNWZIOWhBYVZLUkFrR0hKMHBSNUtRVW45QTZJRWs0?oc=5",
+   "date": "2026-12-24",
+   "title": "Kishan's 82 leads India to T20 series win over Sri Lanka",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdlZiMUYybFppQW44QnRLR3E2Z1ZENjJQYlROTGZjakFCWVBMblZ2cmc4ZEFuRkhOUExOZVZzX1lkR1ljRUNMU0pFMWxXRGxiR0twVVl6bWdtTmtHYmFwXzBBZ2pja281eVozUlNlWFQwckE2ZnVDamg1cHEzWFcwa0RiN1lvVW5EYU5JLUJCM1FrdmVTd0QyS1l1MEg0bno4X2FLbXNB?oc=5",
    "tags": [
     "general"
    ],
@@ -4914,178 +4872,10 @@
    "tone": 0.0
   },
   {
-   "date": "2026-12-23",
-   "title": "India Eyes T20I Series Victory Against Sri Lanka in Cuttack",
+   "date": "2026-12-24",
+   "title": "Sri Lanka Elects to Bowl as India Plays Its 2,000th International Cricket Match",
    "source": "INDIA New England News",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaUFYbFF6eEw3VkRBTjl1ZDQ5MjNnTDJmZGlEaVhvWUhUTklfYUhUcjVheS1CQ1hIbnpkd2RIbjQ5akRJbHFla2hhUGI2UlpqRHRYODNJX09iOV8zLUg4Q0ZjYVVkQTBGLWZDVkd0cUtlTl91dnBFV1ZfR1EtcUJ1MXFiTEY1aTUyNEV5RVJ3ZEhKdw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Sri Lanka tourism crackdown: All about the new rules targeting visa overstays and illegal businesses",
-   "source": "IndulgExpress",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPamU2LW10ZlNRWVc1cTYtb01DSkhiWmI1UDdsSlE2UWVBWkU1aEZQZGRvMVh0Y0FiRUwzQ2ktb3BRZzdSa2Itd3FHY2w3WWdNVGM0dlMxNjNZclBENTE5NzBNZWhCUU9TSWlaUmF2RkU5Y0NsQi1aMm1YQ1pxaDlhcWM5N2k5STl4SHRTcGgzb3hMQWFQQ1lMdnZ4NFo2U3l2RmU2ZXdtRURXRlV2SVBveVhqbmRyWkd3LURKMnhkRl9jNDQ1akJYSnRDTVlRc05NMmtCQzc3dTZ2Snd4LTBGYk9n0gHvAUFVX3lxTFBic0x3WVZHcVdDQkdweVh0dzBJd1NpRjBZNnlkT1k0VUFma0ZGWmMtR1FhTjFHcWhybWpybzZDa3dEZThtX0lmTlllNWZMVWZrNFpZYmY5blJOY2RramJiTDJkMWRoYmZBbm9DNFdfVFkwZDFYZEhyLXk2bXlzb0ZLb202ZGVLSG91NGtlUkFHRXpLYXI0SmQ0dDJUUndyMk5rdkp0WlpDTTVCcVVVZmRfRjFEOEJKMXR2RGRBYVhYN2phTi1jTUt0bGpjamxqeDZndURhRWV0bHRUU2JUMVZaS0hVV2tCeV9ORzVHbWZz?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Could India and Sri Lanka soon be connected by road? What we know about the proposed 30-km bridge across the Palk Strait",
-   "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNTHQwcGZlSUdKYWtnTlFQYmJKcjRNUWhya1ozT3R1Y1U4b3Bya0NsdTFoYlJJTDhWNXdXb0VMVmtSQjB1ejl5ZnJyaFpmb05KQ1h3dTNxZUtSeUZXNlR0Uy1LQkVYMTM2eWJQOVRQNE5MdHRwdjBzU0VZbEltNWZNQXliOEVMQmpFM2tSUGl4YzA5UHdFa2ZrU1VQZGJBRENUNXRVOVdWVjM5UEEwM1FlelFQaVA1dmxNUjhhZnhaTWQ1SFdXVHBYa3JEN000Z01YUlhVYlZsU2V3V3VlQ0pSMlgtckFBdnVqT3Z2WDZQTW5uX3NWVllyTmpNRnQwQVZES0ktTDREUzJQa20yRE0wcUNpS3J5TU3SAZwCQVVfeXFMT3NhWHZuc1V4M0lSbmdjaEYyT01iNXFnMnEzemNwYmFQcGlLRXNVdjJoS1gwcVJPdVVoS2daZjhONEJXbjNObldKOVVfOHpyX2syUUwxV1Vxc3llMjg0YllIZWZaOEh0eFlUN05acFg1RUFxb3d2SXVlWUNZcVZHNUU5TGQ2dEJHQlJ5cVlQMUhabEwwazZ6anJ4cXh5NHRuQmltSjV4Yk5tQU9LZjJIc1lNdHZSUDNJVk9DRC13MTM1QlVBUHJZamxNZHFhTFktcnhDSWZfb1RIY254cmlYSFZ2NEhLeEFMU1c3NmZ1a0NtZlEwNm45UGdHc1pac1k4c2xGT3pqR3pBVFdaYU8xeHFYbkYteEt0c0phRS0?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "India to Sri Lanka by road? Inside the 30-km sea bridge proposal and a route lost 62 years ago",
-   "source": "Moneycontrol.com",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM2w4a0VlbzBjYUcwSUlLVVVUM0I0X05FMWFETURuRVYtd0RabmsxX3hrbEtOeFh5N2VfMTNVOTRWTDJWcTBVTVhyRjZ6czl6VHdLQXdjQmZ4Zzh5eWxXcGEzajlrRzBwTjZ0eHZ1b0pSOGxUMWxuWkdMQ0U3R0VGQWk2elBfa0NVeFJEV3JoSmlMU0hnekNURk51MlgyYmNXY2NUb0g4bjIwYUZNSTRMaUFZZ3FpZVdfenNRS3pLY1E5YXQ2bjNTdi1SOENKay0zWUE2SDNJNzFaT0HSAeABQVVfeXFMTWF3dURIZG4wWFdpZ2hWZVE0NTdWalJHZlJOMnVPRHFmTzRrdjV1OXNtMG1CYzhpVjRySXYwdFF1ZkdzbVMtRE8xc0RpbUd4aWJYVG8zb2NGdzk4dHdJR21zMWxLQlVUUm9VcE9Kc1hkelZhX0NvN0FKU1NhUWNZYTdpRl95eVNMbWZNUzdLazYwVF9pZndLYU85Zm9jeS1tdV9QY2RtVVJzMUFsRFdzT2tIRUdhcVlhRUh4Ym1jMmZNaERYbmR0eXdPN25Gcmh2bm9xZXgyWXJBNjFFUXlZNVE?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "ICC Punishes India Star Naman Dhir For Cold Send-Off To Sri Lanka's Kamindu Mendis During 1st T20I",
-   "source": "NDTV Sports",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSGdiTnN3c3loN1hjakotdWR5aHJnQTFGY2hacG9CWDFzbi1kNnJoeE1kUTZIdHV5VmJKb0dMdGMyVEVjOGZILVdseGliT3A2SmtQVXdkc2l5enRaS2hORjY1OVhVU1lFWjRrNl9fUUxDOVhsTEpTeUxVOS1pWjVUd0hLUjJFY3JNaEUtaUo4Z1Y2VjVfby1sNzd6NHRlcF9qMjJtZEdiY0pVQ2R1NHJLdWNZRWJxczYxbkJzbTRRalM1RVhBRjFsdDgwZG55cXR3VTZ2V3UyWERRVlYtNTNB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "The News Mill"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Homework\" After Historic Debut? Vaibhav Sooryavanshi's Act During 1st Sri Lanka T20I Breaks Internet",
-   "source": "NDTV Sports",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNWdnbzRScXR5MzZtV2JqalJQc0JwZUNONUFXY1VRTEJMZXlOSHpiMUZfWDkzV2xqWGJpS2RPSXVkTUJJTnRlQVMwZG1RRzA0bkhZb0lncG40X1RELU9XbTNLZmI1aFdVTnZuZFFUWWlCc1ROeUhMNDQzN09vWDNZQVgwM3NWR2J0Mzd2Qm1rZzNFb1ZRLTdaa0NhbVhoTUYzQUgwVTREME1WSlJ6dE9fOUN4bmJhcWNfSUotTjJPWENjVGI1aENXc1VSVGgzT2tydlNuWURnSDFNTFJMaEtOT0lRbUJGNFFrLUVLMS1R?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "You Will Struggle\": Shreyas Iyer, Gautam Gambhir Sent Big Warning Despite Win Against Sri Lanka",
-   "source": "NDTV Sports",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeFhKa1hlYTgyTnNxQjlOZkt2TVNjaGVOOS1qMEo4TUlVSkF0WlVpWm1veGpObktiSzNWdUZXV0ZtMDdHZkNXdlJxVlRLN25tTFBDaFZZdlZhRHA5ZnNHdl9MOS1HRnNRay1DbnNIbkJDQ0w3ejRCdzlvRjV3Wm1lcTNpaHdaZ3lEOVcwNFdQRW5nRGhIVWZrNnBLcTdxbXpXYl94c1ZEVG9hQzN5OE85S3NGR0Rmc25GT0tvckVMWmlOV3U4aHp3cEhKc2lNQQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": -1.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "India Shatter Pakistan's World Record With Victory In 1st T20I Against Sri Lanka",
-   "source": "NDTV Sports",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOVB2dnpyU3dKWkRYQlpvdGFnZFAxX21kWk40NE9TSlZfbm9MM3VXTVg4Wkctdkw5RUw2YW4tQjFGVGxzeEIza3hPc2Z0OGxlOWdMZVZ2Y2JSaUFwT05Xa29MUE1zN1loZzJWMGFnbnVIMlJsdVhzRXl5R2NPYTFMSEFncmdBcjhPT1FDRXU4X1F2NldZY3o0dHQ4QWpJd2ZxTExLZmJWMXFNR0FOXzZOaFhHaWF1djR6VzZWcjNsalg3SlVkam5IemRQb3FnalhDLVBMQjNB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Gill and Kohli hit centuries as India beats Sri Lanka by 9 wickets to clinch ODI series",
-   "source": "New Castle News",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVDhfSm1QdVJYckdEaS1Ka3BWZVBrNTZuVEdGS01EZHhkVkYyX3BoZ2NjaWxBM3RiSlk5VzNLRVVpZnhXRGNoUmZ6dVkyOXM4OExmNHNya0lZZkFRQk9WU0lOMnlQTFpUcGVuZHFDZHFJQWpvdDFibjg3d29VTkttU2pkME5EU25jU25hWlVVVlJkeHFwQjhSTUk0cFRKQVZBVHJTeDJNUHBxeHpCdUh1a3R2VVhTdG5rRGdtZERLZWphMHZyV0xCdDExYnJXUFVScXBrRVR4VmFxTmpOR3ROUXNxc080Sm85VERDbk1KVDhCM1BocExLNlZRN3V2a2RmaWN0VEp4MlRSUQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 1.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "UK Tourist In Hiding In Sri Lanka May Return Home",
-   "source": "Rediff.com",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQlVySVZSV1Z5UmtLVlpvenUtSWd6SFhIbTEwMEU3UVFZU3NNeUpTVVJVcGszQ1BsRUdlOEljeUdBZDkyZERJeVliRm1xMENIejhuR1NBTm51bnBWSXAtZEEzMWk2MEpDZTd3SUpOd3dNWHZCdVpHeEZ5SlU4NVliY1lKc1Z2VnlLY0N5NmdKbllNR0pnTUhZSkdhNUtkRjhKWFhlVmhlTXlFc0FjR0tmdVJLSF93NzRiZFJJMXREZE1teWVGSllXeU1udkhxQQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "India v Sri Lanka Second T20I Prediction, Tips and Bet Builder",
-   "source": "Sports & Betting News - bet365",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTVhNERIdW9IakpxcVhXY0syajJPdlYycnBLM0ZVMHlMX1BKM0MwVncwUU1sR0ZORmwyUFF5ZW9Ta2UwWGplcHFCNXlFV1VFbjFDRG9jYVpEaWpKLTBXbmJ3dExlYXlhTzZJZDBEZmtHdzlDcFV1TjNRaUVLQjB6THREN01YNjhnSklNWUZqNXJuSGNQSlhhaDl4cFozV1FxWnpBYjJoRlhBd2NyaFpGTWpPNA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Indian MPs call for New Delhi to equip Sri Lanka's military",
-   "source": "Tamil Guardian",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ2g3S1djeF9yMk52UDBLRXNINmxId0Fua2RVRDdzS3EzcHluVlc4NWRPOTYwM001RzZkVHFHVGhCcTNZTzJVT2xUMTRFWV9OeTA1Y3JMdmhuOE1PWnVTMmN5WFlQczZwbEFMOTEtMnR1QTZBcHV0VmZJbmdjNDRpMjVoUV9NcVBvcVJzV0t3?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Who is Arindam Bagchi, India's next envoy to Sri Lanka?",
-   "source": "Tamil Guardian",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUmRvTFMxcFNhY1RmTDY0RlhRM1VJU2lqZk1lOHdWeG9idkIyTFZ4TlVoSVBNRDRncE5NMWs3emlDT3VLY0tlc0dMUm1hb0pRTDN4NkUyal85T09RUDV4aEJQeUgyekF2RnViR0ZnMXgtZDNLM254ZTEyVi01dWYwMDc3WV9FYm5vdmUzNA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "We'll respond to that' - Sri Lanka on UN help for war crimes cases",
-   "source": "Tamil Guardian",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEFLTG5PWERBNVh4eE91TGdVMDVrSEhnNVVtdVJ3RU9FMkExMXVyd2RpUzZrRzZCYUFFdW1KRFdnWV8yQ1dBeFBqWXJ4Ym53Q1o0SFJBVnVRSHIxOVVDSjczNlhibU9sQ1VtSXhrZndMdHUtaWJPNE9FRkdfOTRUS2VRQ3NMZWZyQkZQTnFB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Salt stored in coconut shells had about 73% fewer microplastics in Sri Lanka lab tests",
-   "source": "The Cool Down",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONkJGX3dieEotRVc0NkR5UmZpM0V0YTg2b1AwZTFhNkhkU3UxRHBCd1o5RWFLS0p6YnlHb2JJMU5faWY0NzB4d1pmRFhiU2xLWkxfR1FtMnVnVHdlTkZjYV9kZ2tSU1VzQi11bWd4d2lYLXY4bXhtWWExVkRoR1I1bUpnRFdiNnE4OEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR3k1VEdFc0hBdG16QmlUZHg4clNBd2pYTFFnUGNLa0tXWC1ETHcwZ0dQcThqODVYTDE5LW9iRHBoSVhDRGNab1N5cFhpY0RNeUp6MS1GYUdQM0FwRGE5Z1lrT1FxblZSWkg1Wldma0ZZTXB0dFVkX1hDVTEwZHo2OUt1cC1Rc1pKR3FwVWowU1FENUFublRHRXFzMjZDZ183N3E5aUg3WFIwYzA?oc=5",
    "tags": [
     "general"
    ],
@@ -5093,97 +4883,282 @@
    "tone": 0.0
   },
   {
-   "date": "2026-12-23",
-   "title": "Pakistan, Sri Lanka Agree to Strengthen Cooperation Against Cybercrime and Transnational Criminal Networks",
-   "source": "The Diplomatic Insight",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQalhXSzZmcGNHLXhjeXgzTF9BLU5ZZWhpTW9fSGdOM0o0Q2JHNlE1V29OX0xiZjVhSWZJYkNCVHlwZzhYdkM0WUgyM1BoZ2ZLdmZ5cWhrYmtHdklTMmw3eFJicDg4RWlkd0RSM2RwNGpFN05uc3NFRW9QNVpIa3pRRWRRR0ZjWDlKRW1LWDhiRHZGNzhBY0NldzVn?oc=5",
+   "date": "2026-12-24",
+   "title": "India vs Sri Lanka 2nd T20I pitch report: What\u2019s on offer at Barabati Stadium? IND vs SL probable XIs, weather report",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOXM0N1pYU1VIc2l1ZW8tT0RTeXFkSWxEZXpxclNlUzhZWVJqdW9fb1pZR1lTZThMV1FwQ3dPcE9pTXNTTi1iU2wzSEN3MzVraGF4UGVIeVJld0lhZHYwdWtPekZyM1JFVXl4TzlsQzRkNkpCaEZIaVhuRzRBb29GX1hYaXBneW84TW1tMl94VTVESXZiZ1NlOHMtWjBUTW5pc2hOUnNJZTlNblpjNHN4OXdHOVM5UDJvb05SNFR3SWg5V3JpZXNveG5yOHQ0eFozbnhRaEFHc21EOWhvTVBKQjU1b1kwM1JkMkEzaWJLOG9PT1ZPMW5yeDhLaGpKNGRhMEJlddIBigJBVV95cUxOVE02VE8zNjlNbG85aFVMN3B0VU1pT0tKSjZpZkVmU1FVdy1kLWU3eXNWaTJ4V29maTRqNEN3WWdzdEI2Y001YjcwU3dLR0dJNDV6WGd3VDR6QTBzZmF1YXEwdGtqcWRMVDZQanpsWFh4TW9qMlItQXk0bUxYTUtDVzdKY2RQblplb3NRcFJRLWNJWG9wS3VJal8zZUxaeTFsdmdjUGtPV1BFejg3MEZqSUlaazliNU1ObnZ4VW4wYlZCekQ1UXpqVWFXZm01VmJSdWRvZmNRMjhha0I0djFhYUVfaWNReld0WkZkYXdYSmRmTWxvZmxMR3JFeVNEeV9NQ3NBeF9NT3dCdw?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
-   "date": "2026-12-23",
-   "title": "India look to seal series, but bowling concerns linger as Sri Lanka face must-win challenge",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQck5xOThUYVNHWnhYTGhVY1RCTFZVV2h3dlFkS1B2dmZzSEo4OGxDVVZIa3dfQnA0dFhOeXJUTndFRklfTy15VmU5cXVtVkFiQnJRWW5QRVFJYTNFdDV0cUkwb3BObGdES2w5Y3MwV3EwX0xUdzl5R0JLVlN6Umg1N3ZaZGRCYnpHZmVrMmFPWjlWaU1aQ0NRekxtT1A5RjJDMUV1TWthSGV6b1ZDYzhOc1Vrd2pQOGxnbXFCeEU0MXdqWHNJa0JQeHBiUFFHZ21ONkZHQ2U0VzZWY2F5OGdBVDVqYjBWVGViVUt6RGN1eTM1dHRVc2NJ0gH8AUFVX3lxTE1zWk9RT01vclQ4Zy1XdXgtWTh0Mm9HVWJGd1FKc08zN2xFR3l3NjQ5Sm02dG1kVmNpRWEwN1M1eWtyb3IzUFdEcnA0TFNCclgtSjJwakJHWWNLQnpiZUZkdHJhenlLdTlDcF92dDZvQm00ZXR5WVhLYkVjaVY1aHRoX3dEcmFhbzVkakRyWlRxcTE1Z01EMHFvQ085bEJkcm9sQ3RvUUNVamRRVlhfYVhmYVhDeThYdGVfZEgwSDN2eXFVaFVqRWVHSm1ibjVkdnYyMFBUdmZaN08yUlpNdVBhdFV5MEoxZk1WRTZaZ3JWaTdEOWY0WDhZWi1WRA?oc=5",
+   "date": "2026-12-24",
+   "title": "Who is Vijayakanth Viyaskanth? All about the Tamil leg-spinner from Jaffna playing for Sri Lanka against India",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOUNFX1JiNmlXM2ZRR3g3N2M0Nkw0QW1ZY2tDNTlKZXB5Tmdsa0F1ZG9sR3ZCMHhyekwzU29qWEdBWFlreWc0NHpNaDRQU1doMk9ZaHVZcHJDRkp1VEpucE5sbFlFaHI3Z0Y5SEtSMC1mTktUWkk2RmQ0bkxDYUhhcGFwMjIzS0kzZEhxOEpXRmdEeWwzalVtVXFpazJhNVMyd2JxQk9OZl9VczFldkxkMmVSVW05eW56SXRLckxBSGYwRHVoTWFYT3o5VDlyLVBfeUU5MVFaNExjdXdlM2hDMnBneFp4RTMzd3hIUER1djJtdUdNRkhCb1FaZ9IBgAJBVV95cUxQQm1leTd1QXdIRG44dXpQcmM2cWJ3MndIa1NrdGhnVjFmdU5PVms1dHZsdThIS0FfdWpNbm1DX2tPb3BVa3l6cXVQRDdTdDdGbG13RnRXQXYyOXFxbUQ4bWFZWHh6WVNKNFdlWEZ5cXhNOWJfZFdfYzVjRHVSQ3AwOVNPUlhtMk9sU2I4RUJnM3hxWGtGUEl1SGZicWlzQkotRDlHbWxmR2ZGWnNOa3pKaHdReFlnQTdCX0xXT0VfLTRWbldObUtnN1ZXM3ZjcGk3NkJvNEstOG4yREktcnRDZlRrLS13MXVFRk9RdnBOWUxkSkxLMFJtWmtqbWtObjVE?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "IND vs SL, 2nd T20I: India-Sri Lanka players' food undergoes safety inspection at Bhubaneswar hotel; what's on the menu?",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbURBUFdidDljTWV6TzBzVzczZ1BILWJmckxQRW1JS2tWdWF5OWMtend0d1U3Z3gzcFJRalBiVE00dUNDRXZnUUN5c2lzdmNaaGhSbXNfRUhydFBNNDBWZXpFRE9SdWpQN3QxV3IwYlJ1aTdjdkVucFhORGxfYmsteWpqU21pME9JRFdyVkFUNUdFNnVtVUhmUGlhbFdDVUxDWGRqVlFmQjRXV2lzT3JGRDNKcE1tYWJLNDJGbTZXS1liMG1tTXhJRkk5U2VvRFphUlQwUXQxZXMtRjRGNjl4UXF1UGQ0RXY4MDczOVFmbGtFZnRNYll5ZFFxVGwxNnQ5VnpNeHZRYzNhX0XSAZACQVVfeXFMTWhiajVHRzlaODJPNnVUNFpUZTZRRVRMbE5FT1dzQ1J5R09HcHZvUmlONGRoV3M0UkE5cWc2cjdCeVkxdnEtOEhmNnRKcS1KZzhnUFl5WEphSmVPa2dPcGdyQl9PWUhnNXVlajZ0OU80TWZ6blI5cHRhM1c3R0pSVmpGRWZjRlNLYWNvbG52dDI4WUVncHBxU3RhaWRQdktiVXpLczN3cTFTanRVQmRvOXZJMm5GTkNINFpNNWVMWjZsRENzZWN1eWNHazQxUEJzZ1pNazhhbDFNalZHZ0FRa3kxcTVhSERLYnN4QUZ3R2NXZ04xbjdQdkcyWFY5TlRvdFBaV2MzdjNDLTZTdnBqYzg?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
+   "source": "Mongabay",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVTBsd3Fpc3BteDV1LVZpWkdpb1Z0bk1RTWVqclZxblNGQldYbWpiRmJLN1dic3ljb1MxdDBWdV9OMG1yRFBOeE5NQmhDVGJlVjJiYnJoNm5hMmVRSS1ySkVpNGdRY1Bvc1B5bjVkTjhvVi1fT1RrUUtObGFvZXBEV0w3SGFnejAxVHZTajg4U2FqOXVHY25DR0xPX0tac3A1WkFkR20yYm5jbHZaX3RLWUZXQkkyQU5lN1ZSemFrWWtkVFA4YjlRN0lGZzI?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Ishan Kishan Suffers Back Spasm After Record-Breaking 82, Ruled Out Of Fielding Against Sri Lanka",
+   "source": "NDTV Sports",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjVjeDBTUlRQZU5jSDhBRTBJZTRtMlVobDg3T1Z1LURLcUE1WW8tM3JSc3hCZUFhVV9SbmJIdDFiQmxxTU1DNzlhMjVsbDVUU1dzZ0swX250N18zSVU5SWIwcFBWWC1JMHVQaS1rU1RuejczRFIxWHFneHFEOTd2NVAyNkw4cWEyQ3NFaFhDRTZ1dFFUc1BVSHhUcmZqN0VLLXpqSS1GeEt4MnRtcU01dWFyc1BCUUxadEZ3TWlNMWZTRGxpSXY0NTdweW9fbU9MUEg4?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
    "tone": 0.0,
    "also_in": [
-    "ThePrint"
+    "News18"
    ]
   },
   {
-   "date": "2026-12-23",
-   "title": "Shashi Tharoor-led panel backs India-Lanka bridge across Palk Strait",
-   "source": "The Federal",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVhxdFE0Tk9kNnFZSWg2RVBXX3BhQ0tIdTNxV2ZTT1ZONlZRb0J3NjY4SDBsbVk2aDFvd1RWa1hHSDhObG1rNU5obEZKTjV3MWdwaG4tXzUtMjl4Z2VpUFZ6LTVGQ1ZXdG4ya3ZNQWtsRF80dFBRWDZrcHVLb3F1d0YwejFfLVJVY0lHUEJkVlFPT2o1OXNDMi10aDlEb21NSG0tSlc1YzY3aU4wZFE3UjdR?oc=5",
+   "date": "2026-12-24",
+   "title": "After Match-Winning Spell vs Sri Lanka, Axar Patel Gets Backing For ODI World Cup Spot",
+   "source": "NDTV Sports",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQakM1SjYtM1RBeVFNT1c3WnpTYTBTOS1RMm0xNWtOcFpiTHF3RmpFN2dQQkZQbWdfNUx2OHBNeXRobnlaNkpRT3V3VGE4Yjh1UGhVM1FZS3ltTXNrbW1UVzAySF8xSGE0bER2aHVVOU5pZHB5bEpnZmM4V2g3ejlhSEg1YWhmRTJkV3pLQzJNNFUzeTh1RjhnRVNBMlFQRDVOWUgtWFJmWDNVVnZ6ZXZjYlRsMHNfaXBLSHphdzU5RC02bGRVa2hRV3dVdHRHc0dZLTllVGlSZDhFUjdGbVE?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
-   "date": "2026-12-23",
-   "title": "Will India wrap up the T20I series against Sri Lanka in the second game on Thursday?",
+   "date": "2026-12-24",
+   "title": "New species of scorpion \u2018Isometrus nigropatellatus\u2019 discovered in Sri Lanka",
+   "source": "News On AIR",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb09SYzYzN1dwTk5qWG1Hc1hCZnF6NlAzUGdKWFpGR1d6RFlhQmhsVU5vaGI5aXFncEJ1Ujk0MjYxMExIZFZ6WnNqQklSMTMxYlpQMGlpR3N4eVFkeUFrdmJ1LUFsZEFHanRJNnFHUVJuZm1SbEhuaVZOQzdpbWYxUjZTRXN5dFZ5YkFQMy1FRTdqQXRTMzdEdWs3c2x4TEdH?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Woman Accuses Indian Men Of Making Her Friends Uncomfortable In Sri Lanka, Says \u2018Don't Make It Another Thai",
+   "source": "News18",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS0pqbDhUYmJWTXVRTl9EdndQQjVvb25uS1dHUl9CSV9YU1k3U3VWdnNUQ1NOUVhfOGhsUWEtODZDeWFmX21aRUY0ZV94ZFU2YWl6Q2Y4QTd1eS1CcjdxSkxRMFViTU53V0ZiNlRUYVgyVmNRVl9qanpWbGlPRWRQa2NlRWRtN3RPWTh3MTVMclVJX1YzVERuOThvSjE5dndCdWIzX043Q0tXVjJSZEl5aWhUQlVTRU1QcEl4WFROUEtjZUo1ZGR5ZmZFRUs1NFlSV3Y0R2JnVVhVY0JCc1hyTy1UNXYxTFhlbkdJN3ln0gHzAUFVX3lxTE1JWXZwTkdYdG5XR0J5aF95aWN3VE1vUFB5UlBESmpUS1laY01Id0ZBLVBMS2JXcllLN0dBTGI0VC1ObWxmelEzU1N4OWl4Z2NBRjBIaFdLakh5aGFhV01kX2UxU05yZ3FqVkVBWTdKTDY3aktPVDlLNXBjS0FlaXJNV3dlX0xTQjJaME1PVzM0ZnFlalNkRndzT1RZMGU1TXdUNVh6X2lveDdTRzRZT0Q3Z3dNaTNhSDZRYVh4RVFyc1Z6Z1lQcXE2eU9tMmtYTWpuejhDcEVMWlBRcVQ1NERUSmhGcXlDWlVZTTRKSVNtS1hTYw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "India Set Sri Lanka 192-Run Target in 2nd T20I at Barabati",
+   "source": "Pragativadi",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWVGSmFNZGFKS0thWWc4TzRMTmZrSTBVZmhYcVZiM2tGblZnRDc1X3gweS1rbUo4QmdteW1BaGxQblQ4UWI4TklYdWhlNnBrN0x6QS1sR2pYNGJxeFNOWGRfQzBnZUVFNmVvZmNyOGNZMnhvRVowQjRVa1ZsS2FTSDRMeWpPYkt4VkM0?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Where to watch India vs. Sri Lanka live stream, TV channel, start time and lineups for 2nd T20I",
+   "source": "Sporting News",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdEZUb0l5ZURNOW0wdDJ5eWNSZEVZd0lyQUZ4WGFreWNsdC1zSnhPME1Sd0dGeHZTb2FKbE5rd0w0T0Y4dlR1T3JyMkVUenFZQzdsSXE2eWNhalFhSkdzR1BFWnJrcXd6RXg5bl9ta2xEeHU1N0ZqS0g3T1JmeDdPc1J5UGNZM3ZKal9EeTF2M0dhMFRJSlM0TEIwNU5nTzJqNE1ZTzJ2ckpyVXdsRUVCbmRxRWdNcFlPQ24yRmV3dTlHY0l4djExa1dyZndJWUlsRklqNmJxMktnZw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Suspected Sri Lanka-bound cocaine seized in Thoothukudi",
+   "source": "Tamil Guardian",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1dIRElTLWZzMUt2MU9WVkRGNllia29ZM1h5UnVMSU5abWlPLXNVcXZ1VzhfYzhncTI1dVhzeU92a0dCRjBCT3JYS05sNllHd1NIMTduc2k0ZVlpeTl3bHQteGJRYkRGU1VGVGhrMVh4XzJHa0dwSW1kS1dFeUY5aHlfT0tBakZJbzRIdkkxMkp3cXlD?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Sri Lanka's reconciliation chief asked us to drop Thaiyiddy vihara protest, says Ponnambalam",
+   "source": "Tamil Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFNpSU5lcDl1a2hQNmtTVXRDbW82aml5R3NDamF4RWxCTlB2b3RoTjNIWnhleS1zei1VVk90d0x2dlF6RXk3Y3g2TXYwWWxDcVpROE1wQlkzaXN0WUtQaGtLaUQzajc1SDBDSzQ5ZENwdHhMT0VBckQ2WkVyMS1mbHNsdlpnNDN0NEVYZGlKbzl5ZEhmUllJUU1SUmJoQ3JTc3VyRi1wODZEbnlLMUhDdmV5QjdJbUJuMkVrczNfRHpxSXc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "How Closely Will President Dissanayake Tie Sri Lanka\u2019s Economy to India\u2019s?",
+   "source": "The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGUwNFRIbWQ5T0ZjM1BIZ2d1LW00cnViVWUwWFkxSGJFcHNuaTNVUVBpVjJvTXhscTk5WXFjWUZrd2ZNMFN1TkxNdFlERXJvMWZHSUdwRnFSTThsWHJrNGQxWDQxNjFTV3B1aXMxc3RKV3o4UjVsb3JmZzlvS3lTXzEwS1BxcmEtdmNndU9CVzBtUG1tTkVLa2lnZ2VCUmg4YU1kSGxFbw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Sri Lanka denies fresh India talks on proposed Palk Strait bridge, says topic shelved since 2024",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcGxiMTdhSThEMzlSTmJJS3A3VXpFZDNOYy1rLTRDR0pMSkhxb0xDSG1MdDZGYXc5bUkxT1dHcF9aSjhramRtb2t3MFJMTE9MZm44R0plc3p6SVNMdFlvTkFUaDVzM29ZUlBoa0hJX0RleWdpSmt4emZZNV92UUJmeUhNUDRtNHhCS3BxbXV4ZWNTb3NsV1p2SV9rVk1zWEdTbkg2ZkpzaTIzRDk2WGhNcmRPX0VpdElyNTR6cGFqR1pXWUZTVVkzVFhOaFdCMVY2MEtaTmJIS1VGUVlkaWo3bS1fcnBMeDYzS3YxZGktMnNjZ9IB9wFBVV95cUxOV2FHc0xxcGxOTDVxVUVFcURvLV9HZzJWcEhWM09LZGNYMm9ENzI5SGtETGJaQTlTNTJVV2t2UFYzX0F2TUNWSWdmd1dVdnpfWVlPUDZIMUxCcm5pal9SZ3ZGeEdVcDk3cl80UjhsYW5PVGloR01nQUczYUd4ZmI1RGl5SkFFM0xFSTk3T2xmX0tmdm9zVi1oOXFhSXRnTmduMDRnQzdCbkhkM1k3ajBJNnFabVlTZ1FLUnVwOHU2bUQ5bS1velFzZm5Hcl91TUpkWkR0Qm9oenRvemhaY3RTTEVkRUtsWEhNdXIwYUN0VXpma2pKRU5V?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Ishan Kishan's 82, India's bowling blitz sink Sri Lanka as hosts win by 30 runs to seal series 2-0",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNU043QS1lSVJ0dUtDSmhUaHhmQmZLdm9XclBILXJTYVdNNTB3anFvYUd3TlZCMjZ5T0JMeUtlM3ZWbkV6QzBBQlRENjJwQkV5Y1MydnlkV0gtb3hDUWNrSHFDd2NNSkxiQTl0QmI5ak5YWWRIWl90MHlBRFhUMm95YjNuSXBteTBTWVg5ZkN4S2hqeXQ1UmVHa0NzSkRoc2w0eW1tUUc3X1ZfZTFpci05cmpVcUpFX2VseHVib25RREFFMHMyYWF1d2RRbkJCbmtNam1acUtjU3JwemtrTFYzRjBTdVB2MUFkN0l3bDAzckdBdHV3Z3NQS1RvMGotd9IBgwJBVV95cUxPUDFPaS04Vi1YRUxLbFpSTzhCMkQ1dGRPNmhiUUVwY3FfZTM0NzNXOGhxb0pPZGRtXzlGd3ZxSjZzdnQ5eW1vbTQwcmNRQ3ZjWVRPRXVfSWdFQjVpVmhxMk10SHlNOG1pRE5qUVFlSWkxLXl4RGM4QUdRSHpOWnEtTG9ZTWpnbkVGWFFmQUFpMFZEVHF2Q2dSVWFRYlFYT29pTW5SeGoxd18yTkplcV9VNDJjLWNXc0loVGNhcjhWcXVBODF6UXZFWHN5V255ZGhZVzYyNS1kWFg3bzlRZDZtckpFM0hKWW9TVWowTWdRMG5ic0hWNVROOTlMLXZqdGJlZlVj?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Tamil Nadu to Sri Lanka in 28 minutes: 30-km road bridge between Dhanushkodi and Talaimannar gets Parliame",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPRjlSV0t5emdLM2JnZzdIQzJvNVlrOGQtM2p1d3RwbUo2Um92QXRYQ0JRaDNZdVdia240X3ZGOG80emNUaWxpcDdPQ2hWYk9DeHRTUHR5ZWxVVk1Kdkg2YWZleXJ4Y2FGbDlNTlJ2MUQzNUhwT3VHcU9FUlhkV1p6M0c0Q2RLMURuTGMtTEhYSTBlT2xVZHRGenNnOHFOR0lsa3N6MXc1eThPRVhnUWlyNWNWVGg4WEE0bF9qVFl0MzA5WTlPMDV5R2QtQldtMnBDSVdYU2RqZEluMnNNaGszbTIyZGVvR2kxSlk2Yi1SUVliN2pwVThXYTlDLThzM0JyT3E1eFltN2tkTGlMMS00SGp6Xy0zQkZrSHIyVTBzNGJWc3luUjU1Yk5WeWJNZ2NTU0tPQkFOWmd4dERQeTBURnJwam9ndzRDc1lnc3dHTWtBQ3pPR1llR05YMi0wRHM2WmltN2IxdmpaNzEzbnZOdEtScHJ0SWNYMF9r0gGAA0FVX3lxTE1uSlRlMlkwdVdXQWZabFhjWDBpSll1b2pReHB1dUxsU2RxTndtVndaODZ2WUNkcW5uZDlkMlFVSW1UX19ST3MxR1RqN3liOHRIYlY5TmpIWjZOUWswV2tqQXZ4VUpaNi1EWXc3bXRqMzY4amFNeHpnRXVYR1B5blUxZkxKZkNEdUhKVl81SGhHQko1YUxCVXg0Z0xKaDhweE9uQmdFRDRxdFc4U05mekViRDBYa1F6TVU1SkdBNDNIX3ZKWTZDNGlXWF9YQWJUalR0UVhvaXFoZjNZNnFfREdpMXluVlJWZHlocFl4TGJSVUFzMFlzdk1vUGpFeTVtanFsaFMxdFg4UHg2amRzZjVZZFU2WGhJVVRHbzlLZEpDeUlucmliT2FOMlpWRFJPMTFMTkpCUElwYjk1OWQ2clpxcHkxYWlEdUNwYVppcnhPOTdabDk5NllsZGxxemFKSW1fQXh1N3VXZVdManRRQzJtaUVYbU5INnIyamdvM0VTUw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "India vs Sri Lanka 2nd T20I: When and where to watch, probable playing XIs, weather forecast and pitch re",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUUpUOEgya1F2ZXR2U09rRFFiZFNHQjJuRkJ4WWFLTk52U25zNmVFQjMtRjhMc19lcGhHdTljaElOOEpXcE96WlZmeGZhVTRYYkl5akxPWUpMZlVkd3g3eTlrME5QREpJMms3UUpobk4zQU50UWFScDZRcWhfeDdrRWpGWFp0bE5ULWdtOVBJWE1BcVllZ1VlRHNBeUROX2ZNZ3ZEdkR6YUFrbnZ1ZlNncXB2Q3kwMHNiY1h2d2JtSjV6dk9JOWRLZl9WNFF6bFFoMnduNzdOVVpURWllTm5zOUMwX0wxN0lkSXpVajNUcmkxN1VKRTM1N1FSRVJwVktPeW4wNy13V3F4M3F30gGSAkFVX3lxTE80SlJDRHpCR1VaNHo1a0RfTjc3dV9HQUVSbmRfRHphZV92NnFYR0V1SHRxVnJOLUdpZ3VJOUtxaHgwbFhSbjczWklsbkpFM1VLZHpIRXN4akJLWEQ4Q3pUaXc5bEliNFJyQU8wQ3BTMVBDOFNJNFNSWm43SVdTMm1pVmxQeWdYTl9iRGgtUng1N09WRUg4R1pETFVpX3BoVzJEVTAxNWRsQ0QzWHZzZmppa1RVb3ZyQUNfOXhUdHoyQ2NpN21YcnYtbjNQdUNRWk1hRFBzN1ZxOUkzVFZuTnlmdTlZU09qWlNYZjBFNjRCeGVka2w5aWp1RXpFdVZFaTBGRXhrMUpTQ2s4NFRhQ2gzUnc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Thirumavalavan urges Jaishankar to secure release of T.N. fishermen held by Sri Lanka",
    "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc2VfdHl5UGMyT0Y3V19xUGU0MUdyWlBSbXFqQzBSVjVtYjcxY0RyYmw0NloyWGlIck1tR1RSbk1pTnNQSzVlSnRLOWk2TmZFMnUzbldsX2NwUVU4RThRb1pZS0wyOUNuNjQ3WXJhRDh3MlJBa2QzTGg4a3Z0bnZpYVZGa1BTbEdrRGUwZkFzcF9PaUtJc05TNHBLUG91bV84c2d4cTREd1RVT1VNWUlPa2lNeGVHczhYbmxYcTNuVWF5dHJCemFLSERsS0F4T1YzUVdDcWRtQmlGUdIB4AFBVV95cUxQcW40LVRWLUxVeFdSVUVlaEVaRVZ2Y2JEUmRDdHI4QkNKdWRVSUVlVDU2eENHQk1JSlNxVUxHcVRPTUktUlJ5NDNOZEtFREdpNkxxaXI5MmdBRzl0cTh4bWhfaHVacmwxN1F6NndoR2NSNDg0LUd2M190elBjejByZWpUTEZ5bmVTTXNrdmJGUE1SZXM0VUdGMGZQRERsbGMyX2FzMjJkblBWcWdYNmxvaTdFeTBtZ0ZmQUVWaXI4ejMwel8zNnpqVE95U3NZa0MxQUs4Ukx6UnAxUlVjMW5Hdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRDZyWEJtQ3ZoZXlJZk4ySm8tUmQwWGl2N0xMR3dIbF91VzQzdTJBM19la1U2U1p6UWFFUnlkdVgtQ21iaFg5RTZVQ0JpUVdqMlhrbDJETTQ2eGo2ek9FYVU4UHdBYXQzMzlKcUF5T3RzMlRGS3F6ZjgtM083bVlqZ0dBckZ2NTFWSHkybmwtZGZpXzYxVU9TcTM3cUFUY0ExTlg2a2F3RDA3M2w5Y0VWNUxMOHZXSUZTUk9hNWRuTnRGSzAyRjZiT0ZxZy1rRFZXRk9lbXc2UFZHc0JoWlZWWVFYbVhiaHFk0gHvAUFVX3lxTE5JQVhma3FheTVaeTVnWTR0VUJPMXFvMEozX09JSXZtcTdRWUhQcmE1eDhoVl9uWjRQal9yNFVhZDNPZ2RQVDZjVkN1ZEQtR1NhNjVJQU9uMlZNbDQxUFZfNVBvaUdMVnotVi1ZWW5XS183NkJMQ2REeWo1R3BDcFJVN1Vxc2M0WUxlSjJJWWJuQmNWTzhNVFpidjRDLTktQzk2NUM2eWIzOEtvRmZ3QmxPdEVaTGNsOTViRkRIbTBYcTJUUzFhQTU1WFlpaHpRWE44M0pqbjFpXzJBeUJlUHN5cnEtVHB3bGFiajYzOFlz?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Amid soaring living costs, Sri Lanka mulls fresh IMF deal",
+   "source": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTlOa25kNFp2MjVDUGoxNVBfcEFqaTVRdnU0eHpXVmgwcFZueHJ4c3RyNEFzOFBGdFZMSDRJYXpnTlllTndIMEdiZGJHVU9lSlhYZ0luNXMxb05MRjRYV1hjanZkYVlHdmZKeTRFTFdCOXpLN2NfU1E3bnFRTmt3cDg3RU9lQ3VNXzNwNkFFaFdXREhicHIxWGE2aWRYRk1xNERtTDFuXzZIV3Rzdmt0RGNsR0ZXSzJlUzFmctIBwwFBVV95cUxORDUtM1BPMzc0SS1OTVF3eFl1amVvOFVUcVVFVHpsdVdZNUpMdVRaSGZ3QW4yQVBLOWh3LXRSUmplNlJCejVKWktuamY2WWpKMmtJNTJ2ZnlnQWJxNkFrWGJ1bjYyQUc4QXNqazZKenpNaVRlYWJIQkYtQWp5ckVkX01JMVNubDF4bW0ySUE4Tnd0MDlWLUFwYmF5M2xkOTBWNVpCaTVKcWlubER1NXlDZEFZdkZtQXhkY0lGQkJ3OHdPNzA?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Sri Lanka says no talks with India on proposed land bridge since 2024",
+   "source": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMUpuakdHTzhqZEdCc0lDTHBZbkpTTEdGUDI4dlRPbUFZMjdLR1hnbWh6SGRrT2JvUmd1MTVqeU1ERGY2TVBpWDl6R3J3eXNRaGJSY3FVVEFtb0hQRmFrQWVUWlhrR2VqeWNjYzlYdnAxVl9CenNoR2NicHhQSXVjLUFxc3BLMjlQWkc4dHBLYWRteDhoNzdZb19RazNLdmxyUno3dXM3T0FEdG9CWUtDb0l4cFBsSzd4VzlvQXlRQy1yakl0YnhsX2NMV1BSd9IB1AFBVV95cUxPcGY1aFJST0VVNGtZSk11QlBmNWlLSmNuc3FrREZiOUg0ZmQ5YkhCMjlvV0VFWlNjdzhtbHF6YWFKd3U2Nml6Nngxc0JYbzJnQjR6RnNUbTBKdmRkSFpVZlh0Y3NldG9KREhvWGUzNjBmUzd5N1RndkxfclhaTU85TU9fUm04M2xlUHpkUjkzR1VTSkNOMkNCS0tpYnkxRkNwRzE0c0NtNkxSdXNUUFZYUWFSTE1xbzJUM0hBcWl2Wmg4VjQ2NW5CRVlrVUhDLThPQ0RlYQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "2nd T20I: Sri Lanka win toss, opt to bowl against India",
+   "source": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeVhhUVF4ZXZKSkpSOXdXNUNyUFpEaUFGQjJoNVJkdXg4YUh4RWxGNEVVTm1mVWMtTDFsMDVKRG9FUG5iVVNvNGJ3MFdoQUhYSEh3Uml0QUZJck9uQjJ4RGpiU1FqX0o3VERFZzVNLUxhTjV2Xy1ELWZycXdSMGt5Yk9GNTItNEE3U2lzTVFpcDMwWW1OQ2ktWWNQY3nSAaABQVVfeXFMUDJBQlJHSUxfeXhPc0ZyVlZrVUVHMHdfM3ZYb05GeU45eVcwM3I2UVI2bktKUzF2MTdDbTVfQ0pKcGpKZVRNdDJJWVQ4cVNzaUN2RGdZT2tlb1M3UTUyMTJCemVQUlJzVktZMElSTUVZUHN1UlBYWGwtSlh3bmNmcWpjWmtwQTY5cFhYMWQ2VnFmcThYMGliTUxoLVB1NmJYMw?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "The Tribune"
+   ]
   },
   {
-   "date": "2026-12-23",
-   "title": "Why was Naman Dhir fined 15% of match fee after India vs Sri Lanka Rajkot T20I",
+   "date": "2026-12-24",
+   "title": "This family-friendly beach resort in Sri Lanka was designed by the country\u2019s most famous architect",
+   "source": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2ZSQWhjcVdYUUg0YUszX2Q3bGljVEM4NGU0R2NOUlNqTGdZTmdOV2dHR1VISE02b25uUTVFNDlDTHdFZWFMaDBRQWUxTUxaMGJuNl9NYjQyWUk0UHJSVlRpSVM0dGRDbmVsLU0tWm41THZiVFBhOFQ4S3A3THh4c21EZVNUeHJ4eUZrR0ZlS2JSLWJmTWM1WGZFZzNzSlJKX0MyZ1l3SGxhZw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Why did Kishan not come out to the field during India vs Sri Lanka 2nd innings",
    "source": "The Indian Express",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR1d4cERNV1JsR0ZwQlJYOV94QWEtTEdoTDYwSDNoaGthN2JSY0FGWUVpcGxGZHd5Z3pPN0g2dVplbGN6OFpjSThvVWZaOVppdGZYQTlhSThLTXg2cGRWRVM3Q0dESlBYRklneEZUaVNfeGhLSVY3bm1XWGlSNk5GcmpudVc4UHRKdzJsNWNwV19MVkN6a1dpcjEyUFlJNGFZTkgtSkpZWm5RWS0xVndXTEFiNldHb1FlQmo40gHCAUFVX3lxTE9sOTdUQjE1NEQzMFQ4Rjh3N0dUMExYTEk1XzJHel9yWXdMVXhQZkhfTk41dk1hdUU5enQxam9ZU3dZdURfUm5BLUpwSjFZTjhHY18tS2Nwc1NIZTlfeXV5dFVWVG9oSUVibUNheEdhdVM3emlwYy1UalhJRy1PNlpnN1EwTzJFUFJySC1PMkpRSlRmaENQZ3hYSXJET3BaZ0JuVkU0N2V4OE0zMHRSaWs0dERmVmNadWVGdGcxM3FDek53?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0d4MFRBWW80QTZaNWstUDIybkEyZmtjWlRwbTN5ZkFTNDhlZEh6WVBQYllpU00xS2xnNkZqS3g5TjJVRm90ZEN0d0cwaXBZdDJyZTFkbVU1QUZ6bk9OQi1oS2liUHkwMkY2aUV3eWk0c2REcklvWFZUZEtCRjNTbjQ1Q0lOeDBwMDMyYlRLc2ZOTHpCX0pxbXdHQnVnMUthMURNeFJrSi1UX3ZCaFlHc1RXaHPSAbsBQVVfeXFMTkFpMlhVcGRGSHpQcjF0WDNFNndfcnFKazdxTk9ld3ZFVXlXV2dZYVJZLWVtQ0ZUcENKSzAzQjBlTzJ6eEJfQmRxWXZZZWx6TUU4eDJ1ZFFvRWZOREFxV2wxLXpuTGxsQmhKYkpEWEdsbU9zU1BsdnMzVU1ieWNfTFBLazJjZWx3ZXlGaTVhNWZnbThCWERhbnJvcE9zYVl5REtiRFFlVFVvdUxIc1c2R25xbEkxN3VfMWNYQQ?oc=5",
    "tags": [
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-12-23",
-   "title": "19 Iranian Tankers Still Lying Empty off Sri Lanka",
-   "source": "The Maritime Executive",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWJGckNvS3FBaUwzYlVJT3dzMTA1S1dUQkxpbW5wVjNZSXZzVTk4eC1FbTR3TXFLeUI3Z3FIbzIyUDdtb2Rkcl9IT1NyRGdJS3BPM2FhbUxIVjBLRHh2c0lhNzBMMUtKdVhHT1ZVbmRGbklFek12bFRDOHdPaFdsd3Q5RW9tU1NMNG9HUVhKMm5iSzQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   }
  ],
- "sentiment": 0.006,
+ "sentiment": 0.011,
  "news_calibration": {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8535,
+  "events": 8556,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 122,
-    "excess_move": -0.119,
-    "se": 0.087,
-    "n_toned": 84,
-    "hit_rate": 0.56,
+    "n": 124,
+    "excess_move": -0.126,
+    "se": 0.086,
+    "n_toned": 86,
+    "hit_rate": 0.558,
     "prior": 1.5,
-    "t": -1.37,
+    "t": -1.47,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5201,13 +5176,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 312,
-    "excess_move": 0.029,
+    "n": 315,
+    "excess_move": 0.023,
     "se": 0.077,
-    "n_toned": 176,
-    "hit_rate": 0.58,
+    "n_toned": 178,
+    "hit_rate": 0.579,
     "prior": 1.5,
-    "t": 0.38,
+    "t": 0.3,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5225,25 +5200,25 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 63,
-    "excess_move": 0.001,
-    "se": 0.157,
-    "n_toned": 16,
-    "hit_rate": 0.5,
+    "n": 64,
+    "excess_move": -0.01,
+    "se": 0.155,
+    "n_toned": 17,
+    "hit_rate": 0.529,
     "prior": 1.0,
-    "t": 0.01,
+    "t": -0.06,
     "significant": false,
     "measured": null,
     "weight": 1.0
    },
    "expansion": {
-    "n": 333,
-    "excess_move": -0.003,
-    "se": 0.078,
+    "n": 335,
+    "excess_move": -0.01,
+    "se": 0.077,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.04,
+    "t": -0.13,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5262,72 +5237,72 @@
    },
    "index": {
     "n": 12,
-    "excess_move": -0.592,
+    "excess_move": -0.591,
     "se": 0.178,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -3.33,
+    "t": -3.32,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
     "n": 275,
-    "excess_move": -0.123,
+    "excess_move": -0.122,
     "se": 0.069,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.78,
+    "t": -1.77,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 6008,
-    "excess_move": -0.019,
+    "n": 6017,
+    "excess_move": -0.02,
     "se": 0.019,
     "n_toned": 304,
     "hit_rate": 0.497,
     "prior": 0.5,
-    "t": -1.0,
+    "t": -1.05,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 450,
-    "excess_move": -0.092,
+    "n": 452,
+    "excess_move": -0.093,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.56,
+    "t": -1.58,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
-    "n": 186,
-    "excess_move": -0.106,
-    "se": 0.098,
+    "n": 187,
+    "excess_move": -0.1,
+    "se": 0.097,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.08,
+    "t": -1.03,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 683,
-    "excess_move": -0.124,
+    "n": 684,
+    "excess_move": -0.126,
     "se": 0.045,
     "n_toned": 25,
     "hit_rate": 0.36,
     "prior": 0.4,
-    "t": -2.76,
+    "t": -2.8,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5645,17 +5620,17 @@
   },
   {
    "week": "2026-12-14",
-   "n": 278,
+   "n": 279,
    "pos": 14,
    "neg": 9,
    "tone": 0.006
   },
   {
    "week": "2026-12-21",
-   "n": 142,
-   "pos": 4,
+   "n": 187,
+   "pos": 6,
    "neg": 3,
-   "tone": -0.007
+   "tone": 0.005
   }
  ],
  "fund_hist": [
@@ -5759,246 +5734,246 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.25,
-  "usd_lkr_date": "2026-12-23",
+  "usd_lkr": 333.32,
+  "usd_lkr_date": "2026-12-24",
   "usd_lkr_ytd_pct": 8.5,
-  "usd_lkr_1m_pct": 3.5,
+  "usd_lkr_1m_pct": 3.4,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 1873.8633761698443,
-   "p25": 1919.4754656394825,
-   "p50": 1971.871446265196,
-   "p75": 2027.91558601435,
-   "p90": 2076.5926597907614,
-   "fair_value": 2975.489690759369
+   "p10": 1875.1947078519652,
+   "p25": 1920.364650210826,
+   "p50": 1972.2391295893844,
+   "p75": 2027.7097926507336,
+   "p90": 2075.875978048929,
+   "fair_value": 3008.7353856281884
   },
   {
    "week": 2,
-   "p10": 1841.6995630306849,
-   "p25": 1908.7715616155258,
-   "p50": 1988.5243439283904,
-   "p75": 2064.397526250996,
-   "p90": 2136.2481690626146,
-   "fair_value": 2986.7204174785575
+   "p10": 1843.7806784975423,
+   "p25": 1910.226310386059,
+   "p50": 1989.2031519289312,
+   "p75": 2064.307911352932,
+   "p90": 2135.4047083858827,
+   "fair_value": 3020.0915953274794
   },
   {
    "week": 3,
-   "p10": 1818.0326003245702,
-   "p25": 1897.833627333493,
-   "p50": 1989.0950687867578,
-   "p75": 2083.402004825836,
-   "p90": 2169.210915377775,
-   "fair_value": 2997.993533597727
+   "p10": 1820.4228882335017,
+   "p25": 1899.4903089797665,
+   "p50": 1989.8710011181029,
+   "p75": 2083.2230537097626,
+   "p90": 2168.1253482271895,
+   "fair_value": 3031.4906680513327
   },
   {
    "week": 4,
-   "p10": 1797.6291245915095,
-   "p25": 1885.805911181371,
-   "p50": 1987.7143375782516,
-   "p75": 2096.8740510552925,
-   "p90": 2198.402455634427,
-   "fair_value": 3009.3091991119763
+   "p10": 1800.3023426481077,
+   "p25": 1887.6813141313692,
+   "p50": 1988.6155106898248,
+   "p75": 2096.6727582027306,
+   "p90": 2197.1238230493996,
+   "fair_value": 3042.932765582501
   },
   {
    "week": 5,
-   "p10": 1793.8459890704335,
-   "p25": 1889.8446892280972,
-   "p50": 2008.1812288609922,
-   "p75": 2132.677074037145,
-   "p90": 2243.581480839149,
-   "fair_value": 3020.667574620292
+   "p10": 1796.8179118034463,
+   "p25": 1891.962030294447,
+   "p50": 2009.1770586711823,
+   "p75": 2132.4164739045073,
+   "p90": 2242.13922108917,
+   "fair_value": 3054.418050314373
   },
   {
    "week": 6,
-   "p10": 1791.5586829196563,
-   "p25": 1894.3298464802353,
-   "p50": 2027.2639391628657,
-   "p75": 2162.866514667483,
-   "p90": 2288.1347246058053,
-   "fair_value": 3032.0688213278263
+   "p10": 1794.8037256829466,
+   "p25": 1896.6737939038921,
+   "p50": 2028.3585182458803,
+   "p75": 2162.5952452531633,
+   "p90": 2286.5247198001966,
+   "fair_value": 3065.9466852532764
   },
   {
    "week": 7,
-   "p10": 1786.1304307971225,
-   "p25": 1902.465945333014,
-   "p50": 2041.1314050871952,
-   "p75": 2191.497435286115,
-   "p90": 2329.4178148860397,
-   "fair_value": 3043.5131010481887
+   "p10": 1789.6663249840308,
+   "p25": 1904.996767211766,
+   "p50": 2042.3699157582105,
+   "p75": 2191.2263863385633,
+   "p90": 2327.6696743206867,
+   "fair_value": 3077.5188340207937
   },
   {
    "week": 8,
-   "p10": 1779.6816656138742,
-   "p25": 1912.210034389973,
-   "p50": 2055.212185339492,
-   "p75": 2212.4107115123634,
-   "p90": 2365.1927521652765,
-   "fair_value": 3055.0005762057376
+   "p10": 1783.5100363534998,
+   "p25": 1914.9099039295215,
+   "p50": 2056.589560002075,
+   "p75": 2212.2176481826364,
+   "p90": 2363.364383767858,
+   "fair_value": 3089.1346608560807
   },
   {
    "week": 9,
-   "p10": 1773.263953296838,
-   "p25": 1910.4763021778688,
-   "p50": 2069.8305347179507,
-   "p75": 2235.807788400789,
-   "p90": 2408.755241979193,
-   "fair_value": 3066.5314098378894
+   "p10": 1777.379331743261,
+   "p25": 1913.4443862977723,
+   "p50": 2071.340586068176,
+   "p75": 2235.666479774158,
+   "p90": 2406.7599507044206,
+   "fair_value": 3100.794330618201
   },
   {
    "week": 10,
-   "p10": 1778.0799575420795,
-   "p25": 1921.2409163752454,
-   "p50": 2084.5639451996276,
-   "p75": 2261.7732052518886,
-   "p90": 2445.538636203116,
-   "fair_value": 3078.105765597431
+   "p10": 1782.3902113500687,
+   "p25": 1924.366596743103,
+   "p50": 2086.205868726973,
+   "p75": 2261.658085259524,
+   "p90": 2443.4523471237185,
+   "fair_value": 3112.4980087884637
   },
   {
    "week": 11,
-   "p10": 1774.381865501965,
-   "p25": 1925.8162231511988,
-   "p50": 2100.9139379512117,
-   "p75": 2285.086409215528,
-   "p90": 2476.2604593175092,
-   "fair_value": 3089.7238077548413
+   "p10": 1778.9526939784205,
+   "p25": 1929.1532458309107,
+   "p50": 2102.673594329329,
+   "p75": 2285.0267245070904,
+   "p90": 2474.1526004688594,
+   "fair_value": 3124.2458614727725
   },
   {
    "week": 12,
-   "p10": 1775.0104005379599,
-   "p25": 1927.7791590841452,
-   "p50": 2113.8587014534387,
-   "p75": 2313.2489340461652,
-   "p90": 2507.462600949816,
-   "fair_value": 3101.3857012006256
+   "p10": 1779.80701059012,
+   "p25": 1931.3496463985814,
+   "p50": 2115.769863216331,
+   "p75": 2313.1971805595404,
+   "p90": 2505.3305511770673,
+   "fair_value": 3136.0380554039843
   },
   {
    "week": 13,
-   "p10": 1771.5945861460937,
-   "p25": 1932.761303250984,
-   "p50": 2132.974208915971,
-   "p75": 2342.838017329732,
-   "p90": 2531.340259791847,
-   "fair_value": 3113.091611447652
+   "p10": 1776.6466499825403,
+   "p25": 1936.539857480759,
+   "p50": 2134.981029642053,
+   "p75": 2342.782364767376,
+   "p90": 2529.2684083006015,
+   "fair_value": 3147.874757944274
   },
   {
    "week": 14,
-   "p10": 1779.1367493591758,
-   "p25": 1940.0398427378766,
-   "p50": 2146.0767508210765,
-   "p75": 2364.8656326588325,
-   "p90": 2571.8488188087426,
-   "fair_value": 3124.8417046335053
+   "p10": 1784.3624139013873,
+   "p25": 1944.00810124789,
+   "p50": 2148.237609155596,
+   "p75": 2364.886883378874,
+   "p90": 2569.655865386375,
+   "fair_value": 3159.7561370875105
   },
   {
    "week": 15,
-   "p10": 1778.2960754297305,
-   "p25": 1944.748472867033,
-   "p50": 2159.572038452412,
-   "p75": 2387.9174992154826,
-   "p90": 2609.74696118952,
-   "fair_value": 3136.6361475228387
+   "p10": 1783.757318634895,
+   "p25": 1948.928457324058,
+   "p50": 2161.8852781612677,
+   "p75": 2388.0080748538526,
+   "p90": 2607.4651522089116,
+   "fair_value": 3171.682361461641
   },
   {
    "week": 16,
-   "p10": 1785.001413208847,
-   "p25": 1951.8844508589561,
-   "p50": 2172.8859934191437,
-   "p75": 2409.627730808974,
-   "p90": 2634.14018357024,
-   "fair_value": 3148.4751075097465
+   "p10": 1790.6438005749064,
+   "p25": 1956.2572021566957,
+   "p50": 2175.3552939991237,
+   "p75": 2409.80430607749,
+   "p90": 2631.9232345215933,
+   "fair_value": 3183.653600331084
   },
   {
    "week": 17,
-   "p10": 1776.4737454583844,
-   "p25": 1962.3114153296838,
-   "p50": 2186.51197735413,
-   "p75": 2428.4468302689784,
-   "p90": 2667.743151779221,
-   "fair_value": 3160.3587526201363
+   "p10": 1782.4050765938382,
+   "p25": 1966.8517104759062,
+   "p50": 2189.136472099448,
+   "p75": 2428.741652644662,
+   "p90": 2665.4920957572913,
+   "fair_value": 3195.670023599132
   },
   {
    "week": 18,
-   "p10": 1779.126896528137,
-   "p25": 1970.3606982942829,
-   "p50": 2198.724895128144,
-   "p75": 2448.1134323963884,
-   "p90": 2693.0342679553523,
-   "fair_value": 3172.2872515141166
+   "p10": 1785.2677562943575,
+   "p25": 1975.0888471367502,
+   "p50": 2201.519286941326,
+   "p75": 2448.5205168199304,
+   "p90": 2690.8447500731263,
+   "fair_value": 3207.7318018103633
   },
   {
    "week": 19,
-   "p10": 1784.961860948441,
-   "p25": 1981.3749772068254,
-   "p50": 2215.802888844878,
-   "p75": 2468.976709760429,
-   "p90": 2722.387319386081,
-   "fair_value": 3184.2607734883863
+   "p10": 1791.2908287991559,
+   "p25": 1986.2688724236027,
+   "p50": 2218.725307621399,
+   "p75": 2469.4866034815714,
+   "p90": 2720.217560429056,
+   "fair_value": 3219.8391061530606
   },
   {
    "week": 20,
-   "p10": 1787.979181965018,
-   "p25": 1988.0892332230437,
-   "p50": 2225.297178771668,
-   "p75": 2493.084276007223,
-   "p90": 2759.4036193483585,
-   "fair_value": 3196.2794884786417
+   "p10": 1794.5157058547466,
+   "p25": 1993.1836789812178,
+   "p50": 2228.4173614917645,
+   "p75": 2493.6670452653434,
+   "p90": 2757.17211158852,
+   "fair_value": 3231.992108461643
   },
   {
    "week": 21,
-   "p10": 1782.5814295299556,
-   "p25": 1987.0106721366815,
-   "p50": 2228.9278354991416,
-   "p75": 2502.372188474582,
-   "p90": 2762.1849042560743,
-   "fair_value": 3208.3435670619856
+   "p10": 1789.281187229839,
+   "p25": 1992.2553021106091,
+   "p50": 2232.1746479562225,
+   "p75": 2503.039714392544,
+   "p90": 2760.11909166446,
+   "fair_value": 3244.1909812191025
   },
   {
    "week": 22,
-   "p10": 1771.3182239824905,
-   "p25": 1983.8437964844993,
-   "p50": 2231.27913586307,
-   "p75": 2500.6690062093876,
-   "p90": 2786.8289932852686,
-   "fair_value": 3220.45318045935
+   "p10": 1778.2173230716126,
+   "p25": 1989.2534887175357,
+   "p50": 2234.663366287985,
+   "p75": 2501.5306650667303,
+   "p90": 2784.687768267449,
+   "fair_value": 3256.435897559454
   },
   {
    "week": 23,
-   "p10": 1775.1004402996325,
-   "p25": 1995.9843553301266,
-   "p50": 2250.361305094766,
-   "p75": 2537.087353435457,
-   "p90": 2826.8429639249284,
-   "fair_value": 3232.608500537925
+   "p10": 1782.2574159981787,
+   "p25": 2001.6186326250586,
+   "p50": 2253.934181611148,
+   "p75": 2537.9864423061545,
+   "p90": 2824.7045566617785,
+   "fair_value": 3268.727031270192
   },
   {
    "week": 24,
-   "p10": 1788.974229263032,
-   "p25": 2007.9295839727456,
-   "p50": 2267.5439215004285,
-   "p75": 2565.1292486401417,
-   "p90": 2865.43730443717,
-   "fair_value": 3244.8096998135984
+   "p10": 1796.3100051144413,
+   "p25": 2013.7729398746785,
+   "p50": 2271.30360443742,
+   "p75": 2566.129251628962,
+   "p90": 2863.295663058976,
+   "fair_value": 3281.064556794756
   },
   {
    "week": 25,
-   "p10": 1792.5307934675593,
-   "p25": 2016.75007363336,
-   "p50": 2289.775281608895,
-   "p75": 2595.3178858469423,
-   "p90": 2898.693266642061,
-   "fair_value": 3257.0569514534045
+   "p10": 1800.0985761539655,
+   "p25": 2022.8136091587564,
+   "p50": 2293.66576966497,
+   "p75": 2596.384152908493,
+   "p90": 2896.592359736764,
+   "fair_value": 3293.4486492350065
   },
   {
    "week": 26,
-   "p10": 1799.736201770352,
-   "p25": 2024.677571922653,
-   "p50": 2305.7884391820535,
-   "p75": 2629.0123984619004,
-   "p90": 2951.8872846796203,
-   "fair_value": 3269.350429277981
+   "p10": 1807.505653799444,
+   "p25": 2030.9592087079811,
+   "p50": 2309.8548014729286,
+   "p75": 2630.1015475757054,
+   "p90": 2949.597786737268,
+   "fair_value": 3305.8794843537125
   }
  ],
  "checks": {
@@ -6014,7 +5989,7 @@
   "checks": [
    {
     "id": "price",
-    "label": "Last close (2026-12-22)",
+    "label": "Last close (2026-12-24)",
     "ours": 1961.25,
     "ref": 1961.25,
     "diff": 0.0,
@@ -6029,7 +6004,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 1,
+    "ours": 0,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -6128,7 +6103,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "84 days old. Current.",
+    "note": "85 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/SOY.N0000/statistics/"
@@ -6166,9 +6141,9 @@
   ]
  },
  "data_status": {
-  "rows": 1732,
+  "rows": 1733,
   "first": "2016-12-14",
-  "last": "2026-12-22",
+  "last": "2026-12-24",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
