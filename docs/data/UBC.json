@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 03:35 (Colombo)",
+ "generated": "2026-12-25 23:26 (Colombo)",
  "symbol": "UBC.N0000",
  "name": "Union Bank of Colombo PLC",
  "sector": "banks",
@@ -4298,12 +4298,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-24",
-   "days": 478,
+   "to": "2026-12-25",
+   "days": 479,
    "start": 16626.48,
-   "end": 20799.59,
-   "ann_return": 0.1201,
-   "ann_vol": 0.1579,
+   "end": 20790.95,
+   "ann_return": 0.1197,
+   "ann_vol": 0.1577,
    "max_drawdown": -0.1825
   }
  ],
@@ -4719,7 +4719,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-14",
@@ -4730,7 +4731,8 @@
     "results"
    ],
    "weight": 1.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-14",
@@ -4785,7 +4787,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily FT"
+   ]
   },
   {
    "date": "2026-12-03",
@@ -4818,7 +4823,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-11-19",
@@ -4898,7 +4904,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-09-29",
@@ -4920,7 +4927,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-09-25",
@@ -4931,7 +4939,10 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Newswire"
+   ]
   },
   {
    "date": "2026-09-17",
@@ -4942,7 +4953,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-16",
@@ -4953,7 +4965,10 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Daily Mirror - Sri Lanka"
+   ]
   },
   {
    "date": "2026-09-15",
@@ -4964,7 +4979,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-10",
@@ -4997,7 +5013,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-03",
@@ -5019,7 +5036,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2026-08-24",
@@ -5030,7 +5048,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Island.lk"
+   ]
   },
   {
    "date": "2026-08-16",
@@ -5041,7 +5062,8 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-11",
@@ -5063,7 +5085,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-08-03",
@@ -5085,7 +5108,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-07-10",
@@ -5108,7 +5132,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-03",
@@ -5142,7 +5167,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "Island.lk"
+   ]
   },
   {
    "date": "2026-03-16",
@@ -5153,16 +5181,17 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8589,
+  "events": 8590,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5190,13 +5219,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 319,
-    "excess_move": 0.042,
+    "n": 320,
+    "excess_move": 0.04,
     "se": 0.081,
     "n_toned": 182,
     "hit_rate": 0.577,
     "prior": 1.5,
-    "t": 0.52,
+    "t": 0.49,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5226,13 +5255,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 336,
-    "excess_move": -0.008,
+    "n": 337,
+    "excess_move": -0.001,
     "se": 0.077,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.1,
+    "t": -0.01,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5274,7 +5303,7 @@
     "weight": 0.8
    },
    "general": {
-    "n": 6039,
+    "n": 6036,
     "excess_move": -0.02,
     "se": 0.019,
     "n_toned": 304,
@@ -5298,25 +5327,25 @@
     "weight": 0.2
    },
    "csr": {
-    "n": 188,
-    "excess_move": -0.099,
+    "n": 189,
+    "excess_move": -0.105,
     "se": 0.097,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.02,
+    "t": -1.08,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 686,
-    "excess_move": -0.127,
+    "n": 687,
+    "excess_move": -0.128,
     "se": 0.045,
     "n_toned": 26,
     "hit_rate": 0.385,
     "prior": 0.4,
-    "t": -2.82,
+    "t": -2.84,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5570,9 +5599,9 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.32,
-  "usd_lkr_date": "2026-12-24",
-  "usd_lkr_ytd_pct": 8.5,
+  "usd_lkr": 333.35,
+  "usd_lkr_date": "2026-12-25",
+  "usd_lkr_ytd_pct": 8.6,
   "usd_lkr_1m_pct": 3.4,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
@@ -5816,10 +5845,10 @@
   "symbol": "UBC.N0000",
   "label": "Union Bank of Colombo PLC",
   "group": "Banks",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 8,
-   "warn": 0,
+   "ok": 7,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -5827,10 +5856,10 @@
     "id": "price",
     "label": "Last close (2026-12-24)",
     "ours": 10.8,
-    "ref": 10.8,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 11.0,
+    "diff": -0.018181818181818077,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=UBC.N0000"
@@ -5840,7 +5869,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5925,7 +5954,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "85 days old. Current.",
+    "note": "86 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/UBC.N0000/statistics/"
