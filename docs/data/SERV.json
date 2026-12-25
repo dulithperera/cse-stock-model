@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 23:26 (Colombo)",
+ "generated": "2026-12-26 01:20 (Colombo)",
  "symbol": "SERV.N0000",
  "name": "The Kingsbury PLC",
  "sector": "Hotels & travel",
@@ -4767,11 +4767,12 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-24",
-   "title": "Sheila A. Kingsbury Obituary (2026) - Fairfax, VT - A.W. Rich Funeral Home",
+   "title": "Sheila A. Kingsbury Obituary (2026) - Fairfax, VT",
    "source": "Legacy | Obituary",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN0FMWmdUV1dVMkRhakMwMm92NFF3SVdGVkdPNjFyNlVyd0FkUHprYnF1VTVQcnVFLWY0RHo1dTZTWE8zVHl4Q0lBZjVDRW55Q1pPQ3NVY0dsanhiS21TUzlvMGdtcENaX2M5UjdwRFplRV9kVTFjQXAxREx4UFFWU29KbTlPdw?oc=5",
    "tags": [
@@ -4870,13 +4871,25 @@
     "csr"
    ],
    "weight": 0.2,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-22",
    "title": "Kingsbury Green Academy gives Christmas shoeboxes to isolated Calne residents",
    "source": "The Wiltshire Gazette and Herald",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzAtVjc2YV9abVo2TjM4TV80bHJnMXVKb0RwOGE5OFUzeXJaWkJGOFc3NnFsOTJfeEdvZHUtY3B4TGtjZkJSSEtkdm96YjMxVEdmUFVLT2xteElob25ldlQ3WU10T0hfNU1nUnYzNDFYWkJGdHduVS1NUDl1OVgycGsyalctZzVZZDJQX0JydGVRbW1VOG4zeTQ3QXFfdXkwMUk5TmRDSXpoUQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-22",
+   "title": "The Kingsbury",
+   "source": "Time Out Worldwide",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xQVJqT2NvcUg3N01CZVdqdWozSzVmYnV1dFJCS2hsOXRBbzlycGp0VmJ5RTVGalJhMHpYN1VjcnZJdVRmTEtNRFVUTkVwSHV2clBHLW1ldUt0N3NJZlhLSm94Ym8?oc=5",
    "tags": [
     "general"
    ],
@@ -5122,7 +5135,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-12-08",
@@ -5202,18 +5216,6 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Fayette Academy Boys Varsity Basketball @ Kingsbury",
-   "source": "MaxPreps",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd3d2RU1lVFk2Y0ttTW5VR29yTHhOd092SGg4TmZpQUZIVk9WeGNNS0p4YmxpSENjZy1lMXRPcVVIQkxaVWV5R0gzWi1fc0ZILXZIYjlyRFB0bTc0d1M1ZXhLTzNjVUhQQlJJb1NzZFpjX3VVMjJYRDRHcFZybFlJM1UtQjlUbEpmb3UxZzJoUXl1OEpjWlhkNG1yQWxuc29MN3JsYy05S2pFWUNUc3RhXzkxME9GeUstZjYtV1huT2ZmSXRXUzUwLURTVjlmN3ZraFl1Vl9NVE4?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5222,7 +5224,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8590,
+  "events": 8613,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5238,25 +5240,25 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 59,
-    "excess_move": -0.087,
-    "se": 0.201,
+    "n": 60,
+    "excess_move": -0.092,
+    "se": 0.197,
     "n_toned": 28,
     "hit_rate": 0.357,
     "prior": 1.5,
-    "t": -0.43,
+    "t": -0.47,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 320,
-    "excess_move": 0.04,
+    "n": 321,
+    "excess_move": 0.037,
     "se": 0.081,
-    "n_toned": 182,
-    "hit_rate": 0.577,
+    "n_toned": 183,
+    "hit_rate": 0.574,
     "prior": 1.5,
-    "t": 0.49,
+    "t": 0.46,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5286,13 +5288,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 337,
-    "excess_move": -0.001,
+    "n": 338,
+    "excess_move": -0.005,
     "se": 0.077,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.01,
+    "t": -0.06,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5322,31 +5324,31 @@
     "weight": 0.8
    },
    "management": {
-    "n": 276,
-    "excess_move": -0.126,
+    "n": 280,
+    "excess_move": -0.116,
     "se": 0.069,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.83,
+    "t": -1.68,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 6036,
-    "excess_move": -0.02,
+    "n": 6050,
+    "excess_move": -0.021,
     "se": 0.019,
     "n_toned": 304,
     "hit_rate": 0.497,
     "prior": 0.5,
-    "t": -1.05,
+    "t": -1.11,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 454,
+    "n": 455,
     "excess_move": -0.097,
     "se": 0.059,
     "n_toned": 14,
@@ -5370,13 +5372,13 @@
     "weight": 0.2
    },
    "product": {
-    "n": 687,
-    "excess_move": -0.128,
+    "n": 688,
+    "excess_move": -0.13,
     "se": 0.045,
     "n_toned": 26,
     "hit_rate": 0.385,
     "prior": 0.4,
-    "t": -2.84,
+    "t": -2.89,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5400,7 +5402,7 @@
   },
   {
    "week": "2026-01-12",
-   "n": 3,
+   "n": 2,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5456,7 +5458,7 @@
   },
   {
    "week": "2026-03-16",
-   "n": 4,
+   "n": 3,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5729,7 +5731,7 @@
   },
   {
    "week": "2026-12-21",
-   "n": 12,
+   "n": 13,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
