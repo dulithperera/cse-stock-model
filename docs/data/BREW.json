@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 03:30 (Colombo)",
+ "generated": "2026-12-29 03:11 (Colombo)",
  "symbol": "BREW.N0000",
  "name": "Ceylon Beverage Holdings PLC",
  "sector": "Food & beverages",
@@ -4054,12 +4054,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-25",
-   "days": 479,
+   "to": "2026-12-28",
+   "days": 480,
    "start": 16626.48,
-   "end": 20790.95,
-   "ann_return": 0.1197,
-   "ann_vol": 0.1577,
+   "end": 20678.81,
+   "ann_return": 0.1161,
+   "ann_vol": 0.1576,
    "max_drawdown": -0.1825
   }
  ],
@@ -4069,7 +4069,7 @@
   "roe": 0.2634,
   "payout_cash": 0.54,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.1216,
+  "cost_of_equity": 0.1222,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "dps_annual": 93.37,
@@ -4690,11 +4690,11 @@
  "sector_coe": {
   "members": {
    "CTC.N0000": {
-    "implied": 0.121,
+    "implied": 0.1209,
     "used": true
    },
    "DIST.N0000": {
-    "implied": 0.1089,
+    "implied": 0.1095,
     "used": true
    },
    "LION.N0000": {
@@ -4702,19 +4702,19 @@
     "used": true
    },
    "CCS.N0000": {
-    "implied": 0.1122,
+    "implied": 0.1121,
     "used": true
    },
    "CARG.N0000": {
-    "implied": 0.1099,
+    "implied": 0.1105,
     "used": true
    },
    "KFP.N0000": {
-    "implied": 0.0938,
+    "implied": 0.0945,
     "used": false
    },
    "BFL.N0000": {
-    "implied": 0.1563,
+    "implied": 0.1565,
     "used": true
    },
    "HARI.N0000": {
@@ -4722,19 +4722,19 @@
     "used": false
    },
    "LLUB.N0000": {
-    "implied": 0.1234,
+    "implied": 0.1236,
     "used": true
    },
    "RICH.N0000": {
-    "implied": 0.0816,
+    "implied": 0.0817,
     "used": false
    },
    "SUN.N0000": {
-    "implied": 0.1159,
+    "implied": 0.1167,
     "used": true
    },
    "HHL.N0000": {
-    "implied": 0.1216,
+    "implied": 0.1222,
     "used": true
    },
    "SINS.N0000": {
@@ -4742,11 +4742,11 @@
     "used": true
    },
    "RAL.N0000": {
-    "implied": 0.0895,
+    "implied": 0.0898,
     "used": false
    },
    "LMF.N0000": {
-    "implied": 0.1045,
+    "implied": 0.1048,
     "used": false
    },
    "LAMB.N0000": {
@@ -4758,7 +4758,7 @@
     "used": true
    },
    "GRAN.N0000": {
-    "implied": 0.1693,
+    "implied": 0.1697,
     "used": true
    },
    "TAFL.N0000": {
@@ -4774,7 +4774,7 @@
     "used": true
    }
   },
-  "median": 0.1216,
+  "median": 0.1222,
   "n": 15
  },
  "sector_pb_fit": null,
@@ -4808,45 +4808,45 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8613,
+  "events": 8630,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 124,
-    "excess_move": -0.126,
-    "se": 0.086,
-    "n_toned": 86,
-    "hit_rate": 0.558,
+    "n": 127,
+    "excess_move": -0.139,
+    "se": 0.084,
+    "n_toned": 89,
+    "hit_rate": 0.562,
     "prior": 1.5,
-    "t": -1.47,
+    "t": -1.65,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
     "n": 60,
-    "excess_move": -0.092,
+    "excess_move": -0.091,
     "se": 0.197,
     "n_toned": 28,
     "hit_rate": 0.357,
     "prior": 1.5,
-    "t": -0.47,
+    "t": -0.46,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 321,
-    "excess_move": 0.037,
-    "se": 0.081,
-    "n_toned": 183,
-    "hit_rate": 0.574,
+    "n": 323,
+    "excess_move": 0.033,
+    "se": 0.08,
+    "n_toned": 185,
+    "hit_rate": 0.573,
     "prior": 1.5,
-    "t": 0.46,
+    "t": 0.41,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4864,13 +4864,13 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 64,
-    "excess_move": -0.01,
-    "se": 0.155,
-    "n_toned": 17,
-    "hit_rate": 0.529,
+    "n": 65,
+    "excess_move": -0.027,
+    "se": 0.154,
+    "n_toned": 18,
+    "hit_rate": 0.556,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.18,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4924,49 +4924,49 @@
     "weight": 0.8
    },
    "general": {
-    "n": 6050,
-    "excess_move": -0.021,
+    "n": 6057,
+    "excess_move": -0.022,
     "se": 0.019,
-    "n_toned": 304,
-    "hit_rate": 0.497,
+    "n_toned": 305,
+    "hit_rate": 0.495,
     "prior": 0.5,
-    "t": -1.11,
+    "t": -1.16,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 455,
-    "excess_move": -0.097,
+    "n": 456,
+    "excess_move": -0.098,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.64,
+    "t": -1.66,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
-    "n": 189,
-    "excess_move": -0.105,
-    "se": 0.097,
+    "n": 190,
+    "excess_move": -0.107,
+    "se": 0.096,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.08,
+    "t": -1.11,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 688,
-    "excess_move": -0.13,
+    "n": 690,
+    "excess_move": -0.131,
     "se": 0.045,
     "n_toned": 26,
     "hit_rate": 0.385,
     "prior": 0.4,
-    "t": -2.89,
+    "t": -2.91,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5095,10 +5095,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.35,
-  "usd_lkr_date": "2026-12-25",
+  "usd_lkr": 333.63,
+  "usd_lkr_date": "2026-12-28",
   "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.4,
+  "usd_lkr_1m_pct": 3.3,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5123,7 +5123,7 @@
   {
    "week": 3,
    "p10": 2335.185531773849,
-   "p25": 2436.9335605014567,
+   "p25": 2436.933560501456,
    "p50": 2553.256219335218,
    "p75": 2673.420380716541,
    "p90": 2782.7224729248915,
@@ -5152,14 +5152,14 @@
    "p10": 2291.360741469905,
    "p25": 2421.8308884200587,
    "p50": 2590.5183655254477,
-   "p75": 2762.510062196541,
+   "p75": 2762.5100621965407,
    "p90": 2921.325106032621,
    "fair_value": 3299.0500136603378
   },
   {
    "week": 7,
    "p10": 2269.6104299997614,
-   "p25": 2416.3395301897913,
+   "p25": 2416.3395301897917,
    "p50": 2591.148444123323,
    "p75": 2780.6113141162323,
    "p90": 2954.310125407514,
@@ -5198,7 +5198,7 @@
    "p25": 2461.1321256692963,
    "p50": 2683.2216458370403,
    "p75": 2916.6777883190107,
-   "p90": 3158.8659908567925,
+   "p90": 3158.865990856792,
    "fair_value": 3383.671881993706
   },
   {
@@ -5213,7 +5213,7 @@
   {
    "week": 13,
    "p10": 2268.759816630369,
-   "p25": 2473.6055677698096,
+   "p25": 2473.605567769809,
    "p50": 2727.909578984646,
    "p75": 2994.2876319119723,
    "p90": 3233.4047862916455,
@@ -5242,14 +5242,14 @@
    "p10": 2289.3480638843484,
    "p25": 2501.7747990114603,
    "p50": 2782.8899726853147,
-   "p75": 3083.7988596403143,
+   "p75": 3083.798859640314,
    "p90": 3368.9668075355503,
    "fair_value": 3470.4643329404266
   },
   {
    "week": 17,
    "p10": 2279.4788057355386,
-   "p25": 2516.1350338535,
+   "p25": 2516.1350338534994,
    "p50": 2801.4313024562343,
    "p75": 3109.058814074171,
    "p90": 3413.114176245075,
@@ -5313,8 +5313,8 @@
    "week": 24,
    "p10": 2302.0750501782522,
    "p25": 2581.6849588353884,
-   "p50": 2912.9343437349908,
-   "p75": 3292.297675574689,
+   "p50": 2912.9343437349903,
+   "p75": 3292.2976755746886,
    "p90": 3674.810600291994,
    "fair_value": 3613.9865678244555
   },
@@ -5365,11 +5365,11 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 5,
+    "ours": 6,
     "ref": null,
     "diff": null,
     "status": "warn",
-    "note": "No trade for 5 trading days: thinly traded or suspended, so the price may be stale.",
+    "note": "No trade for 6 trading days: thinly traded or suspended, so the price may be stale.",
     "source": null,
     "fmt": "int"
    },
@@ -5464,7 +5464,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "86 days old. Current.",
+    "note": "89 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/BREW.N0000/statistics/"

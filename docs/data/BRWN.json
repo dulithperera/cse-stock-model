@@ -1,19 +1,15 @@
 {
- "generated": "2026-12-26 03:30 (Colombo)",
+ "generated": "2026-12-29 03:11 (Colombo)",
  "symbol": "BRWN.N0000",
  "name": "Brown and Company PLC",
  "sector": "Diversified holding company",
  "sector_group": "Diversified",
  "as_of": "2026-12-10",
  "price": {
-  "last": 110.25,
-  "date": "2026-12-24"
+  "last": 108.0,
+  "date": "2026-12-28"
  },
  "history": [
-  {
-   "date": "2024-10-29",
-   "close": 115.25
-  },
   {
    "date": "2024-10-30",
    "close": 114.0
@@ -2089,6 +2085,10 @@
   {
    "date": "2026-12-24",
    "close": 110.25
+  },
+  {
+   "date": "2026-12-28",
+   "close": 108.0
   }
  ],
  "history_weekly": [
@@ -4183,6 +4183,10 @@
   {
    "date": "2026-12-25",
    "close": 110.25
+  },
+  {
+   "date": "2027-01-01",
+   "close": 108.0
   }
  ],
  "regimes": [
@@ -4233,12 +4237,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-24",
-   "days": 477,
+   "to": "2026-12-28",
+   "days": 478,
    "start": 196.25,
-   "end": 110.25,
-   "ann_return": -0.2533,
-   "ann_vol": 0.3763,
+   "end": 108.0,
+   "ann_return": -0.2598,
+   "ann_vol": 0.3762,
    "max_drawdown": -0.4851
   }
  ],
@@ -4290,12 +4294,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-25",
-   "days": 479,
+   "to": "2026-12-28",
+   "days": 480,
    "start": 16626.48,
-   "end": 20790.95,
-   "ann_return": 0.1197,
-   "ann_vol": 0.1577,
+   "end": 20678.81,
+   "ann_return": 0.1161,
+   "ann_vol": 0.1576,
    "max_drawdown": -0.1825
   }
  ],
@@ -4305,25 +4309,25 @@
   "roe": -0.1056,
   "payout_cash": 0.3,
   "long_run_growth": 0.05,
-  "cost_of_equity": 0.1394,
+  "cost_of_equity": 0.1397,
   "coe_fallback": 0.14,
   "coe_premium": 0.0,
   "dps_annual": 0.0,
   "roe_incremental": 0.12
  },
  "valuation": {
-  "pe": -1.51,
+  "pe": -1.48,
   "pe_basis": "reported TTM EPS",
   "pb": 0.22,
-  "fair_pb": 0.224,
-  "fair_value": 110.27,
+  "fair_pb": 0.22,
+  "fair_value": 108.01,
   "implied_coe": null,
   "mode": "neutral",
   "sotp": null,
-  "pb_override": 0.2243,
+  "pb_override": 0.2197,
   "neutral_reason": "Loss-making holding company (owns most of Browns Investments); 0.23x book.",
   "reference_fair_value": 24.58,
-  "coe_basis": "sector-relative: Diversified median implied 13.9% + premium +0.0%",
+  "coe_basis": "sector-relative: Diversified median implied 14.0% + premium +0.0%",
   "earnings_check": {
    "ttm": -15506,
    "fy": [
@@ -4340,7 +4344,7 @@
   "dividend_yield": 0.0
  },
  "model": {
-  "sigma": 0.4196,
+  "sigma": 0.4194,
   "vol_method": "50% EWMA + 50% last 756 days x 1.20 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.4,
@@ -4352,213 +4356,213 @@
   },
   "xd_drop_ratio": 1.0,
   "results_week_vol_multiplier": 1.0,
-  "results_runup": -0.0187,
+  "results_runup": -0.0186,
   "results_study": {
-   "runup": -0.0187,
-   "post": -0.0219,
+   "runup": -0.0186,
+   "post": -0.0218,
    "vol_multiplier": 1.0,
    "events_used": 40,
    "method": "median of 40 past results",
    "detail": [
     {
      "day": "2017-02-13",
-     "runup": -0.0298,
-     "post": -0.0204
+     "runup": -0.0297,
+     "post": -0.0203
     },
     {
      "day": "2017-05-16",
-     "runup": 0.0071,
-     "post": 0.0842
+     "runup": 0.0072,
+     "post": 0.0843
     },
     {
      "day": "2017-08-09",
-     "runup": -0.0426,
-     "post": -0.0628
+     "runup": -0.0425,
+     "post": -0.0627
     },
     {
      "day": "2017-11-01",
-     "runup": -0.0035,
-     "post": -0.0568
+     "runup": -0.0034,
+     "post": -0.0567
     },
     {
      "day": "2018-03-02",
-     "runup": -0.0845,
-     "post": 0.0413
+     "runup": -0.0844,
+     "post": 0.0414
     },
     {
      "day": "2018-05-18",
-     "runup": -0.0153,
-     "post": -0.2571
+     "runup": -0.0152,
+     "post": -0.257
     },
     {
      "day": "2018-08-08",
      "runup": -0.0011,
-     "post": 0.007
+     "post": 0.0071
     },
     {
      "day": "2018-11-14",
      "runup": 0.0062,
-     "post": 0.0078
+     "post": 0.0079
     },
     {
      "day": "2019-02-25",
-     "runup": -0.0781,
-     "post": -0.0033
+     "runup": -0.078,
+     "post": -0.0032
     },
     {
      "day": "2019-05-10",
-     "runup": -0.1323,
-     "post": -0.0524
+     "runup": -0.1322,
+     "post": -0.0523
     },
     {
      "day": "2019-08-06",
-     "runup": 0.3657,
-     "post": -0.0514
+     "runup": 0.3658,
+     "post": -0.0513
     },
     {
      "day": "2019-11-18",
-     "runup": -0.0575,
-     "post": 0.0074
+     "runup": -0.0574,
+     "post": 0.0075
     },
     {
      "day": "2020-03-05",
-     "runup": -0.1203,
-     "post": -0.4472
+     "runup": -0.1202,
+     "post": -0.4471
     },
     {
      "day": "2020-05-04",
      "runup": -0.0011,
-     "post": 0.1711
+     "post": 0.1712
     },
     {
      "day": "2020-08-19",
-     "runup": -0.0128,
-     "post": -0.0492
+     "runup": -0.0127,
+     "post": -0.0491
     },
     {
      "day": "2020-11-16",
-     "runup": 0.0431,
-     "post": 0.0817
+     "runup": 0.0432,
+     "post": 0.0818
     },
     {
      "day": "2021-02-25",
-     "runup": -0.047,
-     "post": -0.057
+     "runup": -0.0469,
+     "post": -0.0569
     },
     {
      "day": "2021-05-03",
-     "runup": -0.0824,
-     "post": 0.0368
+     "runup": -0.0823,
+     "post": 0.0369
     },
     {
      "day": "2021-08-02",
-     "runup": 0.024,
-     "post": -0.0833
+     "runup": 0.0241,
+     "post": -0.0832
     },
     {
      "day": "2021-11-09",
-     "runup": -0.0209,
-     "post": 0.1394
+     "runup": -0.0208,
+     "post": 0.1395
     },
     {
      "day": "2022-02-10",
-     "runup": -0.1799,
-     "post": -0.1836
+     "runup": -0.1798,
+     "post": -0.1835
     },
     {
      "day": "2022-05-17",
-     "runup": 0.098,
-     "post": 0.2976
+     "runup": 0.0981,
+     "post": 0.2977
     },
     {
      "day": "2022-08-16",
-     "runup": 0.4238,
-     "post": -0.0552
+     "runup": 0.4239,
+     "post": -0.0551
     },
     {
      "day": "2022-11-18",
-     "runup": -0.1889,
-     "post": 0.1885
+     "runup": -0.1888,
+     "post": 0.1886
     },
     {
      "day": "2023-02-16",
-     "runup": -0.0812,
-     "post": 0.044
+     "runup": -0.0811,
+     "post": 0.0441
     },
     {
      "day": "2023-05-19",
-     "runup": -0.0765,
-     "post": -0.0275
+     "runup": -0.0764,
+     "post": -0.0274
     },
     {
      "day": "2023-08-03",
-     "runup": 0.047,
-     "post": -0.104
+     "runup": 0.0471,
+     "post": -0.1039
     },
     {
      "day": "2023-11-07",
-     "runup": -0.0692,
-     "post": -0.067
+     "runup": -0.0691,
+     "post": -0.0669
     },
     {
      "day": "2024-03-04",
-     "runup": 0.0618,
-     "post": 0.0475
+     "runup": 0.0619,
+     "post": 0.0476
     },
     {
      "day": "2024-05-08",
-     "runup": 0.1378,
-     "post": 0.036
+     "runup": 0.1379,
+     "post": 0.0361
     },
     {
      "day": "2024-08-13",
-     "runup": -0.0584,
-     "post": -0.0645
+     "runup": -0.0583,
+     "post": -0.0644
     },
     {
      "day": "2024-11-14",
-     "runup": -0.0099,
-     "post": -0.0234
+     "runup": -0.0098,
+     "post": -0.0233
     },
     {
      "day": "2025-02-14",
-     "runup": -0.1335,
-     "post": -0.0983
+     "runup": -0.1334,
+     "post": -0.0982
     },
     {
      "day": "2025-05-15",
-     "runup": -0.0136,
-     "post": 0.0516
+     "runup": -0.0135,
+     "post": 0.0517
     },
     {
      "day": "2025-08-15",
-     "runup": -0.038,
-     "post": 0.0329
+     "runup": -0.0379,
+     "post": 0.033
     },
     {
      "day": "2025-11-17",
-     "runup": -0.0165,
-     "post": -0.1079
+     "runup": -0.0164,
+     "post": -0.1078
     },
     {
      "day": "2026-02-18",
-     "runup": -0.0294,
-     "post": -0.0603
+     "runup": -0.0293,
+     "post": -0.0602
     },
     {
      "day": "2026-05-07",
-     "runup": -0.0384,
-     "post": -0.0623
+     "runup": -0.0383,
+     "post": -0.0622
     },
     {
      "day": "2026-08-06",
      "runup": -0.0137,
-     "post": -0.0085
+     "post": -0.0084
     },
     {
      "day": "2026-11-05",
-     "runup": 0.0548,
-     "post": -0.0033
+     "runup": 0.0549,
+     "post": -0.0032
     }
    ]
   }
@@ -4595,19 +4599,19 @@
    "date": "2027-01-22",
    "type": "macro",
    "label": "CBSL policy review (date TBC)",
-   "week": 5
+   "week": 4
   },
   {
    "date": "2027-02-12",
    "type": "results",
    "label": "Next quarterly results",
-   "week": 8
+   "week": 7
   },
   {
    "date": "2027-05-28",
    "type": "results",
    "label": "Full-year / Q1 results (est.)",
-   "week": 23
+   "week": 22
   }
  ],
  "events": [
@@ -4704,15 +4708,15 @@
  "sector_coe": {
   "members": {
    "HAYL.N0000": {
-    "implied": 0.1307,
+    "implied": 0.1311,
     "used": true
    },
    "VONE.N0000": {
-    "implied": 0.1543,
+    "implied": 0.1547,
     "used": true
    },
    "JKH.N0000": {
-    "implied": 0.0898,
+    "implied": 0.0906,
     "used": false
    },
    "CARS.N0000": {
@@ -4724,7 +4728,7 @@
     "used": false
    },
    "MELS.N0000": {
-    "implied": 0.0962,
+    "implied": 0.0968,
     "used": true
    },
    "CTHR.N0000": {
@@ -4732,19 +4736,19 @@
     "used": true
    },
    "CIC.N0000": {
-    "implied": 0.1596,
+    "implied": 0.1588,
     "used": true
    },
    "AEL.N0000": {
-    "implied": 0.1677,
+    "implied": 0.1685,
     "used": true
    },
    "SPEN.N0000": {
-    "implied": 0.1394,
+    "implied": 0.1397,
     "used": true
    }
   },
-  "median": 0.1394,
+  "median": 0.1397,
   "n": 7
  },
  "sector_pb_fit": null,
@@ -4763,6 +4767,151 @@
  "dossier": [],
  "debt_verdict": "Debt/equity 0.79x.",
  "news": [
+  {
+   "date": "2026-12-28",
+   "title": "Zac Brown and Kendra Scott Split Just Seven Months After Getting Married",
+   "source": "102.7 Coyote Country",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONXJYQ2FjVXhCaWthekR0SzhncUpqdlhLYm52RnVHNmdTZmVUN1lpdDQ3N3lfUE9kTGlLN05XbkppY2VYTFdSRE5LdmZjdk1yakRpTlB0X2c5YW5MZlFPeDhvX2MzRERqUWxvdkd0d2hEbm5fOFBOcmc0Nk1KbTdoaHF6X2VBdVZzSDNVVjQyZW45TVR1SDFiLUpsUmxUMk1aQkRySE9FbmRweVF4VVdJMUxB?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Zac Brown and Kendra Scott split after just 6 months of marriage as reason for breakup is revealed",
+   "source": "AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hNmJkMlpLNFdfa0w1dHRzU3hpWlBCbjNDWjg4NnVYSmtMNTQ3c2QwM0F3ODZPX0JLRk9uZXhXb2g5VDM3cGtGR0lfY3R3UnZfNXJDNUtyYS1qSlVzQnpRWjFQTjRyaElDQ29Nd1kzUmZLSUVrOTlRdlhkcms?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": [
+    "rova"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Scotland's Brown and McBeth poised to exit Glasgow in summer",
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByeVIxd0VySHlFQmF6YXVTZ0ltVUtwLWM5c3ItY1dWLS0wT0QtMWdMSmlGdTJhclBXMk53MndZSGl1eVhVLTFFaTdfS3VrYjRzc0ZoYzR5MHMxS2thOFhJeGVGNktGcFZRVV9Faw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Brown and Paulding Set Career Highs as Men\u2019s Basketball Beats Cairn, 121-48",
+   "source": "BVM Sports",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1FYX1pVQm91NERCd0FtTU9uclVJeUp1TFNHQmwtLXRmT1MzTW9wTnhTd1QxQVNiQ2poTHBUTnFTSmRtUEdtRDFmYWF5Sm5xNER5ak1EdHV3aWdEeVh3andKWWl0WEJsckMwWU1kdm9jc0lBYkNONTNPWHYxcXRpU2U3R3NBMzFFdFI5c1dhd3BLT21VeTdFakZ6T01tVlI1M2FuUE9SR2t1Zzg?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 1.0
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Montaric Brown and other Jaguars whose stock is soaring after Cowboys win on SNF",
+   "source": "Black and Teal",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYlM3aVdseWlyOWJLRFpKUDRmOFFqRndXekxEeGNybmZIbWpQLVFJSDJBaE1mcGRCa2tGYjZLNkFsVDlLek05RG5kNEdDLU5UQ09neTRXTy1JVDVlSjBHdlNMSWJqRHNoUFBWc29PbjU5dVFSYWNVQ3BSRFpIazF0QW5fa0U2aHdMNm82Q0tNZ18xYXVwNDhmb29PTG1aZTJ6RWdhd3RHVU8?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Zac Brown and Kendra Scott Confirm Split Seven Months After Their Wedding",
+   "source": "Complex",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMlJzenFiLXdZYktlN2xaVGZ0cE41YWdwVl9WVFQwZ1VsbS1EaEI2RGlkSFQwOThzb250MXFwSXctdkxES1ZIRllpOVhwNzZfV2ZtS3FzbV9JQ1dxY0VQMi1XbmNlaHFGZUdUSXBsVUp2NHdjUGxtSlFWdjhJclhtZkk4d1R5eFhyN3JNT3NlRQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": [
+    "Parade Magazine",
+    "USA Today"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Zac Brown and Kendra Scott split months after Greece ceremony, rep confirms",
+   "source": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nRTlFQmM2MnhIUER6Y21iUGJSbF9xYjljVVAwUmRVVnpVVzktR0VTaml3V2hndVBWMmtDamlVZERQOTlFenY5NmQtaEVKX0dl?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": [
+    "TMZ"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Zac Brown and Kendra Scott Break Up 6 Months After Wedding Ceremony in Greece",
+   "source": "E! News",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcDJvdWNMOFZCZWI5YzVTdk5QOUlZR2ZKU2cxejl0bXRQb1VuQVpGUHA1UzFoTy1xMlZVMEFTVDZPQ0ZpRnV2TmZZSmVmWmp0OXZhbjVCNnNRXzNJbEE0VW1fZGFrcmRVRlpzdzNkUmVtUVNVbUNnN04tT0ZGX3dPcF9iOGlxQU5IbGREcjFMbGRub3dPLXJEYzRuSEtLLUUxOHJiUTJZQ2lRVkQxNjRNZ200VjYySjFtX2hvUVpRUQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Are Zac Brown and Kendra Scott divorced? They have separated, seven months after their wedding",
+   "source": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYmkwUjVGUEdCRFJSYVhsc3daOWxpU0I5NHNYb0J2bjhkUlJfdE42MjlPMm1qWC1SdjYtd1RrdFl5V1NDcl9nNldtaGpfNWxnODljYnFkSHlQYjRqRVktX3lzdW5XUTU5bXBLenhVT2pCNGRZb05meTJEbkI4U25lY1lvcndsNExUNVZlcENtU28xT1o1R2o4U3RoYngtZlFUQmNKUzFQQ2xpNnc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Zac Brown and Kendra Scott split just 7 months after dream wedding",
+   "source": "The Sun",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2NGeEYta2FFMEpaYjZFZjVDYnZsRGRfemh5VkJuSnp4RHNWNjNFdE91dTItT0pZS2drSEdINVFrbkpqYV90X05SdWotZWVwY1NSNnh3TFdOUTR4YVZybHB0Tm1EMWloeXBvbzFSQjc5djRjc29BUWVDNjEzald6WWsxajU4RWZ0U0hUc0dQUlNDNk1GcjNTeDNn?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0,
+   "also_in": [
+    "The Tennessean"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Zac Brown and Kendra Scott Part Ways After Marrying in May",
+   "source": "Wide Open Country",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUFo2UkRWVFZnUHJIalU1WmwtWkZEU1Y5S00tVDQzdmR2amJKaVVfREw4dTFtMTlaazBFLXRheVpqalNFaUFtT1lOQ0tnY1dfQnh0ckdtZEtSZVAyYW5OUU4xTnlqQWNRcFR3cTVzS0lNajhqZTlJMjUxeGdhbVNMUmlzb1BSaUxBSWQ0Q2ZlbXkxSnJEWnc?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Storing Your Avocados This Way Is Turning Them Brown and Mushy\u2014Here\u2019s How an Avocado Grower Keeps Them Fresh",
+   "source": "EatingWell",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUURTVDE5azAxdzcxaUFZTGVhcDBucEYtSHA4eXZJT3YycWN2clVxaV9faHpzSlBsTnlYWUlhcml0aXR5MlUtMVlLTXlBblRYRk9Qck92bWhVdEpkbDNLZkViQTU1eGszeTE4ck1oVV9lcnVGUXZpTlVrY3plOTh1bERNRk9KazJhbDdz?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
   {
    "date": "2026-12-25",
    "title": "Yellowjackets\u2019 Stars Jasmin Savoy Brown and Liv Hewson Unpack Tai and Van\u2019s Heartbreaking Episode 6 Decision",
@@ -4784,8 +4933,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-25",
@@ -4796,8 +4944,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-24",
@@ -4819,8 +4966,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-24",
@@ -4832,8 +4978,7 @@
     "product"
    ],
    "weight": 1.0,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-22",
@@ -4855,8 +5000,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-22",
@@ -4912,8 +5056,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-22",
@@ -5001,8 +5144,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-18",
@@ -5080,187 +5222,49 @@
    ],
    "weight": 0.5,
    "tone": 0.0
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Brown and Warren Will Chair the Senate Panels That Oversee the CFTC and SEC",
-   "source": "unchainedcrypto.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONUdrbEVtLWFqN3dzRFZyX040QmxMbVl0UFdPNnNnN3BJZ0pUam52cGhTSDZXdkt4YmFRWFM1djExRzVENjZXWHlwaDljaXFzdllydU9fZEwzdjRNVllXbnNQaGs0c3kxeHU2MFpQejhUZ3FiVTFNUFFHN1BYSXBVSjZPUzN6ZDRNRXhmLXlEQlBkdWFZbDRxX0w2LUJSTEhXbHZWWDRmQQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Chris Brown and Usher Wrap The R&B Tour With $450 Million and 2.3 Million Tickets Sold",
-   "source": "DancehallMag",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSkxkZDVUN1dVSXV1NEdnVTk4cjRESDBmMTJvS2NERHR0QWxoeENQLVd4TVA1QnE1RWduYTJ3Z2pHeGlsTDhsUWdSS2VCRVh0eDFCV2d5RXhKSExuYkZiNU1TM0RuRWNSRnp0cENrVWVCbnZ1a3YyXzVRY3FXd3A5TzIweGRxalcwTGVxSUpLOWhMcTktS2FJZ3ZoOFFJUnFCVEFBcVpBeDk3VnlTTnljdWdMX0hSb2tGYXNkOXcxRGxWbkVDWjA2a1UwbkctQms?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Brown and Stella admit McLaren 'made the wrong decision",
-   "source": "Formula 1",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV3FQMmpEeGRCX3JpcG5IbVhYQXYtWHFETllSM0hzVTRySUpzeVlqM3ZuLVZPdlduYzFXNEZRVWFuemRRRTc3VncyVFd5NHhJTVpJNGcxWkkwblctQVlZR2o2Tm5vOG5YRWlrSUVDT2hYUmJmRGtId0RuQlBteG1HRUJoYkVpWVNkZGxiV2hkRVhvY3RYeEhDOXdkWjZTd1BGVVRFbkRyX2lYM2hBWXRYem53Nnh2cmNad012WkROMjVfYjROcnNOVEZrYVZSd0UtcEh0a2pTTUJFWnNB?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Curiosity Media: ex-STX chief Sam Brown and Dustin Thomason bet on lean budgets with Lionsgate",
-   "source": "Martin Cid Magazine",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWF9lcGpobzNaVm45SHk3c3hfa0hGMlQ4bDR2R3B5YmpWZkFOeGZob1JwRTNEZFFKM2trWnFJRC1LQ245Yi1zRVFKeGlRcDg2c0lCeFh1TDd0UzJJdEYtSmVXRkhUbjJpa25jVmtqMVNVanJuYlRqRUhTanRDenEwQ2ZlVEpmdnFHdFpXdGZtU091S2o5NjlxRjRheE4?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Brown and Wade nearing returns for skidding Sixers",
-   "source": "NBC Sports Philadelphia",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc18yR01iT3BJdzBpdUpFbmdVbDVjeUdMeGRkTW5wR0N2QXR5bDQyZ1RRbGpTY2tEODZaaG94WW1OYXdJOXFLV0RpN0twbDdyZFBqOVVvWGhyX3RrVXZ0Rk9YWVc1UFJNelU1ZkhYbVAyQ042aEsweDJ1dmVRUXZSSmVkeDF2Nld1bUtvNy0wQnhnbFpWbW1VZmRvMFVMamJDNjFINHJTdDl6VHZDUzRIUy1RY19FbXFLdW1zOUFjUVE0UUYxM2N4MVp2S2HSAdQBQVVfeXFMTkRRcWhYVGdoVzcxc2M0WFZEYWhhcUhJSU1SNVNoVEhndnVnZVpYWGpIRWxWU2pxR0dpYy1LakF6OFRkVm9FNXFUR1R4SkVhdWZWUjdpNGp2TGR4VV85eF9oVUlHUUlqRGFtSUpEOC1PRUUtMERvZ3djV1JrQ1FzMmhhMWotSXRUVDBxSTdVbXZKMVU5dzJpU29PNEI1SXNON1F2RGtCOUQzVlV3OVFtTWZmbXUwN0s2c2U4Z2lkeExyOXdvaEVrNlNfZk1xdHpMVW10Qjc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "NBC10 Philadelphia"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Nick Nurse provides a positive update on Jaylen Brown and Dean Wade's injuries",
-   "source": "NBC Sports Philadelphia",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTGs0QUtwb2Z6R29ZRFFvckFUamc5djJDdGJNSV85cGZ1aXpfYU9uUUxpUXdrYmFROW1CSldyR2pYZDVQWmF1WkNFRkNNaW9MSUF1Q2c4d2xsWTI5VGRCY0dtbG1tWXFlb2lOUHhFdGFPeGtPQ0IwZ1ZkLUVrZzZXQUctaFZuTUJiSEZiOWhZTjRvWVhtbTVFQ2swYUVKVE1tS3FVdmdNd0tSdTQxbEp2NU1sOTZfaE9ZSlM1V2RHTFoxdVlnNE9qaExhd3FXQy1rR0dtV0RXV21KeWlEV0tIdTJXcHpBRU3SAe8BQVVfeXFMTkZhSjVDbHdQdzkwU3JXb0hQaW5SM2JhOXdnQl80b2hOZUlkZVh3VEdCQ0Q0MVBBREtOQTZTUHlrVWpnRWdZaFpNdFJ2YlktVmdVVzJ1WmV4U2FVLW9HeHlzZkNUelpJUGFvYW01czFJVzdHelVETDAwVXQtOFRTYVBjUFR5dnczVE8xN1lXLS1odlNlUmMxcldJV0JweG5aV3NlY1lBOGRWN1JGckdISzFhb2VCY3VkUGtLbTgwYkMxMkhaT1I1Z1ljamNRWGluWlBCZzlrNE1DeVd3ZzFlMnhLcHk2VlhLYTF4Z29QcTg?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Brown and Canfin From Men\u2019s Soccer Earn Spots On USC Scholar Squads",
-   "source": "Tufts Athletics",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2lLLVRvbFZMU3dmUFVjTTV0ZFYybzVaTHNjLW9obGkwOEtiWTM1NktNenBMeUFZcUVDcFZCS0FuOHpGZS1JUjROQld4RE1DUmhmMlBtdXpSRUk1bzhfOWp3QzVSS0hqQy1BcUtJZ1JVU01ZZ0NmZW5mTUhZUE8wYmVXN1N6MHZNOTZ3N2Q3b0YzcWZKZWtLR3kzZTgtSkFPa3NpZTFHd0NqTG9ZV0FhVmZYRWVoNjJ1TEdXXzh3Q3hnTnc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "gotuftsjumbos.com"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Lost Dog, Brown and White Senior Pit Mix in Robbins UPDATE: FOUND",
-   "source": "thepilot.com",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTWFiSDI4bXVwYXhzZ0xod0tNMm80SDBoNlpsaFpVN19JNHdIa2djcTdoTWpIdmEtS3QyblA0LTN5N3NRdlB6RHJSbVgyQmNtQXI5NTVGdi1vR3ZUYUZoajJlTzJ6TC05NmRWVE1NVGFfUG84V1k3ZnlEZVhBMnJwZ2FLbHNtMlNMenlVMy1JOXRlbzNRQzhUNV9vWlo1RVlydUEtcXhBcnlzSTIwU0tnXy1qWW1hTHBGbE5odUdXcmxIVUZyOEpmNVVVdzJkT2tv?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Players of the game: Avery Brown and Kate Oyer",
-   "source": "www.reformer.com",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRDRhUllyVU9iUGFESUlnRWc1ZFZOekJON0NUVmJteXp4NVJLb3BkSHRLeFBtVnRvYUNXajEwMGxuSWhyTjd5cE8xXzBTam9ld3ZwQ2NfY2xCT2g5LWRPRndSczBMd2J5VlFUSzBILVJrQlVPTGc3WmZ3YkRHS3NhVmw0RG1IQ0VwMmc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Jets prospects Garrett Brown and Fabian Wagner facing lengthy injury absences with Manitoba Moose",
-   "source": "Illegal Curve Hockey",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTHVjRVpHM1FYZkFOMTl4a3FWWGlXdHVSUVpsVWRENnNKNG4ybl9nZ3BoRDdURWtKQVhpbTFUdlg4NnFqdVNNTVlMZG1QVEJ1Tk81MTRxY2w1dldmX3JxdjZJWlVHSUJiMVpBWUdYY0xVZVoyd203bWk1Z01EcFpnS1VsQlhPckZVYTlhSmJRLUhGcTZTOWYwTWptdzBPb1poN3VTWkFBSnJCUFRxeFFpbC1MZXdlbVkwWEpOODZyejA?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Kyler Brown and Laila Campbell Featured on 2027 Big Ten Indoor Watchlist",
-   "source": "Ohio State | Official Athletics Website",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzlZdEx4QTQ1RXo4cVpPZVNJeGhaQnpZN0Z3TGhyU1FySlk0SU1XSmpPRFB3aldRUE5aSlpsaS1fQm9PQ0J5OXExTDZDZmVwMUJNN0o0eTFIcEJZdWpWM3plcWJUdW5JNFBjQUplSGsyLVJ1Q3RvU0g3YVBuYUZ3SUdFSldjN1hmUVpfZWh4QVFIUU9zTW9YWVVuN3RLU25WZkRmNk9NTUFmUlRhMEp3QTlyajVNM1lNQ1F2aXhObEF6VE5MdzB4R3pXa1ZjLXlV?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Kadon Brown and Amy Crane show us how to go from the desk to the dance floor",
-   "source": "WJTV",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGk4b3NOSXI0Q1ZGUjNfRzJtNk9fdnRMTzhqdHZacjBqRlQ3SmQ0X2hrWkhoMmRkeXVXQmhFQzRxaHNQUDJBcldyQmNvM1ppcVVzbnhleEY1UUZucktpZWlLQjJ0bm1uY0hpSTNuVTNLOWJTZTVjYUYyQ3FhS0JqLV9NSVJCcUUtMHAtNHA1eVQ5V1k3el95Yno1cmhVek1SNXJQaGVqZDNOV0RpNEtYSC11UQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0
   }
  ],
- "sentiment": 0.0,
+ "sentiment": 0.025,
  "news_calibration": {
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8613,
+  "events": 8630,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 124,
-    "excess_move": -0.126,
-    "se": 0.086,
-    "n_toned": 86,
-    "hit_rate": 0.558,
+    "n": 127,
+    "excess_move": -0.139,
+    "se": 0.084,
+    "n_toned": 89,
+    "hit_rate": 0.562,
     "prior": 1.5,
-    "t": -1.47,
+    "t": -1.65,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
     "n": 60,
-    "excess_move": -0.092,
+    "excess_move": -0.091,
     "se": 0.197,
     "n_toned": 28,
     "hit_rate": 0.357,
     "prior": 1.5,
-    "t": -0.47,
+    "t": -0.46,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 321,
-    "excess_move": 0.037,
-    "se": 0.081,
-    "n_toned": 183,
-    "hit_rate": 0.574,
+    "n": 323,
+    "excess_move": 0.033,
+    "se": 0.08,
+    "n_toned": 185,
+    "hit_rate": 0.573,
     "prior": 1.5,
-    "t": 0.46,
+    "t": 0.41,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5278,13 +5282,13 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 64,
-    "excess_move": -0.01,
-    "se": 0.155,
-    "n_toned": 17,
-    "hit_rate": 0.529,
+    "n": 65,
+    "excess_move": -0.027,
+    "se": 0.154,
+    "n_toned": 18,
+    "hit_rate": 0.556,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.18,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5338,49 +5342,49 @@
     "weight": 0.8
    },
    "general": {
-    "n": 6050,
-    "excess_move": -0.021,
+    "n": 6057,
+    "excess_move": -0.022,
     "se": 0.019,
-    "n_toned": 304,
-    "hit_rate": 0.497,
+    "n_toned": 305,
+    "hit_rate": 0.495,
     "prior": 0.5,
-    "t": -1.11,
+    "t": -1.16,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 455,
-    "excess_move": -0.097,
+    "n": 456,
+    "excess_move": -0.098,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.64,
+    "t": -1.66,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
-    "n": 189,
-    "excess_move": -0.105,
-    "se": 0.097,
+    "n": 190,
+    "excess_move": -0.107,
+    "se": 0.096,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.08,
+    "t": -1.11,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 688,
-    "excess_move": -0.13,
+    "n": 690,
+    "excess_move": -0.131,
     "se": 0.045,
     "n_toned": 26,
     "hit_rate": 0.385,
     "prior": 0.4,
-    "t": -2.89,
+    "t": -2.91,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5495,10 +5499,17 @@
   },
   {
    "week": "2026-12-21",
-   "n": 18,
+   "n": 19,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
+  },
+  {
+   "week": "2026-12-28",
+   "n": 11,
+   "pos": 1,
+   "neg": 0,
+   "tone": 0.091
   }
  ],
  "fund_hist": [
@@ -5561,246 +5572,246 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.35,
-  "usd_lkr_date": "2026-12-25",
+  "usd_lkr": 333.63,
+  "usd_lkr_date": "2026-12-28",
   "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.4,
+  "usd_lkr_1m_pct": 3.3,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 102.07365244412169,
-   "p25": 105.6628846624267,
-   "p50": 109.83215423967582,
-   "p75": 114.34559988200404,
-   "p90": 118.31028144505458,
-   "fair_value": 110.04665955862136
+   "p10": 100.04403413903177,
+   "p25": 103.56019266611648,
+   "p50": 107.64450813017943,
+   "p75": 112.0659034024868,
+   "p90": 115.94965772063495,
+   "fair_value": 107.78979538577403
   },
   {
    "week": 2,
-   "p10": 98.42385625139619,
-   "p25": 103.61537538594672,
-   "p50": 109.89285259118405,
-   "p75": 115.96804043451147,
-   "p90": 121.8118665847982,
-   "fair_value": 109.82340695242738
+   "p10": 96.51657207345308,
+   "p25": 101.60499911593615,
+   "p50": 107.75765768006953,
+   "p75": 113.71188942430203,
+   "p90": 119.43922540817175,
+   "fair_value": 107.57112129936823
   },
   {
    "week": 3,
-   "p10": 96.2720668074685,
-   "p25": 102.4022239699215,
-   "p50": 109.55196650010484,
-   "p75": 117.0924256676665,
-   "p90": 124.08443554260859,
-   "fair_value": 109.60060726071868
+   "p10": 94.3923013786751,
+   "p25": 100.39980968344173,
+   "p50": 107.40628806198737,
+   "p75": 114.7954179908451,
+   "p90": 121.64690233158628,
+   "fair_value": 107.3528908389652
   },
   {
    "week": 4,
-   "p10": 94.39214944895758,
-   "p25": 101.116198022146,
-   "p50": 109.06010098757817,
-   "p75": 117.76883590535836,
-   "p90": 126.04879282956468,
-   "fair_value": 109.37825956466375
+   "p10": 92.53742789414616,
+   "p25": 99.12610361344997,
+   "p50": 106.90980658322263,
+   "p75": 115.44260750163025,
+   "p90": 123.55501312073547,
+   "fair_value": 107.13510310457703
   },
   {
    "week": 5,
-   "p10": 92.6326385918141,
-   "p25": 99.83866956900275,
-   "p50": 108.94363683385555,
-   "p75": 118.77884791447565,
-   "p90": 127.75469557936066,
-   "fair_value": 109.15636294729512
+   "p10": 89.96238755009097,
+   "p25": 96.95723357199665,
+   "p50": 105.79502201455956,
+   "p75": 115.34123063410966,
+   "p90": 124.05299781703292,
+   "fair_value": 106.91775719804164
   },
   {
    "week": 6,
-   "p10": 90.28937262164689,
-   "p25": 97.82435691803954,
-   "p50": 107.83828995067316,
-   "p75": 118.35325784781466,
-   "p90": 128.3267589342579,
-   "fair_value": 108.93491649350558
+   "p10": 87.68329575803214,
+   "p25": 94.99716381341196,
+   "p50": 104.71682253514905,
+   "p75": 114.92232946256608,
+   "p90": 124.60190476138409,
+   "fair_value": 106.70085222301907
   },
   {
    "week": 7,
-   "p10": 87.86771406297635,
-   "p25": 96.20731672535557,
-   "p50": 106.44221080035553,
-   "p75": 117.88910107787969,
-   "p90": 128.69540075719758,
-   "fair_value": 108.7139192900444
+   "p10": 86.59735098187284,
+   "p25": 94.81228459845659,
+   "p50": 104.89371528085633,
+   "p75": 116.16842311563154,
+   "p90": 126.81169561925762,
+   "fair_value": 106.48438728498776
   },
   {
    "week": 8,
-   "p10": 86.77526711889136,
-   "p25": 96.21000907841741,
-   "p50": 106.71567333043544,
-   "p75": 118.63827609304533,
-   "p90": 130.58658392907645,
-   "fair_value": 108.49337042551356
+   "p10": 85.37672977599102,
+   "p25": 94.6547574500148,
+   "p50": 104.9854097223047,
+   "p75": 116.7088102838708,
+   "p90": 128.45692216488652,
+   "fair_value": 106.26836149124088
   },
   {
    "week": 9,
-   "p10": 85.6016844354896,
-   "p25": 95.2785347077127,
-   "p50": 106.9035992648401,
-   "p75": 119.43480409355568,
-   "p90": 132.93189739978354,
-   "fair_value": 108.27326899036402
+   "p10": 84.12118043206935,
+   "p25": 93.62588741791326,
+   "p50": 105.0435460329276,
+   "p75": 117.35051591496487,
+   "p90": 130.6054025986046,
+   "fair_value": 106.05277395088264
   },
   {
    "week": 10,
-   "p10": 85.14853716210271,
-   "p25": 95.17082006609895,
-   "p50": 107.00919939255766,
-   "p75": 120.32033896770841,
-   "p90": 134.61377089429243,
-   "fair_value": 108.05361407689192
+   "p10": 83.60414650591612,
+   "p25": 93.43969309472189,
+   "p50": 105.05686506212308,
+   "p75": 118.11854790830304,
+   "p90": 132.14334805303793,
+   "fair_value": 105.83762377482458
   },
   {
    "week": 11,
-   "p10": 84.07048660557534,
-   "p25": 94.57011814026544,
-   "p50": 107.16736694647604,
-   "p75": 120.92176094142118,
-   "p90": 135.72074209720222,
-   "fair_value": 107.8344047792349
+   "p10": 82.49540436170014,
+   "p25": 92.79311727534423,
+   "p50": 105.14739255630494,
+   "p75": 118.63570460817738,
+   "p90": 133.1475798129904,
+   "fair_value": 105.62291007578203
   },
   {
    "week": 12,
-   "p10": 83.26565941371278,
-   "p25": 93.75426871880961,
-   "p50": 107.02798171438808,
-   "p75": 121.8288656239417,
-   "p90": 136.7924420102502,
-   "fair_value": 107.61564019336832
+   "p10": 81.67003687938511,
+   "p25": 91.95245260583812,
+   "p50": 104.96443985888598,
+   "p75": 119.47258060275169,
+   "p90": 134.13934020951794,
+   "fair_value": 105.40863196827027
   },
   {
    "week": 13,
-   "p10": 82.17729582786455,
-   "p25": 93.13005693611534,
-   "p50": 107.30093110556693,
-   "p75": 122.79205021122979,
-   "p90": 137.23499392520887,
-   "fair_value": 107.39731941710154
+   "p10": 80.57752783638661,
+   "p25": 91.3116228442964,
+   "p50": 105.19869766235756,
+   "p75": 120.37857776034708,
+   "p90": 134.53051518842545,
+   "fair_value": 105.19478856860103
   },
   {
    "week": 14,
-   "p10": 81.81141614381201,
-   "p25": 92.65022743693555,
-   "p50": 107.11152689777848,
-   "p75": 123.14628255974684,
-   "p90": 138.92602251758558,
-   "fair_value": 107.1794415500742
+   "p10": 80.20065129179972,
+   "p25": 90.82067393048082,
+   "p50": 104.98914938161943,
+   "p75": 120.69815610663892,
+   "p90": 136.15637269739443,
+   "fair_value": 104.98137899487874
   },
   {
    "week": 15,
-   "p10": 80.88688839395877,
-   "p25": 91.98531709278367,
-   "p50": 106.93195405972703,
-   "p75": 123.54759241898466,
-   "p90": 140.36922417729795,
-   "fair_value": 106.9620056937525
+   "p10": 79.28168390730018,
+   "p25": 90.15433838054375,
+   "p50": 104.79593976725137,
+   "p75": 121.07133794552641,
+   "p90": 137.54744595639391,
+   "fair_value": 104.768402366997
   },
   {
    "week": 16,
-   "p10": 80.45488582631944,
-   "p25": 91.48077228291038,
-   "p50": 106.7256281731671,
-   "p75": 123.82493383741757,
-   "p90": 140.73546994431464,
-   "fair_value": 106.74501095142554
+   "p10": 78.84901699150699,
+   "p25": 89.64934003248358,
+   "p50": 104.58131254782307,
+   "p75": 121.32846712502317,
+   "p90": 137.88965166894508,
+   "fair_value": 104.55585780663482
   },
   {
    "week": 17,
-   "p10": 79.0439241389231,
-   "p25": 91.19256481461886,
-   "p50": 106.53067892054884,
-   "p75": 123.8704866784989,
-   "p90": 141.78132683313348,
-   "fair_value": 106.52845642820152
+   "p10": 77.46010578436724,
+   "p25": 89.35923214903248,
+   "p50": 104.38125442588115,
+   "p75": 121.36248040082464,
+   "p90": 138.90173823162868,
+   "fair_value": 104.34374443725312
   },
   {
    "week": 18,
-   "p10": 78.35968121790695,
-   "p25": 90.74170090964503,
-   "p50": 106.22912752078832,
-   "p75": 123.96363978924595,
-   "p90": 142.16752895832505,
-   "fair_value": 106.3123412310042
+   "p10": 76.7849696225443,
+   "p25": 88.91194337938018,
+   "p50": 104.0792566601109,
+   "p75": 121.44591947868551,
+   "p90": 139.2709889826867,
+   "fair_value": 104.13206138409105
   },
   {
    "week": 19,
-   "p10": 77.87953665740527,
-   "p25": 90.48426487556152,
-   "p50": 106.25747947438042,
-   "p75": 124.1302299471954,
-   "p90": 142.84106666326258,
-   "fair_value": 106.09666446856905
+   "p10": 76.31108328849011,
+   "p25": 88.65561948861276,
+   "p50": 104.10209102016405,
+   "p75": 121.6032888532192,
+   "p90": 139.92386151981881,
+   "fair_value": 103.92080777416237
   },
   {
    "week": 20,
-   "p10": 77.22602576403979,
-   "p25": 89.94365716288284,
-   "p50": 105.75821226790909,
-   "p75": 124.51677245313357,
-   "p90": 144.06806560723865,
-   "fair_value": 105.8814252514397
+   "p10": 74.96791471812422,
+   "p25": 87.30733470529137,
+   "p50": 102.6504269796632,
+   "p75": 120.84834678954097,
+   "p90": 139.8139137817179,
+   "fair_value": 103.7099827362519
   },
   {
    "week": 21,
-   "p10": 75.94068967557999,
-   "p25": 88.76251971263689,
-   "p50": 104.69578919279655,
-   "p75": 123.63637128718963,
-   "p90": 142.49321156316182,
-   "fair_value": 105.6666226919642
+   "p10": 73.72215463610671,
+   "p25": 86.16299959393095,
+   "p50": 101.62164652319674,
+   "p75": 119.99657229067742,
+   "p90": 138.28891882175364,
+   "fair_value": 103.4995854009119
   },
   {
    "week": 22,
-   "p10": 74.3226022317319,
-   "p25": 87.4653973064024,
-   "p50": 103.5593446453924,
-   "p75": 121.98977534230232,
-   "p90": 142.54091445618425,
-   "fair_value": 105.45225590429146
+   "p10": 73.22590921084743,
+   "p25": 86.16808333700378,
+   "p50": 102.01510708736608,
+   "p75": 120.16132876165717,
+   "p90": 140.3940176725056,
+   "fair_value": 103.28961490045847
   },
   {
    "week": 23,
-   "p10": 73.81680630155408,
-   "p25": 87.3669150356272,
-   "p50": 103.80230031978465,
-   "p75": 123.32461647713207,
-   "p90": 144.05875317335017,
-   "fair_value": 105.23832400436744
+   "p10": 72.6087977520074,
+   "p25": 85.93025662808125,
+   "p50": 102.08699122462835,
+   "p75": 121.27674340054169,
+   "p90": 141.65608534168953,
+   "fair_value": 103.08007036896802
   },
   {
    "week": 24,
-   "p10": 73.89339370837246,
-   "p25": 87.22930671418652,
-   "p50": 103.88328841970295,
-   "p75": 124.02276106926405,
-   "p90": 145.40993555939474,
-   "fair_value": 105.0248261099316
+   "p10": 72.59988844912591,
+   "p25": 85.69557868047922,
+   "p50": 102.04823893736437,
+   "p75": 121.82166777455599,
+   "p90": 142.81844313364408,
+   "fair_value": 102.87095094227362
   },
   {
    "week": 25,
-   "p10": 73.34334380641069,
-   "p25": 86.87873840626168,
-   "p50": 104.26776230277713,
-   "p75": 124.8299508990437,
-   "p90": 146.32244748437054,
-   "fair_value": 104.81176134051329
+   "p10": 72.0006089561929,
+   "p25": 85.2813193932428,
+   "p50": 102.3417150256025,
+   "p75": 122.51356522462041,
+   "p90": 143.5963664548696,
+   "fair_value": 102.66225575796152
   },
   {
    "week": 26,
-   "p10": 73.00101462981951,
-   "p25": 86.46223603377888,
-   "p50": 104.22306988367671,
-   "p75": 125.84429606153836,
-   "p90": 148.63606581730429,
-   "fair_value": 104.59912881742804
+   "p10": 71.62306457572602,
+   "p25": 84.82335259665413,
+   "p50": 102.23842685317035,
+   "p75": 123.4368442851229,
+   "p90": 145.78103162639297,
+   "fair_value": 102.45398395536755
   }
  ],
  "checks": {
@@ -5809,19 +5820,19 @@
   "group": "Diversified",
   "worst": "warn",
   "n": {
-   "ok": 6,
-   "warn": 2,
+   "ok": 7,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
    {
     "id": "price",
-    "label": "Last close (2026-12-24)",
-    "ours": 110.25,
-    "ref": 108.5,
-    "diff": 0.016129032258064502,
-    "status": "warn",
-    "note": "Differs from the exchange's last close; a late trade or a missed day.",
+    "label": "Last close (2026-12-28)",
+    "ours": 108.0,
+    "ref": 108.0,
+    "diff": 0.0,
+    "status": "ok",
+    "note": "Matches the exchange.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=BRWN.N0000"
@@ -5831,7 +5842,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 1,
+    "ours": 0,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5916,7 +5927,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "86 days old. Current.",
+    "note": "89 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/BRWN.N0000/statistics/"
@@ -5926,8 +5937,8 @@
    {
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
-    "ours": 23.4,
-    "ref": 23.4,
+    "ours": 23.0,
+    "ref": 23.0,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
@@ -5954,9 +5965,9 @@
   ]
  },
  "data_status": {
-  "rows": 2280,
+  "rows": 2281,
   "first": "2016-12-14",
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {

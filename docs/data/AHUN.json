@@ -1,19 +1,15 @@
 {
- "generated": "2026-12-26 03:30 (Colombo)",
+ "generated": "2026-12-29 03:11 (Colombo)",
  "symbol": "AHUN.N0000",
  "name": "Aitken Spence Hotel Holdings PLC",
  "sector": "Hotels & travel",
  "sector_group": "Hotels",
  "as_of": "2026-12-07",
  "price": {
-  "last": 81.9,
-  "date": "2026-12-24"
+  "last": 81.6,
+  "date": "2026-12-28"
  },
  "history": [
-  {
-   "date": "2024-10-29",
-   "close": 59.900001525878906
-  },
   {
    "date": "2024-10-30",
    "close": 59.79999923706055
@@ -2089,6 +2085,10 @@
   {
    "date": "2026-12-24",
    "close": 81.9
+  },
+  {
+   "date": "2026-12-28",
+   "close": 81.6
   }
  ],
  "history_weekly": [
@@ -4191,6 +4191,10 @@
   {
    "date": "2026-12-25",
    "close": 81.9
+  },
+  {
+   "date": "2027-01-01",
+   "close": 81.6
   }
  ],
  "regimes": [
@@ -4241,12 +4245,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-24",
-   "days": 477,
+   "to": "2026-12-28",
+   "days": 478,
    "start": 84.8,
-   "end": 81.9,
-   "ann_return": -0.0175,
-   "ann_vol": 0.2992,
+   "end": 81.6,
+   "ann_return": -0.0192,
+   "ann_vol": 0.2989,
    "max_drawdown": -0.3906
   }
  ],
@@ -4298,12 +4302,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-25",
-   "days": 479,
+   "to": "2026-12-28",
+   "days": 480,
    "start": 16626.48,
-   "end": 20790.95,
-   "ann_return": 0.1197,
-   "ann_vol": 0.1577,
+   "end": 20678.81,
+   "ann_return": 0.1161,
+   "ann_vol": 0.1576,
    "max_drawdown": -0.1825
   }
  ],
@@ -4320,18 +4324,18 @@
   "dps_annual": 0.28
  },
  "valuation": {
-  "pe": 11.28,
+  "pe": 11.24,
   "pe_basis": "reported TTM EPS",
-  "pb": 0.95,
-  "fair_pb": 1.37,
-  "fair_value": 118.67,
+  "pb": 0.94,
+  "fair_pb": 1.367,
+  "fair_value": 118.39,
   "implied_coe": null,
   "mode": "pb_roe_fit",
   "sotp": null,
-  "pb_override": 1.3698,
+  "pb_override": 1.3666,
   "neutral_reason": null,
   "reference_fair_value": null,
-  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.5135 + 7.654 x ROE (R2 0.54, n 18)",
+  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.5184 + 7.678 x ROE (R2 0.53, n 18)",
   "earnings_check": {
    "ttm": 2438,
    "fy": [
@@ -4344,12 +4348,12 @@
    "ratio": 1.13,
    "flag": null,
    "text": null,
-   "fair_value_avg_profit": 107.88
+   "fair_value_avg_profit": 107.6
   },
   "dividend_yield": 0.0034
  },
  "model": {
-  "sigma": 0.196,
+  "sigma": 0.1938,
   "vol_method": "50% EWMA + 50% last 756 days x 0.80 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.0,
@@ -4378,7 +4382,7 @@
     {
      "xd": "2019-07-01",
      "yield": 0.0455,
-     "runup": 0.0887,
+     "runup": 0.0888,
      "xd_return": 0.0
     },
     {
@@ -4403,7 +4407,7 @@
    "detail": [
     {
      "day": "2017-02-23",
-     "runup": 0.0048,
+     "runup": 0.0049,
      "post": -0.0749
     },
     {
@@ -4444,7 +4448,7 @@
     {
      "day": "2019-02-12",
      "runup": -0.0365,
-     "post": -0.0662
+     "post": -0.0661
     },
     {
      "day": "2019-05-07",
@@ -4513,7 +4517,7 @@
     },
     {
      "day": "2022-08-19",
-     "runup": 0.1054,
+     "runup": 0.1055,
      "post": 0.3611
     },
     {
@@ -4529,7 +4533,7 @@
     {
      "day": "2023-05-09",
      "runup": -0.0349,
-     "post": -0.0116
+     "post": -0.0115
     },
     {
      "day": "2023-08-04",
@@ -4538,7 +4542,7 @@
     },
     {
      "day": "2023-11-08",
-     "runup": -0.0327,
+     "runup": -0.0326,
      "post": -0.0782
     },
     {
@@ -4553,7 +4557,7 @@
     },
     {
      "day": "2024-08-08",
-     "runup": -0.0011,
+     "runup": -0.001,
      "post": -0.0516
     },
     {
@@ -4583,7 +4587,7 @@
     },
     {
      "day": "2026-02-12",
-     "runup": -0.0456,
+     "runup": -0.0455,
      "post": -0.0363
     },
     {
@@ -4642,7 +4646,7 @@
    "date": "2027-01-22",
    "type": "macro",
    "label": "CBSL policy review (date TBC)",
-   "week": 5
+   "week": 4
   },
   {
    "date": "2027-02-03",
@@ -4660,7 +4664,7 @@
    "date": "2027-05-28",
    "type": "results",
    "label": "FY27 results (est.)",
-   "week": 23
+   "week": 22
   }
  ],
  "events": [
@@ -4755,9 +4759,9 @@
  ],
  "sector_coe": null,
  "sector_pb_fit": {
-  "a": -0.5135,
-  "b": 7.654,
-  "r2": 0.54,
+  "a": -0.5184,
+  "b": 7.678,
+  "r2": 0.53,
   "n": 18,
   "excluded": [
    "BRR.N0000"
@@ -4823,6 +4827,17 @@
    ]
   },
   {
+   "date": "2026-10-06",
+   "title": "Celebrate Diwali amid Sri Lanka\u2019s scenic landscapes with Heritance Hotels and Resorts",
+   "source": "Travel Trade Journal",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON3hkUE9rTnNZMjRZdmg1RGdPMFFtVXlyQk1UdGFzOW5ja29mRUpaUHl0V3BZWU5YY3I2UlB1UVAtdy02OFJfbEJQZnV0SU9LbmlFNFBYZnJEd3otOHJqMnNUb3Jkel9JRG0weC1KZ0tmaEg5bU5yNFAtaTVnQURBbTdfdHpTeEZRLTRqSTFfaG5pWTd6Zi1Lb190c3VrcVpRaUktaE80RFlQSlEycThzeXA3dEd5UVE?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-09-23",
    "title": "Heritance Hotels partners Sara Ali Khan to showcase SLto Indian audiences",
    "source": "Hiru News",
@@ -4831,7 +4846,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-09-23",
@@ -4918,7 +4934,9 @@
    ],
    "weight": 0.2,
    "tone": 0.0,
-   "also_in": []
+   "also_in": [
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-02-25",
@@ -5009,8 +5027,7 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2025-07-09",
@@ -5109,6 +5126,17 @@
    "also_in": []
   },
   {
+   "date": "2024-04-06",
+   "title": "Celebrating Sinhala & Tamil New Year with Heritance Hotels and Resorts",
+   "source": "Daily Mirror - Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUpfWDFoUWphY2g4aUprMVU1ck90MHl6eWdLUXFJYzdpTmxQOV9tUnYwaElyX0lMNkNPY3lhdmJHQkxGVnE3SXAyMmJiTFJYQ1ozX0huYllaQUtIc0trMHBWS09Zdm15bzhfLWhzSlZfR0Jzak1fOG5paEs2REw0VXBLME93YWVtdEN3OGpzSFhFcnBkLWtVNERBRWN0WmxDOVd0bkZzQVVJMXhSTlVPTjdXQ0tJTjQyYmpMQw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2024-04-05",
    "title": "Heritance Hotels and Resorts invites Avurudu holiday enthusiasts",
    "source": "Daily FT",
@@ -5191,6 +5219,18 @@
    "also_in": []
   },
   {
+   "date": "2024-01-10",
+   "title": "Heritance Hotels and Resorts Announces Strategic Partnership with Galle Literary Festival",
+   "source": "Newswire",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNndTa2xYbWpsa09VOGphX0xiNGhDZkFnSmVrNnZUakFJVTZIcXZhZ19iZXlxbE1CeWQ4aGYxVjNrTXQzVndUTWVIX0locE51ZTBKOHdSRHM2M2lHUUNZMHdzQUprZXFEMkJyVkEwd25TZzBQRXRpaldONTM3b1NFR2NQTXJlZWVtSng2M2UzTzhZMGZxRnhmZWJFa2x0T0k4NklIdHFwY1Y1TUJWVDhRNGxjVlE0cllWWkdmMDl6aE8?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
    "date": "2023-12-31",
    "title": "Heritance Ahungalla wins top honors at Indian food festival in Singapore",
    "source": "Island.lk",
@@ -5199,8 +5239,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2023-08-14",
@@ -5238,85 +5277,49 @@
    "also_in": [
     "Island.lk"
    ]
-  },
-  {
-   "date": "2023-04-06",
-   "title": "Aitken Spence\u2019s Heritance Kandalama takes spotlight at Delhi\u2019s first Bawa archive show in India",
-   "source": "Island.lk",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNczFtVmVCWDVXWHNhUlNCaUl2MjlENS1wYXA5eXduYW0xNm5BV0NTbG42MEY4b0hIdmI0d3FIWkNpdzhGbkIzaThoMVVwSEhJUFpDWk1oQXg0ZXo5N2lyRE8yR1YzMXM1enhOcWk5OHNralgzamZHV2drYzM2NUNrMWdPMk41TmI0RzBZMzFzSG0wNlVJdk01U2IybjIxVElRUTZvQm5PZngzWlAtOElCbkJR?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2023-02-04",
-   "title": "Hotel Review: Heritance Aarah, Raa Atoll in The Maldives",
-   "source": "Luxury Lifestyle Magazine",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmRVcFBCamJxSWw1Vl9rZ0FaSGpTNVFVUlpRUUNzTmU1c1NBQjN1c19pN1lxdVJENkFmZVB4NWx5a0dJOE5lY0JyRTZRZHpPLVpJYUFmdnJhUXY1bFpWaVBraGF0ZlZXSUI5VmpkTm5QRVdKMURrcHZCT19HZmVxYnV1bWd3RlplcTFDN082ZWlHRUhPWmlqbFdaX3JlVHdW?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2022-08-26",
-   "title": "Explore Over- And Under-water Marvels At Heritance Aarah Maldives",
-   "source": "Travel and Leisure Asia",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNajYxV3lqSDFGVzktbjRkTmJjS0FEMThXbWt6SWhkck9kSVZ0SXlzWFJZVzU5SDd0dGxyUmpOemJYWW1PQ2dDSi1vcWZUbGZEaFJiaVRSWWlUbUE1STh3NFVmb0hnR0s2RFR5M3gwZERLM19YLV9tblY0ZnlSSXQwRFNJM2haamN5MDJwY2RMRFJmY1lXbVY4cHczSDhQUVBlNE9YYl83M1hyN2VZMDM3UkFR0gG3AUFVX3lxTE1aajZWOGZIRXBUSkxyM1NGVGw5NkR0Nkpfek9PM2lldnVnSTJCQnQ1V1N6TnlONDROWUIzdDNfNUxnRzFKMWVwRHFtY3FkRWllNVVDX1UwZzRCME9wX2lDRWhhckVGQWdiVEgzX3ZsQk1mSmotRUxnVlR4RE1JLWRTTkNnWXhQTXZUanpWa25BNzdXX2JsYi1GVDBodlR3SVFhYWM0NXVCOWdhSU5VazdyUWRYTkNyYw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8613,
+  "events": 8630,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
-    "n": 124,
-    "excess_move": -0.126,
-    "se": 0.086,
-    "n_toned": 86,
-    "hit_rate": 0.558,
+    "n": 127,
+    "excess_move": -0.139,
+    "se": 0.084,
+    "n_toned": 89,
+    "hit_rate": 0.562,
     "prior": 1.5,
-    "t": -1.47,
+    "t": -1.65,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "rating": {
     "n": 60,
-    "excess_move": -0.092,
+    "excess_move": -0.091,
     "se": 0.197,
     "n_toned": 28,
     "hit_rate": 0.357,
     "prior": 1.5,
-    "t": -0.47,
+    "t": -0.46,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "results": {
-    "n": 321,
-    "excess_move": 0.037,
-    "se": 0.081,
-    "n_toned": 183,
-    "hit_rate": 0.574,
+    "n": 323,
+    "excess_move": 0.033,
+    "se": 0.08,
+    "n_toned": 185,
+    "hit_rate": 0.573,
     "prior": 1.5,
-    "t": 0.46,
+    "t": 0.41,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5334,13 +5337,13 @@
     "weight": 1.2
    },
    "capital_raise": {
-    "n": 64,
-    "excess_move": -0.01,
-    "se": 0.155,
-    "n_toned": 17,
-    "hit_rate": 0.529,
+    "n": 65,
+    "excess_move": -0.027,
+    "se": 0.154,
+    "n_toned": 18,
+    "hit_rate": 0.556,
     "prior": 1.0,
-    "t": -0.06,
+    "t": -0.18,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5394,49 +5397,49 @@
     "weight": 0.8
    },
    "general": {
-    "n": 6050,
-    "excess_move": -0.021,
+    "n": 6057,
+    "excess_move": -0.022,
     "se": 0.019,
-    "n_toned": 304,
-    "hit_rate": 0.497,
+    "n_toned": 305,
+    "hit_rate": 0.495,
     "prior": 0.5,
-    "t": -1.11,
+    "t": -1.16,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "award": {
-    "n": 455,
-    "excess_move": -0.097,
+    "n": 456,
+    "excess_move": -0.098,
     "se": 0.059,
     "n_toned": 14,
     "hit_rate": 0.571,
     "prior": 0.2,
-    "t": -1.64,
+    "t": -1.66,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "csr": {
-    "n": 189,
-    "excess_move": -0.105,
-    "se": 0.097,
+    "n": 190,
+    "excess_move": -0.107,
+    "se": 0.096,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.08,
+    "t": -1.11,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 688,
-    "excess_move": -0.13,
+    "n": 690,
+    "excess_move": -0.131,
     "se": 0.045,
     "n_toned": 26,
     "hit_rate": 0.385,
     "prior": 0.4,
-    "t": -2.89,
+    "t": -2.91,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5513,6 +5516,13 @@
    "pos": 1,
    "neg": 0,
    "tone": 0.662
+  },
+  {
+   "week": "2026-10-05",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
   },
   {
    "week": "2026-10-19",
@@ -5610,246 +5620,246 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.35,
-  "usd_lkr_date": "2026-12-25",
+  "usd_lkr": 333.63,
+  "usd_lkr_date": "2026-12-28",
   "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.4,
+  "usd_lkr_1m_pct": 3.3,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 79.43962435704694,
-   "p25": 80.73241966416417,
-   "p50": 82.20509410945593,
-   "p75": 83.76613756140418,
-   "p90": 85.11050293748619,
-   "fair_value": 118.91294715725468
+   "p10": 79.18047753359133,
+   "p25": 80.4544761358326,
+   "p50": 81.90545972988771,
+   "p75": 83.4431923282255,
+   "p90": 84.7672244790715,
+   "fair_value": 118.63515373419789
   },
   {
    "week": 2,
-   "p10": 78.52874441842405,
-   "p25": 80.4370937741582,
-   "p50": 82.67778794395863,
-   "p75": 84.78220706939307,
-   "p90": 86.75173050379625,
-   "fair_value": 119.1606351602615
+   "p10": 78.28736781798712,
+   "p25": 80.16824252303284,
+   "p50": 82.37603884061676,
+   "p75": 84.4489489985187,
+   "p90": 86.38845978168072,
+   "fair_value": 118.8822631114129
   },
   {
    "week": 3,
-   "p10": 78.1475423189865,
-   "p25": 80.43372112081235,
-   "p50": 83.00983844299066,
-   "p75": 85.63141507008083,
-   "p90": 87.9830398331713,
-   "fair_value": 119.40883908141096
+   "p10": 77.91621789463,
+   "p25": 80.169677704469,
+   "p50": 82.70806610705975,
+   "p75": 85.29034044632866,
+   "p90": 87.6059542189108,
+   "fair_value": 119.12988720153032
   },
   {
    "week": 4,
-   "p10": 77.85360978781051,
-   "p25": 80.39671705886849,
-   "p50": 83.28766177436268,
-   "p75": 86.33076840533779,
-   "p90": 89.1146848032637,
-   "fair_value": 119.6575599953273
+   "p10": 77.63102835795345,
+   "p25": 80.13794679467314,
+   "p50": 82.98667342197021,
+   "p75": 85.98414153084632,
+   "p90": 88.72526677115901,
+   "fair_value": 119.37802707666397
   },
   {
    "week": 5,
-   "p10": 77.08572639002932,
-   "p25": 79.83095531642876,
-   "p50": 83.1526882564809,
-   "p75": 86.57856267662956,
-   "p90": 89.5753957241136,
-   "fair_value": 119.90679897887311
+   "p10": 76.8727676171152,
+   "p25": 79.57914920225507,
+   "p50": 82.85248337117301,
+   "p75": 86.22690474108859,
+   "p90": 89.17749747101468,
+   "fair_value": 119.62668381116076
   },
   {
    "week": 6,
-   "p10": 76.41497396641049,
-   "p25": 79.33024455941771,
-   "p50": 83.02516582044979,
-   "p75": 86.71304392562926,
-   "p90": 90.0528235475446,
-   "fair_value": 120.15655711115404
+   "p10": 76.21021049035653,
+   "p25": 79.08442674854048,
+   "p50": 82.72561615516236,
+   "p75": 86.35805093883079,
+   "p90": 89.64612220608714,
+   "fair_value": 119.87585848160543
   },
   {
    "week": 7,
-   "p10": 76.48380389669447,
-   "p25": 79.79280969509341,
-   "p50": 83.65129269777364,
-   "p75": 87.73918920918187,
-   "p90": 91.40829353805199,
-   "fair_value": 120.40683547352344
+   "p10": 76.28582632188993,
+   "p25": 79.54843995827706,
+   "p50": 83.35091349532519,
+   "p75": 87.37732437296131,
+   "p90": 90.98944592469665,
+   "fair_value": 120.1255521668252
   },
   {
    "week": 8,
-   "p10": 76.4601343867798,
-   "p25": 80.23668975010249,
-   "p50": 84.21641252732024,
-   "p75": 88.48757396289645,
-   "p90": 92.54406458729717,
-   "fair_value": 120.65763514958705
+   "p10": 76.26924280301597,
+   "p25": 79.99306972257574,
+   "p50": 83.91510002792667,
+   "p75": 88.12203206908569,
+   "p90": 92.11540924850219,
+   "fair_value": 120.37576594789435
   },
   {
    "week": 9,
-   "p10": 76.39234370873174,
-   "p25": 80.31126764263699,
-   "p50": 84.74825732045628,
-   "p75": 89.2517746021131,
-   "p90": 93.82892766622209,
-   "fair_value": 120.90895722520767
+   "p10": 76.20843712532587,
+   "p25": 80.07295045903895,
+   "p50": 84.44578688426418,
+   "p75": 88.88156143699574,
+   "p90": 93.3872902064036,
+   "fair_value": 120.62650090813901
   },
   {
    "week": 10,
-   "p10": 76.61777657049791,
-   "p25": 80.70556294724607,
-   "p50": 85.24865398630098,
-   "p75": 90.0475465122443,
-   "p90": 94.89509758246739,
-   "fair_value": 121.16080278850993
+   "p10": 76.43637488848053,
+   "p25": 80.46752201988487,
+   "p50": 84.94498087778008,
+   "p75": 89.67163934209039,
+   "p90": 94.44335336031709,
+   "fair_value": 120.87775813314182
   },
   {
    "week": 11,
-   "p10": 76.5745866210078,
-   "p25": 80.90193415350227,
-   "p50": 85.76835716269383,
-   "p75": 90.74512624033709,
-   "p90": 95.77344399640457,
-   "fair_value": 121.41317292988487
+   "p10": 76.39898541525369,
+   "p25": 80.66661972373186,
+   "p50": 85.46283603250376,
+   "p75": 90.364647871659,
+   "p90": 95.3141674160723,
+   "fair_value": 121.12953871074659
   },
   {
    "week": 12,
-   "p10": 76.64071900347275,
-   "p25": 81.00793297895359,
-   "p50": 86.17660879670834,
-   "p75": 91.55156269835301,
-   "p90": 96.64224914763236,
-   "fair_value": 121.66606874199485
+   "p10": 76.46918625581002,
+   "p25": 80.77636360956602,
+   "p50": 85.87062754473567,
+   "p75": 91.16456412308592,
+   "p90": 96.17529721479312,
+   "fair_value": 121.38184373106306
   },
   {
    "week": 13,
-   "p10": 76.57821994765963,
-   "p25": 81.18712924684826,
-   "p50": 86.74029753582843,
-   "p75": 92.38003377353483,
-   "p90": 97.30543252672184,
-   "fair_value": 121.9194913197781
+   "p10": 76.4122964961612,
+   "p25": 80.9580933007069,
+   "p50": 86.43138498909228,
+   "p75": 91.98597387797966,
+   "p90": 96.83388774145067,
+   "fair_value": 121.63467428647158
   },
   {
    "week": 14,
-   "p10": 76.82539628535251,
-   "p25": 81.42242834172247,
-   "p50": 87.12991205050358,
-   "p75": 92.9966432485837,
-   "p90": 98.38441426497336,
-   "fair_value": 122.17344176045357
+   "p10": 76.66081168409688,
+   "p25": 81.19501327231232,
+   "p50": 86.82050776783302,
+   "p75": 92.59865223052141,
+   "p90": 97.9014574173971,
+   "fair_value": 121.88803147162787
   },
   {
    "week": 15,
-   "p10": 76.82366962360551,
-   "p25": 81.57906706048155,
-   "p50": 87.52309916055822,
-   "p75": 93.63173944243367,
-   "p90": 99.3844960862485,
-   "fair_value": 122.42792116352562
+   "p10": 76.66365296427873,
+   "p25": 81.35428253064373,
+   "p50": 87.21306150592157,
+   "p75": 93.22943539986638,
+   "p90": 98.89126635261445,
+   "fair_value": 122.14191638346776
   },
   {
    "week": 16,
-   "p10": 77.03645205850691,
-   "p25": 81.79947939286117,
-   "p50": 87.90599026328857,
-   "p75": 94.2248729099126,
-   "p90": 100.03105357485042,
-   "fair_value": 122.68293063078883
+   "p10": 76.87808557030857,
+   "p25": 81.57637087073785,
+   "p50": 87.59540907588959,
+   "p75": 93.81883788989414,
+   "p90": 99.5331708915093,
+   "fair_value": 122.39633012121188
   },
   {
    "week": 17,
-   "p10": 76.80455036890922,
-   "p25": 82.10892084243761,
-   "p50": 88.2932499824962,
-   "p75": 94.73710478172978,
-   "p90": 100.90594548698007,
-   "fair_value": 122.93847126633273
+   "p10": 76.6536617844596,
+   "p25": 81.88620627614453,
+   "p50": 87.98201848479144,
+   "p75": 94.32854601072131,
+   "p90": 100.39966751767825,
+   "fair_value": 122.65127378637051
   },
   {
    "week": 18,
-   "p10": 76.89460744265604,
-   "p25": 82.34885308332365,
-   "p50": 88.63905684470319,
-   "p75": 95.26761305122999,
-   "p90": 101.56434395592667,
-   "fair_value": 123.19454417654661
+   "p10": 76.74689828623141,
+   "p25": 82.1274699159968,
+   "p50": 88.32775567797586,
+   "p75": 94.8562170184854,
+   "p90": 101.05313430095292,
+   "fair_value": 122.9067484827483
   },
   {
    "week": 19,
-   "p10": 77.07521531161086,
-   "p25": 82.66980681581039,
-   "p50": 89.1138032702686,
-   "p75": 95.82601745760266,
-   "p90": 102.32124367219862,
-   "fair_value": 123.45115047012433
+   "p10": 76.92947165179343,
+   "p25": 82.4486103676347,
+   "p50": 88.80051820311667,
+   "p75": 95.41133157717776,
+   "p90": 101.80348091938544,
+   "fair_value": 123.16275531644906
   },
   {
    "week": 20,
-   "p10": 77.17279720944049,
-   "p25": 82.86864483321438,
-   "p50": 89.38168257741451,
-   "p75": 96.46575291162918,
-   "p90": 103.2666152191723,
-   "fair_value": 123.708291258069
+   "p10": 76.5271888488787,
+   "p25": 82.10973048488057,
+   "p50": 88.48794270809466,
+   "p75": 95.41945319777231,
+   "p90": 102.06847145901042,
+   "fair_value": 123.4192953958805
   },
   {
    "week": 21,
-   "p10": 76.80048623915292,
-   "p25": 82.60629642572142,
-   "p50": 89.22876011548328,
-   "p75": 96.43579575088673,
-   "p90": 103.04685085530997,
-   "fair_value": 123.96596765369794
+   "p10": 76.16076392761173,
+   "p25": 81.85123327481816,
+   "p50": 88.33666657856585,
+   "p75": 95.38844670288152,
+   "p90": 101.85186998156547,
+   "fair_value": 123.67636983175912
   },
   {
    "week": 22,
-   "p10": 76.25931660068403,
-   "p25": 82.28579530015509,
-   "p50": 89.04077144324836,
-   "p75": 96.12060364132677,
-   "p90": 103.371484820528,
-   "fair_value": 124.22418077264746
+   "p10": 76.41837001641828,
+   "p25": 82.38705238671636,
+   "p50": 89.07142733404378,
+   "p75": 96.07115780804924,
+   "p90": 103.23400407195109,
+   "fair_value": 123.93397973711494
   },
   {
    "week": 23,
-   "p10": 76.50723449668595,
-   "p25": 82.77347996942893,
-   "p50": 89.71378270759146,
-   "p75": 97.2342135044146,
-   "p90": 104.55490332059864,
-   "fair_value": 124.4829317328776
+   "p10": 76.58541807959541,
+   "p25": 82.78488447724646,
+   "p50": 89.64508928276047,
+   "p75": 97.07201252393521,
+   "p90": 104.2954776248198,
+   "fair_value": 124.19212622729636
   },
   {
    "week": 24,
-   "p10": 77.00854004295667,
-   "p25": 83.21420253802178,
-   "p50": 90.29077966897711,
-   "p75": 98.08222387340118,
-   "p90": 105.6487329441388,
-   "fair_value": 124.74222165467708
+   "p10": 77.02692142325786,
+   "p25": 83.16168990648148,
+   "p50": 90.15117485752461,
+   "p75": 97.83963105342912,
+   "p90": 105.29955500219549,
+   "fair_value": 124.45081041997497
   },
   {
    "week": 25,
-   "p10": 77.18412915946942,
-   "p25": 83.53824932393033,
-   "p50": 90.96989112952025,
-   "p75": 98.94895161891625,
-   "p90": 106.57080107104761,
-   "fair_value": 125.00205166066812
+   "p10": 77.16308140178165,
+   "p25": 83.44134186268747,
+   "p50": 90.77748378878958,
+   "p75": 98.64653091979417,
+   "p90": 106.15662880564628,
+   "fair_value": 124.71003343515044
   },
   {
    "week": 26,
-   "p10": 77.44553016289183,
-   "p25": 83.81619052018202,
-   "p50": 91.45935473171008,
-   "p75": 99.87812997585527,
-   "p90": 107.95386753552658,
-   "fair_value": 125.26242287581125
+   "p10": 77.39609879081091,
+   "p25": 83.68840233738726,
+   "p50": 91.23050551592539,
+   "p75": 99.52979299310934,
+   "p90": 107.48351928473008,
+   "fair_value": 124.96979639515526
   }
  ],
  "checks": {
@@ -5865,10 +5875,10 @@
   "checks": [
    {
     "id": "price",
-    "label": "Last close (2026-12-24)",
-    "ours": 81.9,
-    "ref": 82.3,
-    "diff": -0.004860267314702238,
+    "label": "Last close (2026-12-28)",
+    "ours": 81.6,
+    "ref": 81.6,
+    "diff": 0.0,
     "status": "ok",
     "note": "Matches the exchange.",
     "source": {
@@ -5880,7 +5890,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 1,
+    "ours": 0,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5979,7 +5989,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "86 days old. Current.",
+    "note": "89 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/AHUN.N0000/statistics/"
@@ -5989,8 +5999,8 @@
    {
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
-    "ours": 27.5,
-    "ref": 27.5,
+    "ours": 27.4,
+    "ref": 27.4,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
@@ -6017,9 +6027,9 @@
   ]
  },
  "data_status": {
-  "rows": 2349,
+  "rows": 2350,
   "first": "2016-12-07",
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
