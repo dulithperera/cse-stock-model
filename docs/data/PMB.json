@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 05:19 (Colombo)",
+ "generated": "2026-12-29 06:41 (Colombo)",
  "symbol": "PMB.N0000",
  "name": "PMF Finance PLC",
  "sector": "Licensed finance company",
@@ -4814,7 +4814,8 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-06-02",
@@ -5143,7 +5144,8 @@
     "product"
    ],
    "weight": 0.01,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-08-27",
@@ -5194,11 +5196,11 @@
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8652,
+  "events": 8657,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5310,13 +5312,13 @@
     "weight": 0.8
    },
    "general": {
-    "n": 6069,
-    "excess_move": -0.022,
+    "n": 6072,
+    "excess_move": -0.023,
     "se": 0.019,
     "n_toned": 307,
     "hit_rate": 0.495,
     "prior": 0.5,
-    "t": -1.16,
+    "t": -1.21,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -5334,19 +5336,19 @@
     "weight": 0.2
    },
    "csr": {
-    "n": 191,
-    "excess_move": -0.111,
-    "se": 0.096,
+    "n": 192,
+    "excess_move": -0.117,
+    "se": 0.095,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.16,
+    "t": -1.23,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 693,
+    "n": 694,
     "excess_move": -0.129,
     "se": 0.045,
     "n_toned": 28,
@@ -5477,10 +5479,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.63,
+  "usd_lkr": 323.33,
   "usd_lkr_date": "2026-12-28",
-  "usd_lkr_ytd_pct": 8.6,
-  "usd_lkr_1m_pct": 3.3,
+  "usd_lkr_ytd_pct": 5.3,
+  "usd_lkr_1m_pct": 0.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5723,10 +5725,10 @@
   "symbol": "PMB.N0000",
   "label": "PMF Finance PLC",
   "group": "Finance companies",
-  "worst": "ok",
+  "worst": "warn",
   "n": {
-   "ok": 8,
-   "warn": 0,
+   "ok": 7,
+   "warn": 1,
    "fail": 0
   },
   "checks": [
@@ -5734,10 +5736,10 @@
     "id": "price",
     "label": "Last close (2026-12-28)",
     "ours": 8.6,
-    "ref": 8.6,
-    "diff": 0.0,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 8.7,
+    "diff": -0.011494252873563204,
+    "status": "warn",
+    "note": "Differs from the exchange's last close; a late trade or a missed day.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=PMB.N0000"
@@ -5747,7 +5749,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 0,
+    "ours": 1,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5832,7 +5834,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "89 days old. Current.",
+    "note": "90 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/PMB.N0000/statistics/"
