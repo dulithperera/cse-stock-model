@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 02:43 (Colombo)",
+ "generated": "2026-12-30 04:16 (Colombo)",
  "symbol": "UAL.N0000",
  "name": "Union Assurance PLC",
  "sector": "Insurance",
@@ -5165,6 +5165,17 @@
    "also_in": []
   },
   {
+   "date": "2026-06-23",
+   "title": "Union Assurance Honours Top Life Lead Performers at the Sampath Bank Life Leads Annual Awards 2025",
+   "source": "Newswire",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVWdtWmFfVXRCZ1NNX1dHWXBUMW42aGFRc2ljaWhhZlpRZjB4OFlKVy1fcmNiS0hqVnFUeXZIMUt3RW91dElCRUgwUTUxRW5laXB4MnhBcGxYenBzZngyTXRTd0VJU1o4UFIyR2d4RmFSZjNYU1BFTkducjh5N0ZyMlVlcEYwZ1Z2Y055azZxdVRIcXA0THJYWHVHX1FPXzdvNmVPSmFkc05KcnF5YjNjdF9Qb1dJX0FMNEpOODZsU0hsMjNKYWpVVG5FNFA?oc=5",
+   "tags": [
+    "award"
+   ],
+   "weight": 0.2,
+   "tone": 0.0
+  },
+  {
    "date": "2026-06-15",
    "title": "Union Assurance hosts Sampath Bank \u2018Life Lead Annual Awards",
    "source": "dailynews.lk",
@@ -5173,8 +5184,7 @@
     "award"
    ],
    "weight": 0.2,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-06-09",
@@ -5196,7 +5206,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2026-05-11",
@@ -5243,20 +5254,6 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2026-03-10",
-   "title": "Union Assurance expands regional presence in Embilipitiya and Chilaw",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSjA1YzJVRkdZeTdXeFduUkZoSFh1LVd4UWJjNEtBUi1mZS14aTFrTjU4dDhrQkFvQ1o3d2pKSkJxZjdEbjM0VmF6QzJTTFV0TlYwLVlVcEI1U29vWjEtOFo2cDFUWkxhVXdEaVp1dWFueUtqT0x6WUUwcWRQZEZJVFFtdlVOVnpPaGMzaVA1WEFpVnE3RThRekJuZFpwMWNWdmlMSGxDbHg5VGptNUhSUXBjMXpZeE04aDFGTg?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "Daily FT"
-   ]
   }
  ],
  "sentiment": 0.0,
@@ -5265,7 +5262,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.366,
-  "events": 8710,
+  "events": 8714,
   "first_event": "2017-06-23",
   "types": {
    "legal": {
@@ -5281,13 +5278,13 @@
     "weight": 1.5
    },
    "rating": {
-    "n": 61,
-    "excess_move": -0.096,
-    "se": 0.194,
+    "n": 62,
+    "excess_move": -0.109,
+    "se": 0.191,
     "n_toned": 29,
     "hit_rate": 0.345,
     "prior": 1.5,
-    "t": -0.49,
+    "t": -0.57,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5329,13 +5326,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 342,
-    "excess_move": -0.008,
+    "n": 343,
+    "excess_move": -0.006,
     "se": 0.076,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.11,
+    "t": -0.08,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5378,12 +5375,12 @@
    },
    "general": {
     "n": 6098,
-    "excess_move": -0.025,
+    "excess_move": -0.024,
     "se": 0.018,
-    "n_toned": 309,
-    "hit_rate": 0.498,
+    "n_toned": 310,
+    "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -1.39,
+    "t": -1.33,
     "significant": false,
     "measured": null,
     "weight": 0.5
@@ -5401,25 +5398,25 @@
     "weight": 0.2
    },
    "csr": {
-    "n": 193,
-    "excess_move": -0.12,
-    "se": 0.095,
+    "n": 194,
+    "excess_move": -0.122,
+    "se": 0.094,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.26,
+    "t": -1.3,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
    "product": {
-    "n": 699,
-    "excess_move": -0.133,
+    "n": 700,
+    "excess_move": -0.135,
     "se": 0.044,
     "n_toned": 28,
     "hit_rate": 0.393,
     "prior": 0.4,
-    "t": -3.02,
+    "t": -3.07,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5506,6 +5503,13 @@
   },
   {
    "week": "2026-06-15",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-06-22",
    "n": 1,
    "pos": 0,
    "neg": 0,
