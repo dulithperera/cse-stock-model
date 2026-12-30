@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 00:13 (Colombo)",
+ "generated": "2026-12-31 04:47 (Colombo)",
  "symbol": "FCT.N0000",
  "name": "First Capital Treasuries PLC",
  "sector": "Licensed finance company",
@@ -1808,7 +1808,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2021-10-22",
@@ -1840,7 +1841,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.365,
-  "events": 8742,
+  "events": 8751,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -1868,13 +1869,13 @@
     "weight": 1.5
    },
    "dividend": {
-    "n": 12,
-    "excess_move": 1.022,
-    "se": 0.757,
+    "n": 13,
+    "excess_move": 0.845,
+    "se": 0.718,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 1.35,
+    "t": 1.18,
     "significant": false,
     "measured": null,
     "weight": 1.2
@@ -1928,31 +1929,31 @@
     "weight": 0.8
    },
    "management": {
-    "n": 279,
-    "excess_move": -0.118,
+    "n": 281,
+    "excess_move": -0.12,
     "se": 0.069,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.71,
+    "t": -1.74,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 6108,
-    "excess_move": -0.025,
+    "n": 6111,
+    "excess_move": -0.026,
     "se": 0.018,
     "n_toned": 310,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -1.39,
+    "t": -1.44,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 195,
+    "n": 196,
     "excess_move": -0.125,
     "se": 0.094,
     "n_toned": 3,
@@ -1988,13 +1989,13 @@
     "weight": 0.01
    },
    "product": {
-    "n": 704,
-    "excess_move": -0.139,
+    "n": 706,
+    "excess_move": -0.134,
     "se": 0.044,
     "n_toned": 29,
     "hit_rate": 0.414,
     "prior": 0.4,
-    "t": -3.16,
+    "t": -3.05,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -2154,7 +2155,7 @@
   },
   {
    "week": 6,
-   "p10": 21.255376251040897,
+   "p10": 21.255376251040893,
    "p25": 22.701633115367063,
    "p50": 24.593349049142624,
    "p75": 26.546204982980868,
@@ -2281,7 +2282,7 @@
   {
    "week": 20,
    "p10": 18.687414612171356,
-   "p25": 21.277098750423423,
+   "p25": 21.27709875042342,
    "p50": 24.35682620627911,
    "p75": 27.925476996803123,
    "p90": 31.570879370732637,

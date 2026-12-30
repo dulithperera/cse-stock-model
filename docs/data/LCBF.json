@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 00:13 (Colombo)",
+ "generated": "2026-12-31 04:47 (Colombo)",
  "symbol": "LCBF.N0000",
  "name": "Lanka Credit and Business Finance PLC",
  "sector": "Licensed finance company",
@@ -1698,8 +1698,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
@@ -1708,7 +1707,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.365,
-  "events": 8742,
+  "events": 8751,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -1736,13 +1735,13 @@
     "weight": 1.5
    },
    "dividend": {
-    "n": 12,
-    "excess_move": 1.022,
-    "se": 0.757,
+    "n": 13,
+    "excess_move": 0.845,
+    "se": 0.718,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 1.35,
+    "t": 1.18,
     "significant": false,
     "measured": null,
     "weight": 1.2
@@ -1796,31 +1795,31 @@
     "weight": 0.8
    },
    "management": {
-    "n": 279,
-    "excess_move": -0.118,
+    "n": 281,
+    "excess_move": -0.12,
     "se": 0.069,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.71,
+    "t": -1.74,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 6108,
-    "excess_move": -0.025,
+    "n": 6111,
+    "excess_move": -0.026,
     "se": 0.018,
     "n_toned": 310,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -1.39,
+    "t": -1.44,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 195,
+    "n": 196,
     "excess_move": -0.125,
     "se": 0.094,
     "n_toned": 3,
@@ -1856,13 +1855,13 @@
     "weight": 0.01
    },
    "product": {
-    "n": 704,
-    "excess_move": -0.139,
+    "n": 706,
+    "excess_move": -0.134,
     "se": 0.044,
     "n_toned": 29,
     "hit_rate": 0.414,
     "prior": 0.4,
-    "t": -3.16,
+    "t": -3.05,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -1952,7 +1951,7 @@
    "p25": 4.828890840127419,
    "p50": 5.094660906756173,
    "p75": 5.386772293321005,
-   "p90": 5.647056538846812,
+   "p90": 5.647056538846811,
    "fair_value": 5.106928697721439
   },
   {
@@ -1986,7 +1985,7 @@
    "week": 5,
    "p10": 4.132576772570632,
    "p25": 4.604775822590742,
-   "p50": 5.220537463867702,
+   "p50": 5.220537463867701,
    "p75": 5.908072287101345,
    "p90": 6.565648463616369,
    "fair_value": 5.135607724756561
@@ -2095,7 +2094,7 @@
    "p10": 3.4501583719367077,
    "p25": 4.211664112106279,
    "p50": 5.221361834900474,
-   "p75": 6.457799228837931,
+   "p75": 6.4577992288379304,
    "p90": 7.781122479012547,
    "fair_value": 5.222614747124827
   },
@@ -2105,7 +2104,7 @@
    "p25": 4.182540978785561,
    "p50": 5.230645824836483,
    "p75": 6.500984531633212,
-   "p90": 7.850780296816441,
+   "p90": 7.85078029681644,
    "fair_value": 5.229931528322567
   },
   {

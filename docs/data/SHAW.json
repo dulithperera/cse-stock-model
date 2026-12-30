@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 00:13 (Colombo)",
+ "generated": "2026-12-31 04:47 (Colombo)",
  "symbol": "SHAW.N0000",
  "name": "Lee Hedges PLC",
  "sector": "Real estate",
@@ -4728,7 +4728,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2024-07-31",
@@ -4780,18 +4781,6 @@
   },
   {
    "date": "2024-05-09",
-   "title": "PHOTOS - See inside Lee Hedges Stadium",
-   "source": "Shreveport Times",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2RQSy04bkcwcHZlVlc0TUNtcmxUS0dNVlB1U015Rk5tYnl3Vk9sWkh6OEFyUF9EaUxRQ0c1aHhTWlRQbllzVDNRV3NURXFheDNKdl9KRG1vWUdrakgxNHdMWHE0Smx4NGNnQXhXc0YxOVZPVU56QmZjcmtEZHlhRHN1bk1kaFllOGt6cVNKVk40MEUxLWhvbGlfeFZTQ0Fia1NmdkRWWXNZWmpsNjloMkFkSQ?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2024-05-09",
    "title": "Captain Shreve principal Bryant Sepulvado talks about Lee Hedges' importance",
    "source": "Shreveport Times",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWRLMnIxdElsWlphM3VBY1FMVFJDRmJkS3BPd3k4YWUyRnBiVzRPR21JNjVZb2doTU9CdUZvV3B3TGs5bHF0QlpOai04V1FfTzI4a3d2TjlsYlZJVWxfY2FjdWlhUzZxV0d1M0psWXJLWHhfYnRPcG1nYTJqekNmamhWa1h0Zk56SGV2ckZtb1VONlc0d2JTbnpLNnVXdFpYLTBPaXZrOVVrS0VoamxMWjIyWUlWcTRpN2RXdWlWdms0b1NqNGFGNlBSMlU1djdqa0hFSENqdDNNSGMwTEpMYVpBTTNMTkRiZGtN?oc=5",
@@ -4824,6 +4813,17 @@
    "weight": 0.5,
    "tone": 1.0,
    "also_in": []
+  },
+  {
+   "date": "2024-05-09",
+   "title": "PHOTOS - See inside Lee Hedges Stadium",
+   "source": "Shreveport Times",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2RQSy04bkcwcHZlVlc0TUNtcmxUS0dNVlB1U015Rk5tYnl3Vk9sWkh6OEFyUF9EaUxRQ0c1aHhTWlRQbllzVDNRV3NURXFheDNKdl9KRG1vWUdrakgxNHdMWHE0Smx4NGNnQXhXc0YxOVZPVU56QmZjcmtEZHlhRHN1bk1kaFllOGt6cVNKVk40MEUxLWhvbGlfeFZTQ0Fia1NmdkRWWXNZWmpsNjloMkFkSQ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
   },
   {
    "date": "2023-08-04",
@@ -5054,7 +5054,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.365,
-  "events": 8742,
+  "events": 8751,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -5082,13 +5082,13 @@
     "weight": 1.5
    },
    "dividend": {
-    "n": 12,
-    "excess_move": 1.022,
-    "se": 0.757,
+    "n": 13,
+    "excess_move": 0.845,
+    "se": 0.718,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 1.35,
+    "t": 1.18,
     "significant": false,
     "measured": null,
     "weight": 1.2
@@ -5142,31 +5142,31 @@
     "weight": 0.8
    },
    "management": {
-    "n": 279,
-    "excess_move": -0.118,
+    "n": 281,
+    "excess_move": -0.12,
     "se": 0.069,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.71,
+    "t": -1.74,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 6108,
-    "excess_move": -0.025,
+    "n": 6111,
+    "excess_move": -0.026,
     "se": 0.018,
     "n_toned": 310,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -1.39,
+    "t": -1.44,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 195,
+    "n": 196,
     "excess_move": -0.125,
     "se": 0.094,
     "n_toned": 3,
@@ -5202,13 +5202,13 @@
     "weight": 0.01
    },
    "product": {
-    "n": 704,
-    "excess_move": -0.139,
+    "n": 706,
+    "excess_move": -0.134,
     "se": 0.044,
     "n_toned": 29,
     "hit_rate": 0.414,
     "prior": 0.4,
-    "t": -3.16,
+    "t": -3.05,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5410,14 +5410,14 @@
    "week": 3,
    "p10": 225.57536850636723,
    "p25": 238.9139512281835,
-   "p50": 254.40142808770258,
+   "p50": 254.40142808770256,
    "p75": 270.6595191420573,
    "p90": 285.67020414635056,
    "fair_value": 254.4770890032671
   },
   {
    "week": 4,
-   "p10": 223.05614683778478,
+   "p10": 223.05614683778475,
    "p25": 237.8080130582364,
    "p50": 255.148945637094,
    "p75": 274.0591956644276,
@@ -5474,7 +5474,7 @@
    "p10": 212.43678184056768,
    "p25": 235.61601092486256,
    "p50": 262.7791462654818,
-   "p75": 293.07419515552766,
+   "p75": 293.0741951555276,
    "p90": 325.3472158932171,
    "fair_value": 263.97110714626723
   },
@@ -5525,7 +5525,7 @@
   },
   {
    "week": 16,
-   "p10": 209.5065410972287,
+   "p10": 209.50654109722873,
    "p25": 236.1058377534432,
    "p50": 272.52308213300444,
    "p75": 312.9440915406401,
@@ -5573,7 +5573,7 @@
    "p10": 205.99950565566704,
    "p25": 238.1893441787761,
    "p50": 277.7470329579097,
-   "p75": 324.23364953156766,
+   "p75": 324.2336495315676,
    "p90": 370.02461623823535,
    "fair_value": 279.6109771868383
   },
@@ -5606,7 +5606,7 @@
   },
   {
    "week": 25,
-   "p10": 205.73780940066626,
+   "p10": 205.73780940066624,
    "p25": 240.860672551189,
    "p50": 285.43501489334574,
    "p75": 337.4852944139293,

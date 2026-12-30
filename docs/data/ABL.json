@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 00:13 (Colombo)",
+ "generated": "2026-12-31 04:47 (Colombo)",
  "symbol": "ABL.N0000",
  "name": "Amana Bank PLC",
  "sector": "banks",
@@ -4900,7 +4900,7 @@
    "weight": 0.01,
    "tone": 0.0,
    "also_in": [
-    "Daily FT"
+    "Ceylon Daily News"
    ]
   },
   {
@@ -5117,6 +5117,17 @@
    "also_in": []
   },
   {
+   "date": "2026-06-06",
+   "title": "Amana Bank extends digital banking with mobile app",
+   "source": "www.thecitizen.co.tz",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZklkUnNxblJFMkRFSXR1Z2w5OFhJbEFEaF82V3RvVDJUdVNocHpHMEhtczZ1YU5Wb3NFTDMxNTd0MVhSOUVraVBqVHhuWWQ4ZlN1Q2RWR2lLak8yNmdBdGpsLUtUTEpySDUyQ1BvVU8tR2tCNzZuaktEajBkakdqNGxUWkR0ZDJqYi1iTUJYTUEtMWNENmpQVzQyRE5vTW92TGdJV29TNTF6QQ?oc=5",
+   "tags": [
+    "product"
+   ],
+   "weight": 0.01,
+   "tone": 0.0
+  },
+  {
    "date": "2026-05-18",
    "title": "Amana Bank records best-ever PBT & PAT for Q1",
    "source": "Ceylon Daily News",
@@ -5126,9 +5137,7 @@
    ],
    "weight": 1.5,
    "tone": 0.0,
-   "also_in": [
-    "dailynews.lk"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-03-12",
@@ -5202,17 +5211,6 @@
    "also_in": [
     "Daily Mirror - Sri Lanka"
    ]
-  },
-  {
-   "date": "2025-12-03",
-   "title": "Amana Bank opens 40th Self Banking Centre in China Fort, Beruwala",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbkR4TFBhdE9McktWdEl2czhiRi14dkZUcXFwTk55UzVyTkhMZ016bE5hYzZFZkhpYU90UDNFb1ZSMjNHcTM0SGpZUjZ2NG5LQzFEenE5aS1PcDJOV0RhakpPd0cwYzAxdDBjR3puRXlsY2dscV9rNmNfOWxXY1FyalFfV0I5aEpZVDkxNHc4RUo5azlIT293YmxLbEtwOGtaLW9WSnIxdS05NGVYZ0w3Vg?oc=5",
-   "tags": [
-    "expansion"
-   ],
-   "weight": 1.0,
-   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
@@ -5221,7 +5219,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.365,
-  "events": 8742,
+  "events": 8751,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -5249,13 +5247,13 @@
     "weight": 1.5
    },
    "dividend": {
-    "n": 12,
-    "excess_move": 1.022,
-    "se": 0.757,
+    "n": 13,
+    "excess_move": 0.845,
+    "se": 0.718,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 1.35,
+    "t": 1.18,
     "significant": false,
     "measured": null,
     "weight": 1.2
@@ -5309,31 +5307,31 @@
     "weight": 0.8
    },
    "management": {
-    "n": 279,
-    "excess_move": -0.118,
+    "n": 281,
+    "excess_move": -0.12,
     "se": 0.069,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.71,
+    "t": -1.74,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 6108,
-    "excess_move": -0.025,
+    "n": 6111,
+    "excess_move": -0.026,
     "se": 0.018,
     "n_toned": 310,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -1.39,
+    "t": -1.44,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 195,
+    "n": 196,
     "excess_move": -0.125,
     "se": 0.094,
     "n_toned": 3,
@@ -5369,13 +5367,13 @@
     "weight": 0.01
    },
    "product": {
-    "n": 704,
-    "excess_move": -0.139,
+    "n": 706,
+    "excess_move": -0.134,
     "se": 0.044,
     "n_toned": 29,
     "hit_rate": 0.414,
     "prior": 0.4,
-    "t": -3.16,
+    "t": -3.05,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5427,7 +5425,7 @@
   },
   {
    "week": "2026-06-01",
-   "n": 3,
+   "n": 4,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5692,7 +5690,7 @@
    "p25": 21.802608985958564,
    "p50": 23.152409438304524,
    "p75": 24.571525527516393,
-   "p90": 25.83494773819277,
+   "p90": 25.834947738192774,
    "fair_value": 25.153799650095156
   },
   {
@@ -5742,7 +5740,7 @@
   },
   {
    "week": 11,
-   "p10": 19.885845864518224,
+   "p10": 19.88584586451822,
    "p25": 21.572540189820092,
    "p50": 23.505862132337107,
    "p75": 25.560200374862923,
@@ -5800,7 +5798,7 @@
    "p25": 21.44932799071821,
    "p50": 23.870319385036304,
    "p75": 26.504146908332352,
-   "p90": 29.09261695303681,
+   "p90": 29.092616953036806,
    "fair_value": 25.72855005397124
   },
   {
@@ -5852,7 +5850,7 @@
    "week": 23,
    "p10": 19.11156456777239,
    "p25": 21.479515561637875,
-   "p50": 24.21007688265427,
+   "p50": 24.210076882654267,
    "p75": 27.280011656425593,
    "p90": 30.346720004223613,
    "fair_value": 26.020831433339197

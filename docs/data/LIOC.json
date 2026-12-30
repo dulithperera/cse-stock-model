@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 00:13 (Colombo)",
+ "generated": "2026-12-31 04:47 (Colombo)",
  "symbol": "LIOC.N0000",
  "name": "Lanka IOC PLC",
  "sector": "Fuel retail & bunkering",
@@ -5157,6 +5157,17 @@
    "also_in": []
   },
   {
+   "date": "2026-06-02",
+   "title": "Lanka IOC increases Petrol 92 and Auto Diesel prices",
+   "source": "Ada Derana",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DdWhwOFFWYkNMWTBGSEZhNEZKd0lyNGdCTjRlLW5GUzlEdl82SmRVaUc2U0J4dEZIUGp5b0wzTTZUbUNERFE0?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-05-31",
    "title": "Lanka IOC Increases Fuel Prices Following CPC Revision",
    "source": "Newsfirst",
@@ -5299,20 +5310,6 @@
    ],
    "weight": 0.5,
    "tone": 0.0
-  },
-  {
-   "date": "2026-03-14",
-   "title": "Lanka IOC assures public on fuel supply, energy security",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnhLR3dJMVNpaG9SeGRBZ0hQd0lhbkVZOHloYWxBOVEtNDN1Tkk4RlBjNlBucS1nVW1hS2Q5R0FZQ0szdFdJbVQxMmhldVBsUHp5UVQ1akNMUHhVWXFtajZGSTJKc0RDcDVwbFpfZkdIY2NGRzRwSy1GWG0wNlhMXzZhbHUxQlAxYzYyUnVoVEFiekFDS0E?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": [
-    "Newswire"
-   ]
   }
  ],
  "sentiment": 0.0,
@@ -5321,7 +5318,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.365,
-  "events": 8742,
+  "events": 8751,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -5349,13 +5346,13 @@
     "weight": 1.5
    },
    "dividend": {
-    "n": 12,
-    "excess_move": 1.022,
-    "se": 0.757,
+    "n": 13,
+    "excess_move": 0.845,
+    "se": 0.718,
     "n_toned": 1,
     "hit_rate": 1.0,
     "prior": 1.2,
-    "t": 1.35,
+    "t": 1.18,
     "significant": false,
     "measured": null,
     "weight": 1.2
@@ -5409,31 +5406,31 @@
     "weight": 0.8
    },
    "management": {
-    "n": 279,
-    "excess_move": -0.118,
+    "n": 281,
+    "excess_move": -0.12,
     "se": 0.069,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.71,
+    "t": -1.74,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 6108,
-    "excess_move": -0.025,
+    "n": 6111,
+    "excess_move": -0.026,
     "se": 0.018,
     "n_toned": 310,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -1.39,
+    "t": -1.44,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 195,
+    "n": 196,
     "excess_move": -0.125,
     "se": 0.094,
     "n_toned": 3,
@@ -5469,13 +5466,13 @@
     "weight": 0.01
    },
    "product": {
-    "n": 704,
-    "excess_move": -0.139,
+    "n": 706,
+    "excess_move": -0.134,
     "se": 0.044,
     "n_toned": 29,
     "hit_rate": 0.414,
     "prior": 0.4,
-    "t": -3.16,
+    "t": -3.05,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5541,7 +5538,7 @@
   },
   {
    "week": "2026-06-01",
-   "n": 2,
+   "n": 3,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
@@ -5807,7 +5804,7 @@
    "week": 5,
    "p10": 114.59102812850621,
    "p25": 118.86488233622794,
-   "p50": 124.0453671645208,
+   "p50": 124.04536716452078,
    "p75": 129.39834107437628,
    "p90": 134.0890181487874,
    "fair_value": 125.04736333230295
@@ -5843,7 +5840,7 @@
    "week": 9,
    "p10": 112.18826015298522,
    "p25": 118.21777921613108,
-   "p50": 125.06085655325225,
+   "p50": 125.06085655325224,
    "p75": 132.02357208493152,
    "p90": 139.11686927683851,
    "fair_value": 125.8938039826576
@@ -5897,14 +5894,14 @@
    "week": 15,
    "p10": 110.94260936470607,
    "p25": 118.13894568546326,
-   "p50": 127.1613576057596,
+   "p50": 127.16135760575959,
    "p75": 136.46332092000233,
    "p90": 145.2492095735873,
    "fair_value": 127.17421992369577
   },
   {
    "week": 16,
-   "p10": 110.951484037744,
+   "p10": 110.95148403774398,
    "p25": 118.14002123157198,
    "p50": 127.38453348890994,
    "p75": 136.98199186187978,
@@ -5935,7 +5932,7 @@
    "p25": 118.46079935957088,
    "p50": 128.14043573786887,
    "p75": 138.25757718194984,
-   "p90": 148.07908044812882,
+   "p90": 148.0790804481288,
    "fair_value": 128.03505718209118
   },
   {
@@ -5944,21 +5941,21 @@
    "p25": 117.58203372036648,
    "p50": 127.26964126030077,
    "p75": 137.84384595728002,
-   "p90": 148.02935197011402,
+   "p90": 148.029351970114,
    "fair_value": 128.25117542509116
   },
   {
    "week": 21,
    "p10": 108.25273087704689,
    "p25": 116.83083190138797,
-   "p50": 126.64969494600228,
+   "p50": 126.64969494600227,
    "p75": 137.3737495644739,
    "p90": 147.24385741500748,
    "fair_value": 128.46765846735772
   },
   {
    "week": 22,
-   "p10": 108.3546798716304,
+   "p10": 108.35467987163038,
    "p25": 117.33113240060142,
    "p50": 127.42895915157608,
    "p75": 138.05063866549523,
@@ -5989,7 +5986,7 @@
    "p25": 117.96917442115894,
    "p50": 128.9731401417708,
    "p75": 140.83417911667289,
-   "p90": 152.20585357389922,
+   "p90": 152.2058535738992,
    "fair_value": 129.33725096003334
   },
   {
