@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 04:16 (Colombo)",
+ "generated": "2026-12-31 00:13 (Colombo)",
  "symbol": "CTLD.N0000",
  "name": "CT Land Development PLC",
  "sector": "Real estate",
@@ -4236,54 +4236,54 @@
    "from": "2016-12-05",
    "to": "2020-02-28",
    "days": 774,
-   "start": 8523.31,
-   "end": 7586.11,
-   "ann_return": -0.0354,
-   "ann_vol": 0.0903,
-   "max_drawdown": -0.2819
+   "start": 8561.07,
+   "end": 7601.98,
+   "ann_return": -0.0361,
+   "ann_vol": 0.0905,
+   "max_drawdown": -0.2825
   },
   {
    "regime": "COVID shock & rebound",
    "from": "2020-03-02",
    "to": "2021-12-31",
    "days": 441,
-   "start": 7645.37,
-   "end": 14295.16,
-   "ann_return": 0.4073,
-   "ann_vol": 0.242,
-   "max_drawdown": -0.2884
+   "start": 7661.21,
+   "end": 14307.09,
+   "ann_return": 0.4064,
+   "ann_vol": 0.2419,
+   "max_drawdown": -0.2887
   },
   {
    "regime": "2022 economic crisis",
    "from": "2022-01-03",
    "to": "2022-12-30",
    "days": 237,
-   "start": 15072.51,
-   "end": 9642.52,
-   "ann_return": -0.3636,
-   "ann_vol": 0.3733,
-   "max_drawdown": -0.5502
+   "start": 15085.65,
+   "end": 9655.44,
+   "ann_return": -0.3633,
+   "ann_vol": 0.3734,
+   "max_drawdown": -0.5503
   },
   {
    "regime": "Recovery (IMF programme)",
    "from": "2023-01-02",
    "to": "2024-12-31",
    "days": 479,
-   "start": 9641.83,
-   "end": 16191.59,
-   "ann_return": 0.2966,
+   "start": 9655.07,
+   "end": 16194.56,
+   "ann_return": 0.2958,
    "ann_vol": 0.1248,
    "max_drawdown": -0.1716
   },
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-29",
-   "days": 481,
-   "start": 16626.48,
-   "end": 20642.84,
-   "ann_return": 0.115,
-   "ann_vol": 0.1574,
+   "to": "2026-12-30",
+   "days": 482,
+   "start": 16628.85,
+   "end": 20679.67,
+   "ann_return": 0.1158,
+   "ann_vol": 0.1573,
    "max_drawdown": -0.1825
   }
  ],
@@ -4749,8 +4749,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-01-23",
@@ -4761,31 +4760,18 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   }
  ],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "window_days": 6,
   "shrink_k": 15,
-  "baseline_ratio": 1.366,
-  "events": 8714,
+  "baseline_ratio": 1.365,
+  "events": 8742,
   "first_event": "2017-06-23",
   "types": {
-   "legal": {
-    "n": 129,
-    "excess_move": -0.15,
-    "se": 0.083,
-    "n_toned": 90,
-    "hit_rate": 0.567,
-    "prior": 1.5,
-    "t": -1.81,
-    "significant": false,
-    "measured": null,
-    "weight": 1.5
-   },
    "rating": {
     "n": 62,
     "excess_move": -0.109,
@@ -4799,13 +4785,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 327,
-    "excess_move": 0.028,
+    "n": 329,
+    "excess_move": 0.021,
     "se": 0.079,
     "n_toned": 188,
     "hit_rate": 0.58,
     "prior": 1.5,
-    "t": 0.35,
+    "t": 0.27,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -4835,13 +4821,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 343,
-    "excess_move": -0.006,
-    "se": 0.076,
+    "n": 347,
+    "excess_move": -0.011,
+    "se": 0.075,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.08,
+    "t": -0.15,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4860,72 +4846,84 @@
    },
    "index": {
     "n": 12,
-    "excess_move": -0.591,
+    "excess_move": -0.59,
     "se": 0.178,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -3.32,
+    "t": -3.31,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
     "n": 279,
-    "excess_move": -0.119,
+    "excess_move": -0.118,
     "se": 0.069,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.72,
+    "t": -1.71,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 6098,
-    "excess_move": -0.024,
+    "n": 6108,
+    "excess_move": -0.025,
     "se": 0.018,
     "n_toned": 310,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -1.33,
+    "t": -1.39,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
-   "award": {
-    "n": 468,
-    "excess_move": -0.111,
-    "se": 0.058,
-    "n_toned": 15,
-    "hit_rate": 0.6,
-    "prior": 0.2,
-    "t": -1.91,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
-   },
    "csr": {
-    "n": 194,
-    "excess_move": -0.122,
+    "n": 195,
+    "excess_move": -0.125,
     "se": 0.094,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.3,
+    "t": -1.33,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
+   "legal": {
+    "n": 133,
+    "excess_move": -0.178,
+    "se": 0.082,
+    "n_toned": 92,
+    "hit_rate": 0.565,
+    "prior": 1.5,
+    "t": -2.17,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.15
+   },
+   "award": {
+    "n": 471,
+    "excess_move": -0.116,
+    "se": 0.057,
+    "n_toned": 15,
+    "hit_rate": 0.6,
+    "prior": 0.2,
+    "t": -2.04,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.01
+   },
    "product": {
-    "n": 700,
-    "excess_move": -0.135,
+    "n": 704,
+    "excess_move": -0.139,
     "se": 0.044,
-    "n_toned": 28,
-    "hit_rate": 0.393,
+    "n_toned": 29,
+    "hit_rate": 0.414,
     "prior": 0.4,
-    "t": -3.07,
+    "t": -3.16,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5041,10 +5039,10 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.85,
-  "usd_lkr_date": "2026-12-29",
-  "usd_lkr_ytd_pct": 8.7,
-  "usd_lkr_1m_pct": 3.4,
+  "usd_lkr": 334.01,
+  "usd_lkr_date": "2026-12-30",
+  "usd_lkr_ytd_pct": 8.8,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5059,7 +5057,7 @@
   },
   {
    "week": 2,
-   "p10": 33.576803955474716,
+   "p10": 33.57680395547472,
    "p25": 35.44586366580974,
    "p50": 37.712618911072944,
    "p75": 39.91298703228949,
@@ -5080,7 +5078,7 @@
    "p10": 32.421790220048486,
    "p25": 34.860328096927276,
    "p50": 37.752498717910726,
-   "p75": 40.93617182371191,
+   "p75": 40.936171823711916,
    "p90": 43.974901730395366,
    "fair_value": 37.85973903982827
   },
@@ -5089,7 +5087,7 @@
    "p10": 31.88665507417346,
    "p25": 34.506114762916525,
    "p50": 37.830374241750164,
-   "p75": 41.43808372694665,
+   "p75": 41.43808372694666,
    "p90": 44.744685755057084,
    "fair_value": 37.9506385547861
   },
@@ -5161,7 +5159,7 @@
    "p10": 29.248933348362318,
    "p25": 33.37142450176945,
    "p50": 38.7437400095543,
-   "p75": 44.66041511869512,
+   "p75": 44.66041511869513,
    "p90": 50.213276453703244,
    "fair_value": 38.68573569110467
   },
@@ -5169,7 +5167,7 @@
    "week": 14,
    "p10": 29.225033501417883,
    "p25": 33.31945093039741,
-   "p50": 38.8222082253984,
+   "p50": 38.822208225398406,
    "p75": 44.970580481675725,
    "p90": 51.0635572120595,
    "fair_value": 38.778618386529715
@@ -5180,7 +5178,7 @@
    "p25": 33.20256005583498,
    "p50": 38.911902855473585,
    "p75": 45.30934339364734,
-   "p90": 51.83359090335803,
+   "p90": 51.83359090335804,
    "fair_value": 38.87172408909047
   },
   {
@@ -5207,7 +5205,7 @@
    "p25": 33.15432497171705,
    "p50": 39.14379656150888,
    "p75": 46.06011907934894,
-   "p90": 53.215261306828,
+   "p90": 53.215261306828005,
    "fair_value": 39.152384600317916
   },
   {
@@ -5225,7 +5223,7 @@
    "p25": 33.09528447898809,
    "p50": 39.25531246340134,
    "p75": 46.62637643636849,
-   "p90": 54.372972113813034,
+   "p90": 54.37297211381304,
    "fair_value": 39.34061649403919
   },
   {
@@ -5311,7 +5309,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 1,
+    "ours": 2,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5396,7 +5394,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "90 days old. Current.",
+    "note": "91 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/CTLD.N0000/statistics/"

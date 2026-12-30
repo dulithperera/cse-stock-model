@@ -10,7 +10,7 @@
   "weight": 1.0,
   "tone": 0.0,
   "also_in": [
-   "dailynews.lk"
+   "Island.lk"
   ]
  },
  {
@@ -21,7 +21,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0,
   "also_in": []
  },
@@ -57,7 +57,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 1.0,
   "also_in": [
    "Ceylon Daily News"
@@ -94,7 +94,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -128,14 +128,26 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
-  "tone": 1.0
+  "weight": 0.01,
+  "tone": 1.0,
+  "also_in": []
  },
  {
   "date": "2026-12-18",
   "title": "ComBank opens dedicated Trade Counters at Main Street and Old Moor Street branches",
   "source": "Ada Derana Biz English",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jeERrT29XdFZXV0JadHdIRlpTZXBNU3hHbkZjZkJadVFEa3ltcHZ5bVdBSVpNMkRZY2FHVHVqbHcxTEhZbGRHZUNraENkNkZnY2Q2ZGZ3?oc=5",
+  "tags": [
+   "expansion"
+  ],
+  "weight": 1.0,
+  "tone": 0.0
+ },
+ {
+  "date": "2026-12-18",
+  "title": "ComBank expands Islamic Banking reach with 7th dedicated counter in Puttalam",
+  "source": "Ada Derana Biz English",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DalJydE4tTDMxS3lmVHprYVh5UzdtM3hVN2Z0MjdfOHFLVDVWd3FKQlFWN19QUEZKZXJ3Mk5VTDVUaDJ6VVY3OGlYektuUlRPLUFNWTFB?oc=5",
   "tags": [
    "expansion"
   ],
@@ -209,7 +221,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -316,7 +328,7 @@
   "tags": [
    "legal"
   ],
-  "weight": 1.5,
+  "weight": 0.15,
   "tone": -1.0,
   "also_in": []
  },
@@ -328,7 +340,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 1.0,
   "also_in": []
  },
@@ -353,7 +365,7 @@
    "award"
   ],
   "tone": 1.0,
-  "weight": 0.2,
+  "weight": 0.01,
   "also_in": [
    "Island.lk"
   ]
@@ -631,7 +643,8 @@
   "weight": 1.5,
   "tone": 1.0,
   "also_in": [
-   "Island.lk"
+   "Island.lk",
+   "dailynews.lk"
   ]
  },
  {
@@ -694,7 +707,7 @@
    "award"
   ],
   "tone": 0.0,
-  "weight": 0.2,
+  "weight": 0.01,
   "also_in": []
  },
  {
@@ -706,7 +719,7 @@
    "award"
   ],
   "tone": 0.0,
-  "weight": 0.2,
+  "weight": 0.01,
   "also_in": [
    "Daily Mirror - Sri Lanka",
    "Island.lk",
@@ -721,7 +734,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0,
   "also_in": []
  },
@@ -734,7 +747,7 @@
    "product",
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0,
   "also_in": [
    "Island.lk"
@@ -772,7 +785,8 @@
    "general"
   ],
   "weight": 0.5,
-  "tone": 1.0
+  "tone": 1.0,
+  "also_in": []
  },
  {
   "date": "2026-10-14",
@@ -783,8 +797,7 @@
    "csr"
   ],
   "tone": 0.0,
-  "weight": 0.2,
-  "also_in": []
+  "weight": 0.2
  },
  {
   "date": "2026-10-12",
@@ -933,7 +946,7 @@
    "award"
   ],
   "tone": 0.0,
-  "weight": 0.2,
+  "weight": 0.01,
   "also_in": [
    "dailynews.lk"
   ]
@@ -947,8 +960,7 @@
    "general"
   ],
   "weight": 0.5,
-  "tone": 0.0,
-  "also_in": []
+  "tone": 0.0
  },
  {
   "date": "2026-09-14",
@@ -985,9 +997,7 @@
   ],
   "tone": 0.0,
   "weight": 0.01,
-  "also_in": [
-   "dailynews.lk"
-  ]
+  "also_in": []
  },
  {
   "date": "2026-09-07",
@@ -1023,8 +1033,7 @@
    "product"
   ],
   "tone": 0.0,
-  "weight": 0.01,
-  "also_in": []
+  "weight": 0.01
  },
  {
   "date": "2026-08-30",
@@ -1077,7 +1086,7 @@
    "award"
   ],
   "tone": 0.0,
-  "weight": 0.2,
+  "weight": 0.01,
   "also_in": []
  },
  {
@@ -1115,7 +1124,8 @@
   "tone": 0.0,
   "weight": 1.0,
   "also_in": [
-   "The Financial Express"
+   "The Financial Express",
+   "The New Nation"
   ]
  },
  {
@@ -1199,7 +1209,7 @@
    "legal"
   ],
   "tone": -1.0,
-  "weight": 1.5
+  "weight": 0.15
  },
  {
   "date": "2026-08-07",
@@ -1220,7 +1230,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 1.0,
   "also_in": [
    "Island.lk",
@@ -1246,7 +1256,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0,
   "also_in": []
  },
@@ -1258,7 +1268,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0,
   "also_in": [
    "Daily Mirror - Sri Lanka"
@@ -1272,9 +1282,8 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
-  "tone": 0.0,
-  "also_in": []
+  "weight": 0.01,
+  "tone": 0.0
  },
  {
   "date": "2026-07-23",
@@ -1285,10 +1294,7 @@
    "general"
   ],
   "weight": 0.5,
-  "tone": 0.0,
-  "also_in": [
-   "The Financial Express"
-  ]
+  "tone": 0.0
  },
  {
   "date": "2026-07-21",
@@ -1310,7 +1316,7 @@
    "award"
   ],
   "tone": 0.0,
-  "weight": 0.2
+  "weight": 0.01
  },
  {
   "date": "2026-07-15",
@@ -1344,7 +1350,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0,
   "also_in": [
    "Ceylon Daily News",
@@ -1385,7 +1391,7 @@
    "award"
   ],
   "tone": 0.0,
-  "weight": 0.2
+  "weight": 0.01
  },
  {
   "date": "2026-07-05",
@@ -1472,8 +1478,7 @@
    "product"
   ],
   "weight": 0.01,
-  "tone": 0.0,
-  "also_in": []
+  "tone": 0.0
  },
  {
   "date": "2026-06-11",
@@ -1495,8 +1500,7 @@
    "expansion"
   ],
   "tone": 0.0,
-  "weight": 1.0,
-  "also_in": []
+  "weight": 1.0
  },
  {
   "date": "2026-05-29",
@@ -1662,7 +1666,7 @@
   "tags": [
    "legal"
   ],
-  "weight": 1.5,
+  "weight": 0.15,
   "tone": -1.0
  },
  {
@@ -1688,7 +1692,7 @@
    "award"
   ],
   "tone": 0.0,
-  "weight": 0.2,
+  "weight": 0.01,
   "also_in": [
    "dailynews.lk"
   ]
@@ -1890,7 +1894,7 @@
    "legal"
   ],
   "tone": -1.0,
-  "weight": 1.5,
+  "weight": 0.15,
   "also_in": []
  },
  {
@@ -1940,6 +1944,17 @@
   "also_in": []
  },
  {
+  "date": "2026-02-27",
+  "title": "ComBank takes lending to new levels in mission-focused 2025",
+  "source": "Newswire",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzBEbVJSMEJfRnVFWlQ5NFprM0lVLXFiTE5FWFdoNXdoZHRfX09RdnE0WEJvUGRrdWlPTTY3bEE2QU9TTmxMMUlINGVWU2ZDVktlMnhCNndKWEd5WXpjOWJyN2JYMTBXVk5veHNYc2ZOams3M1ZYQWJmdDBJNFFNYmt1QS1OamlSZ1BFakVSZV9VYkRkcXl4Nw?oc=5",
+  "tags": [
+   "general"
+  ],
+  "weight": 0.5,
+  "tone": 0.0
+ },
+ {
   "date": "2026-02-25",
   "title": "Executive Officer's complaint leads to probe into major fraud at Commercial Bank",
   "source": "Sri Lanka Mirror",
@@ -1948,7 +1963,7 @@
    "legal"
   ],
   "tone": -1.0,
-  "weight": 1.5,
+  "weight": 0.15,
   "also_in": []
  },
  {
@@ -1960,7 +1975,7 @@
    "award"
   ],
   "tone": 0.0,
-  "weight": 0.2,
+  "weight": 0.01,
   "also_in": []
  },
  {
@@ -2417,7 +2432,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -2494,7 +2509,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -2505,7 +2520,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -2527,7 +2542,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -2560,7 +2575,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -2781,7 +2796,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -2792,7 +2807,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -3046,7 +3061,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -3211,7 +3226,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -3256,7 +3271,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -3345,7 +3360,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -3510,7 +3525,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -3521,7 +3536,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -3598,7 +3613,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -3697,7 +3712,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -3708,7 +3723,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -3818,7 +3833,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {
@@ -4071,7 +4086,7 @@
   "tags": [
    "award"
   ],
-  "weight": 0.2,
+  "weight": 0.01,
   "tone": 0.0
  },
  {

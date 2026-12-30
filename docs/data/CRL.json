@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 04:16 (Colombo)",
+ "generated": "2026-12-31 00:13 (Colombo)",
  "symbol": "CRL.N0000",
  "name": "Softlogic Finance PLC",
  "sector": "Licensed finance company",
@@ -7,13 +7,9 @@
  "as_of": "2026-12-10",
  "price": {
   "last": 3.3,
-  "date": "2026-12-29"
+  "date": "2026-12-30"
  },
  "history": [
-  {
-   "date": "2024-11-01",
-   "close": 5.800000190734863
-  },
   {
    "date": "2024-11-04",
    "close": 5.599999904632568
@@ -2088,6 +2084,10 @@
   },
   {
    "date": "2026-12-29",
+   "close": 3.3
+  },
+  {
+   "date": "2026-12-30",
    "close": 3.3
   }
  ],
@@ -4233,12 +4233,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-29",
-   "days": 479,
+   "to": "2026-12-30",
+   "days": 480,
    "start": 5.6,
    "end": 3.3,
-   "ann_return": -0.2336,
-   "ann_vol": 0.6711,
+   "ann_return": -0.2333,
+   "ann_vol": 0.6704,
    "max_drawdown": -0.6966
   }
  ],
@@ -4248,54 +4248,54 @@
    "from": "2016-12-05",
    "to": "2020-02-28",
    "days": 774,
-   "start": 8523.31,
-   "end": 7586.11,
-   "ann_return": -0.0354,
-   "ann_vol": 0.0903,
-   "max_drawdown": -0.2819
+   "start": 8561.07,
+   "end": 7601.98,
+   "ann_return": -0.0361,
+   "ann_vol": 0.0905,
+   "max_drawdown": -0.2825
   },
   {
    "regime": "COVID shock & rebound",
    "from": "2020-03-02",
    "to": "2021-12-31",
    "days": 441,
-   "start": 7645.37,
-   "end": 14295.16,
-   "ann_return": 0.4073,
-   "ann_vol": 0.242,
-   "max_drawdown": -0.2884
+   "start": 7661.21,
+   "end": 14307.09,
+   "ann_return": 0.4064,
+   "ann_vol": 0.2419,
+   "max_drawdown": -0.2887
   },
   {
    "regime": "2022 economic crisis",
    "from": "2022-01-03",
    "to": "2022-12-30",
    "days": 237,
-   "start": 15072.51,
-   "end": 9642.52,
-   "ann_return": -0.3636,
-   "ann_vol": 0.3733,
-   "max_drawdown": -0.5502
+   "start": 15085.65,
+   "end": 9655.44,
+   "ann_return": -0.3633,
+   "ann_vol": 0.3734,
+   "max_drawdown": -0.5503
   },
   {
    "regime": "Recovery (IMF programme)",
    "from": "2023-01-02",
    "to": "2024-12-31",
    "days": 479,
-   "start": 9641.83,
-   "end": 16191.59,
-   "ann_return": 0.2966,
+   "start": 9655.07,
+   "end": 16194.56,
+   "ann_return": 0.2958,
    "ann_vol": 0.1248,
    "max_drawdown": -0.1716
   },
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-29",
-   "days": 481,
-   "start": 16626.48,
-   "end": 20642.84,
-   "ann_return": 0.115,
-   "ann_vol": 0.1574,
+   "to": "2026-12-30",
+   "days": 482,
+   "start": 16628.85,
+   "end": 20679.67,
+   "ann_return": 0.1158,
+   "ann_vol": 0.1573,
    "max_drawdown": -0.1825
   }
  ],
@@ -4305,7 +4305,7 @@
   "roe": -0.0131,
   "payout_cash": 0.3,
   "long_run_growth": 0.06,
-  "cost_of_equity": 0.2132,
+  "cost_of_equity": 0.2144,
   "coe_fallback": 0.15,
   "coe_premium": 0.02,
   "dps_annual": 0.0
@@ -4322,7 +4322,7 @@
   "pb_override": 1.0963,
   "neutral_reason": "Loss-making after a capital shortfall; under Softlogic group restructuring - no value call.",
   "reference_fair_value": 0.15,
-  "coe_basis": "sector-relative: Finance companies median implied 19.3% + premium +2.0%",
+  "coe_basis": "sector-relative: Finance companies median implied 19.4% + premium +2.0%",
   "earnings_check": {
    "ttm": -38.31,
    "fy": [
@@ -4339,7 +4339,7 @@
   "dividend_yield": 0.0
  },
  "model": {
-  "sigma": 0.9251,
+  "sigma": 0.9066,
   "vol_method": "50% EWMA + 50% last 756 days x 1.03 sector band calibration (backtest)",
   "half_life_months": 24,
   "runup_share": 0.4,
@@ -4361,7 +4361,7 @@
   "results_runup": 0.0022,
   "results_study": {
    "runup": 0.0022,
-   "post": -0.0116,
+   "post": -0.0117,
    "vol_multiplier": 1.0,
    "events_used": 38,
    "method": "median of 38 past results",
@@ -4434,12 +4434,12 @@
     {
      "day": "2020-11-05",
      "runup": 0.0105,
-     "post": -0.0063
+     "post": -0.0064
     },
     {
      "day": "2021-02-16",
      "runup": -0.0922,
-     "post": -0.073
+     "post": -0.0731
     },
     {
      "day": "2021-05-07",
@@ -4468,7 +4468,7 @@
     },
     {
      "day": "2022-08-04",
-     "runup": 0.0249,
+     "runup": 0.0248,
      "post": 0.7328
     },
     {
@@ -4503,7 +4503,7 @@
     },
     {
      "day": "2024-05-03",
-     "runup": 0.0593,
+     "runup": 0.0592,
      "post": 0.058
     },
     {
@@ -4539,7 +4539,7 @@
     {
      "day": "2026-02-27",
      "runup": 0.0761,
-     "post": 0.1311
+     "post": 0.131
     },
     {
      "day": "2026-05-06",
@@ -4693,7 +4693,7 @@
  "sector_coe": {
   "members": {
    "LOFC.N0000": {
-    "implied": 0.1912,
+    "implied": 0.1882,
     "used": true
    },
    "SFCL.N0000": {
@@ -4701,27 +4701,27 @@
     "used": true
    },
    "MERC.N0000": {
-    "implied": 0.1035,
+    "implied": 0.1027,
     "used": false
    },
    "CALF.N0000": {
-    "implied": 0.0633,
+    "implied": 0.0632,
     "used": false
    },
    "COCR.N0000": {
-    "implied": 0.3288,
+    "implied": 0.3271,
     "used": true
    },
    "CFIN.N0000": {
-    "implied": 0.1952,
+    "implied": 0.1964,
     "used": true
    },
    "VFIN.N0000": {
-    "implied": 0.2218,
+    "implied": 0.2201,
     "used": true
    },
    "ALLI.N0000": {
-    "implied": 0.2159,
+    "implied": 0.2162,
     "used": true
    },
    "HNBF.N0000": {
@@ -4733,19 +4733,19 @@
     "used": true
    },
    "LCBF.N0000": {
-    "implied": 0.0714,
+    "implied": 0.0711,
     "used": false
    },
    "SDF.N0000": {
-    "implied": 0.1865,
+    "implied": 0.1924,
     "used": true
    },
    "SFIN.N0000": {
-    "implied": 0.2047,
+    "implied": 0.2032,
     "used": true
    },
    "PLC.N0000": {
-    "implied": 0.1285,
+    "implied": 0.1281,
     "used": true
    },
    "AFSL.N0000": {
@@ -4753,19 +4753,19 @@
     "used": false
    },
    "AAF.N0000": {
-    "implied": 0.2108,
+    "implied": 0.2104,
     "used": false
    },
    "CDB.N0000": {
-    "implied": 0.1797,
+    "implied": 0.18,
     "used": true
    },
    "PMB.N0000": {
-    "implied": 0.1149,
+    "implied": 0.1131,
     "used": false
    }
   },
-  "median": 0.1932,
+  "median": 0.1944,
   "n": 12
  },
  "sector_pb_fit": null,
@@ -4803,6 +4803,17 @@
  ],
  "debt_verdict": "Net cash.",
  "news": [
+  {
+   "date": "2026-12-30",
+   "title": "Sri Lanka\u2019s Softlogic Finance raises Rs1bn in rights issue",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWNpbzBORmNyVXgwcl9BOXR2VE1UUEluc2owNVVDeWp3RFhCcFhKcTNtS2k3bHdXQ1B3Z2lVUUhNNFNyMlVseWZGd05QdzdybHZDSTctNElJWFQxVmRIVzRsWTNCdE9ySEtMOVJJd25CanBEMTNtZWZES3Z3NzlNNXZyQ0tBemlNNFY2c0RaT3FvcWs?oc=5",
+   "tags": [
+    "capital_raise"
+   ],
+   "weight": 1.0,
+   "tone": 0.0
+  },
   {
    "date": "2026-12-17",
    "title": "Softlogic Finance's $3M rights issue closes 8.5% oversubscribed",
@@ -5065,7 +5076,8 @@
     "capital_raise"
    ],
    "weight": 1.0,
-   "tone": 1.0
+   "tone": 1.0,
+   "also_in": []
   },
   {
    "date": "2022-10-21",
@@ -5087,7 +5099,7 @@
    "tags": [
     "legal"
    ],
-   "weight": 1.5,
+   "weight": 0.15,
    "tone": -1.0,
    "also_in": []
   },
@@ -5112,8 +5124,7 @@
     "management"
    ],
    "weight": 0.8,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2021-04-27",
@@ -5124,8 +5135,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2020-09-24",
@@ -5257,7 +5267,8 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": []
   },
   {
    "date": "2017-08-15",
@@ -5269,40 +5280,17 @@
    ],
    "weight": 1.0,
    "tone": 0.0
-  },
-  {
-   "date": "2017-08-11",
-   "title": "Softlogic Finance opens new Kottawa branch to cater to growing demand in region",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNjdVVFlOaHFKSkxkdmhsRUEzblNHeXVodjJnc1FHMlRvVnJyTEpmQjM5UTRTelBvcldjLU5ja2FVU0pCaUY5alFvTlZ1b1Zaa21SaW5ES1lRbkJDbHU0cDUwbU10ZUhwN1cyelhnOXNNSk8xeTV3OWlvTmN2QzNwZTVPUzFySkl3RlVjaVprWDZJTTlIbDA5THVEMWExR053aHB2SXoxRGViX1NqWjJzNVdSQXY1TmRvRmNDNkF0Vmk2ZGFL?oc=5",
-   "tags": [
-    "expansion"
-   ],
-   "weight": 1.0,
-   "tone": 0.0
   }
  ],
- "sentiment": 0.285,
+ "sentiment": 0.179,
  "news_calibration": {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "window_days": 6,
   "shrink_k": 15,
-  "baseline_ratio": 1.366,
-  "events": 8714,
+  "baseline_ratio": 1.365,
+  "events": 8742,
   "first_event": "2017-06-23",
   "types": {
-   "legal": {
-    "n": 129,
-    "excess_move": -0.15,
-    "se": 0.083,
-    "n_toned": 90,
-    "hit_rate": 0.567,
-    "prior": 1.5,
-    "t": -1.81,
-    "significant": false,
-    "measured": null,
-    "weight": 1.5
-   },
    "rating": {
     "n": 62,
     "excess_move": -0.109,
@@ -5316,13 +5304,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 327,
-    "excess_move": 0.028,
+    "n": 329,
+    "excess_move": 0.021,
     "se": 0.079,
     "n_toned": 188,
     "hit_rate": 0.58,
     "prior": 1.5,
-    "t": 0.35,
+    "t": 0.27,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5352,13 +5340,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 343,
-    "excess_move": -0.006,
-    "se": 0.076,
+    "n": 347,
+    "excess_move": -0.011,
+    "se": 0.075,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.08,
+    "t": -0.15,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5377,72 +5365,84 @@
    },
    "index": {
     "n": 12,
-    "excess_move": -0.591,
+    "excess_move": -0.59,
     "se": 0.178,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -3.32,
+    "t": -3.31,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
     "n": 279,
-    "excess_move": -0.119,
+    "excess_move": -0.118,
     "se": 0.069,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.72,
+    "t": -1.71,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 6098,
-    "excess_move": -0.024,
+    "n": 6108,
+    "excess_move": -0.025,
     "se": 0.018,
     "n_toned": 310,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -1.33,
+    "t": -1.39,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
-   "award": {
-    "n": 468,
-    "excess_move": -0.111,
-    "se": 0.058,
-    "n_toned": 15,
-    "hit_rate": 0.6,
-    "prior": 0.2,
-    "t": -1.91,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
-   },
    "csr": {
-    "n": 194,
-    "excess_move": -0.122,
+    "n": 195,
+    "excess_move": -0.125,
     "se": 0.094,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.3,
+    "t": -1.33,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
+   "legal": {
+    "n": 133,
+    "excess_move": -0.178,
+    "se": 0.082,
+    "n_toned": 92,
+    "hit_rate": 0.565,
+    "prior": 1.5,
+    "t": -2.17,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.15
+   },
+   "award": {
+    "n": 471,
+    "excess_move": -0.116,
+    "se": 0.057,
+    "n_toned": 15,
+    "hit_rate": 0.6,
+    "prior": 0.2,
+    "t": -2.04,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.01
+   },
    "product": {
-    "n": 700,
-    "excess_move": -0.135,
+    "n": 704,
+    "excess_move": -0.139,
     "se": 0.044,
-    "n_toned": 28,
-    "hit_rate": 0.393,
+    "n_toned": 29,
+    "hit_rate": 0.414,
     "prior": 0.4,
-    "t": -3.07,
+    "t": -3.16,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5505,6 +5505,13 @@
    "pos": 2,
    "neg": 0,
    "tone": 0.995
+  },
+  {
+   "week": "2026-12-28",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
   }
  ],
  "fund_hist": [
@@ -5572,245 +5579,245 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.85,
-  "usd_lkr_date": "2026-12-29",
-  "usd_lkr_ytd_pct": 8.7,
-  "usd_lkr_1m_pct": 3.4,
+  "usd_lkr": 334.01,
+  "usd_lkr_date": "2026-12-30",
+  "usd_lkr_ytd_pct": 8.8,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 2.8121752562081253,
-   "p25": 3.034817527282594,
-   "p50": 3.3051211056790333,
-   "p75": 3.6120005775978696,
-   "p90": 3.8938958369966894,
+   "p10": 2.8155177730335135,
+   "p25": 3.0337985656074196,
+   "p50": 3.298378718932487,
+   "p75": 3.598237522234876,
+   "p90": 3.8732335669246636,
    "fair_value": 3.2990317930641155
   },
   {
    "week": 2,
-   "p10": 2.6211253475294254,
-   "p25": 2.9356586516330094,
-   "p50": 3.3421476200106803,
-   "p75": 3.7631143861684304,
-   "p90": 4.193928171385416,
+   "p10": 2.622655915504199,
+   "p25": 2.9307234061475973,
+   "p50": 3.3278874180475575,
+   "p75": 3.738178992035638,
+   "p90": 4.157117417644871,
    "fair_value": 3.298200795502066
   },
   {
    "week": 3,
-   "p10": 2.5024670370676256,
-   "p25": 2.8673115022082807,
-   "p50": 3.327338031440571,
-   "p75": 3.8532954804830393,
-   "p90": 4.378908657423916,
+   "p10": 2.5078367849206558,
+   "p25": 2.8656541636465565,
+   "p50": 3.31553428408961,
+   "p75": 3.828373859274644,
+   "p90": 4.339476728623244,
    "fair_value": 3.297370007261111
   },
   {
    "week": 4,
-   "p10": 2.4051122157303966,
-   "p25": 2.7991298590921616,
-   "p50": 3.307024381264881,
-   "p75": 3.9173890698766947,
-   "p90": 4.550449037161574,
+   "p10": 2.413522479931704,
+   "p25": 2.800408837601389,
+   "p50": 3.2975216747511555,
+   "p75": 3.8929241514368242,
+   "p90": 4.508504199258914,
    "fair_value": 3.296539428288526
   },
   {
    "week": 5,
-   "p10": 2.3167183887433707,
-   "p25": 2.732770867348013,
-   "p50": 3.3125989546460475,
-   "p75": 4.008001890079245,
-   "p90": 4.706307389769066,
+   "p10": 2.327650899942905,
+   "p25": 2.7366129301292705,
+   "p50": 3.3045161877517595,
+   "p75": 3.9830149694244805,
+   "p90": 4.661969347742117,
    "fair_value": 3.2957090585315973
   },
   {
    "week": 6,
-   "p10": 2.2406737659731095,
-   "p25": 2.6737801660618965,
-   "p50": 3.314687604528477,
-   "p75": 4.06938873096224,
-   "p90": 4.864031675034924,
+   "p10": 2.253565269112279,
+   "p25": 2.679676905977707,
+   "p50": 3.3077540043669913,
+   "p75": 4.044252276299339,
+   "p90": 4.81677409286331,
    "fair_value": 3.294878897937625
   },
   {
    "week": 7,
-   "p10": 2.1604364800778155,
-   "p25": 2.6385214857110992,
-   "p50": 3.297315739944765,
-   "p75": 4.130107485775019,
-   "p90": 5.011153451354462,
+   "p10": 2.1751148097076443,
+   "p25": 2.645849414103917,
+   "p50": 3.2917681231532008,
+   "p75": 4.104632210629163,
+   "p90": 4.961023122354272,
    "fair_value": 3.2940489464539224
   },
   {
    "week": 8,
-   "p10": 2.082959564443048,
-   "p25": 2.615205404533731,
-   "p50": 3.286515497759486,
-   "p75": 4.150928886955338,
-   "p90": 5.128899115344678,
+   "p10": 2.0991828555551897,
+   "p25": 2.6236080270094613,
+   "p50": 3.2820443656000515,
+   "p75": 4.12597016345412,
+   "p90": 5.076537140956494,
    "fair_value": 3.2932192040278174
   },
   {
    "week": 9,
-   "p10": 2.010902441397027,
-   "p25": 2.5464699177994676,
-   "p50": 3.282225733449496,
-   "p75": 4.190834036299571,
-   "p90": 5.3065974704269,
+   "p10": 2.0284300723479047,
+   "p25": 2.5565651241448886,
+   "p50": 3.278554417215778,
+   "p75": 4.165738479536651,
+   "p90": 5.249979324081971,
    "fair_value": 3.2923896706066498
   },
   {
    "week": 10,
-   "p10": 1.9825147648615646,
-   "p25": 2.53374548276334,
-   "p50": 3.2811140458394688,
-   "p75": 4.248944342498239,
-   "p90": 5.4420444131473955,
+   "p10": 2.0007267341989707,
+   "p25": 2.5445069025741924,
+   "p50": 3.2780611265241504,
+   "p75": 4.223104348028247,
+   "p90": 5.382244998049216,
    "fair_value": 3.2915603461377723
   },
   {
    "week": 11,
-   "p10": 1.9264137733562172,
-   "p25": 2.4970863926620805,
-   "p50": 3.289794894766304,
-   "p75": 4.293272649529332,
-   "p90": 5.537796024043006,
+   "p10": 1.9455229472091666,
+   "p25": 2.508805047433243,
+   "p50": 3.28706069075972,
+   "p75": 4.266927141068896,
+   "p90": 5.475868142935071,
    "fair_value": 3.2907312305685528
   },
   {
    "week": 12,
-   "p10": 1.8873882792193575,
-   "p25": 2.4516567341999544,
-   "p50": 3.2828032110938086,
-   "p75": 4.367838754964498,
-   "p90": 5.638845864761711,
+   "p10": 1.9071338426336666,
+   "p25": 2.4643810437810787,
+   "p50": 3.280632753671973,
+   "p75": 4.34009461697867,
+   "p90": 5.574482929079213,
    "fair_value": 3.2899023238463707
   },
   {
    "week": 13,
-   "p10": 1.8365642256741403,
-   "p25": 2.41994874361872,
-   "p50": 3.306940689937825,
-   "p75": 4.451943480715871,
-   "p90": 5.688866073721978,
+   "p10": 1.8569894564131302,
+   "p25": 2.4334013424803187,
+   "p50": 3.304622612194957,
+   "p75": 4.42244989206803,
+   "p90": 5.62353881005434,
    "fair_value": 3.2890736259186197
   },
   {
    "week": 14,
-   "p10": 1.822960446978957,
-   "p25": 2.398302082015674,
-   "p50": 3.3020109152970347,
-   "p75": 4.491088397291031,
-   "p90": 5.858625638451597,
+   "p10": 1.8436726087080841,
+   "p25": 2.412282504384285,
+   "p50": 3.3000885625385754,
+   "p75": 4.460951694227708,
+   "p90": 5.788459931824272,
    "fair_value": 3.2882451367327055
   },
   {
    "week": 15,
-   "p10": 1.7830139250354267,
-   "p25": 2.36737506193219,
-   "p50": 3.2993729521408204,
-   "p75": 4.5365565407959885,
-   "p90": 6.011054613607047,
+   "p10": 1.8042052298473423,
+   "p25": 2.381970016536796,
+   "p50": 3.297749450516122,
+   "p75": 4.505541305001592,
+   "p90": 5.936453886052934,
    "fair_value": 3.287416856236048
   },
   {
    "week": 16,
-   "p10": 1.7678351586706063,
-   "p25": 2.346471300444515,
-   "p50": 3.2960720172491897,
-   "p75": 4.5739130183516306,
-   "p90": 6.0654113055198025,
+   "p10": 1.7892622330542127,
+   "p25": 2.3615017473607702,
+   "p50": 3.29471920049546,
+   "p75": 4.542177471512286,
+   "p90": 5.989426945140518,
    "fair_value": 3.2865887843760815
   },
   {
    "week": 17,
-   "p10": 1.7061891211241669,
-   "p25": 2.3384076658842785,
-   "p50": 3.2943701647843335,
-   "p75": 4.593739601229536,
-   "p90": 6.186938033861747,
+   "p10": 1.7281834622116061,
+   "p25": 2.353668728332278,
+   "p50": 3.293220314211812,
+   "p75": 4.5617049885562615,
+   "p90": 6.107320055008874,
    "fair_value": 3.28576092110025
   },
   {
    "week": 18,
-   "p10": 1.6800015578204655,
-   "p25": 2.321569138245475,
-   "p50": 3.285982886772432,
-   "p75": 4.618418085643187,
-   "p90": 6.247229376543327,
+   "p10": 1.70225657489576,
+   "p25": 2.337156666579176,
+   "p50": 3.2851420524877586,
+   "p75": 4.585913535186139,
+   "p90": 6.165899878623216,
    "fair_value": 3.284933266356015
   },
   {
    "week": 19,
-   "p10": 1.6637583186882636,
-   "p25": 2.3159385582689085,
-   "p50": 3.3005514298586855,
-   "p75": 4.649912898848685,
-   "p90": 6.336926964315146,
+   "p10": 1.6861842669815388,
+   "p25": 2.3316824303348254,
+   "p50": 3.299529496765602,
+   "p75": 4.616719451344457,
+   "p90": 6.252863973370836,
    "fair_value": 3.284105820090848
   },
   {
    "week": 20,
-   "p10": 1.6413753078075808,
-   "p25": 2.29707569626959,
-   "p50": 3.28294084126252,
-   "p75": 4.705523455618403,
-   "p90": 6.4901471226365155,
+   "p10": 1.664034048905313,
+   "p25": 2.313186185857793,
+   "p50": 3.282440940868778,
+   "p75": 4.671057859895317,
+   "p90": 6.401315254700674,
    "fair_value": 3.2832785822522355
   },
   {
    "week": 21,
-   "p10": 1.6229577135305544,
-   "p25": 2.2892230662907274,
-   "p50": 3.2943182504006727,
-   "p75": 4.753175008418838,
-   "p90": 6.499802402163688,
+   "p10": 1.6458077690923116,
+   "p25": 2.305540320193464,
+   "p50": 3.293737267497564,
+   "p75": 4.7176224954845845,
+   "p90": 6.410936882462703,
    "fair_value": 3.2824515527876765
   },
   {
    "week": 22,
-   "p10": 1.5853327115789435,
-   "p25": 2.2700108349887698,
-   "p50": 3.2942055794399225,
-   "p75": 4.726955114869354,
-   "p90": 6.662787760299834,
+   "p10": 1.6084165470782885,
+   "p25": 2.28658962179552,
+   "p50": 3.2936457840766056,
+   "p75": 4.692144671969853,
+   "p90": 6.568477663730229,
    "fair_value": 3.281624731644683
   },
   {
    "week": 23,
-   "p10": 1.5485290678397905,
-   "p25": 2.2453631275494943,
-   "p50": 3.283460748299055,
-   "p75": 4.801081803063172,
-   "p90": 6.762936706508091,
+   "p10": 1.5718242082295162,
+   "p25": 2.262268779836147,
+   "p50": 3.2831361633788387,
+   "p75": 4.764270203139325,
+   "p90": 6.66525851342401,
    "fair_value": 3.280798118770781
   },
   {
    "week": 24,
-   "p10": 1.544743145219037,
-   "p25": 2.2270054478714396,
-   "p50": 3.273577056580743,
-   "p75": 4.838249177460886,
-   "p90": 6.870972299196634,
+   "p10": 1.5680663426277175,
+   "p25": 2.2441530852067153,
+   "p50": 3.273468023535181,
+   "p75": 4.800437511481842,
+   "p90": 6.769623508188727,
    "fair_value": 3.2799717141135094
   },
   {
    "week": 25,
-   "p10": 1.516291633305666,
-   "p25": 2.2026524544394737,
-   "p50": 3.2933681562286914,
-   "p75": 4.897567106875762,
-   "p90": 6.951662705833584,
+   "p10": 1.5397644834051285,
+   "p25": 2.2201106617554602,
+   "p50": 3.2928763172422713,
+   "p75": 4.8581296646139105,
+   "p90": 6.847555513883189,
    "fair_value": 3.27914551762042
   },
   {
    "week": 26,
-   "p10": 1.5003337021763263,
-   "p25": 2.178860025607823,
-   "p50": 3.289383232973397,
-   "p75": 4.9844137214339606,
-   "p90": 7.19440158430233,
+   "p10": 1.5238873655838294,
+   "p25": 2.196614547766756,
+   "p50": 3.288983408553048,
+   "p75": 4.942557031670763,
+   "p90": 7.081822135576458,
    "fair_value": 3.278319529239078
   }
  ],
@@ -5818,16 +5825,16 @@
   "symbol": "CRL.N0000",
   "label": "Softlogic Finance PLC",
   "group": "Finance companies",
-  "worst": "ok",
+  "worst": "fail",
   "n": {
-   "ok": 8,
+   "ok": 6,
    "warn": 0,
-   "fail": 0
+   "fail": 2
   },
   "checks": [
    {
     "id": "price",
-    "label": "Last close (2026-12-29)",
+    "label": "Last close (2026-12-30)",
     "ours": 3.3,
     "ref": 3.3,
     "diff": 0.0,
@@ -5854,10 +5861,10 @@
     "id": "shares",
     "label": "Shares in issue, mn (profit \u00f7 EPS)",
     "ours": 957.75,
-    "ref": 962.57,
-    "diff": -0.005010726503809293,
-    "status": "ok",
-    "note": "Matches the exchange.",
+    "ref": 1363.65,
+    "diff": -0.297654630001148,
+    "status": "fail",
+    "note": "Differs from CSE's shares in issue: a rights issue, scrip dividend, split or buyback since the accounts, or profit and EPS on different bases. Per-share figures (EPS, book value, fair value) may be off by about this much.",
     "source": {
      "name": "CSE",
      "url": "https://www.cse.lk/pages/company-profile/company-profile.component.html?symbol=CRL.N0000"
@@ -5882,10 +5889,10 @@
     "id": "eps",
     "label": "EPS, last 12 months (Rs)",
     "ours": -0.04,
-    "ref": -0.04,
-    "diff": 0.005035960323675148,
-    "status": "ok",
-    "note": "Consistent with reported profit and shares.",
+    "ref": -0.03,
+    "diff": 0.4238009428347689,
+    "status": "fail",
+    "note": "EPS doesn't match profit \u00f7 shares: a share-count change, preference dividends, or an EPS from a different period.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/CRL.N0000/statistics/"
@@ -5910,8 +5917,8 @@
     "id": "roe",
     "label": "Return on equity",
     "ours": -0.0131,
-    "ref": "-1.3% \u2013 -1.3%",
-    "diff": 0.0,
+    "ref": "-0.9% \u2013 -0.9%",
+    "diff": -0.003766506710978711,
     "status": "ok",
     "note": "Consistent with last-12-month profit \u00f7 equity (closing or average).",
     "source": {
@@ -5927,7 +5934,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "90 days old. Current.",
+    "note": "91 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/CRL.N0000/statistics/"
@@ -5937,8 +5944,8 @@
    {
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
-    "ours": 3.2,
-    "ref": 3.2,
+    "ours": 4.5,
+    "ref": 4.5,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
@@ -5965,9 +5972,9 @@
   ]
  },
  "data_status": {
-  "rows": 2211,
+  "rows": 2212,
   "first": "2016-12-14",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {

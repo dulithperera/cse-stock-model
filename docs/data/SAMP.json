@@ -1,19 +1,15 @@
 {
- "generated": "2026-12-30 04:16 (Colombo)",
+ "generated": "2026-12-31 00:13 (Colombo)",
  "symbol": "SAMP.N0000",
  "name": "Sampath Bank PLC",
  "sector": "banks",
  "sector_group": "Banks",
  "as_of": "2026-12-07",
  "price": {
-  "last": 150.0,
-  "date": "2026-12-29"
+  "last": 150.5,
+  "date": "2026-12-30"
  },
  "history": [
-  {
-   "date": "2024-11-01",
-   "close": 87.9000015258789
-  },
   {
    "date": "2024-11-04",
    "close": 89.4000015258789
@@ -2089,6 +2085,10 @@
   {
    "date": "2026-12-29",
    "close": 150.0
+  },
+  {
+   "date": "2026-12-30",
+   "close": 150.5
   }
  ],
  "history_weekly": [
@@ -4194,7 +4194,7 @@
   },
   {
    "date": "2027-01-01",
-   "close": 150.0
+   "close": 150.5
   }
  ],
  "regimes": [
@@ -4245,12 +4245,12 @@
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-29",
-   "days": 479,
+   "to": "2026-12-30",
+   "days": 480,
    "start": 121.75,
-   "end": 150.0,
-   "ann_return": 0.1107,
-   "ann_vol": 0.2057,
+   "end": 150.5,
+   "ann_return": 0.1124,
+   "ann_vol": 0.2055,
    "max_drawdown": -0.1747
   }
  ],
@@ -4260,54 +4260,54 @@
    "from": "2016-12-05",
    "to": "2020-02-28",
    "days": 774,
-   "start": 8523.31,
-   "end": 7586.11,
-   "ann_return": -0.0354,
-   "ann_vol": 0.0903,
-   "max_drawdown": -0.2819
+   "start": 8561.07,
+   "end": 7601.98,
+   "ann_return": -0.0361,
+   "ann_vol": 0.0905,
+   "max_drawdown": -0.2825
   },
   {
    "regime": "COVID shock & rebound",
    "from": "2020-03-02",
    "to": "2021-12-31",
    "days": 441,
-   "start": 7645.37,
-   "end": 14295.16,
-   "ann_return": 0.4073,
-   "ann_vol": 0.242,
-   "max_drawdown": -0.2884
+   "start": 7661.21,
+   "end": 14307.09,
+   "ann_return": 0.4064,
+   "ann_vol": 0.2419,
+   "max_drawdown": -0.2887
   },
   {
    "regime": "2022 economic crisis",
    "from": "2022-01-03",
    "to": "2022-12-30",
    "days": 237,
-   "start": 15072.51,
-   "end": 9642.52,
-   "ann_return": -0.3636,
-   "ann_vol": 0.3733,
-   "max_drawdown": -0.5502
+   "start": 15085.65,
+   "end": 9655.44,
+   "ann_return": -0.3633,
+   "ann_vol": 0.3734,
+   "max_drawdown": -0.5503
   },
   {
    "regime": "Recovery (IMF programme)",
    "from": "2023-01-02",
    "to": "2024-12-31",
    "days": 479,
-   "start": 9641.83,
-   "end": 16191.59,
-   "ann_return": 0.2966,
+   "start": 9655.07,
+   "end": 16194.56,
+   "ann_return": 0.2958,
    "ann_vol": 0.1248,
    "max_drawdown": -0.1716
   },
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-29",
-   "days": 481,
-   "start": 16626.48,
-   "end": 20642.84,
-   "ann_return": 0.115,
-   "ann_vol": 0.1574,
+   "to": "2026-12-30",
+   "days": 482,
+   "start": 16628.85,
+   "end": 20679.67,
+   "ann_return": 0.1158,
+   "ann_vol": 0.1573,
    "max_drawdown": -0.1825
   }
  ],
@@ -4320,12 +4320,12 @@
   "cost_of_equity": 0.17
  },
  "valuation": {
-  "pe": 4.89,
+  "pe": 4.91,
   "pe_basis": "reported TTM EPS",
   "pb": 0.87,
   "fair_pb": 1.118,
   "fair_value": 193.6,
-  "implied_coe": 0.1976,
+  "implied_coe": 0.1972,
   "mode": "justified_pb",
   "sotp": null,
   "pb_override": null,
@@ -4346,10 +4346,10 @@
    "text": null,
    "fair_value_avg_profit": 135.73
   },
-  "dividend_yield": 0.0687
+  "dividend_yield": 0.0684
  },
  "model": {
-  "sigma": 0.1997,
+  "sigma": 0.1977,
   "vol_method": "50% EWMA + 50% last 756 days x 1.25 sector band calibration (backtest)",
   "half_life_months": 18,
   "runup_share": 0.0,
@@ -4360,13 +4360,13 @@
     {
      "xd": "2017-04-03",
      "yield": 0.0183,
-     "runup": -0.0427,
+     "runup": -0.0428,
      "xd_return": -0.0154
     },
     {
      "xd": "2019-04-01",
      "yield": 0.0278,
-     "runup": -0.268,
+     "runup": -0.2681,
      "xd_return": -0.045
     },
     {
@@ -4396,13 +4396,13 @@
     {
      "xd": "2024-04-01",
      "yield": 0.0731,
-     "runup": 0.0846,
+     "runup": 0.0845,
      "xd_return": -0.0262
     },
     {
      "xd": "2025-04-01",
      "yield": 0.0763,
-     "runup": -0.0124,
+     "runup": -0.0125,
      "xd_return": -0.0571
     },
     {
@@ -4428,7 +4428,7 @@
     {
      "day": "2017-02-27",
      "runup": 0.0588,
-     "post": -0.0072
+     "post": -0.0073
     },
     {
      "day": "2017-05-12",
@@ -4438,7 +4438,7 @@
     {
      "day": "2017-08-16",
      "runup": 0.0573,
-     "post": 0.0466
+     "post": 0.0465
     },
     {
      "day": "2017-11-17",
@@ -4468,11 +4468,11 @@
     {
      "day": "2019-03-01",
      "runup": -0.0209,
-     "post": -0.2135
+     "post": -0.2136
     },
     {
      "day": "2019-05-07",
-     "runup": -0.0736,
+     "runup": -0.0737,
      "post": -0.093
     },
     {
@@ -4487,18 +4487,18 @@
     },
     {
      "day": "2020-03-05",
-     "runup": -0.0811,
+     "runup": -0.0812,
      "post": -0.2648
     },
     {
      "day": "2020-05-20",
-     "runup": -0.0375,
+     "runup": -0.0376,
      "post": -0.0956
     },
     {
      "day": "2020-08-11",
      "runup": 0.0329,
-     "post": 0.0164
+     "post": 0.0163
     },
     {
      "day": "2020-11-13",
@@ -4538,21 +4538,21 @@
     {
      "day": "2022-08-18",
      "runup": -0.0255,
-     "post": 0.094
+     "post": 0.0939
     },
     {
      "day": "2022-11-17",
-     "runup": -0.0898,
+     "runup": -0.0899,
      "post": 0.111
     },
     {
      "day": "2023-02-21",
-     "runup": 0.073,
+     "runup": 0.0729,
      "post": 0.1475
     },
     {
      "day": "2023-05-09",
-     "runup": 0.0126,
+     "runup": 0.0125,
      "post": -0.0256
     },
     {
@@ -4562,13 +4562,13 @@
     },
     {
      "day": "2023-11-08",
-     "runup": 0.027,
+     "runup": 0.0269,
      "post": -0.0037
     },
     {
      "day": "2024-02-15",
      "runup": 0.0552,
-     "post": 0.0074
+     "post": 0.0073
     },
     {
      "day": "2024-05-14",
@@ -4577,7 +4577,7 @@
     },
     {
      "day": "2024-08-08",
-     "runup": -0.0419,
+     "runup": -0.042,
      "post": 0.027
     },
     {
@@ -4622,7 +4622,7 @@
     },
     {
      "day": "2026-11-02",
-     "runup": 0.0109,
+     "runup": 0.0108,
      "post": 0.0645
     }
    ]
@@ -4658,7 +4658,7 @@
    "label": "XD - final dividend (est. = FY2025 Rs 10.30)",
    "dps_cash": 10.3,
    "dps_scrip": 0,
-   "week": 14
+   "week": 13
   },
   {
    "date": "2027-05-13",
@@ -4779,6 +4779,28 @@
  "debt_verdict": "Growth-type: Tier 2 debentures/green bonds to support loan growth and capital ratios.",
  "news": [
   {
+   "date": "2026-12-30",
+   "title": "Sampath Bank Powers Ceylon Pickle League 2026",
+   "source": "Colombo Gazette",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ084RUJjTVJKUGFVQzFhMDhSRlFoSlVlQW1RWjN0QmU5d0x2cGxwX2pHUWE4eC1wSUwwb3FrMkE4LUtiXzU1QnpNYlNoX0dwdlZtcHJhUUk1cU95MHJVNmgxNXNiSmtzNFQxeFZrcHNCb25oR2tyd0pRdkpaVG5iZ1BneWpwT285QjBZ?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Sampath Bank backs pickleball amid game\u2019s rising popularity in Sri Lanka",
+   "source": "EconomyNext",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONG5lQ0hqNG5ndWpzTTZtTHNEcUVLa2hValpuN3pNTVAwTHRyam1ldlVfZ0t1OE9tYk14SklhaC1qMG05aXpLWFlFMTZHTEx5a3J4b0lDWXN3LUxaVENWWXMxZE9HY3BfcFlydXkyZ1RvMXU5Q3Z1aWNmVUdmR2gxbzZ6bDRXMy04QVQxU3UtNUdvX1hjT3Jzd0NwbHgzdERVR3RZbDRR?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-21",
    "title": "Sampath Bank Debit Card usage raffle draw campaign \u2018Thagi Wasi\u2019 concludes",
    "source": "Ceylon Daily News",
@@ -4809,7 +4831,7 @@
    "tags": [
     "award"
    ],
-   "weight": 0.2,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   },
@@ -4837,6 +4859,17 @@
   },
   {
    "date": "2026-12-18",
+   "title": "Sampath Bank Private Banking Champions Wellness, Connection & Community Through Pickleball",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtY3ZfTEFXRE9pcnJ1VEJ1c2RmN2M3amJyZUlsQUgzZ3Nra21QRmEtWFBpeVIwSXZid0d5Ulh6NE0wWWJYdHZvcXNubEVsVUg2TE5TdTBB?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
+   "date": "2026-12-18",
    "title": "Sampath Bank Partners Raigam Tele\u2019es- The Nation\u2019s Tele Award",
    "source": "Howl.Link",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Jc0NPUGdLU3V6N2c5QWVtWFRVSVpuYVFJZlhncDNyVXRRNWgxNVlFSUZabFBsYmJ0MEg4?oc=5",
@@ -4844,7 +4877,7 @@
     "product",
     "award"
    ],
-   "weight": 0.2,
+   "weight": 0.01,
    "tone": 0.0
   },
   {
@@ -4969,8 +5002,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-12-04",
@@ -4996,9 +5028,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-12-03",
@@ -5179,7 +5209,7 @@
    "tone": 0.0,
    "also_in": [
     "Island.lk",
-    "dailynews.lk"
+    "The Sunday Times, Sri Lanka"
    ]
   },
   {
@@ -5225,67 +5255,20 @@
    "tags": [
     "award"
    ],
-   "weight": 0.2,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-10-16",
-   "title": "Sampath Bank and Koko connect merchants to new opportunities for business growth",
-   "source": "Daily FT",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3E0dUlxZGhEa0h1Vmd4aHRlTGFsMng1eHJ6OWZxZXE4RWxWWU5sRzI0SGV6MGMyYnNfV3pmamNNaktoUXliV21IWDRKOUVmUDZzbGo3c3F3OVR0SU5fcHNlYjdZTnQ4dWpENzZGQlZKTl9RclBaaDdLaHZkQUFMNHQ4N3BfOVBnMmpaV0dUQ29kLTIzejRqNHdlX3RSVXZuYnYtcVRESl8wa2VDSEhaR0ZTelFERE5x?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 1.0
-  },
-  {
-   "date": "2026-10-16",
-   "title": "Sampath Bank Continues Its Pioneering Commitment to Sri Lanka\u2019s SMEs",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT1JrMkVRTlhXMERETmp1TWJweUF2LTlMU3R5TGk5TTBEVS12cXhnYlVpTFJqMnhyX2FndWozZlJyU3hOU2xqWWxHd1FiNE1keHZFbHVRT3NwZkVPR3JIT2RtOWFPcEhZZ0pod2xQSDFnc1RSTDVTdjdDMVhYU0xaMWpfd3N3RjUzaHd4djVkZzNOZ190VjM0M3MweHU4T1l2NENjOF93Mk8xSFU4emp3Vm5uRWw?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
-  },
-  {
-   "date": "2026-10-15",
-   "title": "Sri Lanka\u2019s Sampath Bank to raise Rs10bn in debenture sale",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVlNQLURGVHVFM2E0WDZma2NXMUpjakxEaldUb1ZUZjVvcjVCcTFtOWdKblpXV1BlWllkV19pSF9xajlXRnYxMUNzUVZUMV84QTF4LWwwcVBvZEY5RExPU01CcXZocVBidVhONmk4VlVGaUJXcmtPbmR0S1Flb1AzaGtSWWVWdXBnN1dxczFZZVFSdnc?oc=5",
-   "tags": [
-    "capital_raise"
-   ],
-   "weight": 1.0,
+   "weight": 0.01,
    "tone": 0.0,
    "also_in": []
   }
  ],
- "sentiment": 0.101,
+ "sentiment": 0.071,
  "news_calibration": {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "window_days": 6,
   "shrink_k": 15,
-  "baseline_ratio": 1.366,
-  "events": 8714,
+  "baseline_ratio": 1.365,
+  "events": 8742,
   "first_event": "2017-06-23",
   "types": {
-   "legal": {
-    "n": 129,
-    "excess_move": -0.15,
-    "se": 0.083,
-    "n_toned": 90,
-    "hit_rate": 0.567,
-    "prior": 1.5,
-    "t": -1.81,
-    "significant": false,
-    "measured": null,
-    "weight": 1.5
-   },
    "rating": {
     "n": 62,
     "excess_move": -0.109,
@@ -5299,13 +5282,13 @@
     "weight": 1.5
    },
    "results": {
-    "n": 327,
-    "excess_move": 0.028,
+    "n": 329,
+    "excess_move": 0.021,
     "se": 0.079,
     "n_toned": 188,
     "hit_rate": 0.58,
     "prior": 1.5,
-    "t": 0.35,
+    "t": 0.27,
     "significant": false,
     "measured": null,
     "weight": 1.5
@@ -5335,13 +5318,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 343,
-    "excess_move": -0.006,
-    "se": 0.076,
+    "n": 347,
+    "excess_move": -0.011,
+    "se": 0.075,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.08,
+    "t": -0.15,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5360,72 +5343,84 @@
    },
    "index": {
     "n": 12,
-    "excess_move": -0.591,
+    "excess_move": -0.59,
     "se": 0.178,
     "n_toned": 2,
     "hit_rate": 0.0,
     "prior": 0.8,
-    "t": -3.32,
+    "t": -3.31,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "management": {
     "n": 279,
-    "excess_move": -0.119,
+    "excess_move": -0.118,
     "se": 0.069,
     "n_toned": 2,
     "hit_rate": 0.5,
     "prior": 0.8,
-    "t": -1.72,
+    "t": -1.71,
     "significant": false,
     "measured": null,
     "weight": 0.8
    },
    "general": {
-    "n": 6098,
-    "excess_move": -0.024,
+    "n": 6108,
+    "excess_move": -0.025,
     "se": 0.018,
     "n_toned": 310,
     "hit_rate": 0.5,
     "prior": 0.5,
-    "t": -1.33,
+    "t": -1.39,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
-   "award": {
-    "n": 468,
-    "excess_move": -0.111,
-    "se": 0.058,
-    "n_toned": 15,
-    "hit_rate": 0.6,
-    "prior": 0.2,
-    "t": -1.91,
-    "significant": false,
-    "measured": null,
-    "weight": 0.2
-   },
    "csr": {
-    "n": 194,
-    "excess_move": -0.122,
+    "n": 195,
+    "excess_move": -0.125,
     "se": 0.094,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.3,
+    "t": -1.33,
     "significant": false,
     "measured": null,
     "weight": 0.2
    },
+   "legal": {
+    "n": 133,
+    "excess_move": -0.178,
+    "se": 0.082,
+    "n_toned": 92,
+    "hit_rate": 0.565,
+    "prior": 1.5,
+    "t": -2.17,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.15
+   },
+   "award": {
+    "n": 471,
+    "excess_move": -0.116,
+    "se": 0.057,
+    "n_toned": 15,
+    "hit_rate": 0.6,
+    "prior": 0.2,
+    "t": -2.04,
+    "significant": true,
+    "measured": 0.0,
+    "weight": 0.01
+   },
    "product": {
-    "n": 700,
-    "excess_move": -0.135,
+    "n": 704,
+    "excess_move": -0.139,
     "se": 0.044,
-    "n_toned": 28,
-    "hit_rate": 0.393,
+    "n_toned": 29,
+    "hit_rate": 0.414,
     "prior": 0.4,
-    "t": -3.07,
+    "t": -3.16,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5606,7 +5601,7 @@
    "n": 4,
    "pos": 1,
    "neg": 0,
-   "tone": 0.294
+   "tone": 0.331
   },
   {
    "week": "2026-09-28",
@@ -5627,7 +5622,7 @@
    "n": 5,
    "pos": 1,
    "neg": 0,
-   "tone": 0.208
+   "tone": 0.248
   },
   {
    "week": "2026-10-19",
@@ -5680,13 +5675,20 @@
   },
   {
    "week": "2026-12-14",
-   "n": 7,
+   "n": 8,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
   },
   {
    "week": "2026-12-21",
+   "n": 2,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-12-28",
    "n": 2,
    "pos": 0,
    "neg": 0,
@@ -5790,246 +5792,246 @@
   "ccpi_nonfood": 8.5,
   "ccpi_target": 5.0,
   "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 333.85,
-  "usd_lkr_date": "2026-12-29",
-  "usd_lkr_ytd_pct": 8.7,
-  "usd_lkr_1m_pct": 3.4,
+  "usd_lkr": 334.01,
+  "usd_lkr_date": "2026-12-30",
+  "usd_lkr_ytd_pct": 8.8,
+  "usd_lkr_1m_pct": 3.1,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
   {
    "week": 1,
-   "p10": 145.86622784996894,
-   "p25": 148.2852268213533,
-   "p50": 151.04169502958246,
-   "p75": 153.9645849656557,
-   "p90": 156.48259292179725,
+   "p10": 146.31267065602876,
+   "p25": 148.71457444207908,
+   "p50": 151.45108458351893,
+   "p75": 154.3522653421702,
+   "p90": 156.85112865386802,
    "fair_value": 194.27279839419668
   },
   {
    "week": 2,
-   "p10": 144.62454503646327,
-   "p25": 148.20343926482667,
-   "p50": 152.4020957681671,
-   "p75": 156.34584085789032,
-   "p90": 160.04665085713128,
+   "p10": 144.99959792714006,
+   "p25": 148.55140103833185,
+   "p50": 152.71718155631788,
+   "p75": 156.62899924115328,
+   "p90": 160.29894933546248,
    "fair_value": 194.95094523054064
   },
   {
    "week": 3,
-   "p10": 143.98631551513438,
-   "p25": 148.27369136927982,
-   "p50": 153.10081283488444,
-   "p75": 158.0082649657753,
-   "p90": 162.41042165430434,
+   "p10": 144.39681350409862,
+   "p25": 148.6527234759539,
+   "p50": 153.4429445891368,
+   "p75": 158.31133199831467,
+   "p90": 162.67715643529795,
    "fair_value": 195.63145926978407
   },
   {
    "week": 4,
-   "p10": 143.53024457465685,
-   "p25": 148.3008039894421,
-   "p50": 153.70152891815573,
-   "p75": 159.4076264862687,
-   "p90": 164.63043023686635,
+   "p10": 143.9704143110348,
+   "p25": 148.70690022994498,
+   "p50": 154.0672117090849,
+   "p75": 159.72856269220023,
+   "p90": 164.90862894930754,
    "fair_value": 196.31434877510725
   },
   {
    "week": 5,
-   "p10": 143.1528928946285,
-   "p25": 148.32045486483872,
-   "p50": 154.57305757585584,
-   "p75": 161.04217342109223,
-   "p90": 166.7149574985396,
+   "p10": 143.61848949804613,
+   "p25": 148.75002041662327,
+   "p50": 154.9566383375481,
+   "p75": 161.37553157134624,
+   "p90": 167.00214658500346,
    "fair_value": 196.99962203853465
   },
   {
    "week": 6,
-   "p10": 142.8363034643339,
-   "p25": 148.36285842520428,
-   "p50": 155.3694720401537,
-   "p75": 162.34689489067557,
-   "p90": 168.69006449716107,
+   "p10": 143.32268510732004,
+   "p25": 148.81147181902162,
+   "p50": 155.76726839175916,
+   "p75": 162.69096343418516,
+   "p90": 168.9826994193425,
    "fair_value": 197.68728738103576
   },
   {
    "week": 7,
-   "p10": 142.43695038777722,
-   "p25": 148.6350968527682,
-   "p50": 155.9253773336513,
-   "p75": 163.62451481454815,
-   "p90": 170.56704439816923,
+   "p10": 142.94208129876267,
+   "p25": 149.09859126546877,
+   "p50": 156.33661580522735,
+   "p75": 163.97688972792312,
+   "p90": 170.86324816716038,
    "fair_value": 198.37735315262591
   },
   {
    "week": 8,
-   "p10": 142.18125536501645,
-   "p25": 149.26388931222746,
-   "p50": 156.8074353838192,
-   "p75": 164.82002657721836,
-   "p90": 172.4901633003251,
+   "p10": 142.70384874308928,
+   "p25": 149.73959502815705,
+   "p50": 157.2295284149484,
+   "p75": 165.1812245357056,
+   "p90": 172.78943898117228,
    "fair_value": 199.0698277324679
   },
   {
    "week": 9,
-   "p10": 141.9814037331568,
-   "p25": 149.33333505232991,
-   "p50": 157.66153412258723,
-   "p75": 166.12402960235957,
-   "p90": 174.6814011802694,
+   "p10": 142.5191047568912,
+   "p25": 149.82310796919847,
+   "p50": 158.09267278886486,
+   "p75": 166.49110764728354,
+   "p90": 174.9793434469118,
    "fair_value": 199.7647195289735
   },
   {
    "week": 10,
-   "p10": 142.35916166370288,
-   "p25": 150.0780558751061,
-   "p50": 158.57722269326172,
-   "p75": 167.59505855959847,
-   "p90": 176.6767622885224,
+   "p10": 142.90674933210775,
+   "p25": 150.57568643156716,
+   "p50": 159.01528368953814,
+   "p75": 167.964965731073,
+   "p90": 176.9731583182555,
    "fair_value": 200.46203697990575
   },
   {
    "week": 11,
-   "p10": 142.37030317686066,
-   "p25": 150.4822944566525,
-   "p50": 159.5262695641925,
-   "p75": 168.9387802720294,
-   "p90": 178.40049398204522,
+   "p10": 142.92874475313778,
+   "p25": 150.98873713694957,
+   "p50": 159.96961847722673,
+   "p75": 169.31105203797532,
+   "p90": 178.69606289449467,
    "fair_value": 201.1617885524813
   },
   {
    "week": 12,
-   "p10": 142.56151878894823,
-   "p25": 150.73442110134576,
-   "p50": 160.41614497799992,
-   "p75": 170.523792296152,
-   "p90": 180.05763846160897,
+   "p10": 143.12861307257694,
+   "p25": 151.24956068136382,
+   "p50": 160.86404958623962,
+   "p75": 170.895307022208,
+   "p90": 180.35163488057512,
    "fair_value": 201.8639827434733
   },
   {
    "week": 13,
-   "p10": 142.53985917261937,
-   "p25": 151.1995689384969,
-   "p50": 161.58688539941062,
-   "p75": 172.13440033881582,
-   "p90": 181.45347613420998,
-   "fair_value": 202.56862807931446
+   "p10": 136.1357300464345,
+   "p25": 144.3210982936998,
+   "p50": 154.13327031171377,
+   "p75": 164.09030638491254,
+   "p90": 172.88257689065225,
+   "fair_value": 191.05431228984077
   },
   {
    "week": 14,
-   "p10": 136.14746220824466,
-   "p25": 144.36517782166425,
-   "p50": 154.4959092336472,
-   "p75": 164.99582914002323,
-   "p90": 174.58113961753077,
-   "fair_value": 191.761417326727
+   "p10": 136.66546424966322,
+   "p25": 144.82941259852038,
+   "p50": 154.8874807112262,
+   "p75": 165.30512126308034,
+   "p90": 174.8095096650825,
+   "fair_value": 191.72122437696856
   },
   {
    "week": 15,
-   "p10": 136.30351241097557,
-   "p25": 144.80352682972756,
-   "p50": 155.35590804181822,
-   "p75": 166.18261470009216,
-   "p90": 176.47089400347787,
-   "fair_value": 192.43079770096287
+   "p10": 136.8276500665366,
+   "p25": 145.2723108764255,
+   "p50": 155.7490957167461,
+   "p75": 166.49083455083894,
+   "p90": 176.6918676790613,
+   "fair_value": 192.39046444992732
   },
   {
    "week": 16,
-   "p10": 136.82501902710223,
-   "p25": 145.31715286512429,
-   "p50": 156.15056886840753,
-   "p75": 167.42481366168687,
-   "p90": 177.8008801784786,
-   "fair_value": 193.10251467706402
+   "p10": 137.35253517566883,
+   "p25": 145.78946304826175,
+   "p50": 156.54532076449783,
+   "p75": 167.73091918828973,
+   "p90": 178.01872087243456,
+   "fair_value": 193.06204063500257
   },
   {
    "week": 17,
-   "p10": 136.55508740810177,
-   "p25": 146.01674322710753,
-   "p50": 156.9977135626442,
-   "p75": 168.50796999954625,
-   "p90": 179.51197862625247,
-   "fair_value": 193.77657641139186
+   "p10": 137.0904603339555,
+   "p25": 146.49089184642173,
+   "p50": 157.39318114917603,
+   "p75": 168.8127713118509,
+   "p90": 179.722786750012,
+   "fair_value": 193.7359610868462
   },
   {
    "week": 18,
-   "p10": 136.72597094140386,
-   "p25": 146.38754236418004,
-   "p50": 157.5975406943017,
-   "p75": 169.40238170762956,
-   "p90": 180.61912989488007,
-   "fair_value": 194.4529910887792
+   "p10": 137.2650323143162,
+   "p25": 146.86423373310856,
+   "p50": 157.99393853837688,
+   "p75": 169.70566091280668,
+   "p90": 180.82634436953307,
+   "fair_value": 194.41223398857545
   },
   {
    "week": 19,
-   "p10": 137.03016088181235,
-   "p25": 147.0670753391735,
-   "p50": 158.47915766421133,
-   "p75": 170.4369506770187,
-   "p90": 181.97919521567883,
-   "fair_value": 195.13176692262968
+   "p10": 137.57180953314483,
+   "p25": 147.54390851089698,
+   "p50": 158.87403574998564,
+   "p75": 170.737193517601,
+   "p90": 182.18017529859097,
+   "fair_value": 195.09086755187235
   },
   {
    "week": 20,
-   "p10": 137.38813333606473,
-   "p25": 147.61831281984007,
-   "p50": 159.21761449511118,
-   "p75": 171.82439045978742,
-   "p90": 183.90371140080666,
-   "fair_value": 195.81291215501722
+   "p10": 137.93355728975578,
+   "p25": 148.09778819015415,
+   "p50": 159.61380311142915,
+   "p75": 172.12054426117868,
+   "p90": 184.09538121903856,
+   "fair_value": 195.77187001708344
   },
   {
    "week": 21,
-   "p10": 138.10729713742958,
-   "p25": 148.35065153484678,
-   "p50": 160.17998581032762,
-   "p75": 173.07504278482634,
-   "p90": 184.94348179339067,
-   "fair_value": 196.49643505678642
+   "p10": 138.65392184850134,
+   "p25": 148.83113549861275,
+   "p50": 160.57535823273452,
+   "p75": 173.3677565378422,
+   "p90": 185.13325313902763,
+   "fair_value": 196.45524965331973
   },
   {
    "week": 22,
-   "p10": 138.0920617162067,
-   "p25": 148.98230809042758,
-   "p50": 161.08497892925,
-   "p75": 173.93015840071638,
-   "p90": 187.03913261955384,
-   "fair_value": 197.18234392765285
+   "p10": 138.6440650855771,
+   "p25": 149.46417628467225,
+   "p50": 161.47963027176377,
+   "p75": 174.22236113736847,
+   "p90": 187.2170650211936,
+   "fair_value": 197.14101475855713
   },
   {
    "week": 23,
-   "p10": 138.11298553323428,
-   "p25": 149.4727940208325,
-   "p50": 161.83273231726906,
-   "p75": 175.3618075457336,
-   "p90": 188.6124141114672,
-   "fair_value": 197.8706470963039
+   "p10": 138.66990822408192,
+   "p25": 149.95676930838354,
+   "p50": 162.2275946198314,
+   "p75": 175.64838671281296,
+   "p90": 188.78287593120783,
+   "fair_value": 197.82917365973736
   },
   {
    "week": 24,
-   "p10": 138.81106950003874,
-   "p25": 150.03674683305618,
-   "p50": 162.73285736593164,
-   "p75": 176.58348772029143,
-   "p90": 190.2450318230992,
-   "fair_value": 198.56135292049973
+   "p10": 139.3686522991577,
+   "p25": 150.52214423641678,
+   "p50": 163.12656881982105,
+   "p75": 176.86596187933463,
+   "p90": 190.4072039274701,
+   "fair_value": 198.51973471286882
   },
   {
    "week": 25,
-   "p10": 139.08624386402033,
-   "p25": 150.55991595825975,
-   "p50": 163.76429530389112,
-   "p75": 178.0676668959632,
-   "p90": 191.65961840184843,
-   "fair_value": 199.25446978717497
+   "p10": 139.6469051800546,
+   "p25": 151.04687035958443,
+   "p50": 164.1556901349866,
+   "p75": 178.34362270236102,
+   "p90": 191.81527972928578,
+   "fair_value": 199.21270630312827
   },
   {
    "week": 26,
-   "p10": 139.5057798120528,
-   "p25": 150.97960690504974,
-   "p50": 164.54747566043812,
-   "p75": 179.60379664612583,
-   "p90": 194.03631999699243,
-   "fair_value": 199.95000611254045
+   "p10": 140.06854639291544,
+   "p25": 151.46871264750985,
+   "p50": 164.93832405289234,
+   "p75": 179.87261649223117,
+   "p90": 194.17637497012075,
+   "fair_value": 199.90809684496247
   }
  ],
  "checks": {
@@ -6045,9 +6047,9 @@
   "checks": [
    {
     "id": "price",
-    "label": "Last close (2026-12-29)",
-    "ours": 150.0,
-    "ref": 150.0,
+    "label": "Last close (2026-12-30)",
+    "ours": 150.5,
+    "ref": 150.5,
     "diff": 0.0,
     "status": "ok",
     "note": "Matches the exchange.",
@@ -6159,7 +6161,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "90 days old. Current.",
+    "note": "91 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/SAMP.N0000/statistics/"
@@ -6169,8 +6171,8 @@
    {
     "id": "mcap",
     "label": "Market value, Rs bn (price \u00d7 CSE shares)",
-    "ours": 175.9,
-    "ref": 175.9,
+    "ours": 176.5,
+    "ref": 176.5,
     "diff": null,
     "status": "info",
     "note": "For reference: CSE values the listed (N) shares at its latest price.",
@@ -6197,9 +6199,9 @@
   ]
  },
  "data_status": {
-  "rows": 2392,
+  "rows": 2393,
   "first": "2016-12-07",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "traded_today": true,
   "backfilled_cse": 0,
   "yahoo": {
