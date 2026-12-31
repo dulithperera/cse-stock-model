@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 04:47 (Colombo)",
+ "generated": "2027-01-01 00:30 (Colombo)",
  "symbol": "BRR.N0000",
  "name": "Bansei Royal Resorts Hikkaduwa PLC",
  "sector": "Hotels & travel",
@@ -4000,21 +4000,21 @@
    "from": "2016-12-05",
    "to": "2020-02-28",
    "days": 774,
-   "start": 8561.07,
-   "end": 7601.98,
+   "start": 8555.27,
+   "end": 7597.48,
    "ann_return": -0.0361,
-   "ann_vol": 0.0905,
-   "max_drawdown": -0.2825
+   "ann_vol": 0.0904,
+   "max_drawdown": -0.2822
   },
   {
    "regime": "COVID shock & rebound",
    "from": "2020-03-02",
    "to": "2021-12-31",
    "days": 441,
-   "start": 7661.21,
-   "end": 14307.09,
-   "ann_return": 0.4064,
-   "ann_vol": 0.2419,
+   "start": 7656.67,
+   "end": 14288.23,
+   "ann_return": 0.4058,
+   "ann_vol": 0.2418,
    "max_drawdown": -0.2887
   },
   {
@@ -4022,32 +4022,32 @@
    "from": "2022-01-03",
    "to": "2022-12-30",
    "days": 237,
-   "start": 15085.65,
-   "end": 9655.44,
-   "ann_return": -0.3633,
-   "ann_vol": 0.3734,
-   "max_drawdown": -0.5503
+   "start": 15065.4,
+   "end": 9644.15,
+   "ann_return": -0.3632,
+   "ann_vol": 0.3733,
+   "max_drawdown": -0.5502
   },
   {
    "regime": "Recovery (IMF programme)",
    "from": "2023-01-02",
    "to": "2024-12-31",
    "days": 479,
-   "start": 9655.07,
-   "end": 16194.56,
-   "ann_return": 0.2958,
+   "start": 9643.72,
+   "end": 16190.87,
+   "ann_return": 0.2964,
    "ann_vol": 0.1248,
    "max_drawdown": -0.1716
   },
   {
    "regime": "Recent",
    "from": "2025-01-02",
-   "to": "2026-12-30",
-   "days": 482,
-   "start": 16628.85,
-   "end": 20679.67,
-   "ann_return": 0.1158,
-   "ann_vol": 0.1573,
+   "to": "2026-12-31",
+   "days": 483,
+   "start": 16624.59,
+   "end": 20811.48,
+   "ann_return": 0.1193,
+   "ann_vol": 0.1572,
    "max_drawdown": -0.1825
   }
  ],
@@ -4075,7 +4075,7 @@
   "pb_override": 3.8327,
   "neutral_reason": "Priced far from what peers with the same ROE trade at (left out of the sector fit as an outlier); usually thin trading or a special situation, so no value call.",
   "reference_fair_value": null,
-  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.5188 + 7.585 x ROE (R2 0.53, n 18)",
+  "coe_basis": "Hotels P/B-vs-ROE fit: log P/B = -0.5298 + 7.788 x ROE (R2 0.55, n 18)",
   "earnings_check": {
    "ttm": 11.42,
    "fy": [
@@ -4470,9 +4470,9 @@
  ],
  "sector_coe": null,
  "sector_pb_fit": {
-  "a": -0.5188,
-  "b": 7.585,
-  "r2": 0.53,
+  "a": -0.5298,
+  "b": 7.788,
+  "r2": 0.55,
   "n": 18,
   "excluded": [
    "BRR.N0000"
@@ -4493,11 +4493,11 @@
  "news": [],
  "sentiment": 0.0,
  "news_calibration": {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.365,
-  "events": 8751,
+  "events": 8779,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -4513,20 +4513,20 @@
     "weight": 1.5
    },
    "results": {
-    "n": 329,
-    "excess_move": 0.021,
+    "n": 330,
+    "excess_move": 0.019,
     "se": 0.079,
-    "n_toned": 188,
-    "hit_rate": 0.58,
+    "n_toned": 189,
+    "hit_rate": 0.577,
     "prior": 1.5,
-    "t": 0.27,
+    "t": 0.24,
     "significant": false,
     "measured": null,
     "weight": 1.5
    },
    "dividend": {
     "n": 13,
-    "excess_move": 0.845,
+    "excess_move": 0.846,
     "se": 0.718,
     "n_toned": 1,
     "hit_rate": 1.0,
@@ -4549,13 +4549,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 347,
-    "excess_move": -0.011,
+    "n": 349,
+    "excess_move": -0.013,
     "se": 0.075,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.15,
+    "t": -0.17,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -4597,25 +4597,25 @@
     "weight": 0.8
    },
    "general": {
-    "n": 6111,
-    "excess_move": -0.026,
+    "n": 6129,
+    "excess_move": -0.027,
     "se": 0.018,
-    "n_toned": 310,
-    "hit_rate": 0.5,
+    "n_toned": 311,
+    "hit_rate": 0.498,
     "prior": 0.5,
-    "t": -1.44,
+    "t": -1.5,
     "significant": false,
     "measured": null,
     "weight": 0.5
    },
    "csr": {
-    "n": 196,
-    "excess_move": -0.125,
-    "se": 0.094,
+    "n": 197,
+    "excess_move": -0.123,
+    "se": 0.093,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.33,
+    "t": -1.32,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -4633,25 +4633,25 @@
     "weight": 0.15
    },
    "award": {
-    "n": 471,
-    "excess_move": -0.116,
+    "n": 473,
+    "excess_move": -0.119,
     "se": 0.057,
     "n_toned": 15,
     "hit_rate": 0.6,
     "prior": 0.2,
-    "t": -2.04,
+    "t": -2.09,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 706,
-    "excess_move": -0.134,
+    "n": 710,
+    "excess_move": -0.139,
     "se": 0.044,
     "n_toned": 29,
     "hit_rate": 0.414,
     "prior": 0.4,
-    "t": -3.05,
+    "t": -3.16,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -4741,17 +4741,14 @@
   "opr": 9.0,
   "srr": 3.0,
   "next_policy_review": "2027-01 (TBC)",
-  "ccpi_yoy": 9.4,
-  "ccpi_month": "2026-11",
-  "ccpi_core": 6.1,
-  "ccpi_food": 11.4,
-  "ccpi_nonfood": 8.5,
+  "ccpi_yoy": 9.0,
+  "ccpi_month": "2026-12",
   "ccpi_target": 5.0,
-  "ccpi_source": "DCS / CBSL, 30 Nov 2026",
-  "usd_lkr": 334.01,
-  "usd_lkr_date": "2026-12-30",
+  "ccpi_source": "News headlines on the DCS release (auto-read)",
+  "usd_lkr": 334.08,
+  "usd_lkr_date": "2026-12-31",
   "usd_lkr_ytd_pct": 8.8,
-  "usd_lkr_1m_pct": 3.1,
+  "usd_lkr_1m_pct": 3.4,
   "usd_lkr_source": "Yahoo Finance LKR=X (mid-market)"
  },
  "baseline": [
@@ -5018,7 +5015,7 @@
    {
     "id": "fresh",
     "label": "Days since last trade",
-    "ours": 1,
+    "ours": 2,
     "ref": null,
     "diff": null,
     "status": "ok",
@@ -5117,7 +5114,7 @@
     "ref": null,
     "diff": null,
     "status": "ok",
-    "note": "91 days old. Current.",
+    "note": "92 days old. Current.",
     "source": {
      "name": "StockAnalysis",
      "url": "https://stockanalysis.com/quote/cose/BRR.N0000/statistics/"

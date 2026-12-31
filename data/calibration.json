@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "window_days": 6,
  "shrink_k": 15,
  "baseline_ratio": 1.365,
- "events": 8751,
+ "events": 8779,
  "first_event": "2017-06-23",
  "types": {
   "rating": {
@@ -19,20 +19,20 @@
    "weight": 1.5
   },
   "results": {
-   "n": 329,
-   "excess_move": 0.021,
+   "n": 330,
+   "excess_move": 0.019,
    "se": 0.079,
-   "n_toned": 188,
-   "hit_rate": 0.58,
+   "n_toned": 189,
+   "hit_rate": 0.577,
    "prior": 1.5,
-   "t": 0.27,
+   "t": 0.24,
    "significant": false,
    "measured": null,
    "weight": 1.5
   },
   "dividend": {
    "n": 13,
-   "excess_move": 0.845,
+   "excess_move": 0.846,
    "se": 0.718,
    "n_toned": 1,
    "hit_rate": 1.0,
@@ -55,13 +55,13 @@
    "weight": 1.0
   },
   "expansion": {
-   "n": 347,
-   "excess_move": -0.011,
+   "n": 349,
+   "excess_move": -0.013,
    "se": 0.075,
    "n_toned": 5,
    "hit_rate": 0.2,
    "prior": 1.0,
-   "t": -0.15,
+   "t": -0.17,
    "significant": false,
    "measured": null,
    "weight": 1.0
@@ -103,25 +103,25 @@
    "weight": 0.8
   },
   "general": {
-   "n": 6111,
-   "excess_move": -0.026,
+   "n": 6129,
+   "excess_move": -0.027,
    "se": 0.018,
-   "n_toned": 310,
-   "hit_rate": 0.5,
+   "n_toned": 311,
+   "hit_rate": 0.498,
    "prior": 0.5,
-   "t": -1.44,
+   "t": -1.5,
    "significant": false,
    "measured": null,
    "weight": 0.5
   },
   "csr": {
-   "n": 196,
-   "excess_move": -0.125,
-   "se": 0.094,
+   "n": 197,
+   "excess_move": -0.123,
+   "se": 0.093,
    "n_toned": 3,
    "hit_rate": 0.667,
    "prior": 0.2,
-   "t": -1.33,
+   "t": -1.32,
    "significant": false,
    "measured": null,
    "weight": 0.2
@@ -139,25 +139,25 @@
    "weight": 0.15
   },
   "award": {
-   "n": 471,
-   "excess_move": -0.116,
+   "n": 473,
+   "excess_move": -0.119,
    "se": 0.057,
    "n_toned": 15,
    "hit_rate": 0.6,
    "prior": 0.2,
-   "t": -2.04,
+   "t": -2.09,
    "significant": true,
    "measured": 0.0,
    "weight": 0.01
   },
   "product": {
-   "n": 706,
-   "excess_move": -0.134,
+   "n": 710,
+   "excess_move": -0.139,
    "se": 0.044,
    "n_toned": 29,
    "hit_rate": 0.414,
    "prior": 0.4,
-   "t": -3.05,
+   "t": -3.16,
    "significant": true,
    "measured": 0.0,
    "weight": 0.01
