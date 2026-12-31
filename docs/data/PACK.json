@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 00:30 (Colombo)",
+ "generated": "2027-01-01 02:25 (Colombo)",
  "symbol": "PACK.N0000",
  "name": "Ex-pack Corrugated Cartons PLC",
  "sector": "Manufacturing",
@@ -3747,6 +3747,17 @@
  "debt_verdict": "Debt/equity 1.39x.",
  "news": [
   {
+   "date": "2026-12-30",
+   "title": "Aberdeen Group Announces Leadership Transition at Ex-pack Corrugated Cartons PLC: Sattar Kassim Retires as Chairman, Thulci Aluwihare Appointed",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZeWpMcFYyWm1UQTFDemozc2ZvUHZUb0pMVE16ekJIRm0xQzV0TVp2NlhXcjRZLXpNSUNSb01telRHdTBqT2NaZ09NZHpzclVDWWszTlZB?oc=5",
+   "tags": [
+    "management"
+   ],
+   "weight": 0.8,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-14",
    "title": "Aberdeen Group Announces Leadership Transition at Ex-pack Corrugated Cartons PLC: Sattar Kassim Retires as Chairman, Thulci Aluwihare Appointed",
    "source": "Ada Derana Biz English",
@@ -3798,7 +3809,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.365,
-  "events": 8779,
+  "events": 8787,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -3850,13 +3861,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 349,
-    "excess_move": -0.013,
-    "se": 0.075,
+    "n": 351,
+    "excess_move": -0.017,
+    "se": 0.074,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.17,
+    "t": -0.23,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -3898,7 +3909,7 @@
     "weight": 0.8
    },
    "general": {
-    "n": 6129,
+    "n": 6132,
     "excess_move": -0.027,
     "se": 0.018,
     "n_toned": 311,
@@ -3934,25 +3945,25 @@
     "weight": 0.15
    },
    "award": {
-    "n": 473,
-    "excess_move": -0.119,
+    "n": 475,
+    "excess_move": -0.121,
     "se": 0.057,
-    "n_toned": 15,
-    "hit_rate": 0.6,
+    "n_toned": 16,
+    "hit_rate": 0.625,
     "prior": 0.2,
-    "t": -2.09,
+    "t": -2.12,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 710,
-    "excess_move": -0.139,
+    "n": 711,
+    "excess_move": -0.141,
     "se": 0.044,
     "n_toned": 29,
     "hit_rate": 0.414,
     "prior": 0.4,
-    "t": -3.16,
+    "t": -3.2,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -3983,6 +3994,13 @@
   },
   {
    "week": "2026-12-14",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-12-28",
    "n": 1,
    "pos": 0,
    "neg": 0,
@@ -4190,7 +4208,7 @@
   },
   {
    "week": 11,
-   "p10": 8.620940537291958,
+   "p10": 8.62094053729196,
    "p25": 9.406688011087278,
    "p50": 10.32022872368454,
    "p75": 11.28647492053958,
@@ -4219,7 +4237,7 @@
    "week": 14,
    "p10": 8.374774607996587,
    "p25": 9.183772300509279,
-   "p50": 10.22605111920097,
+   "p50": 10.226051119200973,
    "p75": 11.339986739371396,
    "p90": 12.400024444142957,
    "fair_value": 10.04451406440553
@@ -4265,7 +4283,7 @@
    "p10": 8.165657597517292,
    "p25": 9.125968308632565,
    "p50": 10.280243980898767,
-   "p75": 11.535770053611355,
+   "p75": 11.535770053611357,
    "p90": 12.800901526315958,
    "fair_value": 10.099522643295634
   },
@@ -4273,7 +4291,7 @@
    "week": 20,
    "p10": 8.167019210270778,
    "p25": 9.143972666885345,
-   "p50": 10.310323813246836,
+   "p50": 10.310323813246837,
    "p75": 11.636766201678494,
    "p90": 12.965184024839488,
    "fair_value": 10.110560456814378

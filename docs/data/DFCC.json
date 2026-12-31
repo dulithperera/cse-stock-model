@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 00:30 (Colombo)",
+ "generated": "2027-01-01 02:25 (Colombo)",
  "symbol": "DFCC.N0000",
  "name": "DFCC Bank PLC",
  "sector": "banks",
@@ -4766,6 +4766,17 @@
  "debt_verdict": "Growth/acquisition-type, but capital is now thin (Tier 1 10.44%); a capital raise would dilute.",
  "news": [
   {
+   "date": "2026-12-31",
+   "title": "DFCC-backed Faldo Junior Golf tees off tomorrow",
+   "source": "Ceylon Daily News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjQ0dE1ESmw4T0VVQ1QwclpxUG5GU1pJWGloaWpVZUhjdm5NTWF2bjJMZEVKMk85Zk8xbi1OZ25OZXAxRHBsdnJSSVd6R3pmSWpmVXgzamVhUlh5WnF3R0g0eW5sXzBOQUZCNXBQTnR1Y2tkakpJa1V3dE1aNklQYWVIUlVib3NSNVFQS0xhY3VjWGJSLTU0RFVabw?oc=5",
+   "tags": [
+    "general"
+   ],
+   "weight": 0.5,
+   "tone": 0.0
+  },
+  {
    "date": "2026-12-25",
    "title": "DFCC Bank and Groundworth to expand housing finance options",
    "source": "Island.lk",
@@ -4776,7 +4787,7 @@
    "weight": 1.0,
    "tone": 0.0,
    "also_in": [
-    "Ceylon Daily News"
+    "Daily Mirror - Sri Lanka"
    ]
   },
   {
@@ -5019,9 +5030,7 @@
    ],
    "weight": 0.5,
    "tone": 0.0,
-   "also_in": [
-    "Daily Mirror - Sri Lanka"
-   ]
+   "also_in": []
   },
   {
    "date": "2026-12-02",
@@ -5119,7 +5128,8 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": [
-    "Daily FT"
+    "Daily FT",
+    "dailynews.lk"
    ]
   },
   {
@@ -5233,18 +5243,6 @@
    ],
    "weight": 0.01,
    "tone": 0.0
-  },
-  {
-   "date": "2026-10-14",
-   "title": "DFCC Bank brings Asia-Pacific Development Finance Leaders to Sri Lanka for ADFIAP 49",
-   "source": "Daily Mirror - Sri Lanka",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObEZNY1lHVWhBS2RZVlV6blBsOUVwYzVlZDZMQzFuTlVOczhDMXdYUGk2OGloTEdrTFhFRUVsZFgyUlFGZk9xdFdGUGlQdkJHNlktOEpOczBjc2w1b0o4bWVlaXFOVHRTZ2N2TmhTN3NhV1NTckZGYjhoMXRhNVFRb0VxY2NhZHBhNG9MVWFUTTVkbS1aN2o5ejFXa3J3M21hY25XeXRVN1BZU1NEQkRXcVlKQmxsTXotdnhDQ2lsVkJPUHVZdGhtd2VJcFZHLWxmYXc?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -5253,7 +5251,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.365,
-  "events": 8779,
+  "events": 8787,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -5305,13 +5303,13 @@
     "weight": 1.0
    },
    "expansion": {
-    "n": 349,
-    "excess_move": -0.013,
-    "se": 0.075,
+    "n": 351,
+    "excess_move": -0.017,
+    "se": 0.074,
     "n_toned": 5,
     "hit_rate": 0.2,
     "prior": 1.0,
-    "t": -0.17,
+    "t": -0.23,
     "significant": false,
     "measured": null,
     "weight": 1.0
@@ -5353,7 +5351,7 @@
     "weight": 0.8
    },
    "general": {
-    "n": 6129,
+    "n": 6132,
     "excess_move": -0.027,
     "se": 0.018,
     "n_toned": 311,
@@ -5389,25 +5387,25 @@
     "weight": 0.15
    },
    "award": {
-    "n": 473,
-    "excess_move": -0.119,
+    "n": 475,
+    "excess_move": -0.121,
     "se": 0.057,
-    "n_toned": 15,
-    "hit_rate": 0.6,
+    "n_toned": 16,
+    "hit_rate": 0.625,
     "prior": 0.2,
-    "t": -2.09,
+    "t": -2.12,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
    },
    "product": {
-    "n": 710,
-    "excess_move": -0.139,
+    "n": 711,
+    "excess_move": -0.141,
     "se": 0.044,
     "n_toned": 29,
     "hit_rate": 0.414,
     "prior": 0.4,
-    "t": -3.16,
+    "t": -3.2,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -5694,6 +5692,13 @@
    "pos": 0,
    "neg": 0,
    "tone": 0.0
+  },
+  {
+   "week": "2026-12-28",
+   "n": 1,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
   }
  ],
  "fund_hist": [
@@ -5792,7 +5797,7 @@
   {
    "week": 1,
    "p10": 120.23402601114219,
-   "p25": 123.4124889260555,
+   "p25": 123.41248892605552,
    "p50": 127.07160212060938,
    "p75": 130.99463380336806,
    "p90": 134.40946843741816,
@@ -5820,7 +5825,7 @@
    "week": 4,
    "p10": 114.55487219764663,
    "p25": 120.65359948707723,
-   "p50": 127.69802638020836,
+   "p50": 127.69802638020838,
    "p75": 135.30006766736042,
    "p90": 142.39965699696936,
    "fair_value": 129.31855956200994
@@ -5836,7 +5841,7 @@
   },
   {
    "week": 6,
-   "p10": 112.24273803155475,
+   "p10": 112.24273803155477,
    "p25": 119.20987745794821,
    "p50": 128.26379274606944,
    "p75": 137.5211507413351,
@@ -5845,7 +5850,7 @@
   },
   {
    "week": 7,
-   "p10": 111.03234428051077,
+   "p10": 111.03234428051078,
    "p25": 118.79426502738711,
    "p50": 128.16956948130274,
    "p75": 138.35355959604598,
@@ -5883,7 +5888,7 @@
    "week": 11,
    "p10": 107.47285417266367,
    "p25": 117.3482408932804,
-   "p50": 128.7319172116895,
+   "p50": 128.73191721168953,
    "p75": 140.98813274121017,
    "p90": 153.7187788145387,
    "fair_value": 129.65630887642152
@@ -5912,7 +5917,7 @@
    "p25": 116.53122071933328,
    "p50": 129.76822601770934,
    "p75": 144.0353171234665,
-   "p90": 157.53386696980544,
+   "p90": 157.53386696980547,
    "fair_value": 130.3590988101909
   },
   {
