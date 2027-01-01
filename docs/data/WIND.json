@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 00:31 (Colombo)",
+ "generated": "2027-01-02 02:50 (Colombo)",
  "symbol": "WIND.N0000",
  "name": "WindForce PLC",
  "sector": "Power - wind, solar, hydro, BESS",
@@ -3808,6 +3808,19 @@
  "debt_verdict": "Debt is for expansion (BESS, 100 MW solar), backed by IFC and syndicated project loans, not distress; but interest cover (2.6x) is thin until the new assets earn.",
  "news": [
   {
+   "date": "2026-12-30",
+   "title": "WindForce to raise LKR 5.5 billion in rights issue to fund clean energy expansion",
+   "source": "Ada Derana Biz English",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xMXRvdWVXdGxpdWdGMG9pQnhVblRwRUVfYlpDdDFFMEtQWUZoeXdEOTBybGVOdHBkSWE3U19LSHpCdkJPeklSMnY4Q2VtRDdmM1NRWlhn?oc=5",
+   "tags": [
+    "capital_raise",
+    "expansion"
+   ],
+   "weight": 1.0,
+   "tone": 0.0,
+   "also_in": []
+  },
+  {
    "date": "2026-12-01",
    "title": "WindForce to raise Rs 5.5 b in rights issue to fund clean energy expansion",
    "source": "Daily FT",
@@ -3856,8 +3869,7 @@
     "expansion"
    ],
    "weight": 1.0,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-11-12",
@@ -3973,8 +3985,7 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
+   "tone": 0.0
   },
   {
    "date": "2026-09-15",
@@ -4141,7 +4152,10 @@
     "general"
    ],
    "weight": 0.5,
-   "tone": 0.0
+   "tone": 0.0,
+   "also_in": [
+    "dailynews.lk"
+   ]
   },
   {
    "date": "2026-02-20",
@@ -4273,18 +4287,6 @@
    "weight": 0.5,
    "tone": 0.0,
    "also_in": []
-  },
-  {
-   "date": "2025-10-28",
-   "title": "Sri Lanka utility gets 3.77 US cents bid for wind power from Vidullanka, 3.96 from Windforce",
-   "source": "EconomyNext",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUlJYW84aFNRS3RBb2p4ejN1bW9JVGkwdUx0SVIyay1xb3VhY3l0QVVIdU5ra0RTQmFFQWJLak9iT083V2kycGxjeTRQYldfVUZRM2xQWUJvVHJZLXk2eko2bFdvVW5zY2wtVjF1cGtHRkRZdTBSemRXM21MTUJjZlRVRzR2b2pNMjJlQkZyd0tWbngyTUdNTllaVkNmUjdib2NkQU1ucmgycmJYTEtzWnkxUHFDbDdjMzBBV0x0UGY?oc=5",
-   "tags": [
-    "general"
-   ],
-   "weight": 0.5,
-   "tone": 0.0,
-   "also_in": []
   }
  ],
  "sentiment": 0.0,
@@ -4293,7 +4295,7 @@
   "window_days": 6,
   "shrink_k": 15,
   "baseline_ratio": 1.365,
-  "events": 8855,
+  "events": 8861,
   "first_event": "2017-06-23",
   "types": {
    "rating": {
@@ -4393,7 +4395,7 @@
     "weight": 0.8
    },
    "general": {
-    "n": 6186,
+    "n": 6190,
     "excess_move": -0.03,
     "se": 0.018,
     "n_toned": 315,
@@ -4405,13 +4407,13 @@
     "weight": 0.5
    },
    "csr": {
-    "n": 199,
-    "excess_move": -0.13,
+    "n": 200,
+    "excess_move": -0.135,
     "se": 0.092,
     "n_toned": 3,
     "hit_rate": 0.667,
     "prior": 0.2,
-    "t": -1.41,
+    "t": -1.47,
     "significant": false,
     "measured": null,
     "weight": 0.2
@@ -4429,13 +4431,13 @@
     "weight": 0.15
    },
    "award": {
-    "n": 478,
-    "excess_move": -0.122,
+    "n": 479,
+    "excess_move": -0.123,
     "se": 0.057,
     "n_toned": 16,
     "hit_rate": 0.688,
     "prior": 0.2,
-    "t": -2.14,
+    "t": -2.16,
     "significant": true,
     "measured": 0.0,
     "weight": 0.01
@@ -4563,6 +4565,13 @@
   {
    "week": "2026-11-30",
    "n": 2,
+   "pos": 0,
+   "neg": 0,
+   "tone": 0.0
+  },
+  {
+   "week": "2026-12-28",
+   "n": 1,
    "pos": 0,
    "neg": 0,
    "tone": 0.0
